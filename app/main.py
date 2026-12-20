@@ -8,14 +8,16 @@ import json
 import logging
 import os
 import random
+import hashlib
 import sqlite3
+import subprocess
 import threading
 import time
 from contextlib import asynccontextmanager
 from pathlib import Path
 
 from fastapi import FastAPI, HTTPException
-from fastapi.responses import FileResponse
+from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 
@@ -147,6 +149,10 @@ def pregen_job():
                         if not tts.cache_path(text, v, slow).exists():
                             todo.append((text, v, slow))
             status["pregen"] = f"{len(todo)} ses hazırlanacak" if todo else "hazır"
+            if not todo:
+                gap = meta_get("gap", 1.0)
+                for r in (st["round"], st["round"] + 1):
+                    build_round(st["lesson"], r, gap)
             for text, v, slow in todo[:10]:
                 tts.speak(text, v, slow)
             time.sleep(300 if time.time() - tts.failed_at < 300 else (1 if todo else 30))
@@ -154,6 +160,58 @@ def pregen_job():
             status["pregen"] = f"hata: {e}"
             log.exception("pregen")
             time.sleep(120)
+
+
+# ----------------------------------------------- tur = tek ses dosyası
+# iPhone kilitliyken sayfadaki zamanlayıcılar durur; bu yüzden her tur, aralar dahil,
+# tek bir MP3 olarak üretilir. Telefon bunu bir podcast gibi kesintisiz çalar.
+SR = 24000
+ROUND_DIR = DATA / "cache" / "rounds"
+_round_lock = threading.Lock()
+
+
+def pcm(path: Path) -> bytes:
+    return subprocess.run(
+        ["ffmpeg", "-loglevel", "error", "-i", str(path), "-ar", str(SR), "-ac", "1",
+         "-f", "s16le", "pipe:1"], capture_output=True, check=True).stdout
+
+
+def build_round(lesson_no: int, rnd: int, gap: float) -> tuple[Path, list[float]]:
+    s = settings()
+    items = playlist(lesson_no, rnd)
+    key = hashlib.sha1(json.dumps([lesson_no, rnd, gap, s["nl_voice"], s["tr_voice"], items]).encode()).hexdigest()[:16]
+    out = ROUND_DIR / f"{lesson_no}-{rnd}-{key}.mp3"
+    meta = out.with_suffix(".json")
+    if out.exists() and meta.exists():
+        return out, json.loads(meta.read_text())
+    with _round_lock:
+        if out.exists() and meta.exists():
+            return out, json.loads(meta.read_text())
+        chunks, starts, total = [], [], 0
+        for it in items:
+            starts.append(total / (2 * SR))
+            for p in it["parts"]:
+                if "pause" in p:
+                    b = b"\0\0" * int(SR * p["pause"] * gap / 1000)
+                else:
+                    v = s["nl_voice"] if p["lang"] == "nl" else s["tr_voice"]
+                    # her konuşmanın başına kısa sessizlik: ilk hece kırpılmasın
+                    b = b"\0\0" * int(SR * 0.15) + pcm(tts.speak(p["text"], v, p.get("slow", False)))
+                chunks.append(b)
+                total += len(b)
+        ROUND_DIR.mkdir(parents=True, exist_ok=True)
+        tmp = out.with_suffix(".tmp.mp3")
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "s16le", "-ar", str(SR), "-ac", "1",
+                        "-i", "pipe:0", "-codec:a", "libmp3lame", "-q:a", "6", str(tmp)],
+                       input=b"".join(chunks), check=True)
+        tmp.rename(out)
+        meta.write_text(json.dumps(starts))
+        # eski tur dosyalarını temizle (son 30 kalsın)
+        old = sorted(ROUND_DIR.glob("*.mp3"), key=lambda f: f.stat().st_mtime)[:-30]
+        for f in old:
+            f.unlink(missing_ok=True)
+            f.with_suffix(".json").unlink(missing_ok=True)
+        return out, starts
 
 
 @asynccontextmanager
@@ -189,6 +247,29 @@ class State(BaseModel):
     lesson: int
     round: int
     index: int
+
+
+@app.get("/api/round")
+def api_round(lesson: int, round: int, gap: float = 1.0):
+    """Turun tek dosyalık sesi hazır mı; her öğenin başlangıç saniyesi."""
+    if not 1 <= lesson <= len(LESSONS) or round < 0 or not 0.3 <= gap <= 3:
+        raise HTTPException(400, "geçersiz")
+    if meta_get("gap", 1.0) != gap:
+        meta_set("gap", gap)
+    try:
+        path, starts = build_round(lesson, round, gap)
+    except Exception as e:
+        log.exception("round")
+        raise HTTPException(503, f"ses hazırlanamadı: {e}")
+    return {"url": f"api/round_audio/{path.name}", "starts": starts}
+
+
+@app.get("/api/round_audio/{name}")
+def api_round_audio(name: str):
+    path = ROUND_DIR / Path(name).name
+    if not path.exists() or path.suffix != ".mp3":
+        raise HTTPException(404, "yok")
+    return FileResponse(path, media_type="audio/mpeg", headers={"Cache-Control": "max-age=31536000"})
 
 
 @app.post("/api/state")

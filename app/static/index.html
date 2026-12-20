@@ -54,75 +54,85 @@
     <option value="0.7">Kısa</option><option value="1">Normal</option>
     <option value="1.5">Uzun</option><option value="2">Çok uzun</option></select></label>
   <div id="pregen"></div>
+  <div>Ses ve ara değişiklikleri bir sonraki turda geçerli olur.</div>
 </details>
 <audio id="audio" preload="auto"></audio>
 <script>
 const $ = (id) => document.getElementById(id);
 const audio = $("audio");
 const local = Object.assign({ rate: "1", gap: "1" }, JSON.parse(localStorage.getItem("hl2") || "{}"));
-let st = null, list = [], playing = false, token = 0;
+let st = null, playing = false, cur = null, nextRound = null;
 
-const tts = (p) => `api/tts?lang=${p.lang}&slow=${p.slow ? 1 : 0}&text=${encodeURIComponent(p.text)}`;
-function playUrl(url) {
-  const my = token;
-  return new Promise((resolve) => {
-    audio.src = url;
-    audio.playbackRate = Number(local.rate);
-    audio.onended = () => resolve(my === token);
-    audio.onerror = () => resolve(my === token);
-    audio.play().catch(() => resolve(my === token));
-  });
-}
-function wait(ms) {
-  const my = token;
-  return new Promise((r) => setTimeout(() => r(my === token), ms * Number(local.gap)));
-}
-async function playItem(item) {
-  for (const p of item.parts) {
-    const ok = p.pause ? await wait(p.pause) : await playUrl(tts(p));
-    if (!ok) return false;
-  }
-  return true;
+// Bir tur = tek MP3 (aralar dahil). iPhone kilitliyken de kesintisiz çalar.
+async function getRound(lesson, round) {
+  const r = await fetch(`api/round?lesson=${lesson}&round=${round}&gap=${local.gap}`);
+  if (!r.ok) throw new Error((await r.json()).detail || r.status);
+  return { lesson, round, ...(await r.json()) };
 }
 function save() {
   fetch("api/state", { method: "POST", headers: { "Content-Type": "application/json" },
     body: JSON.stringify({ lesson: st.lesson, round: st.round, index: st.index }) });
 }
-function show() {
+function show(msg) {
   $("no").textContent = `Bölüm ${st.lesson} / ${st.toplam_bolum}`;
   $("name").textContent = st.baslik;
-  $("sub").textContent = `${st.kelime} kelime · ${st.cumle} cümle · ` +
-    (st.round === 0 ? "1. tur (sıralı)" : `${st.round + 1}. tur (karışık)`);
+  $("sub").textContent = msg || (`${st.kelime} kelime · ${st.cumle} cümle · ` +
+    (st.round === 0 ? "1. tur (sıralı)" : `${st.round + 1}. tur (karışık)`));
   $("prev").disabled = st.lesson <= 1;
   $("next").disabled = st.lesson >= st.toplam_bolum;
   $("next").textContent = st.lesson >= st.toplam_bolum ? "Son bölüm" : "Öğrendim, sonraki bölüm →";
 }
-async function loadList() {
-  list = await (await fetch(`api/playlist?lesson=${st.lesson}&round=${st.round}`)).json();
-  if (st.index >= list.length) st.index = 0;
+function prefetchNext() {  // sonraki tur hazır olsun ki geçiş anında beklemesin
+  nextRound = null;
+  const l = st.lesson, r = st.round + 1;
+  getRound(l, r).then((x) => { if (st.lesson === l) nextRound = x; }).catch(() => {});
 }
-
-// Bölüm durdurulana kadar döner: tur bitince bir sonraki (karışık) tur başlar
-async function loop() {
-  const my = token;
-  while (playing && my === token) {
-    if (!list.length) await loadList();
-    if (my !== token) return;
-    save(); show();
-    const ok = await playItem(list[st.index]);
-    if (!ok || my !== token) return;
-    st.index++;
-    if (st.index >= list.length) { st.round++; st.index = 0; list = []; }
+function load(round, startIndex) {
+  cur = round;
+  audio.src = round.url;
+  audio.playbackRate = Number(local.rate);
+  const start = round.starts[startIndex] || 0;
+  const seek = () => { if (start > 0) audio.currentTime = start; audio.playbackRate = Number(local.rate); };
+  audio.addEventListener("loadedmetadata", seek, { once: true });
+  prefetchNext();
+}
+async function start() {
+  try {
+    if (!cur || cur.lesson !== st.lesson || cur.round !== st.round) {
+      show("Ses hazırlanıyor… (ilk seferde biraz sürebilir)");
+      load(await getRound(st.lesson, st.round), st.index);
+    }
+    await audio.play();
+    show();
+  } catch (e) {
+    show(`Çalınamadı: ${e.message || e}`);
+    setPlaying(false);
   }
 }
+audio.addEventListener("timeupdate", () => {
+  if (!cur) return;
+  let i = 0;
+  while (i + 1 < cur.starts.length && cur.starts[i + 1] <= audio.currentTime) i++;
+  if (i !== st.index) { st.index = i; save(); }
+});
+audio.addEventListener("ended", () => {
+  // Tur bitti: aynı bölümün bir sonraki (karışık) turu
+  st.round++; st.index = 0; save();
+  if (nextRound && nextRound.lesson === st.lesson && nextRound.round === st.round) {
+    load(nextRound, 0);
+    audio.play().catch(() => setPlaying(false));
+    show();
+  } else if (playing) start();
+});
 function setPlaying(on) {
-  playing = on; token++;
-  if (!on) audio.pause();
+  playing = on;
   $("play").classList.toggle("on", on);
   $("play").innerHTML = on ? "❚❚<small>Durdur</small>" : "▶<small>Devam et</small>";
   if ("mediaSession" in navigator) navigator.mediaSession.playbackState = on ? "playing" : "paused";
-  if (on) loop();
+  if (on) start(); else audio.pause();
 }
+audio.addEventListener("pause", () => { if (playing && !audio.ended) setPlaying(false); });
+audio.addEventListener("play", () => { if (!playing) { playing = true; setPlaying(true); } });
 $("play").onclick = () => setPlaying(!playing);
 
 async function changeLesson(dir) {
@@ -130,7 +140,7 @@ async function changeLesson(dir) {
   setPlaying(false);
   const r = await (await fetch(`api/lesson/${dir}`, { method: "POST" })).json();
   st = { ...st, ...r };
-  list = []; show();
+  cur = null; nextRound = null; show();
   if (wasPlaying || dir === "next") setPlaying(true);
 }
 $("next").onclick = () => {
@@ -165,7 +175,7 @@ async function saveVoice(body) {
 }
 $("s_nl").onchange = (e) => saveVoice({ nl_voice: e.target.value });
 $("s_tr").onchange = (e) => saveVoice({ tr_voice: e.target.value });
-$("s_rate").onchange = (e) => { local.rate = e.target.value; localStorage.setItem("hl2", JSON.stringify(local)); };
+$("s_rate").onchange = (e) => { local.rate = e.target.value; audio.playbackRate = Number(local.rate); localStorage.setItem("hl2", JSON.stringify(local)); };
 $("s_gap").onchange = (e) => { local.gap = e.target.value; localStorage.setItem("hl2", JSON.stringify(local)); };
 init();
 </script>

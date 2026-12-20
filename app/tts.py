@@ -73,7 +73,7 @@ class TTS:
         return self._voices[voice]
 
     def cache_path(self, text: str, voice: str, slow: bool) -> Path:
-        key = hashlib.sha1(f"{voice}|{int(slow)}|{text}".encode()).hexdigest()
+        key = hashlib.sha1(f"v2|{voice}|{int(slow)}|{text}".encode()).hexdigest()
         return self.cache_dir / key[:2] / f"{key}.mp3"
 
     def speak(self, text: str, voice: str, slow: bool = False) -> Path:
@@ -96,7 +96,15 @@ class TTS:
     def _edge(self, text, name, slow, out: Path) -> Path:
         import edge_tts
         tmp = out.with_suffix(".tmp.mp3")
-        edge_tts.Communicate(text, name, rate="-25%" if slow else "-5%").save_sync(str(tmp))
+        # Türkçe kısa kelimeler hızlı okununca yutuluyor ("elma" -> "ema"): Türkçe biraz daha yavaş,
+        # tek kelimeler ise daha da yavaş ve sonuna nokta konarak (tam vurgu ile) okunur.
+        turkish = name.startswith("tr-")
+        if turkish and len(text.split()) <= 2 and not text.rstrip().endswith((".", "!", "?")):
+            text = text.rstrip() + "."
+        rate = "-25%" if slow else ("-15%" if turkish else "-5%")
+        if turkish and len(text.split()) <= 2:
+            rate = "-25%"
+        edge_tts.Communicate(text, name, rate=rate).save_sync(str(tmp))
         if tmp.stat().st_size < 500:
             raise RuntimeError("boş ses")
         tmp.rename(out)
