@@ -27,12 +27,18 @@
     color:var(--fg); font-size:16px; }
   .row button:disabled { opacity:.4; }
   #next { background:#2b4a7a; flex:2; }
+  #modes button.on { background:#2b4a7a; }
+  [hidden] { display:none !important; }
   details { background:var(--card); border-radius:14px; padding:12px; color:var(--muted); }
   details label { display:flex; justify-content:space-between; align-items:center; gap:10px; margin:10px 0; color:var(--fg); }
   select { font-size:16px; background:var(--bg); color:var(--fg); border:1px solid #333; border-radius:8px; padding:6px; max-width:62%; }
 </style>
 </head>
 <body>
+<div class="row" id="modes">
+  <button id="m_les" class="on">Dersler</button>
+  <button id="m_news">Bugünün haberleri</button>
+</div>
 <div id="title">
   <div class="no" id="no">Yükleniyor…</div>
   <div class="name" id="name"></div>
@@ -62,18 +68,34 @@ const $ = (id) => document.getElementById(id);
 const audio = $("audio");
 const local = Object.assign({ rate: "1", gap: "1" }, JSON.parse(localStorage.getItem("hl2") || "{}"));
 let st = null, playing = false, cur = null, nextRound = null;
+let mode = "les", lesSt = null, newsSt = null;  // dersler / haberler ayrı ilerler
 
 // Bir tur = tek MP3 (aralar dahil). iPhone kilitliyken de kesintisiz çalar.
 async function getRound(lesson, round) {
-  const r = await fetch(`api/round?lesson=${lesson}&round=${round}&gap=${local.gap}`);
+  const r = await fetch(mode === "news"
+    ? `api/news_round?id=${encodeURIComponent(lesson)}&round=${round}&gap=${local.gap}`
+    : `api/round?lesson=${lesson}&round=${round}&gap=${local.gap}`);
   if (!r.ok) throw new Error((await r.json()).detail || r.status);
   return { lesson, round, ...(await r.json()) };
 }
 function save() {
+  if (mode === "news") {
+    fetch("api/news_state", { method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ id: st.lesson, round: st.round, index: st.index }) });
+    return;
+  }
   fetch("api/state", { method: "POST", headers: { "Content-Type": "application/json" },
     body: JSON.stringify({ lesson: st.lesson, round: st.round, index: st.index }) });
 }
 function show(msg) {
+  $("prev").parentElement.hidden = mode === "news";
+  if (mode === "news") {
+    $("no").textContent = "Haber dinleme";
+    $("name").textContent = st.baslik;
+    $("sub").textContent = msg || `${st.adet} haber · ` +
+      (st.round === 0 ? "1. tur (cümle cümle)" : `${st.round + 1}. tur (önce haberin tamamı)`);
+    return;
+  }
   $("no").textContent = `Bölüm ${st.lesson} / ${st.toplam_bolum}`;
   $("name").textContent = st.baslik;
   $("sub").textContent = msg || (`${st.kelime} kelime · ${st.cumle} cümle · ` +
@@ -147,6 +169,32 @@ $("next").onclick = () => {
   if (confirm(`Bölüm ${st.lesson + 1}'e geçilsin mi?`)) changeLesson("next");
 };
 $("prev").onclick = () => changeLesson("prev");
+
+async function switchMode(m) {
+  if (m === mode) return;
+  setPlaying(false);
+  if (mode === "les") lesSt = st; else newsSt = st;
+  if (m === "news") {
+    const n = await (await fetch("api/news")).json();
+    if (!n.list.length) {
+      show(`Haberler henüz hazır değil (${n.status}). Biraz sonra tekrar deneyin.`);
+      return;
+    }
+    const today = n.list[0];
+    const saved = n.state && n.state.id === today.id ? n.state : { id: today.id, round: 0, index: 0 };
+    newsSt = { lesson: today.id, round: saved.round, index: saved.index,
+      baslik: today.baslik, adet: today.haberler.length };
+  }
+  mode = m;
+  st = m === "news" ? newsSt : lesSt;
+  cur = null; nextRound = null;
+  $("m_les").classList.toggle("on", m === "les");
+  $("m_news").classList.toggle("on", m === "news");
+  $("play").innerHTML = "▶<small>Dinlemeye başla</small>";
+  show();
+}
+$("m_les").onclick = () => switchMode("les");
+$("m_news").onclick = () => switchMode("news");
 
 if ("mediaSession" in navigator) {
   navigator.mediaSession.metadata = new MediaMetadata({ title: "Hollandaca dinle", artist: "Bölüm dersleri" });

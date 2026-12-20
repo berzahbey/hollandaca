@@ -16,6 +16,14 @@
 
 Dersler `data/lessen/lessen.json` dosyasındadır; yeni bölüm eklenebilir.
 
+## Bugünün haberleri
+
+Üstteki **"Bugünün haberleri"** düğmesi NOS Jeugdjournaal'ın (çocuklar için kolay haberler) ve
+NOS'un o günkü haberlerini dinletir. 1. tur cümle cümle: Hollandaca → Türkçe → yavaş Hollandaca.
+Sonraki turlarda önce haberin tamamı akıcı Hollandaca okunur (gerçek haber gibi), sonra cümle cümle.
+Haberler her sabah kendiliğinden hazırlanır. Çeviri için `OLLAMA_URL` verilirse sunucudaki yerel
+yapay zekâ kullanılır, verilmezse Google'ın ücretsiz çevirisi.
+
 ## Neler kullanılıyor (hepsi ücretsiz, açık kaynak)
 
 | Parça | Ne işe yarar |

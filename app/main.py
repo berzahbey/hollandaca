@@ -21,6 +21,7 @@ from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 
+from . import news
 from .tts import NL_VOICES, TR_VOICES, TTS
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(name)s %(message)s")
@@ -41,7 +42,8 @@ DEFAULT_SETTINGS = {
 }
 
 tts = TTS(DATA)
-status = {"pregen": "bekliyor"}
+NEWS_DIR = DATA / "news"
+status = {"pregen": "bekliyor", "news": "bekliyor"}
 
 
 # ---------------------------------------------------------------- veritabanı
@@ -133,6 +135,43 @@ def playlist(lesson_no: int, rnd: int) -> list[dict]:
     return items
 
 
+def news_playlist(news_id: str, rnd: int) -> list[dict]:
+    """1. tur: cümle cümle (Hollandaca, Türkçe, yavaş Hollandaca).
+    Sonraki turlar: önce haberin tamamı akıcı Hollandaca (gerçek haber gibi), sonra cümle cümle."""
+    d = news.load(NEWS_DIR, news_id)
+    items = [{"id": "intro", "parts": [tr("Bugünün haberleri."), pause(1000)]}]
+    for h, art in enumerate(d["haberler"]):
+        cs = art["cumleler"]
+        items.append({"id": f"h{h}", "parts": [tr(f"Haber {h + 1}."), pause(800)]})
+        if rnd > 0:
+            full = []
+            for c in cs:
+                full += [nl(c["nl"]), pause(450)]
+            items.append({"id": f"h{h}-tam", "parts": full + [pause(2000)]})
+        for i, c in enumerate(cs):
+            parts = [nl(c["nl"]), pause(800), tr(c["tr"]), pause(800)]
+            if rnd == 0:
+                parts += [nl(c["nl"], True), pause(1500)]
+            else:
+                parts += [nl(c["nl"]), pause(1200)]
+            items.append({"id": f"h{h}-{i}", "parts": parts})
+    return items
+
+
+def news_job():
+    """Her gün haberleri hazırla (6 saatte bir kontrol)."""
+    time.sleep(20)
+    while True:
+        try:
+            status["news"] = "hazırlanıyor"
+            f = news.build_today(NEWS_DIR)
+            status["news"] = "hazır" if f else "alınamadı"
+        except Exception as e:
+            status["news"] = f"hata: {e}"
+            log.exception("news")
+        time.sleep(6 * 3600)
+
+
 def lesson_texts(lesson_no: int):
     seen = set()
     for rnd in (0, 1, 2, 3):
@@ -187,10 +226,13 @@ def pcm(path: Path) -> bytes:
 
 
 def build_round(lesson_no: int, rnd: int, gap: float) -> tuple[Path, list[float]]:
+    return render(playlist(lesson_no, rnd), f"{lesson_no}-{rnd}", gap)
+
+
+def render(items: list[dict], name: str, gap: float) -> tuple[Path, list[float]]:
     s = settings()
-    items = playlist(lesson_no, rnd)
-    key = hashlib.sha1(json.dumps([lesson_no, rnd, gap, s["nl_voice"], s["tr_voice"], items]).encode()).hexdigest()[:16]
-    out = ROUND_DIR / f"{lesson_no}-{rnd}-{key}.mp3"
+    key = hashlib.sha1(json.dumps([gap, s["nl_voice"], s["tr_voice"], items]).encode()).hexdigest()[:16]
+    out = ROUND_DIR / f"{name}-{key}.mp3"
     meta = out.with_suffix(".json")
     if out.exists() and meta.exists():
         return out, json.loads(meta.read_text())
@@ -227,6 +269,7 @@ def build_round(lesson_no: int, rnd: int, gap: float) -> tuple[Path, list[float]
 @asynccontextmanager
 async def lifespan(app):
     threading.Thread(target=pregen_job, daemon=True).start()
+    threading.Thread(target=news_job, daemon=True).start()
     yield
 
 
@@ -243,6 +286,7 @@ def state_info(st: dict) -> dict:
 @app.get("/api/state")
 def api_state():
     return {**state_info(get_state()), "settings": settings(), "pregen": status["pregen"],
+            "news": status["news"],
             "voices": {"nl": NL_VOICES, "tr": TR_VOICES}}
 
 
@@ -272,6 +316,50 @@ def api_round(lesson: int, round: int, gap: float = 1.0):
         log.exception("round")
         raise HTTPException(503, f"ses hazırlanamadı: {e}")
     return {"url": f"api/round_audio/{path.name}", "starts": starts}
+
+
+@app.get("/api/news")
+def api_news():
+    return {"status": status["news"], "list": news.list_news(NEWS_DIR) if NEWS_DIR.exists() else [],
+            "state": meta_get("news_state", None)}
+
+
+@app.get("/api/news_round")
+def api_news_round(id: str, round: int, gap: float = 1.0):
+    if round < 0 or not 0.3 <= gap <= 3:
+        raise HTTPException(400, "geçersiz")
+    try:
+        items = news_playlist(id, round)
+    except FileNotFoundError:
+        raise HTTPException(404, "haber yok")
+    try:
+        path, starts = render(items, f"news-{Path(id).name}-{round}", gap)
+    except Exception as e:
+        log.exception("news round")
+        raise HTTPException(503, f"ses hazırlanamadı: {e}")
+    return {"url": f"api/round_audio/{path.name}", "starts": starts}
+
+
+class NewsState(BaseModel):
+    id: str
+    round: int
+    index: int
+
+
+@app.post("/api/news_state")
+def api_news_state(st: NewsState):
+    meta_set("news_state", st.model_dump())
+    return st
+
+
+@app.post("/api/news_refresh")
+def api_news_refresh():
+    f = NEWS_DIR / f"{time.strftime('%Y-%m-%d')}.json"
+    f.unlink(missing_ok=True)
+    threading.Thread(target=lambda: status.update(news="hazır" if news.build_today(NEWS_DIR) else "alınamadı"),
+                     daemon=True).start()
+    status["news"] = "hazırlanıyor"
+    return {"ok": True}
 
 
 @app.get("/api/round_audio/{name}")

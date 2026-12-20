@@ -13,6 +13,9 @@ services:
       TZ: Europe/Amsterdam
       NL_VOICE: "edge:nl-NL-FennaNeural"
       TR_VOICE: "edge:tr-TR-EmelNeural"
+      # İsteğe bağlı: haberleri sunucudaki yerel yapay zekâ çevirsin (Ollama, ZimaOS App Store)
+      # OLLAMA_URL: http://ZIMA-IP:11434
+      # OLLAMA_MODEL: qwen2.5:7b
 x-casaos:
   main: hollandaca
   title:
