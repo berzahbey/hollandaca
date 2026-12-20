@@ -1,6 +1,611 @@
 [
  {
   "no": 1,
+  "baslik": "Weerboek",
+  "baslik_tr": "Hava kitabı",
+  "seviye": 1,
+  "bolumler": [],
+  "kaynak": "Global Storybooks, https://englishstorybooks.org/stories/nl/0231/ . Yazan: Clare Verbeek, Thembani Dladla, Zanele Buthelezi; resimleyen: Sandra McDougall, Ingrid Schechter; Hollandacaya çeviren: Thomas Depoortere. Asıl kaynak: Weather book from African Storybook. Lisans: CC BY-NC 3.0. Değişiklikler: Türkçe çeviri eklendi.",
+  "lisans": "CC BY-NC 3.0",
+  "cumleler": [
+   {
+    "nl": "Het is droog.",
+    "tr": "Hava kuru."
+   },
+   {
+    "nl": "De zon is heet.",
+    "tr": "Güneş çok sıcak."
+   },
+   {
+    "nl": "Het waait.",
+    "tr": "Rüzgâr esiyor."
+   },
+   {
+    "nl": "Het is bewolkt.",
+    "tr": "Hava bulutlu."
+   },
+   {
+    "nl": "Het is koud.",
+    "tr": "Hava soğuk."
+   },
+   {
+    "nl": "Het regent.",
+    "tr": "Yağmur yağıyor."
+   },
+   {
+    "nl": "Het dondert.",
+    "tr": "Gök gürlüyor."
+   },
+   {
+    "nl": "Ik zie een regenboog.",
+    "tr": "Bir gökkuşağı görüyorum."
+   }
+  ]
+ },
+ {
+  "no": 2,
+  "baslik": "Kijk naar de dieren",
+  "baslik_tr": "Hayvanlara bak",
+  "seviye": 1,
+  "bolumler": [],
+  "kaynak": "Global Storybooks, https://englishstorybooks.org/stories/nl/0002/ . Yazan: Jenny Katz; resimleyen: Sandy Campbell; Hollandacaya çeviren: Sacha Kalseth. Asıl kaynak: Look at the animals from African Storybook. Lisans: CC BY-NC 3.0. Değişiklikler: Türkçe çeviri eklendi.",
+  "lisans": "CC BY-NC 3.0",
+  "cumleler": [
+   {
+    "nl": "Kijk naar de dieren.",
+    "tr": "Hayvanlara bak."
+   },
+   {
+    "nl": "De koe zegt, “Boe”.",
+    "tr": "İnek \"Möö\" diyor."
+   },
+   {
+    "nl": "De geit zegt, “Mèèè”.",
+    "tr": "Keçi \"Meee\" diyor."
+   },
+   {
+    "nl": "Het paard zegt, “Hihi”.",
+    "tr": "At \"İhihi\" diyor."
+   },
+   {
+    "nl": "Het varken zegt, “Knor”.",
+    "tr": "Domuz \"Hırr\" diyor."
+   },
+   {
+    "nl": "De kip zegt, “Tok”.",
+    "tr": "Tavuk \"Gıt gıt\" diyor."
+   },
+   {
+    "nl": "De hond zegt, “Woef”.",
+    "tr": "Köpek \"Hav\" diyor."
+   },
+   {
+    "nl": "De boer zegt, “Ssst!”",
+    "tr": "Çiftçi \"Şşşt!\" diyor."
+   }
+  ]
+ },
+ {
+  "no": 3,
+  "baslik": "Vuur",
+  "baslik_tr": "Ateş",
+  "seviye": 1,
+  "bolumler": [],
+  "kaynak": "Global Storybooks, https://englishstorybooks.org/stories/nl/0302/ . Yazan: Deborah Namugosa, Beatrice Nabune, Alison Tukei, Rose Sabano; resimleyen: Rob Owen; Hollandacaya çeviren: Sacha Kalseth. Asıl kaynak: Fire from African Storybook. Lisans: CC BY 3.0. Değişiklikler: Türkçe çeviri eklendi; birkaç yazım hatası düzeltildi.",
+  "lisans": "CC BY 3.0",
+  "cumleler": [
+   {
+    "nl": "Kijk, vuur!",
+    "tr": "Bak, ateş!"
+   },
+   {
+    "nl": "Vuur brandt.",
+    "tr": "Ateş yanar."
+   },
+   {
+    "nl": "Vuur kookt.",
+    "tr": "Ateş pişirir."
+   },
+   {
+    "nl": "Vuur geeft warmte.",
+    "tr": "Ateş ısı verir."
+   },
+   {
+    "nl": "Vuur geeft licht.",
+    "tr": "Ateş ışık verir."
+   },
+   {
+    "nl": "Kijk, vuur!",
+    "tr": "Bak, ateş!"
+   },
+   {
+    "nl": "Vuur is wonderlijk.",
+    "tr": "Ateş harikadır."
+   },
+   {
+    "nl": "En het is machtig.",
+    "tr": "Ve çok güçlüdür."
+   }
+  ]
+ },
+ {
+  "no": 4,
+  "baslik": "Twee",
+  "baslik_tr": "İki",
+  "seviye": 1,
+  "bolumler": [],
+  "kaynak": "Global Storybooks, https://englishstorybooks.org/stories/nl/0271/ . Yazan: Carole Bloch; resimleyen: Richard MacIntosh; Hollandacaya çeviren: Sacha Kalseth. Asıl kaynak: Two from African Storybook. Lisans: CC BY-NC 3.0. Değişiklikler: Türkçe çeviri eklendi.",
+  "lisans": "CC BY-NC 3.0",
+  "cumleler": [
+   {
+    "nl": "Twee kleine handen om vast te houden.",
+    "tr": "Tutmak için iki küçük el."
+   },
+   {
+    "nl": "Twee kleine voeten om mee te schoppen.",
+    "tr": "Tekme atmak için iki küçük ayak."
+   },
+   {
+    "nl": "Twee kleine ogen om mee te kijken.",
+    "tr": "Bakmak için iki küçük göz."
+   },
+   {
+    "nl": "Twee kleine oren om mee te horen.",
+    "tr": "Duymak için iki küçük kulak."
+   },
+   {
+    "nl": "En twee liefhebbende armen om mee te KNUFFELEN!",
+    "tr": "Ve SARILMAK için iki sevgi dolu kol!"
+   }
+  ]
+ },
+ {
+  "no": 5,
+  "baslik": "School kleding",
+  "baslik_tr": "Okul kıyafetleri",
+  "seviye": 1,
+  "bolumler": [],
+  "kaynak": "Global Storybooks, https://englishstorybooks.org/stories/nl/0003/ . Yazan: Clare Verbeek, Thembani Dladla, Zanele Buthelezi; resimleyen: Mlungisi Dlamini, Ingrid Schechter; Hollandacaya çeviren: Sacha Kalseth. Asıl kaynak: School clothes from African Storybook. Lisans: CC BY-NC 3.0. Değişiklikler: Türkçe çeviri eklendi.",
+  "lisans": "CC BY-NC 3.0",
+  "cumleler": [
+   {
+    "nl": "Deze jurk is lang.",
+    "tr": "Bu elbise uzun."
+   },
+   {
+    "nl": "Deze trui is groot.",
+    "tr": "Bu kazak büyük."
+   },
+   {
+    "nl": "Deze tas is groot.",
+    "tr": "Bu çanta büyük."
+   },
+   {
+    "nl": "Deze riem is…",
+    "tr": "Bu kemer..."
+   },
+   {
+    "nl": "Deze hoed is klein.",
+    "tr": "Bu şapka küçük."
+   },
+   {
+    "nl": "Deze sokken zijn kort.",
+    "tr": "Bu çoraplar kısa."
+   },
+   {
+    "nl": "Maar deze schoenen zijn nieuw.",
+    "tr": "Ama bu ayakkabılar yeni."
+   },
+   {
+    "nl": "…ze passen goed.",
+    "tr": "...tam oluyorlar."
+   }
+  ]
+ },
+ {
+  "no": 6,
+  "baslik": "Waar is mijn poes?",
+  "baslik_tr": "Kedim nerede?",
+  "seviye": 1,
+  "bolumler": [],
+  "kaynak": "Global Storybooks, https://englishstorybooks.org/stories/nl/0009/ . Yazan: Clare Verbeek, Thembani Dladla, Zanele Buthelezi; resimleyen: Bronwen Heath, Ingrid Schechter; Hollandacaya çeviren: Sacha Kalseth. Asıl kaynak: Where is my cat? from African Storybook. Lisans: CC BY-NC 3.0. Değişiklikler: Türkçe çeviri eklendi; birkaç yazım hatası düzeltildi.",
+  "lisans": "CC BY-NC 3.0",
+  "cumleler": [
+   {
+    "nl": "Waar is mijn poes?",
+    "tr": "Kedim nerede?"
+   },
+   {
+    "nl": "Ligt poes onder het bed?",
+    "tr": "Kedi yatağın altında mı yatıyor?"
+   },
+   {
+    "nl": "Zit poes boven op de kast?",
+    "tr": "Kedi dolabın üstünde mi oturuyor?"
+   },
+   {
+    "nl": "Is poes achter het bankstel?",
+    "tr": "Kedi kanepenin arkasında mı?"
+   },
+   {
+    "nl": "Is poes naast de vuilnisbak?",
+    "tr": "Kedi çöp kutusunun yanında mı?"
+   },
+   {
+    "nl": "Is poes in de mand?",
+    "tr": "Kedi sepetin içinde mi?"
+   },
+   {
+    "nl": "Is poes buiten het huis?",
+    "tr": "Kedi evin dışında mı?"
+   },
+   {
+    "nl": "Hier is poes!",
+    "tr": "İşte kedi burada!"
+   }
+  ]
+ },
+ {
+  "no": 7,
+  "baslik": "Wat ben jij aan het doen?",
+  "baslik_tr": "Ne yapıyorsun?",
+  "seviye": 1,
+  "bolumler": [],
+  "kaynak": "Global Storybooks, https://englishstorybooks.org/stories/nl/0008/ . Yazan: Nina Orange; resimleyen: Wiehan de Jager; Hollandacaya çeviren: Sacha Kalseth. Asıl kaynak: What are you doing? from African Storybook. Lisans: CC BY 3.0. Değişiklikler: Türkçe çeviri eklendi.",
+  "lisans": "CC BY 3.0",
+  "cumleler": [
+   {
+    "nl": "Ik ben aan het zingen.",
+    "tr": "Şarkı söylüyorum."
+   },
+   {
+    "nl": "Zij zwaait.",
+    "tr": "O el sallıyor."
+   },
+   {
+    "nl": "Ik ben aan het klappen.",
+    "tr": "Alkışlıyorum."
+   },
+   {
+    "nl": "Zij strekt zich uit.",
+    "tr": "O geriniyor."
+   },
+   {
+    "nl": "Hij roept.",
+    "tr": "O sesleniyor."
+   },
+   {
+    "nl": "Ik geef antwoord.",
+    "tr": "Cevap veriyorum."
+   },
+   {
+    "nl": "Zij luistert.",
+    "tr": "O dinliyor."
+   },
+   {
+    "nl": "Wat ben jij aan het doen?",
+    "tr": "Sen ne yapıyorsun?"
+   }
+  ]
+ },
+ {
+  "no": 8,
+  "baslik": "Haar",
+  "baslik_tr": "Saç",
+  "seviye": 1,
+  "bolumler": [],
+  "kaynak": "Global Storybooks, https://englishstorybooks.org/stories/nl/0120/ . Yazan: Clare Verbeek, Thembani Dladla, Zanele Buthelezi; resimleyen: Bronwen Heath, Ingrid Schechter; Hollandacaya çeviren: Sacha Kalseth. Asıl kaynak: Hair from African Storybook. Lisans: CC BY-NC 3.0. Değişiklikler: Türkçe çeviri eklendi.",
+  "lisans": "CC BY-NC 3.0",
+  "cumleler": [
+   {
+    "nl": "Thuli heeft kort haar.",
+    "tr": "Thuli'nin saçı kısa."
+   },
+   {
+    "nl": "Anna heeft lang haar.",
+    "tr": "Anna'nın saçı uzun."
+   },
+   {
+    "nl": "Cathy heeft het langste haar.",
+    "tr": "Cathy'nin saçı en uzun."
+   },
+   {
+    "nl": "Zama heeft haar haar gevlochten.",
+    "tr": "Zama saçını ördü."
+   },
+   {
+    "nl": "Baba heeft een baard.",
+    "tr": "Baba'nın sakalı var."
+   },
+   {
+    "nl": "Zanele heeft haar haar gekamd.",
+    "tr": "Zanele saçını taradı."
+   },
+   {
+    "nl": "Thabo heeft zijn haar geknipt.",
+    "tr": "Thabo saçını kestirdi."
+   },
+   {
+    "nl": "Themba heeft zijn haar geschoren.",
+    "tr": "Themba saçını kazıttı."
+   }
+  ]
+ },
+ {
+  "no": 9,
+  "baslik": "Mijn lichaam",
+  "baslik_tr": "Vücudum",
+  "seviye": 1,
+  "bolumler": [],
+  "kaynak": "Global Storybooks, https://englishstorybooks.org/stories/nl/0112/ . Yazan: Clare Verbeek, Thembani Dladla, Zanele Buthelezi; resimleyen: Mlungisi Dlamini, Ingrid Schechter; Hollandacaya çeviren: Sacha Kalseth. Asıl kaynak: My body from African Storybook. Lisans: CC BY-NC 3.0. Değişiklikler: Türkçe çeviri eklendi.",
+  "lisans": "CC BY-NC 3.0",
+  "cumleler": [
+   {
+    "nl": "Ik kan ermee rennen.",
+    "tr": "Onunla koşabilirim."
+   },
+   {
+    "nl": "Ik kan ermee springen.",
+    "tr": "Onunla zıplayabilirim."
+   },
+   {
+    "nl": "Ik kan ermee dansen.",
+    "tr": "Onunla dans edebilirim."
+   },
+   {
+    "nl": "Ik kan ermee zwemmen.",
+    "tr": "Onunla yüzebilirim."
+   },
+   {
+    "nl": "Ik kan ermee overspringen.",
+    "tr": "Onunla ip atlayabilirim."
+   },
+   {
+    "nl": "Ik kan ermee trappen.",
+    "tr": "Onunla tekme atabilirim."
+   },
+   {
+    "nl": "Ik kan ermee ontsnappen.",
+    "tr": "Onunla kaçabilirim."
+   },
+   {
+    "nl": "Maar ik kan er nooit mee vliegen.",
+    "tr": "Ama onunla asla uçamam."
+   }
+  ]
+ },
+ {
+  "no": 10,
+  "baslik": "Koken",
+  "baslik_tr": "Yemek yapmak",
+  "seviye": 1,
+  "bolumler": [],
+  "kaynak": "Global Storybooks, https://englishstorybooks.org/stories/nl/0067/ . Yazan: Clare Verbeek, Thembani Dladla, Zanele Buthelezi; resimleyen: Kathy Arbuckle, Ingrid Schechter; Hollandacaya çeviren: Sacha Kalseth. Asıl kaynak: Cooking from African Storybook. Lisans: CC BY-NC 3.0. Değişiklikler: Türkçe çeviri eklendi.",
+  "lisans": "CC BY-NC 3.0",
+  "cumleler": [
+   {
+    "nl": "Ik schil de aardappels.",
+    "tr": "Patatesleri soyuyorum."
+   },
+   {
+    "nl": "Ik hak een kool.",
+    "tr": "Bir lahana doğruyorum."
+   },
+   {
+    "nl": "Ik rasp de wortels.",
+    "tr": "Havuçları rendeliyorum."
+   },
+   {
+    "nl": "Ik was de bonen.",
+    "tr": "Fasulyeleri yıkıyorum."
+   },
+   {
+    "nl": "Ik snij de butternut.",
+    "tr": "Bal kabağını kesiyorum."
+   },
+   {
+    "nl": "Ik hak de spinazie.",
+    "tr": "Ispanağı doğruyorum."
+   },
+   {
+    "nl": "Mijn moeder hakt de uien.",
+    "tr": "Annem soğanları doğruyor."
+   },
+   {
+    "nl": "Van gehakte uien moet ik huilen.",
+    "tr": "Doğranmış soğan beni ağlatıyor."
+   }
+  ]
+ },
+ {
+  "no": 11,
+  "baslik": "Ik hou van lezen!",
+  "baslik_tr": "Okumayı seviyorum!",
+  "seviye": 1,
+  "bolumler": [],
+  "kaynak": "Global Storybooks, https://englishstorybooks.org/stories/nl/0087/ . Yazan: Letta Machoga; resimleyen: Wiehan de Jager; Hollandacaya çeviren: Esther Beugeling-Ford. Asıl kaynak: I like to read from African Storybook. Lisans: CC BY 3.0. Değişiklikler: Türkçe çeviri eklendi; birkaç yazım hatası düzeltildi.",
+  "lisans": "CC BY 3.0",
+  "cumleler": [
+   {
+    "nl": "Ik hou van lezen.",
+    "tr": "Okumayı seviyorum."
+   },
+   {
+    "nl": "Aan wie kan ik voorlezen?",
+    "tr": "Kime okuyabilirim?"
+   },
+   {
+    "nl": "Mijn zusje slaapt.",
+    "tr": "Kız kardeşim uyuyor."
+   },
+   {
+    "nl": "Aan wie kan ik voorlezen?",
+    "tr": "Kime okuyabilirim?"
+   },
+   {
+    "nl": "Mijn moeder en mijn oma zijn bezig.",
+    "tr": "Annem ve ninem meşgul."
+   },
+   {
+    "nl": "Aan wie kan ik voorlezen?",
+    "tr": "Kime okuyabilirim?"
+   },
+   {
+    "nl": "Mijn vader en mijn opa zijn bezig.",
+    "tr": "Babam ve dedem meşgul."
+   },
+   {
+    "nl": "Aan wie kan ik voorlezen? Ik kan aan mezelf voorlezen!",
+    "tr": "Kime okuyabilirim? Kendime okuyabilirim!"
+   }
+  ]
+ },
+ {
+  "no": 12,
+  "baslik": "Lui broertje",
+  "baslik_tr": "Tembel küçük kardeş",
+  "seviye": 1,
+  "bolumler": [],
+  "kaynak": "Global Storybooks, https://englishstorybooks.org/stories/nl/0129/ . Yazan: Clare Verbeek, Thembani Dladla, Zanele Buthelezi; resimleyen: Mlungisi Dlamini, Ingrid Schechter; Hollandacaya çeviren: Sacha Kalseth. Asıl kaynak: Lazy little brother from African Storybook. Lisans: CC BY-NC 3.0. Değişiklikler: Türkçe çeviri eklendi.",
+  "lisans": "CC BY-NC 3.0",
+  "cumleler": [
+   {
+    "nl": "Ik word wakker en maak het vuur aan.",
+    "tr": "Uyanıyorum ve ateşi yakıyorum."
+   },
+   {
+    "nl": "Ik kook water.",
+    "tr": "Su kaynatıyorum."
+   },
+   {
+    "nl": "Ik hak het brandhout.",
+    "tr": "Odun kırıyorum."
+   },
+   {
+    "nl": "Ik roer de pot.",
+    "tr": "Tencereyi karıştırıyorum."
+   },
+   {
+    "nl": "Ik veeg de vloer.",
+    "tr": "Yeri süpürüyorum."
+   },
+   {
+    "nl": "Ik doe de afwas.",
+    "tr": "Bulaşıkları yıkıyorum."
+   },
+   {
+    "nl": "Waarom werk ik zo hard…als mijn broer bezig is met spelen?",
+    "tr": "Kardeşim oyun oynarken ben neden bu kadar çok çalışıyorum?"
+   }
+  ]
+ },
+ {
+  "no": 13,
+  "baslik": "De krokodil die honger had",
+  "baslik_tr": "Aç timsah",
+  "seviye": 1,
+  "bolumler": [],
+  "kaynak": "Global Storybooks, https://englishstorybooks.org/stories/nl/0156/ . Yazan: Christian G.; resimleyen: Wiehan de Jager; Hollandacaya çeviren: Sacha Kalseth. Asıl kaynak: The hungry crocodile from African Storybook. Lisans: CC BY 3.0. Değişiklikler: Türkçe çeviri eklendi.",
+  "lisans": "CC BY 3.0",
+  "cumleler": [
+   {
+    "nl": "Er was eens een krokodil die erg honger had.",
+    "tr": "Bir zamanlar çok aç bir timsah varmış."
+   },
+   {
+    "nl": "Hij zocht langzaam en zachtjes naar voedsel. En toen…",
+    "tr": "Yavaşça ve sessizce yiyecek aradı. Ve sonra..."
+   },
+   {
+    "nl": "POW!!! De krokodil slaat toe!",
+    "tr": "PAT! Timsah saldırıyor!"
+   },
+   {
+    "nl": "Daarna heeft hij geen honger meer en is hij gelukkig.",
+    "tr": "Ondan sonra artık aç değil ve mutlu."
+   },
+   {
+    "nl": "Totdat hij weer honger krijgt.",
+    "tr": "Ta ki yine acıkana kadar."
+   }
+  ]
+ },
+ {
+  "no": 14,
+  "baslik": "Gevoelens",
+  "baslik_tr": "Duygular",
+  "seviye": 1,
+  "bolumler": [],
+  "kaynak": "Global Storybooks, https://englishstorybooks.org/stories/nl/0030/ . Yazan: Clare Verbeek, Thembani Dladla, Zanele Buthelezi; resimleyen: Kathy Arbuckle, Ingrid Schechter; Hollandacaya çeviren: Esther Beugeling-Ford. Asıl kaynak: Feelings from African Storybook. Lisans: CC BY-NC 3.0. Değişiklikler: Türkçe çeviri eklendi.",
+  "lisans": "CC BY-NC 3.0",
+  "cumleler": [
+   {
+    "nl": "Mijn hart voelt veel dingen.",
+    "tr": "Kalbim birçok şey hissediyor."
+   },
+   {
+    "nl": "Ik voel me blij als mijn oma ons ‘s avonds verhaaltjes vertelt.",
+    "tr": "Ninem akşamları bize masal anlatınca kendimi mutlu hissediyorum."
+   },
+   {
+    "nl": "Ik voel me grappig als ik met mijn vriendinnetje speel.",
+    "tr": "Arkadaşımla oynayınca kendimi komik hissediyorum."
+   },
+   {
+    "nl": "Ik voel me verdrietig als mijn vader zegt dat hij geen geld heeft.",
+    "tr": "Babam parası olmadığını söyleyince kendimi üzgün hissediyorum."
+   },
+   {
+    "nl": "Ik voel me geliefd als mijn moeder mij een knuffel geeft.",
+    "tr": "Annem bana sarılınca kendimi sevilmiş hissediyorum."
+   }
+  ]
+ },
+ {
+  "no": 15,
+  "baslik": "Dieren tellen",
+  "baslik_tr": "Hayvanları saymak",
+  "seviye": 1,
+  "bolumler": [],
+  "kaynak": "Global Storybooks, https://englishstorybooks.org/stories/nl/0327/ . Yazan: Zanele Buthelezi, Thembani Dladla, Clare Verbeek; resimleyen: Rob Owen; Hollandacaya çeviren: Esther Beugeling-Ford. Asıl kaynak: Counting animals from African Storybook. Lisans: CC BY 3.0. Değişiklikler: Türkçe çeviri eklendi.",
+  "lisans": "CC BY 3.0",
+  "cumleler": [
+   {
+    "nl": "Een olifant gaat water drinken.",
+    "tr": "Bir fil su içmeye gidiyor."
+   },
+   {
+    "nl": "Twee giraffen gaan water drinken.",
+    "tr": "İki zürafa su içmeye gidiyor."
+   },
+   {
+    "nl": "Drie buffels en vier vogels gaan ook water drinken.",
+    "tr": "Üç bufalo ve dört kuş da su içmeye gidiyor."
+   },
+   {
+    "nl": "Vijf impala’s en zes wrattenzwijnen lopen naar het water.",
+    "tr": "Beş impala ve altı yaban domuzu suya yürüyor."
+   },
+   {
+    "nl": "Zeven zebra’s rennen naar het water.",
+    "tr": "Yedi zebra suya koşuyor."
+   },
+   {
+    "nl": "Acht kikkers en negen vissen zwemmen in het water.",
+    "tr": "Sekiz kurbağa ve dokuz balık suda yüzüyor."
+   },
+   {
+    "nl": "Een leeuw brult. Hij wil ook drinken. Wie is er bang voor de leeuw?",
+    "tr": "Bir aslan kükrüyor. O da içmek istiyor. Aslandan kim korkuyor?"
+   },
+   {
+    "nl": "Een olifant drinkt water met de leeuw.",
+    "tr": "Bir fil aslanla birlikte su içiyor."
+   }
+  ]
+ },
+ {
+  "no": 16,
   "baslik": "Tim wordt wakker",
   "baslik_tr": "Tim uyanıyor",
   "seviye": 1,
@@ -8,6 +613,7 @@
    9,
    10
   ],
+  "kaynak": "Bu uygulama için yazıldı.",
   "cumleler": [
    {
     "nl": "Het is ochtend.",
@@ -84,7 +690,7 @@
   ]
  },
  {
-  "no": 2,
+  "no": 17,
   "baslik": "Het ontbijt",
   "baslik_tr": "Kahvaltı",
   "seviye": 1,
@@ -93,6 +699,7 @@
    11,
    1
   ],
+  "kaynak": "Bu uygulama için yazıldı.",
   "cumleler": [
    {
     "nl": "Papa dekt de tafel.",
@@ -177,7 +784,7 @@
   ]
  },
  {
-  "no": 3,
+  "no": 18,
   "baslik": "In de speeltuin",
   "baslik_tr": "Oyun parkında",
   "seviye": 1,
@@ -185,6 +792,7 @@
    13,
    11
   ],
+  "kaynak": "Bu uygulama için yazıldı.",
   "cumleler": [
    {
     "nl": "Het is zaterdag.",
@@ -269,7 +877,290 @@
   ]
  },
  {
-  "no": 4,
+  "no": 19,
+  "baslik": "Een hele lange man",
+  "baslik_tr": "Çok uzun bir adam",
+  "seviye": 2,
+  "bolumler": [],
+  "kaynak": "Global Storybooks, https://englishstorybooks.org/stories/nl/0001/ . Yazan: Cornelius Gulere; resimleyen: Catherine Groenewald; Hollandacaya çeviren: Esther Beugeling-Ford. Asıl kaynak: A very tall man from African Storybook. Lisans: CC BY 3.0. Değişiklikler: Türkçe çeviri eklendi.",
+  "lisans": "CC BY 3.0",
+  "cumleler": [
+   {
+    "nl": "Zijn schoffel was te kort.",
+    "tr": "Çapası çok kısaydı."
+   },
+   {
+    "nl": "Zijn deurpost was te laag.",
+    "tr": "Kapısı çok alçaktı."
+   },
+   {
+    "nl": "Zijn bed was te kort.",
+    "tr": "Yatağı çok kısaydı."
+   },
+   {
+    "nl": "Zijn fiets was te klein.",
+    "tr": "Bisikleti çok küçüktü."
+   },
+   {
+    "nl": "Deze man was te lang!",
+    "tr": "Bu adam çok uzundu!"
+   },
+   {
+    "nl": "Hij maakte een hele lange schoffelsteel.",
+    "tr": "Çok uzun bir çapa sapı yaptı."
+   },
+   {
+    "nl": "Hij maakte hele hoge deurposten.",
+    "tr": "Çok yüksek kapı pervazları yaptı."
+   },
+   {
+    "nl": "Hij maakte een heel lang bed.",
+    "tr": "Çok uzun bir yatak yaptı."
+   },
+   {
+    "nl": "Hij kocht een hele grote fiets.",
+    "tr": "Çok büyük bir bisiklet aldı."
+   },
+   {
+    "nl": "Hij zat op een hele hoge stoel. Hij at met een hele lange vork.",
+    "tr": "Çok yüksek bir sandalyede oturdu. Çok uzun bir çatalla yedi."
+   },
+   {
+    "nl": "Hij verliet zijn huis en ging in een groot bos wonen. Hij leefde nog vele jaren.",
+    "tr": "Evinden ayrıldı ve büyük bir ormanda yaşamaya gitti. Daha uzun yıllar yaşadı."
+   }
+  ]
+ },
+ {
+  "no": 20,
+  "baslik": "Straf",
+  "baslik_tr": "Ceza",
+  "seviye": 2,
+  "bolumler": [],
+  "kaynak": "Global Storybooks, https://englishstorybooks.org/stories/nl/0342/ . Yazan: Adelheid Marie Bwire; resimleyen: Melany Pietersen; Hollandacaya çeviren: Sacha Kalseth. Asıl kaynak: Punishment from African Storybook. Lisans: CC BY 3.0. Değişiklikler: Türkçe çeviri eklendi; birkaç yazım hatası düzeltildi.",
+  "lisans": "CC BY 3.0",
+  "cumleler": [
+   {
+    "nl": "Op een dag kreeg mama veel fruit.",
+    "tr": "Bir gün annem bir sürü meyve aldı."
+   },
+   {
+    "nl": "Wij vragen: \"Wanneer mogen wij wat fruit krijgen?\" \"We gaan het fruit vanavond eten\", antwoordt mama.",
+    "tr": "\"Ne zaman biraz meyve yiyebiliriz?\" diye soruyoruz. \"Meyveyi bu akşam yiyeceğiz,\" diye cevap veriyor annem."
+   },
+   {
+    "nl": "Mijn broer Rahim is gulzig. Hij proeft al het fruit. Hij eet er veel van.",
+    "tr": "Kardeşim Rahim obur. Bütün meyvelerin tadına bakıyor. Çoğunu yiyor."
+   },
+   {
+    "nl": "“Kijk wat Rahim heeft gedaan!” schreeuwt mijn broertje. “Rahim is stout en egoïstisch”, zeg ik.",
+    "tr": "\"Rahim'in yaptığına bakın!\" diye bağırıyor küçük kardeşim. \"Rahim yaramaz ve bencil,\" diyorum ben."
+   },
+   {
+    "nl": "Moeder is boos op Rahim.",
+    "tr": "Annem Rahim'e kızgın."
+   },
+   {
+    "nl": "Wij zijn ook boos op Rahim. Maar Rahim heeft geen spijt.",
+    "tr": "Biz de Rahim'e kızgınız. Ama Rahim pişman değil."
+   },
+   {
+    "nl": "“Ga je Rahim geen straf geven?” vraagt mijn broertje.",
+    "tr": "\"Rahim'e ceza vermeyecek misin?\" diye soruyor küçük kardeşim."
+   },
+   {
+    "nl": "“Rahim, je zult er snel spijt van hebben”, waarschuwt mama.",
+    "tr": "\"Rahim, yakında pişman olacaksın,\" diye uyarıyor annem."
+   },
+   {
+    "nl": "Rahim begint zich misselijk te voelen.",
+    "tr": "Rahim'in midesi bulanmaya başlıyor."
+   },
+   {
+    "nl": "\"Ik heb zo'n pijn in mijn buik\", fluistert Rahim.",
+    "tr": "\"Karnım çok ağrıyor,\" diye fısıldıyor Rahim."
+   },
+   {
+    "nl": "Mama wist dat dit zou gebeuren. Het fruit geeft Rahim straf!",
+    "tr": "Annem bunun olacağını biliyordu. Meyve Rahim'i cezalandırıyor!"
+   },
+   {
+    "nl": "Rahim heeft later spijt. “Ik zal nooit meer zo gulzig zijn”, belooft hij. En we geloven hem allemaal.",
+    "tr": "Rahim sonra pişman oluyor. \"Bir daha asla bu kadar obur olmayacağım,\" diye söz veriyor. Ve hepimiz ona inanıyoruz."
+   }
+  ]
+ },
+ {
+  "no": 21,
+  "baslik": "Zama is geweldig!",
+  "baslik_tr": "Zama harika!",
+  "seviye": 2,
+  "bolumler": [],
+  "kaynak": "Global Storybooks, https://englishstorybooks.org/stories/nl/0095/ . Yazan: Michael Oguttu; resimleyen: Vusi Malindi; Hollandacaya çeviren: Esther Beugeling-Ford. Asıl kaynak: Zama is great! from African Storybook. Lisans: CC BY 3.0. Değişiklikler: Türkçe çeviri eklendi; birkaç yazım hatası düzeltildi.",
+  "lisans": "CC BY 3.0",
+  "cumleler": [
+   {
+    "nl": "Mijn broertje ligt nog te slapen. Ik ben vroeg wakker want ik ben geweldig!",
+    "tr": "Küçük kardeşim hâlâ uyuyor. Ben erkenden uyanığım, çünkü ben harikayım!"
+   },
+   {
+    "nl": "Ik ben degene die de zon naar binnen laat schijnen.",
+    "tr": "Güneşi içeri giren benim."
+   },
+   {
+    "nl": "“Jij bent mijn ochtendster,” zegt mamma.",
+    "tr": "\"Sen benim sabah yıldızımsın,\" diyor annem."
+   },
+   {
+    "nl": "Ik was mezelf, daar heb ik geen hulp bij nodig.",
+    "tr": "Kendimi yıkıyorum, bunun için yardıma ihtiyacım yok."
+   },
+   {
+    "nl": "Ik kan met koud water en blauwe stinkzeep overweg.",
+    "tr": "Soğuk su ve mavi, kokulu sabunla başa çıkabilirim."
+   },
+   {
+    "nl": "Mamma zegt, “Vergeet je tanden niet te poetsen.” En ik antwoord, “Nee, dat vergeet ik nooit!”",
+    "tr": "Annem, \"Dişlerini fırçalamayı unutma,\" diyor. Ben de, \"Hayır, bunu asla unutmam!\" diye cevap veriyorum."
+   },
+   {
+    "nl": "Na me gewassen te hebben, groet ik opa en tante en wens ik hen een fijne dag.",
+    "tr": "Yıkandıktan sonra dedeme ve teyzeme selam verip iyi günler diliyorum."
+   },
+   {
+    "nl": "Daarna kleed ik mezelf aan. “Ik ben al groot, mamma,” zeg ik.",
+    "tr": "Sonra kendim giyiniyorum. \"Ben artık büyüdüm anne,\" diyorum."
+   },
+   {
+    "nl": "Ik kan mijn jurk dichtknopen en de gespen van mijn schoenen vastmaken.",
+    "tr": "Elbisemin düğmelerini ilikleyebiliyorum ve ayakkabılarımın tokalarını takabiliyorum."
+   },
+   {
+    "nl": "En ik vertel mijn kleine broertje al het schoolnieuws.",
+    "tr": "Ve küçük kardeşime okulla ilgili bütün haberleri anlatıyorum."
+   },
+   {
+    "nl": "In de klas doe ik op allerlei manieren mijn best.",
+    "tr": "Sınıfta her konuda elimden geleni yapıyorum."
+   },
+   {
+    "nl": "Elke dag doe ik al deze goede dingen. Maar wat ik het fijnste vind, is spelen en spelen!",
+    "tr": "Bütün bu güzel şeyleri her gün yapıyorum. Ama en çok sevdiğim şey oynamak, oynamak ve oynamak!"
+   }
+  ]
+ },
+ {
+  "no": 22,
+  "baslik": "Ting-gi en de koeien",
+  "baslik_tr": "Tingi ve inekler",
+  "seviye": 2,
+  "bolumler": [],
+  "kaynak": "Global Storybooks, https://englishstorybooks.org/stories/nl/0210/ . Yazan: Ingrid Schechter; resimleyen: Ingrid Schechter; Hollandacaya çeviren: Esther Beugeling-Ford. Asıl kaynak: Tingi and the Cows from African Storybook. Lisans: CC BY 3.0. Değişiklikler: Türkçe çeviri eklendi.",
+  "lisans": "CC BY 3.0",
+  "cumleler": [
+   {
+    "nl": "Ting-gi leefde met zijn grootmoeder.",
+    "tr": "Tingi ninesiyle yaşıyordu."
+   },
+   {
+    "nl": "Vroeger zorgde hij samen met haar voor de koeien.",
+    "tr": "Eskiden onunla birlikte ineklere bakardı."
+   },
+   {
+    "nl": "Op een dag kwamen de soldaten.",
+    "tr": "Bir gün askerler geldi."
+   },
+   {
+    "nl": "Ze haalden de koeien weg.",
+    "tr": "İnekleri götürdüler."
+   },
+   {
+    "nl": "Ting-gi en zijn grootmoeder renden weg en verstopten zich.",
+    "tr": "Tingi ve ninesi kaçıp saklandılar."
+   },
+   {
+    "nl": "Ze verstopten zich in de bush tot het avond was.",
+    "tr": "Akşam olana kadar çalılıkta saklandılar."
+   },
+   {
+    "nl": "Toen kwamen de soldaten terug.",
+    "tr": "Sonra askerler geri geldi."
+   },
+   {
+    "nl": "Grootmoeder verstopte Ting-gi onder de bladeren.",
+    "tr": "Ninesi Tingi'yi yaprakların altına sakladı."
+   },
+   {
+    "nl": "Een van de soldaten stond met zijn voet bovenop hem, maar hij hield zich stil.",
+    "tr": "Askerlerden biri ayağıyla tam onun üstüne bastı, ama Tingi sesini çıkarmadı."
+   },
+   {
+    "nl": "Toen het veilig was, kwamen Ting-gi en zijn grootmoeder tevoorschijn.",
+    "tr": "Güvenli olunca Tingi ve ninesi ortaya çıktı."
+   },
+   {
+    "nl": "Ze slopen heel zachtjes naar huis.",
+    "tr": "Çok sessizce eve doğru süründüler."
+   }
+  ]
+ },
+ {
+  "no": 23,
+  "baslik": "Kinderen van was",
+  "baslik_tr": "Mumdan çocuklar",
+  "seviye": 2,
+  "bolumler": [],
+  "kaynak": "Global Storybooks, https://englishstorybooks.org/stories/nl/0337/ . Yazan: Southern African Folktale; resimleyen: Wiehan de Jager; Hollandacaya çeviren: Thomas Depoortere. Asıl kaynak: Children of wax from African Storybook. Lisans: CC BY 3.0. Değişiklikler: Türkçe çeviri eklendi; birkaç yazım hatası düzeltildi.",
+  "lisans": "CC BY 3.0",
+  "cumleler": [
+   {
+    "nl": "Er was eens een gelukkig gezin.",
+    "tr": "Bir zamanlar mutlu bir aile varmış."
+   },
+   {
+    "nl": "Ze vochten nooit met elkaar. Ze hielpen hun ouders thuis en op het veld.",
+    "tr": "Birbirleriyle hiç kavga etmezlerdi. Annelerine babalarına evde ve tarlada yardım ederlerdi."
+   },
+   {
+    "nl": "Maar ze mochten niet in de buurt van vuur komen.",
+    "tr": "Ama ateşin yanına gitmelerine izin yoktu."
+   },
+   {
+    "nl": "Ze moesten al hun werk 's nachts doen. Want ze waren gemaakt van was!",
+    "tr": "Bütün işlerini gece yapmak zorundaydılar. Çünkü mumdan yapılmışlardı!"
+   },
+   {
+    "nl": "Maar één van de jongens wilde naar buiten in het zonlicht.",
+    "tr": "Ama oğlanlardan biri güneş ışığına çıkmak istiyordu."
+   },
+   {
+    "nl": "Op een dag was het verlangen te sterk. Zijn broers waarschuwden hem…",
+    "tr": "Bir gün bu istek çok güçlendi. Kardeşleri onu uyardı..."
+   },
+   {
+    "nl": "Maar het was te laat! Hij smolt in de hete zon.",
+    "tr": "Ama çok geçti! Sıcak güneşte eridi."
+   },
+   {
+    "nl": "De wassen kinderen waren zo verdrietig toen ze hun broer zagen wegsmelten.",
+    "tr": "Mumdan çocuklar, kardeşlerinin eridiğini görünce çok üzüldüler."
+   },
+   {
+    "nl": "Maar ze hadden een plan. Ze boetseerden de gesmolten was in de vorm van een vogel.",
+    "tr": "Ama bir plan yaptılar. Erimiş mumdan bir kuş şekli yaptılar."
+   },
+   {
+    "nl": "Ze namen hun vogelbroer mee naar een hoge berg.",
+    "tr": "Kuş kardeşlerini yüksek bir dağa götürdüler."
+   },
+   {
+    "nl": "En toen de zon opkwam vloog hij zingend het morgenlicht in.",
+    "tr": "Ve güneş doğarken o, şarkı söyleyerek sabah ışığına doğru uçtu."
+   }
+  ]
+ },
+ {
+  "no": 24,
   "baslik": "Tim was ziek",
   "baslik_tr": "Tim hastaydı",
   "seviye": 2,
@@ -277,6 +1168,7 @@
    14,
    15
   ],
+  "kaynak": "Bu uygulama için yazıldı.",
   "cumleler": [
    {
     "nl": "Gisteren was Tim ziek.",
@@ -353,7 +1245,7 @@
   ]
  },
  {
-  "no": 5,
+  "no": 25,
   "baslik": "Het feest van Sara",
   "baslik_tr": "Sara'nın doğum günü partisi",
   "seviye": 2,
@@ -362,6 +1254,7 @@
    15,
    22
   ],
+  "kaynak": "Bu uygulama için yazıldı.",
   "cumleler": [
    {
     "nl": "Gisteren was Sara jarig.",
@@ -430,7 +1323,7 @@
   ]
  },
  {
-  "no": 6,
+  "no": 26,
   "baslik": "Welterusten, Tim",
   "baslik_tr": "İyi geceler Tim",
   "seviye": 2,
@@ -439,6 +1332,7 @@
    18,
    15
   ],
+  "kaynak": "Bu uygulama için yazıldı.",
   "cumleler": [
    {
     "nl": "Om zes uur is het avondeten klaar.",
@@ -519,7 +1413,7 @@
   ]
  },
  {
-  "no": 7,
+  "no": 27,
   "baslik": "De eerste schooldag",
   "baslik_tr": "İlk okul günü",
   "seviye": 3,
@@ -528,6 +1422,7 @@
    20,
    21
   ],
+  "kaynak": "Bu uygulama için yazıldı.",
   "cumleler": [
    {
     "nl": "Vandaag gaat Tim voor het eerst naar groep drie.",
@@ -612,7 +1507,7 @@
   ]
  },
  {
-  "no": 8,
+  "no": 28,
   "baslik": "Ruzie op het schoolplein",
   "baslik_tr": "Okul bahçesinde kavga",
   "seviye": 3,
@@ -621,6 +1516,7 @@
    15,
    19
   ],
+  "kaynak": "Bu uygulama için yazıldı.",
   "cumleler": [
    {
     "nl": "Gisteren was er ruzie op het schoolplein.",
@@ -685,7 +1581,7 @@
   ]
  },
  {
-  "no": 9,
+  "no": 29,
   "baslik": "Een dag in de sneeuw",
   "baslik_tr": "Karda bir gün",
   "seviye": 3,
@@ -695,6 +1591,7 @@
    11,
    22
   ],
+  "kaynak": "Bu uygulama için yazıldı.",
   "cumleler": [
    {
     "nl": "Vannacht heeft het gesneeuwd.",
@@ -763,7 +1660,7 @@
   ]
  },
  {
-  "no": 10,
+  "no": 30,
   "baslik": "Papa leert Nederlands",
   "baslik_tr": "Babam Hollandaca öğreniyor",
   "seviye": 3,
@@ -772,6 +1669,7 @@
    6,
    2
   ],
+  "kaynak": "Bu uygulama için yazıldı.",
   "cumleler": [
    {
     "nl": "De papa van Tim komt uit Turkije.",
