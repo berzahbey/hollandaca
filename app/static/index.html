@@ -68,7 +68,11 @@
   <label>Aralar <select id="s_gap">
     <option value="0.7">Kısa</option><option value="1">Normal</option>
     <option value="1.5">Uzun</option><option value="2">Çok uzun</option></select></label>
+  <div class="row"><button id="test_nl">Hollandaca sesi dene</button><button id="test_tr">Türkçe sesi dene</button></div>
+  <div id="testres"></div>
   <div id="pregen"></div>
+  <div id="ttserr" style="color:#e57373"></div>
+  <div id="version"></div>
   <div>Ses ve ara değişiklikleri bir sonraki turda geçerli olur.</div>
 </details>
 <audio id="audio" preload="auto"></audio>
@@ -325,12 +329,26 @@ async function init() {
   $("s_nl").value = s.settings.nl_voice; $("s_tr").value = s.settings.tr_voice;
   $("s_rate").value = local.rate; $("s_gap").value = local.gap;
   $("pregen").textContent = `Ses hazırlığı: ${s.pregen}`;
+  $("version").textContent = `Sürüm: ${s.version}`;
+  if (s.tts_error) $("ttserr").textContent =
+    `Uyarı: internet sesi çalışmadı, yedek ses kullanıldı (${s.tts_error})`;
   if (st.round > 0 || st.index > 0) $("play").innerHTML = "▶<small>Kaldığın yerden devam et</small>";
 }
 async function saveVoice(body) {
   await fetch("api/settings", { method: "POST", headers: { "Content-Type": "application/json" },
     body: JSON.stringify(body) });
 }
+async function testVoice(lang) {
+  setPlaying(false);
+  const voice = $(lang === "nl" ? "s_nl" : "s_tr").value;
+  $("testres").textContent = "Deneniyor…";
+  const r = await (await fetch(`api/tts_test?lang=${lang}&voice=${encodeURIComponent(voice)}`)).json();
+  $("testres").textContent = r.ok ? `${label(voice)}: çalışıyor` : `Çalışmadı, yedek ses çaldı: ${r.error}`;
+  // ayrı bir ses öğesi: dersin çalarını etkilemesin
+  new Audio(r.url.replace(/text=(.*)$/, (m, t) => "text=" + encodeURIComponent(t))).play().catch(() => {});
+}
+$("test_nl").onclick = () => testVoice("nl");
+$("test_tr").onclick = () => testVoice("tr");
 $("s_nl").onchange = (e) => saveVoice({ nl_voice: e.target.value });
 $("s_tr").onchange = (e) => saveVoice({ tr_voice: e.target.value });
 $("s_rate").onchange = (e) => { local.rate = e.target.value; audio.playbackRate = Number(local.rate); localStorage.setItem("hl2", JSON.stringify(local)); };

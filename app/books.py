@@ -95,11 +95,35 @@ def _txt_text(path: Path) -> tuple[str, str]:
 
 
 class Library:
-    def __init__(self, data: Path):
+    """Kullanıcının kitapları + uygulamayla gelen hazır hikâyeler (data/hikayeler/hikayeler.json).
+    Hikâyelerde elle yazılmış Türkçe karşılıklar kullanılır, makine çevirisi yapılmaz."""
+
+    def __init__(self, data: Path, content: Path | None = None):
+        self.stories_file = (content / "hikayeler" / "hikayeler.json") if content else None
         self.dir = data / "boeken"
         self.cache = data / "cache" / "boeken"
         self.dir.mkdir(parents=True, exist_ok=True)
         self.cache.mkdir(parents=True, exist_ok=True)
+
+    def stories(self) -> dict[str, dict]:
+        if not self.stories_file or not self.stories_file.exists():
+            return {}
+        try:
+            items = json.loads(self.stories_file.read_text(encoding="utf-8"))
+        except Exception as e:
+            log.warning("hikayeler.json okunamadı: %s", e)
+            return {}
+        return {f"hikaye-{h['no']}": h for h in items if h.get("cumleler")}
+
+    def _story_index(self, bid: str) -> dict | None:
+        h = self.stories().get(bid)
+        if not h:
+            return None
+        n = len(h["cumleler"])
+        title = f"Hikâye {h['no']}: {h['baslik']}" + (f" ({h['baslik_tr']})" if h.get("baslik_tr") else "")
+        return {"id": bid, "baslik": title, "dil": "nl", "hikaye": True,
+                "cumleler": [c["nl"] for c in h["cumleler"]],
+                "parca_sayisi": max(1, -(-n // PART_SIZE)), "_pairs": h["cumleler"]}
 
     def files(self) -> dict[str, Path]:
         return {book_id(p): p for p in sorted(self.dir.iterdir())
@@ -107,6 +131,9 @@ class Library:
 
     def index(self, bid: str) -> dict:
         """Kitabın başlığı ve cümleleri (bir kere çıkarılır, saklanır)."""
+        story = self._story_index(bid)
+        if story:
+            return story
         path = self.files().get(bid)
         if not path:
             raise FileNotFoundError(bid)
@@ -126,6 +153,10 @@ class Library:
 
     def all(self) -> list[dict]:
         out = []
+        for bid in self.stories():
+            d = self._story_index(bid)
+            out.append({"id": bid, "baslik": d["baslik"], "parca_sayisi": d["parca_sayisi"],
+                        "dil": "nl", "hikaye": True})
         for bid, path in self.files().items():
             try:
                 d = self.index(bid)
@@ -141,6 +172,9 @@ class Library:
         d = self.index(bid)
         if not 1 <= no <= d["parca_sayisi"]:
             raise FileNotFoundError(f"{bid}/{no}")
+        if d.get("hikaye"):  # elle yazılmış Türkçe karşılıklar
+            return [{"nl": c["nl"], "tr": c["tr"]}
+                    for c in d["_pairs"][(no - 1) * PART_SIZE: no * PART_SIZE]]
         f = self.cache / bid / f"parca-{no}.json"
         if f.exists():
             return json.loads(f.read_text(encoding="utf-8"))

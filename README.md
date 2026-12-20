@@ -36,6 +36,9 @@ Türkçe kitaplar cümle cümle Hollandacaya çevrilir; Hollandaca kitaplar Tür
 parçalara bölünür. 1. tur cümle cümle: Hollandaca → Türkçe → yavaş Hollandaca; sonraki turlarda
 önce parçanın tamamı Hollandaca, sonra cümle cümle. "Sonraki parça" ile ilerlersiniz, kaldığı yer saklanır.
 
+Uygulamayla birlikte gelen **çocuk hikâyeleri** (`data/hikayeler/hikayeler.json`) Kitaplar listesinde
+hazır durur; bunlarda makine çevirisi değil, elle yazılmış Türkçe karşılıklar kullanılır.
+
 ## Neler kullanılıyor (hepsi ücretsiz, açık kaynak)
 
 | Parça | Ne işe yarar |

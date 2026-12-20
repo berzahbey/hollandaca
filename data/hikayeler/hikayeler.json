@@ -1,0 +1,846 @@
+[
+ {
+  "no": 1,
+  "baslik": "Tim wordt wakker",
+  "baslik_tr": "Tim uyanıyor",
+  "seviye": 1,
+  "bolumler": [
+   9,
+   10
+  ],
+  "cumleler": [
+   {
+    "nl": "Het is ochtend.",
+    "tr": "Sabah oldu."
+   },
+   {
+    "nl": "De wekker gaat.",
+    "tr": "Çalar saat çalıyor."
+   },
+   {
+    "nl": "Tim wordt wakker.",
+    "tr": "Tim uyanıyor."
+   },
+   {
+    "nl": "Hij is nog moe.",
+    "tr": "Hâlâ yorgun."
+   },
+   {
+    "nl": "Mama komt in de kamer.",
+    "tr": "Annesi odaya geliyor."
+   },
+   {
+    "nl": "\"Goedemorgen, Tim!\" zegt mama.",
+    "tr": "\"Günaydın Tim!\" diyor annesi."
+   },
+   {
+    "nl": "\"Goedemorgen, mama,\" zegt Tim.",
+    "tr": "\"Günaydın anne,\" diyor Tim."
+   },
+   {
+    "nl": "Mama doet de gordijnen open.",
+    "tr": "Annesi perdeleri açıyor."
+   },
+   {
+    "nl": "De zon schijnt.",
+    "tr": "Güneş parlıyor."
+   },
+   {
+    "nl": "Tim komt uit bed.",
+    "tr": "Tim yataktan çıkıyor."
+   },
+   {
+    "nl": "Hij gaat naar de wc.",
+    "tr": "Tuvalete gidiyor."
+   },
+   {
+    "nl": "Daarna wast hij zijn handen met zeep.",
+    "tr": "Sonra ellerini sabunla yıkıyor."
+   },
+   {
+    "nl": "Hij wast ook zijn gezicht.",
+    "tr": "Yüzünü de yıkıyor."
+   },
+   {
+    "nl": "Hij droogt zijn handen af met de handdoek.",
+    "tr": "Ellerini havluyla kuruluyor."
+   },
+   {
+    "nl": "Nu poetst hij zijn tanden.",
+    "tr": "Şimdi dişlerini fırçalıyor."
+   },
+   {
+    "nl": "Mama kamt zijn haar.",
+    "tr": "Annesi saçını tarıyor."
+   },
+   {
+    "nl": "\"Ik heb honger,\" zegt Tim.",
+    "tr": "\"Acıktım,\" diyor Tim."
+   },
+   {
+    "nl": "\"Kom maar, het ontbijt is klaar,\" zegt mama.",
+    "tr": "\"Gel bakalım, kahvaltı hazır,\" diyor annesi."
+   }
+  ]
+ },
+ {
+  "no": 2,
+  "baslik": "Het ontbijt",
+  "baslik_tr": "Kahvaltı",
+  "seviye": 1,
+  "bolumler": [
+   12,
+   11,
+   1
+  ],
+  "cumleler": [
+   {
+    "nl": "Papa dekt de tafel.",
+    "tr": "Babası sofrayı kuruyor."
+   },
+   {
+    "nl": "Hij zet de borden op tafel.",
+    "tr": "Tabakları masaya koyuyor."
+   },
+   {
+    "nl": "Tim zit al aan tafel.",
+    "tr": "Tim çoktan masaya oturmuş."
+   },
+   {
+    "nl": "Sara komt ook.",
+    "tr": "Sara da geliyor."
+   },
+   {
+    "nl": "Sara is de zus van Tim.",
+    "tr": "Sara, Tim'in ablası."
+   },
+   {
+    "nl": "Ze is acht jaar.",
+    "tr": "Sekiz yaşında."
+   },
+   {
+    "nl": "Tim smeert pindakaas op zijn boterham.",
+    "tr": "Tim ekmeğine fıstık ezmesi sürüyor."
+   },
+   {
+    "nl": "Sara eet een boterham met hagelslag.",
+    "tr": "Sara çikolata serpmeli ekmek yiyor."
+   },
+   {
+    "nl": "Tim drinkt melk uit zijn beker.",
+    "tr": "Tim bardağından süt içiyor."
+   },
+   {
+    "nl": "Papa drinkt koffie en mama drinkt thee.",
+    "tr": "Babası kahve, annesi çay içiyor."
+   },
+   {
+    "nl": "\"Is het lekker?\" vraagt papa.",
+    "tr": "\"Lezzetli mi?\" diye soruyor babası."
+   },
+   {
+    "nl": "\"Ja, heel lekker!\" zegt Tim.",
+    "tr": "\"Evet, çok lezzetli!\" diyor Tim."
+   },
+   {
+    "nl": "Sara wil nog een boterham.",
+    "tr": "Sara bir dilim ekmek daha istiyor."
+   },
+   {
+    "nl": "Tim wil niet meer, want hij zit vol.",
+    "tr": "Tim daha fazla istemiyor, çünkü doydu."
+   },
+   {
+    "nl": "Na het ontbijt kleedt Tim zich aan.",
+    "tr": "Kahvaltıdan sonra Tim giyiniyor."
+   },
+   {
+    "nl": "Hij trekt zijn broek en zijn trui aan.",
+    "tr": "Pantolonunu ve kazağını giyiyor."
+   },
+   {
+    "nl": "Hij trekt zelf zijn sokken aan.",
+    "tr": "Çoraplarını kendisi giyiyor."
+   },
+   {
+    "nl": "Maar de schoenen zijn moeilijk.",
+    "tr": "Ama ayakkabılar zor."
+   },
+   {
+    "nl": "Mama helpt hem.",
+    "tr": "Annesi ona yardım ediyor."
+   },
+   {
+    "nl": "\"Ik ben klaar!\" roept Tim.",
+    "tr": "\"Hazırım!\" diye bağırıyor Tim."
+   }
+  ]
+ },
+ {
+  "no": 3,
+  "baslik": "In de speeltuin",
+  "baslik_tr": "Oyun parkında",
+  "seviye": 1,
+  "bolumler": [
+   13,
+   11
+  ],
+  "cumleler": [
+   {
+    "nl": "Het is zaterdag.",
+    "tr": "Bugün cumartesi."
+   },
+   {
+    "nl": "Tim heeft geen school.",
+    "tr": "Tim'in okulu yok."
+   },
+   {
+    "nl": "Hij gaat met papa naar de speeltuin.",
+    "tr": "Babasıyla oyun parkına gidiyor."
+   },
+   {
+    "nl": "Het is koud.",
+    "tr": "Hava soğuk."
+   },
+   {
+    "nl": "Tim zet zijn muts op.",
+    "tr": "Tim beresini takıyor."
+   },
+   {
+    "nl": "In de speeltuin zijn veel kinderen.",
+    "tr": "Oyun parkında çok çocuk var."
+   },
+   {
+    "nl": "Tim rent naar de schommel.",
+    "tr": "Tim salıncağa koşuyor."
+   },
+   {
+    "nl": "Papa duwt hem.",
+    "tr": "Babası onu itiyor."
+   },
+   {
+    "nl": "\"Hoger, papa, hoger!\" roept Tim.",
+    "tr": "\"Daha yükseğe baba, daha yükseğe!\" diye bağırıyor Tim."
+   },
+   {
+    "nl": "Daarna gaat Tim van de glijbaan.",
+    "tr": "Sonra Tim kaydıraktan kayıyor."
+   },
+   {
+    "nl": "Hij gaat heel snel.",
+    "tr": "Çok hızlı kayıyor."
+   },
+   {
+    "nl": "Dan ziet hij een bal.",
+    "tr": "Sonra bir top görüyor."
+   },
+   {
+    "nl": "Hij gooit de bal naar papa.",
+    "tr": "Topu babasına atıyor."
+   },
+   {
+    "nl": "Papa vangt de bal.",
+    "tr": "Babası topu yakalıyor."
+   },
+   {
+    "nl": "Papa gooit de bal terug.",
+    "tr": "Babası topu geri atıyor."
+   },
+   {
+    "nl": "Maar Tim kan hem niet vangen.",
+    "tr": "Ama Tim onu yakalayamıyor."
+   },
+   {
+    "nl": "De bal valt in een grote plas.",
+    "tr": "Top büyük bir su birikintisine düşüyor."
+   },
+   {
+    "nl": "Tim springt in de plas.",
+    "tr": "Tim su birikintisine zıplıyor."
+   },
+   {
+    "nl": "Nu is zijn broek nat en vies.",
+    "tr": "Şimdi pantolonu ıslak ve kirli."
+   },
+   {
+    "nl": "\"Kom, we gaan naar huis,\" zegt papa, en hij lacht.",
+    "tr": "\"Hadi, eve gidiyoruz,\" diyor babası ve gülüyor."
+   }
+  ]
+ },
+ {
+  "no": 4,
+  "baslik": "Tim was ziek",
+  "baslik_tr": "Tim hastaydı",
+  "seviye": 2,
+  "bolumler": [
+   14,
+   15
+  ],
+  "cumleler": [
+   {
+    "nl": "Gisteren was Tim ziek.",
+    "tr": "Dün Tim hastaydı."
+   },
+   {
+    "nl": "Hij had koorts.",
+    "tr": "Ateşi vardı."
+   },
+   {
+    "nl": "Zijn hoofd deed pijn en zijn buik ook.",
+    "tr": "Başı ağrıyordu, karnı da."
+   },
+   {
+    "nl": "Hij is niet naar school gegaan.",
+    "tr": "Okula gitmedi."
+   },
+   {
+    "nl": "Hij is de hele dag in bed gebleven.",
+    "tr": "Bütün gün yatakta kaldı."
+   },
+   {
+    "nl": "Mama heeft de dokter gebeld.",
+    "tr": "Annesi doktoru aradı."
+   },
+   {
+    "nl": "Om twee uur zijn ze naar de dokter gegaan.",
+    "tr": "Saat ikide doktora gittiler."
+   },
+   {
+    "nl": "De dokter heeft in zijn mond en in zijn oren gekeken.",
+    "tr": "Doktor ağzına ve kulaklarına baktı."
+   },
+   {
+    "nl": "Tim was een beetje bang.",
+    "tr": "Tim biraz korkuyordu."
+   },
+   {
+    "nl": "Maar de dokter was heel aardig.",
+    "tr": "Ama doktor çok nazikti."
+   },
+   {
+    "nl": "\"Je bent snel weer beter,\" zei de dokter.",
+    "tr": "\"Yakında iyileşirsin,\" dedi doktor."
+   },
+   {
+    "nl": "Thuis heeft Tim een medicijn genomen.",
+    "tr": "Evde Tim ilaç aldı."
+   },
+   {
+    "nl": "Het smaakte vies.",
+    "tr": "Tadı kötüydü."
+   },
+   {
+    "nl": "Sara heeft een verhaaltje voorgelezen.",
+    "tr": "Sara bir masal okudu."
+   },
+   {
+    "nl": "Opa heeft ook gebeld, want hij miste Tim.",
+    "tr": "Dedesi de aradı, çünkü Tim'i özlemişti."
+   },
+   {
+    "nl": "'s Avonds had Tim geen koorts meer.",
+    "tr": "Akşam Tim'in artık ateşi yoktu."
+   },
+   {
+    "nl": "Hij was heel blij.",
+    "tr": "Çok mutluydu."
+   },
+   {
+    "nl": "Vandaag voelt hij zich weer goed.",
+    "tr": "Bugün kendini yine iyi hissediyor."
+   }
+  ]
+ },
+ {
+  "no": 5,
+  "baslik": "Het feest van Sara",
+  "baslik_tr": "Sara'nın doğum günü partisi",
+  "seviye": 2,
+  "bolumler": [
+   16,
+   15,
+   22
+  ],
+  "cumleler": [
+   {
+    "nl": "Gisteren was Sara jarig.",
+    "tr": "Dün Sara'nın doğum günüydü."
+   },
+   {
+    "nl": "Ze is negen jaar geworden.",
+    "tr": "Dokuz yaşına girdi."
+   },
+   {
+    "nl": "'s Ochtends heeft mama een taart gebakken.",
+    "tr": "Sabah annesi pasta yaptı."
+   },
+   {
+    "nl": "Papa heeft de kamer versierd.",
+    "tr": "Babası odayı süsledi."
+   },
+   {
+    "nl": "Om drie uur zijn opa en oma gekomen.",
+    "tr": "Saat üçte dedesi ve ninesi geldi."
+   },
+   {
+    "nl": "Oom Ali en tante Fatma zijn ook op bezoek gekomen.",
+    "tr": "Ali amca ve Fatma teyze de ziyarete geldi."
+   },
+   {
+    "nl": "Ze hebben veel cadeaus meegenomen.",
+    "tr": "Bir sürü hediye getirdiler."
+   },
+   {
+    "nl": "Sara heeft een pop en een boek gekregen.",
+    "tr": "Sara bir oyuncak bebek ve bir kitap aldı."
+   },
+   {
+    "nl": "Van Tim kreeg ze een tekening.",
+    "tr": "Tim'den bir resim aldı."
+   },
+   {
+    "nl": "Tim had een rood huis met een gele zon getekend.",
+    "tr": "Tim sarı güneşli kırmızı bir ev çizmişti."
+   },
+   {
+    "nl": "Iedereen heeft voor Sara gezongen.",
+    "tr": "Herkes Sara için şarkı söyledi."
+   },
+   {
+    "nl": "Daarna hebben ze taart gegeten.",
+    "tr": "Sonra pasta yediler."
+   },
+   {
+    "nl": "Opa vertelde over vroeger.",
+    "tr": "Dedesi eski günleri anlattı."
+   },
+   {
+    "nl": "Toen opa jong was, woonde hij in Turkije.",
+    "tr": "Dedesi gençken Türkiye'de otururdu."
+   },
+   {
+    "nl": "Het was een heel gezellig feest.",
+    "tr": "Çok keyifli bir partiydi."
+   },
+   {
+    "nl": "'s Avonds was Sara moe, maar heel blij.",
+    "tr": "Akşam Sara yorgundu ama çok mutluydu."
+   }
+  ]
+ },
+ {
+  "no": 6,
+  "baslik": "Welterusten, Tim",
+  "baslik_tr": "İyi geceler Tim",
+  "seviye": 2,
+  "bolumler": [
+   17,
+   18,
+   15
+  ],
+  "cumleler": [
+   {
+    "nl": "Om zes uur is het avondeten klaar.",
+    "tr": "Saat altıda akşam yemeği hazır."
+   },
+   {
+    "nl": "Mama heeft rijst met kip gekookt.",
+    "tr": "Annesi tavuklu pilav pişirdi."
+   },
+   {
+    "nl": "Er is ook soep.",
+    "tr": "Çorba da var."
+   },
+   {
+    "nl": "De soep is te heet, dus wacht Tim even.",
+    "tr": "Çorba çok sıcak, bu yüzden Tim biraz bekliyor."
+   },
+   {
+    "nl": "Sara lust geen kip, maar ze eet wel rijst.",
+    "tr": "Sara tavuk sevmez ama pilav yer."
+   },
+   {
+    "nl": "Tim eet alles op.",
+    "tr": "Tim her şeyi bitiriyor."
+   },
+   {
+    "nl": "Na het eten helpt hij met afwassen.",
+    "tr": "Yemekten sonra bulaşık yıkamaya yardım ediyor."
+   },
+   {
+    "nl": "Daarna gaat hij in bad.",
+    "tr": "Sonra banyo yapıyor."
+   },
+   {
+    "nl": "Hij trekt zijn pyjama aan en hij poetst zijn tanden.",
+    "tr": "Pijamasını giyiyor ve dişlerini fırçalıyor."
+   },
+   {
+    "nl": "Om acht uur gaat hij naar bed.",
+    "tr": "Saat sekizde yatıyor."
+   },
+   {
+    "nl": "Papa leest een verhaaltje voor over een kleine hond.",
+    "tr": "Babası küçük bir köpek hakkında masal okuyor."
+   },
+   {
+    "nl": "Mama stopt hem in.",
+    "tr": "Annesi üstünü örtüyor."
+   },
+   {
+    "nl": "\"Welterusten, Tim. Slaap lekker,\" zegt mama.",
+    "tr": "\"İyi geceler Tim. İyi uykular,\" diyor annesi."
+   },
+   {
+    "nl": "Mama doet het licht uit.",
+    "tr": "Annesi ışığı kapatıyor."
+   },
+   {
+    "nl": "Nu is het donker in de kamer.",
+    "tr": "Şimdi odada karanlık."
+   },
+   {
+    "nl": "Tim is een beetje bang in het donker.",
+    "tr": "Tim karanlıkta biraz korkuyor."
+   },
+   {
+    "nl": "Hij knuffelt zijn knuffel.",
+    "tr": "Peluşuna sarılıyor."
+   },
+   {
+    "nl": "Dan valt hij in slaap.",
+    "tr": "Sonra uykuya dalıyor."
+   },
+   {
+    "nl": "Hij droomt dat hij kan vliegen.",
+    "tr": "Rüyasında uçabildiğini görüyor."
+   }
+  ]
+ },
+ {
+  "no": 7,
+  "baslik": "De eerste schooldag",
+  "baslik_tr": "İlk okul günü",
+  "seviye": 3,
+  "bolumler": [
+   19,
+   20,
+   21
+  ],
+  "cumleler": [
+   {
+    "nl": "Vandaag gaat Tim voor het eerst naar groep drie.",
+    "tr": "Tim bugün ilk kez üçüncü gruba gidiyor."
+   },
+   {
+    "nl": "Hij is blij, maar ook een beetje zenuwachtig.",
+    "tr": "Mutlu ama biraz da heyecanlı."
+   },
+   {
+    "nl": "Gisteren heeft hij zijn rugzak ingepakt.",
+    "tr": "Dün sırt çantasını hazırladı."
+   },
+   {
+    "nl": "Er zitten potloden, een gum en een schaar in.",
+    "tr": "İçinde kalemler, bir silgi ve bir makas var."
+   },
+   {
+    "nl": "Papa brengt hem naar school, want mama moet vroeg werken.",
+    "tr": "Babası onu okula götürüyor, çünkü annesinin erken çalışması lazım."
+   },
+   {
+    "nl": "Als de bel gaat, gaan alle kinderen naar binnen.",
+    "tr": "Zil çalınca bütün çocuklar içeri giriyor."
+   },
+   {
+    "nl": "De juf heet juf Anna.",
+    "tr": "Öğretmenin adı Anna öğretmen."
+   },
+   {
+    "nl": "Ze is heel aardig en ze lacht veel.",
+    "tr": "Çok nazik ve çok gülüyor."
+   },
+   {
+    "nl": "Tim zit naast een jongen die Daan heet.",
+    "tr": "Tim, Daan adında bir oğlanın yanında oturuyor."
+   },
+   {
+    "nl": "Eerst tekenen de kinderen hun familie.",
+    "tr": "Önce çocuklar ailelerini çiziyor."
+   },
+   {
+    "nl": "Tim tekent papa, mama, Sara en zichzelf.",
+    "tr": "Tim babasını, annesini, Sara'yı ve kendini çiziyor."
+   },
+   {
+    "nl": "Daarna stelt de juf een vraag.",
+    "tr": "Sonra öğretmen bir soru soruyor."
+   },
+   {
+    "nl": "\"Hoeveel is drie plus twee?\"",
+    "tr": "\"Üç artı iki kaç eder?\""
+   },
+   {
+    "nl": "Tim weet het antwoord, dus steekt hij zijn vinger op.",
+    "tr": "Tim cevabı biliyor, bu yüzden parmak kaldırıyor."
+   },
+   {
+    "nl": "\"Vijf,\" zegt hij, en de juf zegt: \"Heel goed!\"",
+    "tr": "\"Beş,\" diyor, öğretmen de \"Çok güzel!\" diyor."
+   },
+   {
+    "nl": "In de pauze speelt Tim tikkertje met Daan.",
+    "tr": "Teneffüste Tim, Daan ile ebelemece oynuyor."
+   },
+   {
+    "nl": "Daan deelt zijn koekje met Tim, omdat Tim geen koekje heeft.",
+    "tr": "Daan kurabiyesini Tim'le paylaşıyor, çünkü Tim'in kurabiyesi yok."
+   },
+   {
+    "nl": "Om drie uur haalt mama hem op.",
+    "tr": "Saat üçte annesi onu alıyor."
+   },
+   {
+    "nl": "\"Hoe was het?\" vraagt ze.",
+    "tr": "\"Nasıldı?\" diye soruyor."
+   },
+   {
+    "nl": "\"Leuk, ik heb een nieuw vriendje,\" zegt Tim.",
+    "tr": "\"Eğlenceliydi, yeni bir arkadaşım var,\" diyor Tim."
+   }
+  ]
+ },
+ {
+  "no": 8,
+  "baslik": "Ruzie op het schoolplein",
+  "baslik_tr": "Okul bahçesinde kavga",
+  "seviye": 3,
+  "bolumler": [
+   23,
+   15,
+   19
+  ],
+  "cumleler": [
+   {
+    "nl": "Gisteren was er ruzie op het schoolplein.",
+    "tr": "Dün okul bahçesinde kavga vardı."
+   },
+   {
+    "nl": "Tim en Daan speelden met een bal.",
+    "tr": "Tim ile Daan topla oynuyordu."
+   },
+   {
+    "nl": "Toen kwam er een grote jongen.",
+    "tr": "Sonra büyük bir oğlan geldi."
+   },
+   {
+    "nl": "Hij pakte de bal en hij rende weg.",
+    "tr": "Topu kaptı ve kaçtı."
+   },
+   {
+    "nl": "\"Dat is niet eerlijk!\" riep Daan.",
+    "tr": "\"Bu adil değil!\" diye bağırdı Daan."
+   },
+   {
+    "nl": "Tim was boos, maar hij was ook een beetje bang.",
+    "tr": "Tim kızgındı ama biraz da korkuyordu."
+   },
+   {
+    "nl": "Ze zijn naar juf Anna gegaan en ze hebben alles verteld.",
+    "tr": "Anna öğretmene gittiler ve her şeyi anlattılar."
+   },
+   {
+    "nl": "De juf heeft met de grote jongen gepraat.",
+    "tr": "Öğretmen büyük oğlanla konuştu."
+   },
+   {
+    "nl": "Daarna heeft hij de bal teruggegeven.",
+    "tr": "Sonra oğlan topu geri verdi."
+   },
+   {
+    "nl": "Hij zei: \"Sorry, dat was gemeen van mij.\"",
+    "tr": "\"Özür dilerim, bu benim kötülüğümdü,\" dedi."
+   },
+   {
+    "nl": "Toen mocht hij ook meedoen.",
+    "tr": "Sonra o da oyuna katılabildi."
+   },
+   {
+    "nl": "Ze hebben samen gespeeld tot de bel ging.",
+    "tr": "Zil çalana kadar birlikte oynadılar."
+   },
+   {
+    "nl": "De grote jongen heette Mo en hij was tien jaar.",
+    "tr": "Büyük oğlanın adı Mo'ydu ve on yaşındaydı."
+   },
+   {
+    "nl": "Nu zijn Tim, Daan en Mo vrienden.",
+    "tr": "Şimdi Tim, Daan ve Mo arkadaş."
+   },
+   {
+    "nl": "Als Tim op het schoolplein komt, zwaait Mo naar hem.",
+    "tr": "Tim okul bahçesine gelince Mo ona el sallıyor."
+   }
+  ]
+ },
+ {
+  "no": 9,
+  "baslik": "Een dag in de sneeuw",
+  "baslik_tr": "Karda bir gün",
+  "seviye": 3,
+  "bolumler": [
+   24,
+   8,
+   11,
+   22
+  ],
+  "cumleler": [
+   {
+    "nl": "Vannacht heeft het gesneeuwd.",
+    "tr": "Bu gece kar yağdı."
+   },
+   {
+    "nl": "Toen Tim wakker werd, was alles wit.",
+    "tr": "Tim uyandığında her yer bembeyazdı."
+   },
+   {
+    "nl": "Hij rende naar het raam en riep: \"Sneeuw!\"",
+    "tr": "Pencereye koştu ve \"Kar!\" diye bağırdı."
+   },
+   {
+    "nl": "Hij kleedde zich snel aan en hij trok zijn dikke jas aan.",
+    "tr": "Hızlıca giyindi ve kalın montunu giydi."
+   },
+   {
+    "nl": "Hij zette ook zijn muts op.",
+    "tr": "Beresini de taktı."
+   },
+   {
+    "nl": "Buiten was het heel koud, maar de zon scheen.",
+    "tr": "Dışarıda hava çok soğuktu ama güneş parlıyordu."
+   },
+   {
+    "nl": "Tim en Sara maakten samen een sneeuwpop.",
+    "tr": "Tim ile Sara birlikte bir kardan adam yaptı."
+   },
+   {
+    "nl": "De sneeuwpop kreeg een oranje wortel als neus.",
+    "tr": "Kardan adama burun olarak turuncu bir havuç taktılar."
+   },
+   {
+    "nl": "Hij kreeg ook twee zwarte stenen als ogen.",
+    "tr": "Göz olarak da iki siyah taş taktılar."
+   },
+   {
+    "nl": "Daarna gingen ze met papa naar het meer.",
+    "tr": "Sonra babalarıyla göle gittiler."
+   },
+   {
+    "nl": "Het meer was bevroren, dus konden ze schaatsen.",
+    "tr": "Göl donmuştu, bu yüzden paten kayabildiler."
+   },
+   {
+    "nl": "Tim viel drie keer, maar hij huilde niet.",
+    "tr": "Tim üç kez düştü ama ağlamadı."
+   },
+   {
+    "nl": "Na een uur waren zijn voeten heel koud.",
+    "tr": "Bir saat sonra ayakları buz gibiydi."
+   },
+   {
+    "nl": "Thuis maakte mama warme chocolademelk.",
+    "tr": "Evde annesi sıcak çikolata yaptı."
+   },
+   {
+    "nl": "\"Ik hou van de winter, want dan kan ik schaatsen,\" zei Tim.",
+    "tr": "\"Kışı seviyorum, çünkü o zaman paten kayabiliyorum,\" dedi Tim."
+   },
+   {
+    "nl": "Maar Sara houdt meer van de zomer, omdat ze dan kan zwemmen.",
+    "tr": "Ama Sara yazı daha çok seviyor, çünkü o zaman yüzebiliyor."
+   }
+  ]
+ },
+ {
+  "no": 10,
+  "baslik": "Papa leert Nederlands",
+  "baslik_tr": "Babam Hollandaca öğreniyor",
+  "seviye": 3,
+  "bolumler": [
+   5,
+   6,
+   2
+  ],
+  "cumleler": [
+   {
+    "nl": "De papa van Tim komt uit Turkije.",
+    "tr": "Tim'in babası Türkiyeli."
+   },
+   {
+    "nl": "Hij woont nu vijf jaar in Nederland.",
+    "tr": "Beş yıldır Hollanda'da yaşıyor."
+   },
+   {
+    "nl": "Hij werkt elke dag, maar hij spreekt nog niet goed Nederlands.",
+    "tr": "Her gün çalışıyor ama henüz iyi Hollandaca konuşamıyor."
+   },
+   {
+    "nl": "Als zijn collega's snel praten, verstaat hij het niet.",
+    "tr": "İş arkadaşları hızlı konuşunca anlamıyor."
+   },
+   {
+    "nl": "Het nieuws op tv begrijpt hij ook niet helemaal.",
+    "tr": "Televizyondaki haberleri de tam anlamıyor."
+   },
+   {
+    "nl": "Dat vindt hij moeilijk, want hij wil alles begrijpen.",
+    "tr": "Bunu zor buluyor, çünkü her şeyi anlamak istiyor."
+   },
+   {
+    "nl": "Tim en Sara spreken wel goed Nederlands, omdat ze hier naar school gaan.",
+    "tr": "Tim ile Sara ise iyi Hollandaca konuşuyor, çünkü burada okula gidiyorlar."
+   },
+   {
+    "nl": "Daarom zegt Sara: \"Papa, wij helpen je!\"",
+    "tr": "Bu yüzden Sara, \"Baba, biz sana yardım ederiz!\" diyor."
+   },
+   {
+    "nl": "Elke avond leert papa tien nieuwe woorden.",
+    "tr": "Babası her akşam on yeni kelime öğreniyor."
+   },
+   {
+    "nl": "Tim zegt een woord en papa herhaalt het.",
+    "tr": "Tim bir kelime söylüyor, babası da tekrar ediyor."
+   },
+   {
+    "nl": "Soms maakt papa een fout, en dan lachen ze samen.",
+    "tr": "Bazen babası hata yapıyor, o zaman birlikte gülüyorlar."
+   },
+   {
+    "nl": "Gisteren heeft papa een kort bericht uit de krant gelezen.",
+    "tr": "Dün babası gazeteden kısa bir haber okudu."
+   },
+   {
+    "nl": "Hij heeft bijna alles begrepen.",
+    "tr": "Neredeyse her şeyi anladı."
+   },
+   {
+    "nl": "\"Ik ben trots op je, papa,\" zei Sara.",
+    "tr": "\"Seninle gurur duyuyorum baba,\" dedi Sara."
+   },
+   {
+    "nl": "Volgend jaar wil papa een examen doen.",
+    "tr": "Babası gelecek yıl bir sınava girmek istiyor."
+   },
+   {
+    "nl": "Hij weet dat het moeilijk is, maar hij geeft niet op.",
+    "tr": "Zor olduğunu biliyor ama pes etmiyor."
+   },
+   {
+    "nl": "Elke dag een beetje, en dan gaat het steeds beter.",
+    "tr": "Her gün biraz, sonra gittikçe daha iyi oluyor."
+   }
+  ]
+ }
+]

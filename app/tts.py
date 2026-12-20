@@ -41,7 +41,9 @@ class TTS:
         self.cache_dir.mkdir(parents=True, exist_ok=True)
         self._voices = {}
         self._lock = threading.Lock()
-        self.failed_at = 0.0  # Piper aynı anda tek iş yapsın (CPU)
+        self.failed_at = 0.0
+        self.fallbacks = 0          # yedek sese düşülen konuşma sayısı (tur önbelleği için)
+        self.last_error = ""  # Piper aynı anda tek iş yapsın (CPU)
 
     def _download_voice(self, voice: str) -> Path:
         code, name, quality = voice.split("-", 2)
@@ -90,6 +92,8 @@ class TTS:
             fb = FALLBACK["tr" if voice.startswith(("edge:tr", "chatterbox:tr")) else "nl"]
             log.warning("%s çalışmadı (%s), Piper yedeğine geçiliyor", voice, e)
             self.failed_at = __import__("time").time()
+            self.fallbacks += 1
+            self.last_error = f"{voice}: {e}"
             return self.speak(text, fb, slow)
         return self._piper(text, voice, slow, out)
 

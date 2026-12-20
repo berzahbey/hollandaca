@@ -351,27 +351,27 @@
    },
    {
     "simdi": {
-     "nl": "De appel is nu zoet.",
-     "tr": "Elma şimdi tatlı.",
+     "nl": "Deze appel is lekker zoet.",
+     "tr": "Bu elma güzel tatlı.",
      "soru": {
-      "nl": "Hoe is de appel nu?",
-      "tr": "Elma şimdi nasıl?"
+      "nl": "Hoe is deze appel?",
+      "tr": "Bu elma nasıl?"
      }
     },
     "gecmis": {
-     "nl": "De appel was gisteren zuur.",
-     "tr": "Elma dün ekşiydi.",
+     "nl": "De appel die ik gisteren at, was zuur.",
+     "tr": "Dün yediğim elma ekşiydi.",
      "soru": {
-      "nl": "Hoe was de appel gisteren?",
-      "tr": "Elma dün nasıldı?"
+      "nl": "Hoe was de appel die je gisteren at?",
+      "tr": "Dün yediğin elma nasıldı?"
      }
     },
     "gelecek": {
-     "nl": "De appel is morgen vast weer zoet.",
-     "tr": "Elma yarın kesin yine tatlı olacak.",
+     "nl": "Morgen koop ik zoete appels.",
+     "tr": "Yarın tatlı elma alacağım.",
      "soru": {
-      "nl": "Is de appel morgen zoet?",
-      "tr": "Elma yarın tatlı olacak mı?"
+      "nl": "Wat voor appels koop jij morgen?",
+      "tr": "Yarın nasıl elma alacaksın?"
      }
     }
    },
@@ -733,26 +733,26 @@
    },
    {
     "simdi": {
-     "nl": "Hij blijft nu in het huis.",
-     "tr": "O şimdi evin içinde kalıyor.",
+     "nl": "Hij blijft vandaag de hele dag binnen.",
+     "tr": "O bugün bütün gün içeride kalıyor.",
      "soru": {
-      "nl": "Waar blijft hij nu?",
-      "tr": "O şimdi nerede kalıyor?"
+      "nl": "Waar blijft hij vandaag?",
+      "tr": "O bugün nerede kalıyor?"
      }
     },
     "gecmis": {
-     "nl": "Hij is gisteren in het huis gebleven.",
-     "tr": "O dün evin içinde kaldı.",
+     "nl": "Hij is gisteren de hele dag binnen gebleven.",
+     "tr": "O dün bütün gün içeride kaldı.",
      "soru": {
       "nl": "Waar is hij gisteren gebleven?",
       "tr": "O dün nerede kaldı?"
      }
     },
     "gelecek": {
-     "nl": "Hij gaat morgen in het huis blijven.",
-     "tr": "O yarın evin içinde kalacak.",
+     "nl": "Hij blijft morgen ook binnen.",
+     "tr": "O yarın da içeride kalacak.",
      "soru": {
-      "nl": "Waar gaat hij morgen blijven?",
+      "nl": "Waar blijft hij morgen?",
       "tr": "O yarın nerede kalacak?"
      }
     }
@@ -811,16 +811,16 @@
    },
    {
     "simdi": {
-     "nl": "Ons huis is nu klein.",
-     "tr": "Evimiz şimdi küçük.",
+     "nl": "Ons huis is klein, maar gezellig.",
+     "tr": "Evimiz küçük ama sıcacık.",
      "soru": {
-      "nl": "Hoe is jullie huis nu?",
-      "tr": "Eviniz şimdi nasıl?"
+      "nl": "Hoe is jullie huis?",
+      "tr": "Eviniz nasıl?"
      }
     },
     "gecmis": {
-     "nl": "Ons oude huis was groot.",
-     "tr": "Eski evimiz büyüktü.",
+     "nl": "Ons oude huis was groot, maar koud.",
+     "tr": "Eski evimiz büyüktü ama soğuktu.",
      "soru": {
       "nl": "Hoe was jullie oude huis?",
       "tr": "Eski eviniz nasıldı?"
@@ -1552,6 +1552,18 @@
    {
     "nl": "als",
     "tr": "-ince, eğer"
+   },
+   {
+    "nl": "het salaris",
+    "tr": "maaş"
+   },
+   {
+    "nl": "kosten",
+    "tr": "(fiyatı) tutmak"
+   },
+   {
+    "nl": "de markt",
+    "tr": "pazar"
    }
   ],
   "cumleler": [
@@ -1687,27 +1699,27 @@
    },
    {
     "simdi": {
-     "nl": "Ik heb nu een beetje geld.",
-     "tr": "Şimdi biraz param var.",
+     "nl": "Ik heb nog maar een beetje geld.",
+     "tr": "Sadece biraz param kaldı.",
      "soru": {
-      "nl": "Hoeveel geld heb jij nu?",
-      "tr": "Şimdi ne kadar paran var?"
+      "nl": "Hoeveel geld heb jij nog?",
+      "tr": "Ne kadar paran kaldı?"
      }
     },
     "gecmis": {
-     "nl": "Ik had gisteren een beetje geld.",
-     "tr": "Dün biraz param vardı.",
+     "nl": "Ik had gisteren bijna geen geld meer.",
+     "tr": "Dün neredeyse hiç param kalmamıştı.",
      "soru": {
-      "nl": "Hoeveel geld had jij gisteren?",
-      "tr": "Dün ne kadar paran vardı?"
+      "nl": "Had jij gisteren nog geld?",
+      "tr": "Dün hâlâ paran var mıydı?"
      }
     },
     "gelecek": {
-     "nl": "Ik heb morgen een beetje geld.",
-     "tr": "Yarın biraz param olacak.",
+     "nl": "Ik krijg morgen mijn salaris.",
+     "tr": "Yarın maaşımı alacağım.",
      "soru": {
-      "nl": "Hoeveel geld heb jij morgen?",
-      "tr": "Yarın ne kadar paran olacak?"
+      "nl": "Wanneer krijg jij je salaris?",
+      "tr": "Maaşını ne zaman alacaksın?"
      }
     }
    },
@@ -1739,27 +1751,27 @@
    },
    {
     "simdi": {
-     "nl": "Deze tas is nu duur.",
-     "tr": "Bu çanta şimdi pahalı.",
+     "nl": "Deze tas kost nu vijftig euro.",
+     "tr": "Bu çanta şimdi elli euro.",
      "soru": {
-      "nl": "Is deze tas nu duur?",
-      "tr": "Bu çanta şimdi pahalı mı?"
+      "nl": "Hoeveel kost deze tas nu?",
+      "tr": "Bu çanta şimdi kaç para?"
      }
     },
     "gecmis": {
-     "nl": "Deze tas was gisteren goedkoop.",
-     "tr": "Bu çanta dün ucuzdu.",
+     "nl": "Gisteren kostte hij maar dertig euro.",
+     "tr": "Dün sadece otuz euroydu.",
      "soru": {
-      "nl": "Was deze tas gisteren goedkoop?",
-      "tr": "Bu çanta dün ucuz muydu?"
+      "nl": "Hoeveel kostte hij gisteren?",
+      "tr": "Dün kaç paraydı?"
      }
     },
     "gelecek": {
-     "nl": "Deze tas is morgen weer goedkoop.",
-     "tr": "Bu çanta yarın yine ucuz olacak.",
+     "nl": "Morgen kost hij weer vijftig euro.",
+     "tr": "Yarın yine elli euro olacak.",
      "soru": {
-      "nl": "Is deze tas morgen goedkoop?",
-      "tr": "Bu çanta yarın ucuz olacak mı?"
+      "nl": "Hoeveel kost hij morgen?",
+      "tr": "Yarın kaç para olacak?"
      }
     }
    },
@@ -1799,19 +1811,19 @@
      }
     },
     "gecmis": {
-     "nl": "Ik vond het fruit gisteren ook duur.",
-     "tr": "Dün de meyveyi pahalı buldum.",
+     "nl": "Ik vond het fruit op de markt gisteren goedkoop.",
+     "tr": "Dün pazardaki meyveyi ucuz buldum.",
      "soru": {
-      "nl": "Hoe vond jij het fruit gisteren?",
-      "tr": "Dün meyveyi nasıl buldun?"
+      "nl": "Hoe vond jij het fruit op de markt?",
+      "tr": "Pazardaki meyveyi nasıl buldun?"
      }
     },
     "gelecek": {
-     "nl": "Ik vind het fruit morgen vast weer duur.",
-     "tr": "Yarın da meyveyi kesin pahalı bulacağım.",
+     "nl": "Morgen koop ik fruit op de markt, want daar is het goedkoper.",
+     "tr": "Yarın meyveyi pazardan alacağım, çünkü orada daha ucuz.",
      "soru": {
-      "nl": "Hoe vind jij het fruit morgen?",
-      "tr": "Yarın meyveyi nasıl bulacaksın?"
+      "nl": "Waar koop jij morgen fruit?",
+      "tr": "Yarın meyveyi nereden alacaksın?"
      }
     }
    },
@@ -2691,24 +2703,24 @@
    },
    {
     "simdi": {
-     "nl": "Het kind helpt nu de moeder.",
-     "tr": "Çocuk şimdi anneye yardım ediyor.",
+     "nl": "Het kind helpt nu zijn moeder.",
+     "tr": "Çocuk şimdi annesine yardım ediyor.",
      "soru": {
       "nl": "Wat doet het kind nu?",
       "tr": "Çocuk şimdi ne yapıyor?"
      }
     },
     "gecmis": {
-     "nl": "Het kind heeft gisteren de moeder geholpen.",
-     "tr": "Çocuk dün anneye yardım etti.",
+     "nl": "Het kind heeft gisteren zijn moeder geholpen.",
+     "tr": "Çocuk dün annesine yardım etti.",
      "soru": {
       "nl": "Wat heeft het kind gisteren gedaan?",
       "tr": "Çocuk dün ne yaptı?"
      }
     },
     "gelecek": {
-     "nl": "Het kind gaat morgen de moeder helpen.",
-     "tr": "Çocuk yarın anneye yardım edecek.",
+     "nl": "Het kind gaat morgen zijn moeder helpen.",
+     "tr": "Çocuk yarın annesine yardım edecek.",
      "soru": {
       "nl": "Wat gaat het kind morgen doen?",
       "tr": "Çocuk yarın ne yapacak?"
@@ -2978,10 +2990,6 @@
     "tr": "acelesi olmak"
    },
    {
-    "nl": "druk",
-    "tr": "meşgul, kalabalık"
-   },
-   {
     "nl": "vergeten",
     "tr": "unutmak"
    },
@@ -3016,6 +3024,10 @@
    {
     "nl": "daarna",
     "tr": "sonra"
+   },
+   {
+    "nl": "het druk hebben",
+    "tr": "meşgul olmak"
    }
   ],
   "cumleler": [
@@ -3203,26 +3215,26 @@
    },
    {
     "simdi": {
-     "nl": "Ik ben vandaag druk.",
-     "tr": "Bugün meşgulüm.",
+     "nl": "Ik heb het vandaag druk.",
+     "tr": "Bugün çok işim var (meşgulüm).",
      "soru": {
-      "nl": "Ben jij vandaag druk?",
+      "nl": "Heb jij het vandaag druk?",
       "tr": "Bugün meşgul müsün?"
      }
     },
     "gecmis": {
-     "nl": "Ik was gisteren heel druk.",
+     "nl": "Ik had het gisteren heel druk.",
      "tr": "Dün çok meşguldüm.",
      "soru": {
-      "nl": "Was jij gisteren druk?",
+      "nl": "Had jij het gisteren druk?",
       "tr": "Dün meşgul müydün?"
      }
     },
     "gelecek": {
-     "nl": "Ik ben morgen niet zo druk.",
+     "nl": "Ik heb het morgen niet zo druk.",
      "tr": "Yarın o kadar meşgul olmayacağım.",
      "soru": {
-      "nl": "Ben jij morgen druk?",
+      "nl": "Heb jij het morgen druk?",
       "tr": "Yarın meşgul olacak mısın?"
      }
     }
@@ -4687,24 +4699,28 @@
    },
    {
     "simdi": {
-     "nl": "De zeep ruikt nu lekker.",
-     "tr": "Sabun şimdi güzel kokuyor.",
+     "nl": "Ik ruik nu aan de zeep.",
+     "tr": "Şimdi sabunu kokluyorum.",
      "soru": {
-      "nl": "Hoe ruikt de zeep nu?",
-      "tr": "Sabun şimdi nasıl kokuyor?"
+      "nl": "Waar ruik jij nu aan?",
+      "tr": "Şimdi neyi kokluyorsun?"
      }
     },
     "gecmis": {
-     "nl": "De zeep rook gisteren ook lekker.",
-     "tr": "Sabun dün de güzel kokuyordu.",
+     "nl": "Ik heb gisteren aan de nieuwe zeep geroken.",
+     "tr": "Dün yeni sabunu kokladım.",
      "soru": {
-      "nl": "Hoe rook de zeep gisteren?",
-      "tr": "Sabun dün nasıl kokuyordu?"
+      "nl": "Waar heb jij gisteren aan geroken?",
+      "tr": "Dün neyi kokladın?"
      }
     },
     "gelecek": {
-     "nl": "De nieuwe zeep ruikt morgen vast ook lekker.",
-     "tr": "Yeni sabun yarın da kesin güzel kokacak."
+     "nl": "Mama gaat straks ook aan de zeep ruiken.",
+     "tr": "Annem de birazdan sabunu koklayacak.",
+     "soru": {
+      "nl": "Wie gaat straks aan de zeep ruiken?",
+      "tr": "Birazdan sabunu kim koklayacak?"
+     }
     }
    },
    {
@@ -5177,19 +5193,19 @@
      }
     },
     "gecmis": {
-     "nl": "Ik vond deze trui gisteren niet mooi.",
-     "tr": "Dün bu kazağı beğenmedim.",
+     "nl": "Ik heb hem gisteren in de winkel gezien.",
+     "tr": "Onu dün dükkânda gördüm.",
      "soru": {
-      "nl": "Hoe vond jij deze trui gisteren?",
-      "tr": "Dün bu kazağı nasıl buldun?"
+      "nl": "Waar heb jij hem gisteren gezien?",
+      "tr": "Onu dün nerede gördün?"
      }
     },
     "gelecek": {
-     "nl": "Mama vindt deze trui morgen vast ook mooi.",
-     "tr": "Annem de yarın bu kazağı kesin beğenecek.",
+     "nl": "Ik ga hem morgen kopen.",
+     "tr": "Onu yarın alacağım.",
      "soru": {
-      "nl": "Vindt mama deze trui ook mooi?",
-      "tr": "Annen de bu kazağı beğenecek mi?"
+      "nl": "Wat ga jij morgen kopen?",
+      "tr": "Yarın ne alacaksın?"
      }
     }
    },
@@ -5360,6 +5376,14 @@
    {
     "nl": "terwijl",
     "tr": "-ken, iken"
+   },
+   {
+    "nl": "vers",
+    "tr": "taze"
+   },
+   {
+    "nl": "oud",
+    "tr": "eski, bayat"
    }
   ],
   "cumleler": [
@@ -5573,24 +5597,28 @@
    },
    {
     "simdi": {
-     "nl": "Het ontbijt is vandaag lekker.",
-     "tr": "Kahvaltı bugün lezzetli.",
+     "nl": "Dit brood is lekker vers.",
+     "tr": "Bu ekmek güzel taze.",
      "soru": {
-      "nl": "Hoe is het ontbijt vandaag?",
-      "tr": "Kahvaltı bugün nasıl?"
+      "nl": "Hoe is dit brood?",
+      "tr": "Bu ekmek nasıl?"
      }
     },
     "gecmis": {
-     "nl": "Het ontbijt was gisteren ook lekker.",
-     "tr": "Kahvaltı dün de lezzetliydi.",
+     "nl": "Het brood van gisteren was al oud.",
+     "tr": "Dünkü ekmek bayatlamıştı.",
      "soru": {
-      "nl": "Hoe was het ontbijt gisteren?",
-      "tr": "Kahvaltı dün nasıldı?"
+      "nl": "Hoe was het brood van gisteren?",
+      "tr": "Dünkü ekmek nasıldı?"
      }
     },
     "gelecek": {
-     "nl": "Het ontbijt is morgen vast weer lekker.",
-     "tr": "Kahvaltı yarın kesin yine lezzetli olacak."
+     "nl": "Morgen haalt papa weer vers brood.",
+     "tr": "Yarın babam yine taze ekmek alacak.",
+     "soru": {
+      "nl": "Wat haalt papa morgen?",
+      "tr": "Babam yarın ne alacak?"
+     }
     }
    },
    {
@@ -7061,24 +7089,24 @@
    },
    {
     "simdi": {
-     "nl": "Jij bent nu heel lief.",
-     "tr": "Şimdi çok uslusun.",
+     "nl": "Jij helpt mama, wat ben jij lief!",
+     "tr": "Annene yardım ediyorsun, ne kadar tatlısın!",
      "soru": {
-      "nl": "Wie is er nu heel lief?",
-      "tr": "Şimdi kim çok uslu?"
+      "nl": "Wie helpt mama?",
+      "tr": "Annene kim yardım ediyor?"
      }
     },
     "gecmis": {
-     "nl": "Jij was gisteren ook heel lief.",
-     "tr": "Dün de çok usluydun.",
+     "nl": "Jij was gisteren heel lief voor de baby.",
+     "tr": "Dün bebeğe karşı çok iyiydin.",
      "soru": {
-      "nl": "Wie was er gisteren ook heel lief?",
-      "tr": "Dün de kim çok usluydu?"
+      "nl": "Voor wie was jij gisteren lief?",
+      "tr": "Dün kime karşı iyiydin?"
      }
     },
     "gelecek": {
-     "nl": "Jij bent morgen vast ook lief.",
-     "tr": "Yarın da kesin uslu olacaksın."
+     "nl": "Ben jij morgen ook lief voor de baby?",
+     "tr": "Yarın da bebeğe karşı iyi olacak mısın?"
     }
    },
    {
@@ -7125,11 +7153,11 @@
      }
     },
     "gelecek": {
-     "nl": "Ik ben morgen vast weer trots op jou.",
-     "tr": "Yarın kesin yine seninle gurur duyacağım.",
+     "nl": "Als jij morgen je best doet, ben ik weer trots op jou.",
+     "tr": "Yarın elinden geleni yaparsan yine seninle gurur duyacağım.",
      "soru": {
-      "nl": "Op wie ben jij morgen trots?",
-      "tr": "Yarın kiminle gurur duyacaksın?"
+      "nl": "Wanneer ben jij morgen weer trots?",
+      "tr": "Yarın ne zaman yine gurur duyacaksın?"
      }
     }
    },
@@ -7764,6 +7792,10 @@
    {
     "nl": "nadat",
     "tr": "-dikten sonra"
+   },
+   {
+    "nl": "zout",
+    "tr": "tuzlu"
    }
   ],
   "cumleler": [
@@ -8003,27 +8035,27 @@
    },
    {
     "simdi": {
-     "nl": "De soep smaakt nu lekker.",
-     "tr": "Çorbanın tadı şimdi güzel.",
+     "nl": "Deze soep smaakt lekker.",
+     "tr": "Bu çorbanın tadı güzel.",
      "soru": {
-      "nl": "Hoe smaakt de soep nu?",
-      "tr": "Çorbanın tadı şimdi nasıl?"
+      "nl": "Hoe smaakt deze soep?",
+      "tr": "Bu çorbanın tadı nasıl?"
      }
     },
     "gecmis": {
-     "nl": "De soep smaakte gisteren ook lekker.",
-     "tr": "Çorbanın tadı dün de güzeldi.",
+     "nl": "De soep van gisteren smaakte een beetje zout.",
+     "tr": "Dünkü çorba biraz tuzluydu.",
      "soru": {
-      "nl": "Hoe smaakte de soep gisteren?",
-      "tr": "Çorbanın tadı dün nasıldı?"
+      "nl": "Hoe smaakte de soep van gisteren?",
+      "tr": "Dünkü çorbanın tadı nasıldı?"
      }
     },
     "gelecek": {
-     "nl": "De soep smaakt morgen vast weer lekker.",
-     "tr": "Çorbanın tadı yarın kesin yine güzel olacak.",
+     "nl": "Morgen maakt mama weer soep.",
+     "tr": "Yarın annem yine çorba yapacak.",
      "soru": {
-      "nl": "Hoe smaakt de soep morgen?",
-      "tr": "Çorbanın tadı yarın nasıl olacak?"
+      "nl": "Wat maakt mama morgen?",
+      "tr": "Annen yarın ne yapacak?"
      }
     }
    },
@@ -9653,19 +9685,19 @@
      }
     },
     "gecmis": {
-     "nl": "Ik had gisteren vijf appels.",
-     "tr": "Dün beş elmam vardı.",
+     "nl": "Ik had er gisteren vijf, maar ik heb er twee opgegeten.",
+     "tr": "Dün beş tane vardı ama ikisini yedim.",
      "soru": {
       "nl": "Hoeveel appels had jij gisteren?",
       "tr": "Dün kaç elman vardı?"
      }
     },
     "gelecek": {
-     "nl": "Ik heb morgen twee appels.",
-     "tr": "Yarın iki elmam olacak.",
+     "nl": "Morgen heb ik er nog maar één.",
+     "tr": "Yarın sadece bir tane kalacak.",
      "soru": {
-      "nl": "Hoeveel appels heb jij morgen?",
-      "tr": "Yarın kaç elman olacak?"
+      "nl": "Hoeveel appels heb jij morgen nog?",
+      "tr": "Yarın kaç elman kalacak?"
      }
     }
    },
@@ -9905,27 +9937,27 @@
    },
    {
     "simdi": {
-     "nl": "Ik heb nu drie appels en jij hebt er twee.",
-     "tr": "Şimdi benim üç elmam var, seninse iki.",
+     "nl": "Ik heb drie appels en jij hebt er twee, dus samen hebben we er vijf.",
+     "tr": "Benim üç elmam var, senin iki, yani toplam beş elmamız var.",
      "soru": {
-      "nl": "Hoeveel appels heb jij?",
-      "tr": "Senin kaç elman var?"
+      "nl": "Hoeveel appels hebben jullie samen?",
+      "tr": "Toplam kaç elmanız var?"
      }
     },
     "gecmis": {
-     "nl": "Ik had gisteren drie appels en jij had er twee.",
-     "tr": "Dün benim üç elmam vardı, seninse iki.",
+     "nl": "Ik had gisteren drie appels en jij had er twee, dus samen hadden we er vijf.",
+     "tr": "Dün benim üç elmam vardı, senin iki, yani toplam beş elmamız vardı.",
      "soru": {
-      "nl": "Hoeveel appels had jij gisteren?",
-      "tr": "Dün senin kaç elman vardı?"
+      "nl": "Hoeveel appels hadden jullie gisteren samen?",
+      "tr": "Dün toplam kaç elmanız vardı?"
      }
     },
     "gelecek": {
-     "nl": "Ik heb morgen drie appels en jij hebt er dan vier.",
-     "tr": "Yarın benim üç elmam olacak, seninse dört.",
+     "nl": "Als ik je morgen nog een appel geef, heb jij er drie.",
+     "tr": "Yarın sana bir elma daha verirsem, senin üç elman olur.",
      "soru": {
-      "nl": "Hoeveel appels heb jij morgen?",
-      "tr": "Yarın senin kaç elman olacak?"
+      "nl": "Hoeveel appels heb jij als ik je er een geef?",
+      "tr": "Sana bir tane verirsem kaç elman olur?"
      }
     }
    }

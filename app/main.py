@@ -36,6 +36,8 @@ DB_PATH = DATA / "app.db"
 LESSONS = json.loads((CONTENT / "lessen" / "lessen.json").read_text(encoding="utf-8"))
 TENSES = ("simdi", "gecmis", "gelecek")
 
+VERSION = "2026-12-20 23:15"  # Ayarlar'da görünür: güncellemenin kurulduğunu doğrulamak için
+
 DEFAULT_SETTINGS = {
     "nl_voice": os.environ.get("NL_VOICE", "edge:nl-NL-FennaNeural"),
     "tr_voice": os.environ.get("TR_VOICE", "edge:tr-TR-EmelNeural"),
@@ -43,7 +45,7 @@ DEFAULT_SETTINGS = {
 
 tts = TTS(DATA)
 NEWS_DIR = DATA / "news"
-library = books.Library(DATA)
+library = books.Library(DATA, CONTENT)
 status = {"pregen": "bekliyor", "news": "bekliyor"}
 
 
@@ -230,7 +232,10 @@ def pregen_job():
                 for r in (st["round"], st["round"] + 1):
                     build_round(st["lesson"], r, gap)
             for text, v, slow in todo[:10]:
+                before = tts.fallbacks
                 tts.speak(text, v, slow)
+                if tts.fallbacks != before:
+                    break  # ses servisi çalışmıyor; günlüğü doldurma, sonra tekrar dene
             time.sleep(300 if time.time() - tts.failed_at < 300 else (1 if todo else 30))
         except Exception as e:
             status["pregen"] = f"hata: {e}"
@@ -258,7 +263,7 @@ def build_round(lesson_no: int, rnd: int, gap: float) -> tuple[Path, list[float]
 
 def render(items: list[dict], name: str, gap: float) -> tuple[Path, list[float]]:
     s = settings()
-    key = hashlib.sha1(json.dumps([gap, s["nl_voice"], s["tr_voice"], items]).encode()).hexdigest()[:16]
+    key = hashlib.sha1(json.dumps(["r2", gap, s["nl_voice"], s["tr_voice"], items]).encode()).hexdigest()[:16]
     out = ROUND_DIR / f"{name}-{key}.mp3"
     meta = out.with_suffix(".json")
     if out.exists() and meta.exists():
@@ -267,6 +272,7 @@ def render(items: list[dict], name: str, gap: float) -> tuple[Path, list[float]]
         if out.exists() and meta.exists():
             return out, json.loads(meta.read_text())
         chunks, starts, total = [], [], 0
+        fallbacks_before = tts.fallbacks
         for it in items:
             starts.append(total / (2 * SR))
             for p in it["parts"]:
@@ -284,7 +290,12 @@ def render(items: list[dict], name: str, gap: float) -> tuple[Path, list[float]]
                         "-i", "pipe:0", "-codec:a", "libmp3lame", "-q:a", "6", str(tmp)],
                        input=b"".join(chunks), check=True)
         tmp.rename(out)
-        meta.write_text(json.dumps(starts))
+        if tts.fallbacks == fallbacks_before:
+            meta.write_text(json.dumps(starts))
+        else:
+            # Bazı konuşmalar yedek (Piper) sesle yapıldı: bu turu kalıcı saklama,
+            # internet sesi düzelince yeniden üretilsin.
+            log.warning("tur yedek sesle üretildi: %s", tts.last_error)
         # eski tur dosyalarını temizle (son 30 kalsın)
         old = sorted(ROUND_DIR.glob("*.mp3"), key=lambda f: f.stat().st_mtime)[:-30]
         for f in old:
@@ -312,7 +323,9 @@ def state_info(st: dict) -> dict:
 
 @app.get("/api/state")
 def api_state():
+    recent = time.time() - tts.failed_at < 3600
     return {**state_info(get_state()), "settings": settings(), "pregen": status["pregen"],
+            "version": VERSION, "tts_error": tts.last_error if recent else "",
             "news": status["news"],
             "voices": {"nl": NL_VOICES, "tr": TR_VOICES}}
 
@@ -489,6 +502,20 @@ def api_settings(body: Settings):
     s.update(body.model_dump(exclude_none=True))
     meta_set("settings", s)
     return settings()
+
+
+@app.get("/api/tts_test")
+def api_tts_test(lang: str, voice: str):
+    """Ayarlar'daki 'Sesi dene': seçilen ses gerçekten çalışıyor mu, yoksa yedeğe mi düşüyor?"""
+    if voice not in NL_VOICES + TR_VOICES:
+        raise HTTPException(400, "bilinmeyen ses")
+    text = ("Goedemorgen! Ik eet brood en ik drink koffie." if lang == "nl"
+            else "Günaydın! Ekmek yiyorum. Elma. Ekmek. Su.")
+    before = tts.fallbacks
+    path = tts.speak(text, voice)
+    ok = tts.fallbacks == before
+    return {"ok": ok, "error": "" if ok else tts.last_error,
+            "url": f"api/tts?lang={lang}&voice={voice}&text={text}"}
 
 
 @app.get("/api/tts")
