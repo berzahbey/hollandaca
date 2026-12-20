@@ -266,10 +266,17 @@ $("s_nl").onchange = (e) => saveServer({ nl_voice: e.target.value });
 $("s_tr").onchange = (e) => saveServer({ tr_voice: e.target.value });
 $("s_rate").onchange = (e) => { local.rate = e.target.value; localStorage.setItem("hl", JSON.stringify(local)); };
 $("s_think").onchange = (e) => { local.think = e.target.value; localStorage.setItem("hl", JSON.stringify(local)); };
-$("test_nl").onclick = () => { stop(); play(`api/tts?lang=nl&voice=${$("s_nl").value}&text=` +
-  encodeURIComponent("Goedemorgen! Ik woon in Nederland en ik leer Nederlands.")); };
-$("test_tr").onclick = () => { stop(); play(`api/tts?lang=tr&voice=${$("s_tr").value}&text=` +
-  encodeURIComponent("Günaydın! Hollanda'da yaşıyorum ve Hollandaca öğreniyorum.")); };
+async function testVoice(lang, voice, text) {
+  stop();
+  $("info").textContent = `${voice} hazırlanıyor… (ilk seferde indirilir)`;
+  const url = `api/tts?lang=${lang}&voice=${voice}&text=` + encodeURIComponent(text);
+  const r = await fetch(url);
+  if (!r.ok) { $("info").textContent = `${voice} çalışmadı: ${(await r.json()).detail || r.status}`; return; }
+  $("info").textContent = `${voice} çalıyor`;
+  play(url);
+}
+$("test_nl").onclick = () => testVoice("nl", $("s_nl").value, "Goedemorgen! Ik woon in Nederland en ik leer Nederlands.");
+$("test_tr").onclick = () => testVoice("tr", $("s_tr").value, "Günaydın! Hollanda'da yaşıyorum ve Hollandaca öğreniyorum.");
 
 refresh();
 setInterval(() => mode === "settings" && refresh(), 5000);

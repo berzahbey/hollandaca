@@ -15,10 +15,11 @@ services:
       NEW_ZIN_PER_DAY: "8"
       NL_VOICE: nl_NL-mls-medium
       TR_VOICE: tr_TR-dfki-medium
-    x-casaos:
-      title:
-        en_us: Hollandaca
-      category: Education
-      port_map: "8090"
-      scheme: http
-      index: /
+x-casaos:
+  main: hollandaca
+  title:
+    en_us: Hollandaca
+  category: Education
+  port_map: "8090"
+  scheme: http
+  index: /

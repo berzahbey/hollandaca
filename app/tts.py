@@ -15,8 +15,6 @@ VOICE_URL = ("https://huggingface.co/rhasspy/piper-voices/resolve/main/"
 
 NL_VOICES = [
     "nl_NL-mls-medium",
-    "nl_NL-mls_5809-low",
-    "nl_NL-mls_7432-low",
     "nl_BE-nathalie-medium",
     "nl_BE-rdh-medium",
 ]
@@ -44,9 +42,13 @@ class TTS:
             log.info("ses indiriliyor %s", url)
             tmp = dest.with_suffix(dest.suffix + ".part")
             req = urllib.request.Request(url, headers={"User-Agent": "hollandaca-app"})
-            with urllib.request.urlopen(req, timeout=300) as r, open(tmp, "wb") as f:
-                while chunk := r.read(1 << 20):
-                    f.write(chunk)
+            try:
+                with urllib.request.urlopen(req, timeout=300) as r, open(tmp, "wb") as f:
+                    while chunk := r.read(1 << 20):
+                        f.write(chunk)
+            except Exception:
+                tmp.unlink(missing_ok=True)
+                raise
             tmp.rename(dest)
         return onnx
 

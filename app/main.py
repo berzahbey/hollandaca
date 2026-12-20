@@ -78,7 +78,13 @@ def meta_set(con, key, value):
 
 
 def settings(con) -> dict:
-    return {**DEFAULT_SETTINGS, **meta_get(con, "settings", {})}
+    s = {**DEFAULT_SETTINGS, **meta_get(con, "settings", {})}
+    # Listeden çıkarılmış bir ses seçiliyse varsayılana dön
+    if s["nl_voice"] not in NL_VOICES:
+        s["nl_voice"] = NL_VOICES[0]
+    if s["tr_voice"] not in TR_VOICES:
+        s["tr_voice"] = TR_VOICES[0]
+    return s
 
 
 def difficulty(p: dict) -> float:
