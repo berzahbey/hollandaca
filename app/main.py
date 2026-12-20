@@ -37,7 +37,7 @@ DB_PATH = DATA / "app.db"
 LESSONS = json.loads((CONTENT / "lessen" / "lessen.json").read_text(encoding="utf-8"))
 TENSES = ("simdi", "gecmis", "gelecek")
 
-VERSION = "2026-12-21 00:30"  # Ayarlar'da görünür: güncellemenin kurulduğunu doğrulamak için
+VERSION = "2026-12-21 01:00"  # Ayarlar'da görünür: güncellemenin kurulduğunu doğrulamak için
 
 DEFAULT_SETTINGS = {
     "nl_voice": os.environ.get("NL_VOICE", "edge:nl-NL-FennaNeural"),
@@ -54,7 +54,18 @@ status = {"pregen": "bekliyor", "news": "bekliyor"}
 def db() -> sqlite3.Connection:
     con = sqlite3.connect(DB_PATH, timeout=30, check_same_thread=False)
     con.execute("CREATE TABLE IF NOT EXISTS meta(key TEXT PRIMARY KEY, value TEXT)")
+    con.execute("CREATE TABLE IF NOT EXISTS progress(day TEXT, kind TEXT, key TEXT, seconds REAL DEFAULT 0,"
+                " rounds INTEGER DEFAULT 0, said INTEGER DEFAULT 0, correct INTEGER DEFAULT 0,"
+                " PRIMARY KEY(day, kind, key))")
     return con
+
+
+def progress_add(kind: str, key: str, seconds: float = 0, rounds: int = 0, said: int = 0, correct: int = 0):
+    day = time.strftime("%Y-%m-%d")  # TZ ortam değişkenine göre yerel gün
+    with db() as con:
+        con.execute("INSERT OR IGNORE INTO progress(day, kind, key) VALUES(?,?,?)", (day, kind, key))
+        con.execute("UPDATE progress SET seconds=seconds+?, rounds=rounds+?, said=said+?, correct=correct+?"
+                    " WHERE day=? AND kind=? AND key=?", (seconds, rounds, said, correct, day, kind, key))
 
 
 def meta_get(key, default=None):
@@ -290,13 +301,16 @@ def render(items: list[dict], name: str, gap: float) -> tuple[Path, list[float]]
         subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "s16le", "-ar", str(SR), "-ac", "1",
                         "-i", "pipe:0", "-codec:a", "libmp3lame", "-q:a", "6", str(tmp)],
                        input=b"".join(chunks), check=True)
-        tmp.rename(out)
         if tts.fallbacks == fallbacks_before:
+            tmp.rename(out)
             meta.write_text(json.dumps(starts))
         else:
-            # Bazı konuşmalar yedek (Piper) sesle yapıldı: bu turu kalıcı saklama,
-            # internet sesi düzelince yeniden üretilsin.
+            # Bazı konuşmalar yedek (Piper) sesle yapıldı: bu turu kalıcı saklama, internet sesi
+            # düzelince yeniden üretilsin. Ayrı bir dosya adı alır ki tarayıcı ya da Cloudflare
+            # önbelleği bozuk sesi iyi sesin adresinde saklamasın.
             log.warning("tur yedek sesle üretildi: %s", tts.last_error)
+            out = out.with_name(f"{out.stem}-yedek{int(time.time())}.mp3")
+            tmp.rename(out)
         # eski tur dosyalarını temizle (son 30 kalsın)
         old = sorted(ROUND_DIR.glob("*.mp3"), key=lambda f: f.stat().st_mtime)[:-30]
         for f in old:
@@ -568,7 +582,60 @@ async def api_speak_check(id: str, request: Request):
     stats["toplam"] += 1
     stats["dogru"] += int(res["ok"])
     meta_set("speak_stats", stats)
+    progress_add("speak", str(it["bolum"]), said=1, correct=int(res["ok"]))
     return {**res, "stats": stats}
+
+
+# ------------------------------------------------------------ ilerleme takibi
+class Progress(BaseModel):
+    kind: str          # les / news / book / speak
+    key: str           # bölüm no, haber id, kitap id
+    seconds: float = 0
+    rounds: int = 0
+
+
+@app.post("/api/progress")
+def api_progress_add(p: Progress):
+    if p.kind not in ("les", "news", "book", "speak"):
+        raise HTTPException(400, "bilinmeyen tür")
+    progress_add(p.kind, p.key[:100], min(max(p.seconds, 0), 300), min(max(p.rounds, 0), 1))
+    return {"ok": True}
+
+
+@app.get("/api/progress")
+def api_progress():
+    from datetime import date, timedelta
+    with db() as con:
+        rows = con.execute("SELECT day, kind, key, seconds, rounds, said, correct FROM progress").fetchall()
+    today = date.today()
+    by_day: dict[str, float] = {}
+    lessons: dict[int, dict] = {}
+    kinds = {"les": 0.0, "news": 0.0, "book": 0.0, "speak": 0.0}
+    said = correct = 0
+    for day, kind, key, sec, rnd, sd, cr in rows:
+        by_day[day] = by_day.get(day, 0) + sec
+        kinds[kind] = kinds.get(kind, 0) + sec
+        said += sd; correct += cr
+        if kind in ("les", "speak") and key.isdigit():
+            l = lessons.setdefault(int(key), {"bolum": int(key), "tur": 0, "dakika": 0.0, "soylenen": 0, "dogru": 0})
+            l["tur"] += rnd; l["dakika"] += sec / 60; l["soylenen"] += sd; l["dogru"] += cr
+    streak, d = 0, today
+    if by_day.get(d.isoformat(), 0) < 60:
+        d -= timedelta(days=1)  # bugün henüz dinlenmediyse seri dünden sayılır
+    while by_day.get(d.isoformat(), 0) >= 60:
+        streak += 1
+        d -= timedelta(days=1)
+    week = [{"gun": (today - timedelta(days=i)).isoformat(),
+             "dakika": round(by_day.get((today - timedelta(days=i)).isoformat(), 0) / 60)} for i in range(6, -1, -1)]
+    cur = get_state()["lesson"]
+    for l in lessons.values():
+        l["dakika"] = round(l["dakika"])
+        l["baslik"] = LESSONS[l["bolum"] - 1]["baslik"] if l["bolum"] <= len(LESSONS) else ""
+    return {"bugun_dakika": round(by_day.get(today.isoformat(), 0) / 60),
+            "toplam_dakika": round(sum(by_day.values()) / 60), "seri_gun": streak, "hafta": week,
+            "tur_dakika": {k: round(v / 60) for k, v in kinds.items()},
+            "konusma": {"soylenen": said, "dogru": correct}, "su_anki_bolum": cur,
+            "bolumler": [lessons[k] for k in sorted(lessons)]}
 
 
 @app.get("/api/tts_test")

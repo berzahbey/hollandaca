@@ -39,6 +39,17 @@
   #spBtn.on { background:#7a2b5a; }
   #spBtn small { display:block; font-size:17px; margin-top:10px; opacity:.85; }
   #spMark { font-size:56px; min-height:64px; }
+  #progBody { color:var(--fg); font-size:15px; line-height:1.5; }
+  #progBody .big { display:flex; gap:10px; text-align:center; margin:8px 0; }
+  #progBody .big div { flex:1; background:var(--bg); border-radius:10px; padding:8px 4px; }
+  #progBody .big b { display:block; font-size:22px; }
+  #progBody .bars { display:flex; align-items:flex-end; gap:6px; height:70px; margin:10px 0 2px; }
+  #progBody .bars div { flex:1; background:var(--acc); border-radius:4px 4px 0 0; min-height:2px; }
+  #progBody .days { display:flex; gap:6px; font-size:11px; color:var(--muted); }
+  #progBody .days span { flex:1; text-align:center; }
+  #progBody table { width:100%; border-collapse:collapse; font-size:13px; margin-top:8px; }
+  #progBody td, #progBody th { padding:4px; text-align:left; border-bottom:1px solid #2a3038; }
+  #progBody tr.cur td { color:#8fd19e; }
   #spInfo { color:var(--muted); font-size:14px; min-height:18px; }
   #bookbar { display:flex; gap:10px; }
   #bookbar select, #newsSel { flex:1; width:100%; max-width:none; padding:12px; }
@@ -79,6 +90,10 @@
   <div id="spInfo"></div>
 </div>
 <audio id="spAudio" playsinline></audio>
+<details id="prog">
+  <summary>İlerleme</summary>
+  <div id="progBody">Yükleniyor…</div>
+</details>
 <details>
   <summary>Ayarlar</summary>
   <label>Hollandaca ses <select id="s_nl"></select></label>
@@ -199,7 +214,30 @@ audio.addEventListener("timeupdate", () => {
   while (i + 1 < cur.starts.length && cur.starts[i + 1] <= audio.currentTime) i++;
   if (i !== st.index) { st.index = i; save(); }
 });
+// ---- ilerleme: gerçekten dinlenen süre (hız ayarına göre gerçek saniye) sunucuya yazılır
+const track = { last: null, acc: 0 };
+function progKey() {
+  if (!st) return null;
+  return mode === "book" ? String(st.lesson).split("|")[0] : String(st.lesson);
+}
+function progSend(kind, key, seconds, rounds = 0) {
+  if (!key || (seconds < 1 && !rounds)) return;
+  fetch("api/progress", { method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ kind, key, seconds, rounds }), keepalive: true }).catch(() => {});
+}
+function progFlush(rounds = 0) {
+  progSend(mode, progKey(), track.acc, rounds); track.acc = 0;
+}
+audio.addEventListener("timeupdate", () => {
+  const t = audio.currentTime, d = track.last === null ? 0 : t - track.last;
+  track.last = t;
+  if (d > 0 && d < 2) track.acc += d / (audio.playbackRate || 1);
+  if (track.acc >= 30) progFlush();
+});
+audio.addEventListener("seeked", () => { track.last = audio.currentTime; });
+audio.addEventListener("pause", () => progFlush());
 audio.addEventListener("ended", () => {
+  progFlush(1); track.last = null;
   // Tur bitti: aynı bölümün bir sonraki (karışık) turu
   st.round++; st.index = 0; save();
   if (nextRound && nextRound.lesson === st.lesson && nextRound.round === st.round) {
@@ -291,6 +329,31 @@ $("m_news").onclick = () => switchMode("news");
 $("m_book").onclick = () => switchMode("book");
 $("m_speak").onclick = () => switchMode("speak");
 
+// ------------------------------------------------ İlerleme paneli
+const dk = (m) => (m >= 60 ? `${Math.floor(m / 60)} sa ${m % 60} dk` : `${m} dk`);
+const esc = (t) => String(t).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
+async function loadProgress() {
+  const p = await (await fetch("api/progress")).json();
+  const max = Math.max(10, ...p.hafta.map((d) => d.dakika));
+  const gun = ["Pz", "Pt", "Sa", "Ça", "Pe", "Cu", "Ct"];
+  const k = p.konusma, pct = k.soylenen ? Math.round((100 * k.dogru) / k.soylenen) : 0;
+  let h = `<div class="big"><div><b>${dk(p.bugun_dakika)}</b>bugün</div>
+    <div><b>${p.seri_gun}</b>gün üst üste</div><div><b>${dk(p.toplam_dakika)}</b>toplam</div></div>
+    <div class="bars">${p.hafta.map((d) => `<div title="${d.dakika} dk" style="height:${Math.max(3, (100 * d.dakika) / max)}%"></div>`).join("")}</div>
+    <div class="days">${p.hafta.map((d) => `<span>${gun[new Date(d.gun + "T12:00").getDay()]}</span>`).join("")}</div>
+    <div style="margin-top:10px">Dersler ${dk(p.tur_dakika.les || 0)} · Haberler ${dk(p.tur_dakika.news || 0)} ·
+      Kitaplar ${dk(p.tur_dakika.book || 0)} · Konuşma ${dk(p.tur_dakika.speak || 0)}</div>
+    <div>Konuşmada doğru: ${k.dogru} / ${k.soylenen}${k.soylenen ? ` (%${pct})` : ""}</div>`;
+  if (p.bolumler.length) {
+    h += `<table><tr><th>Bölüm</th><th>Tur</th><th>Dinleme</th><th>Konuşma</th></tr>` +
+      p.bolumler.map((l) => `<tr class="${l.bolum === p.su_anki_bolum ? "cur" : ""}"><td>${l.bolum}. ${esc(l.baslik)}</td>
+        <td>${l.tur}</td><td>${dk(l.dakika)}</td>
+        <td>${l.soylenen ? `%${Math.round((100 * l.dogru) / l.soylenen)} (${l.soylenen})` : "–"}</td></tr>`).join("") + `</table>`;
+  }
+  $("progBody").innerHTML = h;
+}
+$("prog").addEventListener("toggle", () => { if ($("prog").open) loadProgress().catch(() => {}); });
+
 // ------------------------------------------------ Konuşma pratiği (eller serbest döngü)
 // Bir kere "Başla"ya basılır; sonra: Türkçe cümle (ya da Hollandaca soru + Türkçe ipucu) -> bip ->
 // sen konuşursun (sessizlik olunca kayıt kendiliğinden biter) -> sunucu anlar, puanlar -> sesli düzeltme.
@@ -354,7 +417,10 @@ function record() {  // konuşma başlayınca kaydeder, 1,3 sn sessizlikte durur
   });
 }
 async function spLoop() {
+  let t0 = performance.now();
   while (sp.on) {
+    const el = (performance.now() - t0) / 1000; t0 = performance.now();
+    if (sp.item) progSend("speak", String(sp.item.bolum), Math.min(el, 120));
     if (!sp.item) {
       sp.item = await (await fetch("api/speak/next")).json(); sp.tries = 0;
     }
@@ -412,6 +478,16 @@ async function spBegin() {
       { audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true } });
   } catch (e) { $("spInfo").textContent = `Mikrofon izni verilmedi: ${e.message || e}`; return; }
   try { wakeLock = await navigator.wakeLock.request("screen"); } catch (e) {}
+  // Model hazır değilse ilk cevap dakikalarca sürer (Cloudflare 100 sn'de keser): hazır olmasını bekle
+  for (;;) {
+    const s = await (await fetch("api/speak/status")).json();
+    if (s.ready) break;
+    if (s.error) { $("spInfo").textContent = `Konuşma tanıma yüklenemedi: ${s.error}`; return; }
+    $("spInfo").textContent = "Konuşma tanıma modeli hazırlanıyor, hazır olunca kendiliğinden başlayacak…";
+    $("spMark").textContent = "⏳";
+    await sleep(4000);
+    if (mode !== "speak") return;
+  }
   sp.on = true;
   $("spBtn").classList.add("on"); $("spBtn").innerHTML = "■<small>Durdur</small>";
   spLoop().catch((e) => { $("spInfo").textContent = `Hata: ${e.message || e}`; spStop(); });

@@ -101,12 +101,18 @@ class Whisper:
 
     def transcribe(self, audio: bytes, hint: str = "") -> str:
         model = self.load()
+        # Sesi ffmpeg ile 16 kHz mono sayı dizisine çeviriyoruz; faster-whisper'ın kendi çözücüsü (PyAV)
+        # yeni av sürümleriyle uyumsuz ("metadata_errors" hatası), onu hiç kullanmıyoruz.
+        import numpy as np
         with tempfile.TemporaryDirectory() as d:
-            src, wav = Path(d) / "in", Path(d) / "in.wav"
+            src = Path(d) / "in"
             src.write_bytes(audio)
-            subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(src), "-ac", "1",
-                            "-ar", "16000", str(wav)], check=True, timeout=60)
-            segs, _ = model.transcribe(str(wav), language="nl", beam_size=5, vad_filter=True,
+            raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(src), "-ac", "1", "-ar", "16000",
+                                  "-f", "s16le", "-"], check=True, timeout=60, capture_output=True).stdout
+            pcm = np.frombuffer(raw, np.int16).astype(np.float32) / 32768.0
+            if pcm.size < 1600:  # 0,1 sn'den kısa
+                return ""
+            segs, _ = model.transcribe(pcm, language="nl", beam_size=5, vad_filter=True,
                                        condition_on_previous_text=False,
                                        initial_prompt=hint or None)
             return " ".join(s.text.strip() for s in segs).strip()
