@@ -8,6 +8,7 @@ import json
 import logging
 import os
 import random
+import asyncio
 import hashlib
 import sqlite3
 import subprocess
@@ -21,7 +22,7 @@ from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 
-from . import books, news
+from . import books, news, speech
 from .tts import NL_VOICES, TR_VOICES, TTS
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(name)s %(message)s")
@@ -36,7 +37,7 @@ DB_PATH = DATA / "app.db"
 LESSONS = json.loads((CONTENT / "lessen" / "lessen.json").read_text(encoding="utf-8"))
 TENSES = ("simdi", "gecmis", "gelecek")
 
-VERSION = "2026-12-20 23:15"  # Ayarlar'da görünür: güncellemenin kurulduğunu doğrulamak için
+VERSION = "2026-12-21 00:30"  # Ayarlar'da görünür: güncellemenin kurulduğunu doğrulamak için
 
 DEFAULT_SETTINGS = {
     "nl_voice": os.environ.get("NL_VOICE", "edge:nl-NL-FennaNeural"),
@@ -502,6 +503,72 @@ def api_settings(body: Settings):
     s.update(body.model_dump(exclude_none=True))
     meta_set("settings", s)
     return settings()
+
+
+# ------------------------------------------------------------ konuşma pratiği
+whisper = speech.Whisper(DATA)
+_recent_speak: list[str] = []
+
+
+def speak_item(item_id: str) -> dict:
+    """id = "bölüm-cümle-zaman-tür"; tür: c (Türkçe cümle) ya da s (Hollandaca soru + ipucu)."""
+    no, ci, tense, kind = item_id.split("-")
+    les = LESSONS[int(no) - 1]
+    c = les["cumleler"][int(ci)][tense]
+    soru = c.get("soru") if kind == "s" else None
+    return {"id": item_id, "bolum": int(no), "tr": c["tr"], "nl": c["nl"],
+            "soru_nl": soru["nl"] if soru else "", "soru_tr": soru["tr"] if soru else "",
+            "ipucu": " ".join(w["nl"] for w in les["kelimeler"])[:400]}
+
+
+@app.get("/api/speak/next")
+def api_speak_next():
+    """Sıradaki pratik cümlesi: çoğunlukla şu anki bölümden, bazen önceki bölümlerden."""
+    cur = get_state()["lesson"]
+    rng = random.Random()
+    for _ in range(20):
+        no = cur if cur == 1 or rng.random() < 0.65 else rng.randint(1, cur - 1)
+        les = LESSONS[no - 1]
+        ci = rng.randrange(len(les["cumleler"]))
+        tense = rng.choice(TENSES)
+        kind = "s" if les["cumleler"][ci][tense].get("soru") and rng.random() < 0.4 else "c"
+        item_id = f"{no}-{ci}-{tense}-{kind}"
+        if item_id not in _recent_speak:
+            break
+    _recent_speak.append(item_id)
+    del _recent_speak[:-15]
+    it = speak_item(item_id)
+    it.pop("ipucu")
+    return it
+
+
+@app.get("/api/speak/status")
+def api_speak_status():
+    whisper.preload()
+    return {"ready": whisper.model is not None, "loading": whisper.loading, "error": whisper.error,
+            "model": speech.WHISPER_MODEL, "llm": bool(speech.OLLAMA_URL)}
+
+
+@app.post("/api/speak/check")
+async def api_speak_check(id: str, request: Request):
+    try:
+        it = speak_item(id)
+    except Exception:
+        raise HTTPException(400, "bilinmeyen cümle")
+    audio = await request.body()
+    if not audio or len(audio) > 10 * 1024 * 1024:
+        raise HTTPException(400, "ses yok ya da çok büyük")
+    try:
+        heard = await asyncio.to_thread(whisper.transcribe, audio, it["ipucu"])
+    except Exception as e:
+        log.exception("whisper")
+        raise HTTPException(503, f"konuşma tanınamadı: {e}")
+    res = await asyncio.to_thread(speech.check, it["tr"], it["nl"], heard)
+    stats = meta_get("speak_stats", {"toplam": 0, "dogru": 0})
+    stats["toplam"] += 1
+    stats["dogru"] += int(res["ok"])
+    meta_set("speak_stats", stats)
+    return {**res, "stats": stats}
 
 
 @app.get("/api/tts_test")

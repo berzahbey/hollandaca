@@ -30,6 +30,12 @@
   #next { background:#2b4a7a; flex:2; }
   #modes button.on { background:#2b4a7a; }
   [hidden] { display:none !important; }
+  #speak { flex:1; display:flex; flex-direction:column; gap:12px; text-align:center; }
+  #spBtn { flex:1; border:0; border-radius:24px; background:var(--card); color:#fff; font-size:64px; min-height:220px; }
+  #spBtn.on { background:#7a2b5a; }
+  #spBtn small { display:block; font-size:17px; margin-top:10px; opacity:.85; }
+  #spMark { font-size:56px; min-height:64px; }
+  #spInfo { color:var(--muted); font-size:14px; min-height:18px; }
   #bookbar { display:flex; gap:10px; }
   #bookbar select, #newsSel { flex:1; width:100%; max-width:none; padding:12px; }
   .upload { background:var(--card); border-radius:10px; padding:12px; white-space:nowrap; }
@@ -43,6 +49,7 @@
   <button id="m_les" class="on">Dersler</button>
   <button id="m_news">Haberler</button>
   <button id="m_book">Kitaplar</button>
+  <button id="m_speak">Konuş</button>
 </div>
 <div id="newsbar" hidden><select id="newsSel"></select></div>
 <div id="bookbar" hidden>
@@ -60,6 +67,14 @@
   <button id="prev">← Önceki</button>
   <button id="next">Öğrendim, sonraki bölüm →</button>
 </div>
+<div id="speak" hidden>
+  <div id="title2"><div class="no">Konuşma pratiği</div>
+    <div class="sub" id="spSub">Türkçesini duyacaksın, sen Hollandacasını söyle.</div></div>
+  <div id="spMark"></div>
+  <button id="spBtn">🎤<small>Başla</small></button>
+  <div id="spInfo"></div>
+</div>
+<audio id="spAudio" playsinline></audio>
 <details>
   <summary>Ayarlar</summary>
   <label>Hollandaca ses <select id="s_nl"></select></label>
@@ -190,7 +205,7 @@ audio.addEventListener("ended", () => {
   } else if (playing) start();
 });
 function setPlaying(on) {
-  if (on && !st) return;
+  if (on && (!st || mode === "speak")) return;
   playing = on;
   $("play").classList.toggle("on", on);
   $("play").innerHTML = on ? "❚❚<small>Durdur</small>" : "▶<small>Devam et</small>";
@@ -224,7 +239,19 @@ $("prev").onclick = () => changeLesson("prev");
 async function switchMode(m) {
   if (m === mode) return;
   setPlaying(false);
-  if (mode === "les") lesSt = st; else if (mode === "news") newsSt = st; else bookSt = st;
+  if (mode === "speak") spStop();
+  const speakMode = m === "speak";
+  $("speak").hidden = !speakMode;
+  for (const id of ["title", "play"]) $(id).hidden = speakMode;
+  $("prev").parentElement.hidden = speakMode;
+  if (speakMode) {
+    if (mode === "les") lesSt = st; else if (mode === "news") newsSt = st; else if (mode === "book") bookSt = st;
+    $("bookbar").hidden = true; $("newsbar").hidden = true;
+    mode = "speak"; markModes(); spStatus();
+    return;
+  }
+  if (mode === "speak") { mode = "les"; st = lesSt; }
+  if (mode === "les") lesSt = st; else if (mode === "news") newsSt = st; else if (mode === "book") bookSt = st;
   if (m === "book" && !(await loadBooks())) {
     mode = "book"; st = null; cur = null;
     markModes();
@@ -258,6 +285,143 @@ async function switchMode(m) {
 $("m_les").onclick = () => switchMode("les");
 $("m_news").onclick = () => switchMode("news");
 $("m_book").onclick = () => switchMode("book");
+$("m_speak").onclick = () => switchMode("speak");
+
+// ------------------------------------------------ Konuşma pratiği (eller serbest döngü)
+// Bir kere "Başla"ya basılır; sonra: Türkçe cümle (ya da Hollandaca soru + Türkçe ipucu) -> bip ->
+// sen konuşursun (sessizlik olunca kayıt kendiliğinden biter) -> sunucu anlar, puanlar -> sesli düzeltme.
+const sp = { on: false, stream: null, ctx: null, item: null, tries: 0, rec: null };
+const spAudio = $("spAudio");
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+function silentWav() {
+  const n = 800, b = new Uint8Array(44 + n), v = new DataView(b.buffer);
+  const w = (o, t) => [...t].forEach((c, i) => (b[o + i] = c.charCodeAt(0)));
+  w(0, "RIFF"); v.setUint32(4, 36 + n, true); w(8, "WAVEfmt "); v.setUint32(16, 16, true);
+  v.setUint16(20, 1, true); v.setUint16(22, 1, true); v.setUint32(24, 8000, true);
+  v.setUint32(28, 8000, true); v.setUint16(32, 1, true); v.setUint16(34, 8, true);
+  w(36, "data"); v.setUint32(40, n, true); b.fill(128, 44);
+  return URL.createObjectURL(new Blob([b], { type: "audio/wav" }));
+}
+async function spStatus() {
+  const s = await (await fetch("api/speak/status")).json();
+  $("spInfo").textContent = s.error ? `Konuşma tanıma yüklenemedi: ${s.error}`
+    : s.ready ? (s.llm ? "Hazır (yapay zekâ düzeltmesi açık)" : "Hazır")
+    : "Konuşma tanıma modeli hazırlanıyor (ilk seferde birkaç dakika sürebilir)…";
+  if (!s.ready && !s.error && mode === "speak") setTimeout(spStatus, 5000);
+}
+function say(lang, text, slow = false) {
+  return new Promise((resolve) => {
+    if (!sp.on) return resolve();
+    spAudio.onended = spAudio.onerror = () => resolve();
+    spAudio.src = `api/tts?lang=${lang}&slow=${slow}&text=${encodeURIComponent(text)}`;
+    spAudio.play().catch(() => resolve());
+  });
+}
+function beep(freq = 880, dur = 0.15) {
+  const o = sp.ctx.createOscillator(), g = sp.ctx.createGain();
+  o.frequency.value = freq; g.gain.value = 0.15;
+  o.connect(g).connect(sp.ctx.destination); o.start(); o.stop(sp.ctx.currentTime + dur);
+  return sleep(dur * 1000 + 100);
+}
+function record() {  // konuşma başlayınca kaydeder, 1,3 sn sessizlikte durur
+  return new Promise((resolve) => {
+    const an = sp.ctx.createAnalyser(); an.fftSize = 1024;
+    const src = sp.ctx.createMediaStreamSource(sp.stream); src.connect(an);
+    const buf = new Float32Array(an.fftSize);
+    const types = ["audio/mp4", "audio/webm;codecs=opus", "audio/webm"];
+    const mime = types.find((t) => window.MediaRecorder && MediaRecorder.isTypeSupported(t)) || "";
+    const rec = new MediaRecorder(sp.stream, mime ? { mimeType: mime } : {});
+    const chunks = []; sp.rec = rec;
+    let floor = 0.01, t0 = performance.now(), spoke = false, lastLoud = 0;
+    rec.ondataavailable = (e) => e.data.size && chunks.push(e.data);
+    rec.onstop = () => { src.disconnect(); clearInterval(timer);
+      resolve(spoke && sp.on ? new Blob(chunks, { type: rec.mimeType || mime }) : null); };
+    rec.start();
+    const timer = setInterval(() => {
+      an.getFloatTimeDomainData(buf);
+      const rms = Math.sqrt(buf.reduce((a, x) => a + x * x, 0) / buf.length);
+      const t = performance.now() - t0;
+      if (t < 300) { floor = Math.max(floor, rms); return; }
+      if (rms > Math.max(0.02, floor * 2.5)) { spoke = true; lastLoud = t; }
+      $("spMark").textContent = spoke ? "🗣️" : "👂";
+      if ((spoke && t - lastLoud > 1300) || (!spoke && t > 7000) || t > 12000 || !sp.on)
+        if (rec.state !== "inactive") rec.stop();
+    }, 50);
+  });
+}
+async function spLoop() {
+  while (sp.on) {
+    if (!sp.item) {
+      sp.item = await (await fetch("api/speak/next")).json(); sp.tries = 0;
+    }
+    const it = sp.item;
+    $("spMark").textContent = "🔊";
+    if (it.soru_nl) { await say("nl", it.soru_nl); await sleep(300); await say("tr", it.tr); }
+    else await say("tr", it.tr);
+    if (!sp.on) break;
+    await beep();
+    const blob = await record();
+    if (!sp.on) break;
+    if (!blob) {
+      $("spMark").textContent = "🤔";
+      await say("tr", "Seni duyamadım. Bir daha söyle.");
+      if (++sp.tries >= 3) { await say("nl", it.nl); sp.item = null; }
+      continue;
+    }
+    $("spMark").textContent = "⏳";
+    let res;
+    try {
+      const r = await fetch(`api/speak/check?id=${encodeURIComponent(it.id)}`, { method: "POST", body: blob });
+      res = await r.json();
+      if (!r.ok) throw new Error(res.detail || r.status);
+    } catch (e) {
+      $("spInfo").textContent = `Hata: ${e.message || e}`; await sleep(3000); continue;
+    }
+    $("spInfo").textContent = `Doğru: ${res.stats.dogru} / ${res.stats.toplam}`;
+    if (res.ok) {
+      $("spMark").textContent = "✅";
+      await beep(1320, 0.12); await say("tr", "Doğru!"); await say("nl", it.nl);
+      sp.item = null;
+    } else {
+      $("spMark").textContent = "🔁";
+      await say("tr", "Doğrusu şöyle."); await say("nl", it.nl, true); await sleep(400); await say("nl", it.nl);
+      if (res.aciklama) await say("tr", res.aciklama);
+      if (++sp.tries >= 2) { await say("tr", "Sonraki cümle."); sp.item = null; }
+      else await say("tr", "Şimdi sen tekrar söyle.");
+    }
+    await sleep(500);
+  }
+}
+let wakeLock = null;
+async function spBegin() {
+  // iPhone: ses ve mikrofon yalnızca dokunuşla açılır; ikisini de burada aç
+  sp.ctx = sp.ctx || new (window.AudioContext || window.webkitAudioContext)();
+  sp.ctx.resume();
+  spAudio.src = silentWav(); spAudio.play().catch(() => {});
+  if (!window.isSecureContext || !navigator.mediaDevices || !window.MediaRecorder) {
+    $("spInfo").textContent = "Mikrofon açılamıyor: tarayıcı mikrofonu yalnızca https:// adresinde verir. " +
+      "Kurulum notlarındaki HTTPS adımına bak.";
+    return;
+  }
+  try {
+    sp.stream = sp.stream || await navigator.mediaDevices.getUserMedia(
+      { audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true } });
+  } catch (e) { $("spInfo").textContent = `Mikrofon izni verilmedi: ${e.message || e}`; return; }
+  try { wakeLock = await navigator.wakeLock.request("screen"); } catch (e) {}
+  sp.on = true;
+  $("spBtn").classList.add("on"); $("spBtn").innerHTML = "■<small>Durdur</small>";
+  spLoop().catch((e) => { $("spInfo").textContent = `Hata: ${e.message || e}`; spStop(); });
+}
+function spStop() {
+  sp.on = false;
+  if (sp.rec && sp.rec.state !== "inactive") sp.rec.stop();
+  spAudio.pause();
+  if (sp.stream) { sp.stream.getTracks().forEach((t) => t.stop()); sp.stream = null; }
+  if (wakeLock) { wakeLock.release().catch(() => {}); wakeLock = null; }
+  $("spBtn").classList.remove("on"); $("spBtn").innerHTML = "🎤<small>Devam et</small>";
+  $("spMark").textContent = "";
+}
+$("spBtn").onclick = () => (sp.on ? spStop() : spBegin());
 
 // ------------------------------------------------------------------ haberler
 let newsList = [], newsSaved = null;
@@ -273,7 +437,7 @@ $("newsSel").onchange = (e) => {
   cur = null; nextRound = null; save(); show();
 };
 function markModes() {
-  for (const [id, m] of [["m_les", "les"], ["m_news", "news"], ["m_book", "book"]])
+  for (const [id, m] of [["m_les", "les"], ["m_news", "news"], ["m_book", "book"], ["m_speak", "speak"]])
     $(id).classList.toggle("on", mode === m);
 }
 

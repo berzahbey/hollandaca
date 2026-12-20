@@ -1,0 +1,164 @@
+"""Konuşma pratiği: uygulama bir cümleyi Türkçe (ya da Hollandaca soru + Türkçe ipucu) söyler,
+kullanıcı Hollandacasını sesli söyler; ses Whisper ile yazıya dökülür ve doğru cümleyle karşılaştırılır.
+
+Yazıya dökme: faster-whisper (CPU, ücretsiz, çevrimdışı). Model ilk kullanımda /data/models/whisper
+klasörüne indirilir. WHISPER_MODEL ile seçilir (tiny/base/small/medium); varsayılan "small".
+
+Yapay zekâ ile düzeltme isteğe bağlı: OLLAMA_URL verilmişse yanlış/yarı doğru cevaplarda
+Ollama (yerel dil modeli) cevabın da doğru sayılıp sayılamayacağına bakar ve hatayı tek kısa
+Türkçe cümleyle açıklar. Ollama yoksa açıklama kelime karşılaştırmasından üretilir.
+"""
+import difflib
+import json
+import logging
+import os
+import re
+import subprocess
+import tempfile
+import threading
+import urllib.request
+from pathlib import Path
+
+log = logging.getLogger("speech")
+
+WHISPER_MODEL = os.environ.get("WHISPER_MODEL", "small")
+OLLAMA_URL = os.environ.get("OLLAMA_URL", "").rstrip("/")
+OLLAMA_MODEL = os.environ.get("OLLAMA_MODEL", "qwen2.5:7b")
+OK_SCORE = 0.85      # bu benzerlikten yukarısı doğru
+LLM_MIN_SCORE = 0.4  # bunun altı zaten yanlış; arası için yapay zekâya sorulur
+
+NUMS = ("nul een twee drie vier vijf zes zeven acht negen tien elf twaalf dertien veertien "
+        "vijftien zestien zeventien achttien negentien twintig").split()
+
+
+def words(text: str) -> list[str]:
+    t = text.lower().replace("’", "'")
+    t = re.sub(r"[^\w' ]+", " ", t)
+    out = []
+    for w in t.split():
+        if w.isdigit() and int(w) < len(NUMS):
+            w = NUMS[int(w)]
+        out.append(w.strip("'"))
+    return [w for w in out if w]
+
+
+def score(heard: str, expected: str) -> float:
+    a, b = words(heard), words(expected)
+    if not a or not b:
+        return 0.0
+    return difflib.SequenceMatcher(None, a, b).ratio()
+
+
+def diff_hint(heard: str, expected: str) -> str:
+    """Ollama yoksa: eksik / fazla kelimeleri ve kelime sırasını Türkçe söyle."""
+    a, b = words(heard), words(expected)
+    if not a:
+        return "Seni duyamadım."
+    missing = [w for w in b if w not in a]
+    extra = [w for w in a if w not in b]
+    # Not: bu metin Türkçe sesle okunur, Hollandaca kelime koymuyoruz (Türkçe ses onları bozar).
+    parts = []
+    if not missing and not extra and sorted(a) == sorted(b):
+        parts.append("Kelimeler doğru ama sırası farklı.")
+    if missing:
+        parts.append("Bir kelime eksik." if len(missing) == 1 else "Birkaç kelime eksik.")
+    if extra:
+        parts.append("Bir kelime yanlış ya da fazla." if len(extra) == 1 else "Birkaç kelime yanlış ya da fazla.")
+    return " ".join(parts)
+
+
+class Whisper:
+    def __init__(self, data: Path):
+        self.dir = data / "models" / "whisper"
+        self.model = None
+        self.loading = False
+        self.error = ""
+        self._lock = threading.Lock()
+
+    def load(self):
+        with self._lock:
+            if self.model is not None:
+                return self.model
+            self.loading, self.error = True, ""
+            try:
+                from faster_whisper import WhisperModel
+                self.dir.mkdir(parents=True, exist_ok=True)
+                threads = max(1, (os.cpu_count() or 2) - 1)
+                self.model = WhisperModel(WHISPER_MODEL, device="cpu", compute_type="int8",
+                                          download_root=str(self.dir), cpu_threads=threads)
+                log.info("whisper %s hazır", WHISPER_MODEL)
+                return self.model
+            except Exception as e:
+                self.error = str(e)
+                log.exception("whisper yüklenemedi")
+                raise
+            finally:
+                self.loading = False
+
+    def preload(self):
+        if self.model is None and not self.loading:
+            threading.Thread(target=lambda: _quiet(self.load), daemon=True).start()
+
+    def transcribe(self, audio: bytes, hint: str = "") -> str:
+        model = self.load()
+        with tempfile.TemporaryDirectory() as d:
+            src, wav = Path(d) / "in", Path(d) / "in.wav"
+            src.write_bytes(audio)
+            subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(src), "-ac", "1",
+                            "-ar", "16000", str(wav)], check=True, timeout=60)
+            segs, _ = model.transcribe(str(wav), language="nl", beam_size=5, vad_filter=True,
+                                       condition_on_previous_text=False,
+                                       initial_prompt=hint or None)
+            return " ".join(s.text.strip() for s in segs).strip()
+
+
+def _quiet(fn):
+    try:
+        fn()
+    except Exception:
+        pass
+
+
+def ask_llm(tr_text: str, expected: str, heard: str) -> dict | None:
+    """{"dogru": bool, "aciklama": "..."} ya da Ollama yoksa/hata olursa None."""
+    if not OLLAMA_URL:
+        return None
+    prompt = (
+        "You are a friendly Dutch teacher for a Turkish speaker (beginner level).\n"
+        f"Turkish sentence: {tr_text}\n"
+        f"Model Dutch answer: {expected}\n"
+        f"What the student said (speech recognition, may lack punctuation): {heard}\n\n"
+        "Is the student's sentence correct, natural Dutch with the same meaning? Small "
+        "differences that are also correct count as correct. Answer only with JSON: "
+        '{"dogru": true or false, "aciklama": "<one short, simple sentence IN TURKISH explaining '
+        'the main mistake (word order, verb tense, missing or wrong word); do not quote Dutch words, '
+        'they will be read aloud by a Turkish voice; empty if correct>"}'
+    )
+    body = json.dumps({"model": OLLAMA_MODEL, "prompt": prompt, "stream": False,
+                       "format": "json", "options": {"temperature": 0.1}}).encode()
+    try:
+        req = urllib.request.Request(OLLAMA_URL + "/api/generate", data=body,
+                                     headers={"Content-Type": "application/json"})
+        with urllib.request.urlopen(req, timeout=90) as r:
+            out = json.loads(json.loads(r.read())["response"])
+        return {"dogru": bool(out.get("dogru")), "aciklama": str(out.get("aciklama", "")).strip()}
+    except Exception as e:
+        log.warning("ollama düzeltme hatası: %s", e)
+        return None
+
+
+def check(tr_text: str, expected: str, heard: str) -> dict:
+    s = score(heard, expected)
+    res = {"heard": heard, "expected": expected, "score": round(s, 2), "ok": s >= OK_SCORE,
+           "aciklama": "", "llm": False}
+    if res["ok"] or not heard:
+        if not heard:
+            res["aciklama"] = "Seni duyamadım."
+        return res
+    if s >= LLM_MIN_SCORE:
+        llm = ask_llm(tr_text, expected, heard)
+        if llm:
+            res.update(ok=llm["dogru"], aciklama="" if llm["dogru"] else llm["aciklama"], llm=True)
+            return res
+    res["aciklama"] = diff_hint(heard, expected)
+    return res

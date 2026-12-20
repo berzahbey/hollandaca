@@ -39,6 +39,42 @@ parçalara bölünür. 1. tur cümle cümle: Hollandaca → Türkçe → yavaş 
 Uygulamayla birlikte gelen **çocuk hikâyeleri** (`data/hikayeler/hikayeler.json`) Kitaplar listesinde
 hazır durur; bunlarda makine çevirisi değil, elle yazılmış Türkçe karşılıklar kullanılır.
 
+## Konuşma pratiği (Konuş)
+
+"Konuş" sekmesinde bir kere 🎤 düğmesine basılır, gerisi eller serbest yürür: uygulama bir cümlenin
+Türkçesini söyler (bazen önce Hollandaca soruyu, sonra cevabın Türkçesini), bip sesinden sonra sen
+Hollandacasını söylersin. Susunca kayıt kendiliğinden biter. Konuşman sunucuda yazıya dökülür
+(faster-whisper, ücretsiz, çevrimdışı) ve doğru cümleyle karşılaştırılır. Doğruysa "Doğru!" der,
+değilse doğrusunu yavaş ve normal hızda söyler, sonra sen bir daha denersin. Cümleler bulunduğun
+bölümden ve önceki bölümlerden gelir.
+
+- İlk açılışta konuşma tanıma modeli (small, yaklaşık 500 MB) /DATA/AppData/hollandaca/models
+  klasörüne iner. Birkaç dakika sürebilir.
+- Kulaklıkla kullan. Ekran açık kalır; telefon kilitlenirse mikrofon durur.
+- **iPhone mikrofonu yalnızca https:// adreste açar.** http://ZIMA-IP:8055 ile Konuş sekmesi
+  "Mikrofon açılamıyor" der. En kolay yol Tailscale (ücretsiz):
+  1. ZimaOS App Store'dan Tailscale'i kur, iPhone'a da Tailscale uygulamasını kur, ikisinde aynı
+     hesapla giriş yap.
+  2. login.tailscale.com > DNS sayfasında MagicDNS ve HTTPS Certificates açık olsun.
+  3. ZimaOS terminalinde: `tailscale serve --bg --https=443 http://127.0.0.1:8055`
+     (Tailscale bir uygulama/container olarak kuruluysa başına `docker exec <tailscale-container-adı>` ekle.)
+  4. iPhone'da `https://<zima-adı>.<tailnet>.ts.net` adresini aç. Bu adres evin dışından da çalışır.
+
+### Yapay zekâ ile düzeltme (isteğe bağlı, Ollama)
+
+Ollama kuruluysa, kelime karşılaştırması "yarı doğru" dediğinde yapay zekâ cevabın da doğru olup
+olamayacağına bakar (aynı anlamda başka doğru söyleyiş kabul edilir) ve hatayı tek kısa Türkçe cümleyle
+açıklar ("geçmiş zamanda yardımcı fiil öznenin hemen arkasına gelir" gibi). Haber çevirisi de Ollama'yla yapılır.
+Ollama yoksa uygulama yine çalışır; açıklama basit olur ("bir kelime eksik", "sırası farklı").
+
+Kurulum (ZimaOS, 8 GB+ RAM önerilir):
+1. App Store'da Ollama'yı kur (ya da `docker run -d --name ollama --restart unless-stopped
+   -p 11434:11434 -v /DATA/AppData/ollama:/root/.ollama ollama/ollama`).
+2. Modeli indir: `docker exec ollama ollama pull qwen2.5:7b` (yaklaşık 4,7 GB). Sunucu zayıfsa
+   `qwen2.5:3b` kullan ve aşağıdaki OLLAMA_MODEL'i ona göre yaz.
+3. Hollandaca uygulamasının YAML'ında iki satırın başındaki `#`'i kaldır:
+   `OLLAMA_URL: http://ZIMA-IP:11434` ve `OLLAMA_MODEL: qwen2.5:7b`, sonra uygulamayı yeniden başlat.
+
 ## Neler kullanılıyor (hepsi ücretsiz, açık kaynak)
 
 | Parça | Ne işe yarar |
@@ -46,6 +82,7 @@ hazır durur; bunlarda makine çevirisi değil, elle yazılmış Türkçe karş�
 | [edge-tts](https://github.com/rany2/edge-tts) | Varsayılan ses: Microsoft'un ücretsiz, çok doğal sesleri (Fenna, Colette, Maarten / Emel, Ahmet). İnternet ister. |
 | [Chatterbox Multilingual](https://github.com/resemble-ai/chatterbox) | İsteğe bağlı: NVIDIA ekran kartında çalışan açık kaynak doğal ses (MIT). `docker-compose.gpu.yml` |
 | [Piper](https://github.com/OHF-Voice/piper1-gpl) | Çevrimdışı yedek ses. İnternet yoksa otomatik devreye girer. |
+| [faster-whisper](https://github.com/SYSTRAN/faster-whisper) | Konuşma pratiğinde söylediğini yazıya döker (çevrimdışı, MIT). |
 | `data/kelimeler.tsv` | Sizin 1000 kelimelik listeniz (yeni bölümler için kaynak) |
 
 ## İlk kurulum (ZimaOS, elle)

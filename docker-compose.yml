@@ -13,7 +13,10 @@ services:
       TZ: Europe/Amsterdam
       NL_VOICE: "edge:nl-NL-FennaNeural"
       TR_VOICE: "edge:tr-TR-EmelNeural"
-      # İsteğe bağlı: haberleri sunucudaki yerel yapay zekâ çevirsin (Ollama, ZimaOS App Store)
+      # Konuşma pratiği: konuşmayı yazıya döken model (tiny/base/small/medium).
+      # small iyi bir denge; sunucu yavaşsa base, güçlüyse medium.
+      WHISPER_MODEL: small
+      # İsteğe bağlı: yerel yapay zekâ (Ollama) haberleri çevirsin ve konuşmadaki hatayı açıklasın
       # OLLAMA_URL: http://ZIMA-IP:11434
       # OLLAMA_MODEL: qwen2.5:7b
 x-casaos:

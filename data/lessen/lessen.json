@@ -11110,5 +11110,4157 @@
     }
    }
   ]
+ },
+ {
+  "bolum": 25,
+  "baslik": "Hayvanlar",
+  "kelimeler": [
+   {
+    "nl": "het dier",
+    "tr": "hayvan"
+   },
+   {
+    "nl": "de kat",
+    "tr": "kedi"
+   },
+   {
+    "nl": "het paard",
+    "tr": "at"
+   },
+   {
+    "nl": "de koe",
+    "tr": "inek"
+   },
+   {
+    "nl": "de vogel",
+    "tr": "kuş"
+   },
+   {
+    "nl": "de eend",
+    "tr": "ördek"
+   },
+   {
+    "nl": "het konijn",
+    "tr": "tavşan"
+   },
+   {
+    "nl": "de aap",
+    "tr": "maymun"
+   },
+   {
+    "nl": "de olifant",
+    "tr": "fil"
+   },
+   {
+    "nl": "de leeuw",
+    "tr": "aslan"
+   },
+   {
+    "nl": "de dierentuin",
+    "tr": "hayvanat bahçesi"
+   },
+   {
+    "nl": "de boerderij",
+    "tr": "çiftlik"
+   },
+   {
+    "nl": "voeren",
+    "tr": "yem vermek, beslemek"
+   },
+   {
+    "nl": "aaien",
+    "tr": "okşamak"
+   },
+   {
+    "nl": "blaffen",
+    "tr": "havlamak"
+   },
+   {
+    "nl": "melken",
+    "tr": "sağmak"
+   },
+   {
+    "nl": "rijden",
+    "tr": "(ata, arabaya) binmek, sürmek"
+   },
+   {
+    "nl": "want",
+    "tr": "çünkü (ana cümle sırası)"
+   },
+   {
+    "nl": "omdat",
+    "tr": "çünkü (fiil sona gider)"
+   },
+   {
+    "nl": "als",
+    "tr": "-ince, eğer"
+   },
+   {
+    "nl": "toen",
+    "tr": "-dığında (geçmiş)"
+   },
+   {
+    "nl": "terwijl",
+    "tr": "-ken, iken"
+   }
+  ],
+  "cumleler": [
+   {
+    "simdi": {
+     "nl": "Ik aai nu de kat.",
+     "tr": "Şimdi kediyi okşuyorum.",
+     "soru": {
+      "nl": "Wat aai jij nu?",
+      "tr": "Şimdi neyi okşuyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik heb gisteren de kat geaaid.",
+     "tr": "Dün kediyi okşadım.",
+     "soru": {
+      "nl": "Wat heb jij gisteren geaaid?",
+      "tr": "Dün neyi okşadın?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik ga straks de kat aaien.",
+     "tr": "Birazdan kediyi okşayacağım.",
+     "soru": {
+      "nl": "Wat ga jij straks aaien?",
+      "tr": "Birazdan neyi okşayacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "De hond blaft nu.",
+     "tr": "Köpek şimdi havlıyor.",
+     "soru": {
+      "nl": "Wie blaft er nu?",
+      "tr": "Şimdi kim havlıyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "De hond heeft gisteren de hele nacht geblaft.",
+     "tr": "Köpek dün bütün gece havladı.",
+     "soru": {
+      "nl": "Wie heeft er gisteren de hele nacht geblaft?",
+      "tr": "Dün bütün gece kim havladı?"
+     }
+    },
+    "gelecek": {
+     "nl": "De hond gaat straks blaffen, want de postbode komt.",
+     "tr": "Köpek birazdan havlayacak, çünkü postacı geliyor.",
+     "soru": {
+      "nl": "Waarom gaat de hond straks blaffen?",
+      "tr": "Köpek birazdan neden havlayacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Wij voeren nu de eendjes.",
+     "tr": "Şimdi ördeklere yem veriyoruz.",
+     "soru": {
+      "nl": "Welke dieren voeren jullie nu?",
+      "tr": "Şimdi hangi hayvanlara yem veriyorsunuz?"
+     }
+    },
+    "gecmis": {
+     "nl": "Wij hebben gisteren de eendjes gevoerd.",
+     "tr": "Dün ördeklere yem verdik.",
+     "soru": {
+      "nl": "Welke dieren hebben jullie gisteren gevoerd?",
+      "tr": "Dün hangi hayvanlara yem verdiniz?"
+     }
+    },
+    "gelecek": {
+     "nl": "Wij gaan morgen de eendjes voeren.",
+     "tr": "Yarın ördeklere yem vereceğiz.",
+     "soru": {
+      "nl": "Welke dieren gaan jullie morgen voeren?",
+      "tr": "Yarın hangi hayvanlara yem vereceksiniz?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Wij gaan vandaag naar de dierentuin.",
+     "tr": "Bugün hayvanat bahçesine gidiyoruz.",
+     "soru": {
+      "nl": "Waar gaan jullie vandaag naartoe?",
+      "tr": "Bugün nereye gidiyorsunuz?"
+     }
+    },
+    "gecmis": {
+     "nl": "Wij zijn gisteren in de dierentuin geweest.",
+     "tr": "Dün hayvanat bahçesindeydik.",
+     "soru": {
+      "nl": "Waar zijn jullie gisteren geweest?",
+      "tr": "Dün neredeydiniz?"
+     }
+    },
+    "gelecek": {
+     "nl": "Wij gaan zaterdag naar de dierentuin.",
+     "tr": "Cumartesi hayvanat bahçesine gideceğiz.",
+     "soru": {
+      "nl": "Wanneer gaan jullie naar de dierentuin?",
+      "tr": "Hayvanat bahçesine ne zaman gideceksiniz?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik zie nu een olifant.",
+     "tr": "Şimdi bir fil görüyorum.",
+     "soru": {
+      "nl": "Wat zie jij nu?",
+      "tr": "Şimdi ne görüyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik heb gisteren een leeuw gezien.",
+     "tr": "Dün bir aslan gördüm.",
+     "soru": {
+      "nl": "Wat heb jij gisteren gezien?",
+      "tr": "Dün ne gördün?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik ga morgen de apen zien.",
+     "tr": "Yarın maymunları göreceğim.",
+     "soru": {
+      "nl": "Wat ga jij morgen zien?",
+      "tr": "Yarın ne göreceksin?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "De vogel vliegt nu weg.",
+     "tr": "Kuş şimdi uçup gidiyor.",
+     "soru": {
+      "nl": "Wat doet de vogel nu?",
+      "tr": "Kuş şimdi ne yapıyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "De vogel is net weggevlogen.",
+     "tr": "Kuş az önce uçup gitti.",
+     "soru": {
+      "nl": "Wat heeft de vogel net gedaan?",
+      "tr": "Kuş az önce ne yaptı?"
+     }
+    },
+    "gelecek": {
+     "nl": "De vogel komt straks vast terug.",
+     "tr": "Kuş birazdan kesin geri gelir.",
+     "soru": {
+      "nl": "Komt de vogel straks terug?",
+      "tr": "Kuş birazdan geri gelecek mi?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Opa melkt nu de koe op de boerderij.",
+     "tr": "Dedem şimdi çiftlikte ineği sağıyor.",
+     "soru": {
+      "nl": "Wat doet opa nu?",
+      "tr": "Deden şimdi ne yapıyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Opa heeft vanochtend de koe gemolken.",
+     "tr": "Dedem bu sabah ineği sağdı.",
+     "soru": {
+      "nl": "Wat heeft opa vanochtend gedaan?",
+      "tr": "Deden bu sabah ne yaptı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Opa gaat morgen weer de koe melken.",
+     "tr": "Dedem yarın yine ineği sağacak.",
+     "soru": {
+      "nl": "Wat gaat opa morgen doen?",
+      "tr": "Deden yarın ne yapacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik rijd nu op een paard.",
+     "tr": "Şimdi ata biniyorum.",
+     "soru": {
+      "nl": "Waar rijd jij nu op?",
+      "tr": "Şimdi neye biniyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik heb vorige week op een paard gereden.",
+     "tr": "Geçen hafta ata bindim.",
+     "soru": {
+      "nl": "Waar heb jij vorige week op gereden?",
+      "tr": "Geçen hafta neye bindin?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik ga volgende week weer op een paard rijden.",
+     "tr": "Gelecek hafta yine ata bineceğim.",
+     "soru": {
+      "nl": "Waar ga jij volgende week op rijden?",
+      "tr": "Gelecek hafta neye bineceksin?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik wil zo graag een konijn.",
+     "tr": "Bir tavşan o kadar çok istiyorum ki.",
+     "soru": {
+      "nl": "Wat wil jij zo graag?",
+      "tr": "Neyi o kadar çok istiyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik wilde vroeger altijd een hond.",
+     "tr": "Eskiden hep bir köpek isterdim.",
+     "soru": {
+      "nl": "Wat wilde jij vroeger altijd?",
+      "tr": "Eskiden hep ne isterdin?"
+     }
+    },
+    "gelecek": {
+     "nl": "Misschien krijg ik voor mijn verjaardag een konijn.",
+     "tr": "Belki doğum günümde bir tavşan alırım.",
+     "soru": {
+      "nl": "Wat krijg jij misschien voor je verjaardag?",
+      "tr": "Doğum gününde belki ne alacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ons konijn is nog klein.",
+     "tr": "Tavşanımız daha küçük.",
+     "soru": {
+      "nl": "Hoe groot is jullie konijn nu?",
+      "tr": "Tavşanınız şimdi ne kadar büyük?"
+     }
+    },
+    "gecmis": {
+     "nl": "Toen we het kregen, was het heel klein.",
+     "tr": "Onu aldığımızda çok küçüktü.",
+     "soru": {
+      "nl": "Hoe groot was het toen jullie het kregen?",
+      "tr": "Onu aldığınızda ne kadar büyüktü?"
+     }
+    },
+    "gelecek": {
+     "nl": "Over een paar maanden is het groot.",
+     "tr": "Birkaç ay sonra büyümüş olacak.",
+     "soru": {
+      "nl": "Hoe groot is het over een paar maanden?",
+      "tr": "Birkaç ay sonra ne kadar büyük olacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Mijn zus is bang voor honden.",
+     "tr": "Ablam köpeklerden korkuyor.",
+     "soru": {
+      "nl": "Waar is jouw zus bang voor?",
+      "tr": "Ablan neyden korkuyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Toen ze klein was, heeft een hond haar gebeten.",
+     "tr": "Küçükken onu bir köpek ısırdı.",
+     "soru": {
+      "nl": "Wat is er gebeurd toen ze klein was?",
+      "tr": "Küçükken ne oldu?"
+     }
+    },
+    "gelecek": {
+     "nl": "Later is ze misschien niet meer bang.",
+     "tr": "İleride belki artık korkmaz.",
+     "soru": {
+      "nl": "Is ze later nog bang?",
+      "tr": "İleride hâlâ korkacak mı?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "De kat slaapt, terwijl de hond in de tuin speelt.",
+     "tr": "Köpek bahçede oynarken kedi uyuyor.",
+     "soru": {
+      "nl": "Wat doet de kat terwijl de hond speelt?",
+      "tr": "Köpek oynarken kedi ne yapıyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "De kat sliep, terwijl de hond in de tuin speelde.",
+     "tr": "Köpek bahçede oynarken kedi uyuyordu.",
+     "soru": {
+      "nl": "Wat deed de kat terwijl de hond speelde?",
+      "tr": "Köpek oynarken kedi ne yapıyordu?"
+     }
+    },
+    "gelecek": {
+     "nl": "De kat gaat slapen, terwijl de hond in de tuin speelt.",
+     "tr": "Köpek bahçede oynarken kedi uyuyacak.",
+     "soru": {
+      "nl": "Wat gaat de kat doen terwijl de hond speelt?",
+      "tr": "Köpek oynarken kedi ne yapacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik geef de hond eten, omdat hij honger heeft.",
+     "tr": "Köpeğe yemek veriyorum, çünkü aç.",
+     "soru": {
+      "nl": "Waarom geef jij de hond eten?",
+      "tr": "Köpeğe neden yemek veriyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik heb de hond eten gegeven, omdat hij honger had.",
+     "tr": "Köpeğe yemek verdim, çünkü açtı.",
+     "soru": {
+      "nl": "Waarom heb jij de hond eten gegeven?",
+      "tr": "Köpeğe neden yemek verdin?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik geef de hond straks eten, als hij honger heeft.",
+     "tr": "Köpek acıkırsa birazdan ona yemek vereceğim.",
+     "soru": {
+      "nl": "Wanneer geef jij de hond straks eten?",
+      "tr": "Köpeğe birazdan ne zaman yemek vereceksin?"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "bolum": 26,
+  "baslik": "Günler ve aylar",
+  "kelimeler": [
+   {
+    "nl": "maandag",
+    "tr": "pazartesi"
+   },
+   {
+    "nl": "dinsdag",
+    "tr": "salı"
+   },
+   {
+    "nl": "woensdag",
+    "tr": "çarşamba"
+   },
+   {
+    "nl": "donderdag",
+    "tr": "perşembe"
+   },
+   {
+    "nl": "vrijdag",
+    "tr": "cuma"
+   },
+   {
+    "nl": "zaterdag",
+    "tr": "cumartesi"
+   },
+   {
+    "nl": "zondag",
+    "tr": "pazar"
+   },
+   {
+    "nl": "de week",
+    "tr": "hafta"
+   },
+   {
+    "nl": "de maand",
+    "tr": "ay"
+   },
+   {
+    "nl": "het jaar",
+    "tr": "yıl"
+   },
+   {
+    "nl": "de afspraak",
+    "tr": "randevu"
+   },
+   {
+    "nl": "eergisteren",
+    "tr": "evvelsi gün"
+   },
+   {
+    "nl": "overmorgen",
+    "tr": "öbür gün"
+   },
+   {
+    "nl": "afgelopen / aanstaande",
+    "tr": "geçen / bu (gelecek)"
+   },
+   {
+    "nl": "geleden",
+    "tr": "önce (zaman)"
+   },
+   {
+    "nl": "uitslapen",
+    "tr": "geç kalkmak, uykusunu almak"
+   },
+   {
+    "nl": "boodschappen doen",
+    "tr": "(gündelik) alışveriş yapmak"
+   },
+   {
+    "nl": "en",
+    "tr": "ve"
+   },
+   {
+    "nl": "maar",
+    "tr": "ama"
+   },
+   {
+    "nl": "want",
+    "tr": "çünkü (ana cümle sırası)"
+   },
+   {
+    "nl": "als",
+    "tr": "-ince, eğer"
+   },
+   {
+    "nl": "voordat",
+    "tr": "-meden önce"
+   }
+  ],
+  "cumleler": [
+   {
+    "simdi": {
+     "nl": "Vandaag is het maandag.",
+     "tr": "Bugün pazartesi.",
+     "soru": {
+      "nl": "Welke dag is het vandaag?",
+      "tr": "Bugün günlerden ne?"
+     }
+    },
+    "gecmis": {
+     "nl": "Gisteren was het zondag.",
+     "tr": "Dün pazardı.",
+     "soru": {
+      "nl": "Welke dag was het gisteren?",
+      "tr": "Dün günlerden neydi?"
+     }
+    },
+    "gelecek": {
+     "nl": "Morgen is het dinsdag.",
+     "tr": "Yarın salı.",
+     "soru": {
+      "nl": "Welke dag is het morgen?",
+      "tr": "Yarın günlerden ne?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik werk van maandag tot vrijdag.",
+     "tr": "Pazartesiden cumaya çalışıyorum.",
+     "soru": {
+      "nl": "Wanneer werk jij?",
+      "tr": "Ne zaman çalışıyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Vorige week heb ik ook op zaterdag gewerkt.",
+     "tr": "Geçen hafta cumartesi de çalıştım.",
+     "soru": {
+      "nl": "Heb jij vorige week ook op zaterdag gewerkt?",
+      "tr": "Geçen hafta cumartesi de çalıştın mı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Volgende week werk ik maar vier dagen.",
+     "tr": "Gelecek hafta sadece dört gün çalışacağım.",
+     "soru": {
+      "nl": "Hoeveel dagen werk jij volgende week?",
+      "tr": "Gelecek hafta kaç gün çalışacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Op woensdag ga ik zwemmen.",
+     "tr": "Çarşambaları yüzmeye gidiyorum.",
+     "soru": {
+      "nl": "Wanneer ga jij zwemmen?",
+      "tr": "Ne zaman yüzmeye gidiyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Afgelopen woensdag ben ik niet gaan zwemmen.",
+     "tr": "Geçen çarşamba yüzmeye gitmedim.",
+     "soru": {
+      "nl": "Ben jij afgelopen woensdag gaan zwemmen?",
+      "tr": "Geçen çarşamba yüzmeye gittin mi?"
+     }
+    },
+    "gelecek": {
+     "nl": "Aanstaande woensdag ga ik weer zwemmen.",
+     "tr": "Bu çarşamba yine yüzmeye gideceğim.",
+     "soru": {
+      "nl": "Wanneer ga jij weer zwemmen?",
+      "tr": "Ne zaman yine yüzmeye gideceksin?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik heb donderdag een afspraak bij de dokter.",
+     "tr": "Perşembe doktordan randevum var.",
+     "soru": {
+      "nl": "Wanneer heb jij een afspraak bij de dokter?",
+      "tr": "Doktordan ne zaman randevun var?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik had eergisteren een afspraak bij de tandarts.",
+     "tr": "Evvelsi gün dişçiden randevum vardı.",
+     "soru": {
+      "nl": "Wanneer had jij een afspraak bij de tandarts?",
+      "tr": "Dişçiden ne zaman randevun vardı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Overmorgen maak ik een nieuwe afspraak.",
+     "tr": "Öbür gün yeni bir randevu alacağım.",
+     "soru": {
+      "nl": "Wanneer maak jij een nieuwe afspraak?",
+      "tr": "Ne zaman yeni bir randevu alacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Het is nu december.",
+     "tr": "Şimdi aralık ayı.",
+     "soru": {
+      "nl": "Welke maand is het nu?",
+      "tr": "Şimdi hangi aydayız?"
+     }
+    },
+    "gecmis": {
+     "nl": "Vorige maand was het november.",
+     "tr": "Geçen ay kasımdı.",
+     "soru": {
+      "nl": "Welke maand was het vorige maand?",
+      "tr": "Geçen ay hangi aydı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Volgende maand is het januari.",
+     "tr": "Gelecek ay ocak.",
+     "soru": {
+      "nl": "Welke maand is het volgende maand?",
+      "tr": "Gelecek ay hangi ay?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Wij gaan dit weekend naar opa en oma.",
+     "tr": "Bu hafta sonu dedemlere gidiyoruz.",
+     "soru": {
+      "nl": "Waar gaan jullie dit weekend naartoe?",
+      "tr": "Bu hafta sonu nereye gidiyorsunuz?"
+     }
+    },
+    "gecmis": {
+     "nl": "Vorig weekend zijn we ook naar opa en oma gegaan.",
+     "tr": "Geçen hafta sonu da dedemlere gittik.",
+     "soru": {
+      "nl": "Waar zijn jullie vorig weekend naartoe gegaan?",
+      "tr": "Geçen hafta sonu nereye gittiniz?"
+     }
+    },
+    "gelecek": {
+     "nl": "Volgend weekend blijven we thuis.",
+     "tr": "Gelecek hafta sonu evde kalacağız.",
+     "soru": {
+      "nl": "Wat doen jullie volgend weekend?",
+      "tr": "Gelecek hafta sonu ne yapacaksınız?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Vandaag is het twintig december.",
+     "tr": "Bugün yirmi aralık.",
+     "soru": {
+      "nl": "Welke datum is het vandaag?",
+      "tr": "Bugün ayın kaçı?"
+     }
+    },
+    "gecmis": {
+     "nl": "Gisteren was het negentien december.",
+     "tr": "Dün on dokuz aralıktı.",
+     "soru": {
+      "nl": "Welke datum was het gisteren?",
+      "tr": "Dün ayın kaçıydı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Overmorgen is het tweeëntwintig december.",
+     "tr": "Öbür gün yirmi iki aralık.",
+     "soru": {
+      "nl": "Welke datum is het overmorgen?",
+      "tr": "Öbür gün ayın kaçı?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik woon al drie jaar in Nederland.",
+     "tr": "Üç yıldır Hollanda'da yaşıyorum.",
+     "soru": {
+      "nl": "Hoe lang woon jij al in Nederland?",
+      "tr": "Ne zamandır Hollanda'da yaşıyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik ben drie jaar geleden naar Nederland gekomen.",
+     "tr": "Üç yıl önce Hollanda'ya geldim.",
+     "soru": {
+      "nl": "Wanneer ben jij naar Nederland gekomen?",
+      "tr": "Hollanda'ya ne zaman geldin?"
+     }
+    },
+    "gelecek": {
+     "nl": "Volgend jaar woon ik hier al vier jaar.",
+     "tr": "Gelecek yıl burada dört yılımı doldurmuş olacağım.",
+     "soru": {
+      "nl": "Hoe lang woon jij hier volgend jaar?",
+      "tr": "Gelecek yıl burada kaç yılın olacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Op dinsdag heb ik geen tijd, maar op vrijdag wel.",
+     "tr": "Salı vaktim yok ama cuma var.",
+     "soru": {
+      "nl": "Wanneer heb jij tijd?",
+      "tr": "Ne zaman vaktin var?"
+     }
+    },
+    "gecmis": {
+     "nl": "Vorige week had ik geen tijd, want ik was ziek.",
+     "tr": "Geçen hafta vaktim yoktu, çünkü hastaydım.",
+     "soru": {
+      "nl": "Waarom had jij vorige week geen tijd?",
+      "tr": "Geçen hafta neden vaktin yoktu?"
+     }
+    },
+    "gelecek": {
+     "nl": "Volgende week heb ik meer tijd.",
+     "tr": "Gelecek hafta daha çok vaktim olacak.",
+     "soru": {
+      "nl": "Heb jij volgende week meer tijd?",
+      "tr": "Gelecek hafta daha çok vaktin olacak mı?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Als het zaterdag is, slaap ik lang uit.",
+     "tr": "Cumartesi olunca geç kalkarım.",
+     "soru": {
+      "nl": "Wat doe jij als het zaterdag is?",
+      "tr": "Cumartesi olunca ne yaparsın?"
+     }
+    },
+    "gecmis": {
+     "nl": "Afgelopen zaterdag heb ik lang uitgeslapen.",
+     "tr": "Geçen cumartesi geç kalktım.",
+     "soru": {
+      "nl": "Wat heb jij afgelopen zaterdag gedaan?",
+      "tr": "Geçen cumartesi ne yaptın?"
+     }
+    },
+    "gelecek": {
+     "nl": "Aanstaande zaterdag ga ik lekker lang uitslapen.",
+     "tr": "Bu cumartesi güzelce geç kalkacağım.",
+     "soru": {
+      "nl": "Wat ga jij aanstaande zaterdag doen?",
+      "tr": "Bu cumartesi ne yapacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Voordat het weekend begint, doe ik boodschappen.",
+     "tr": "Hafta sonu başlamadan önce alışveriş yaparım.",
+     "soru": {
+      "nl": "Wat doe jij voordat het weekend begint?",
+      "tr": "Hafta sonu başlamadan önce ne yaparsın?"
+     }
+    },
+    "gecmis": {
+     "nl": "Voordat het weekend begon, heb ik boodschappen gedaan.",
+     "tr": "Hafta sonu başlamadan önce alışveriş yaptım.",
+     "soru": {
+      "nl": "Wat heb jij gedaan voordat het weekend begon?",
+      "tr": "Hafta sonu başlamadan önce ne yaptın?"
+     }
+    },
+    "gelecek": {
+     "nl": "Voordat het weekend begint, ga ik boodschappen doen.",
+     "tr": "Hafta sonu başlamadan önce alışveriş yapacağım.",
+     "soru": {
+      "nl": "Wat ga jij doen voordat het weekend begint?",
+      "tr": "Hafta sonu başlamadan önce ne yapacaksın?"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "bolum": 27,
+  "baslik": "Spor",
+  "kelimeler": [
+   {
+    "nl": "sporten",
+    "tr": "spor yapmak"
+   },
+   {
+    "nl": "voetballen",
+    "tr": "futbol oynamak"
+   },
+   {
+    "nl": "de wedstrijd",
+    "tr": "maç, yarışma"
+   },
+   {
+    "nl": "het team",
+    "tr": "takım"
+   },
+   {
+    "nl": "verliezen",
+    "tr": "kaybetmek"
+   },
+   {
+    "nl": "scoren",
+    "tr": "gol atmak, sayı yapmak"
+   },
+   {
+    "nl": "het doelpunt",
+    "tr": "gol"
+   },
+   {
+    "nl": "trainen",
+    "tr": "antrenman yapmak"
+   },
+   {
+    "nl": "de sportschool",
+    "tr": "spor salonu"
+   },
+   {
+    "nl": "het zwembad",
+    "tr": "yüzme havuzu"
+   },
+   {
+    "nl": "de coach",
+    "tr": "antrenör"
+   },
+   {
+    "nl": "juichen",
+    "tr": "sevinçle bağırmak"
+   },
+   {
+    "nl": "sterk",
+    "tr": "güçlü"
+   },
+   {
+    "nl": "gezond",
+    "tr": "sağlıklı"
+   },
+   {
+    "nl": "zweten",
+    "tr": "terlemek"
+   },
+   {
+    "nl": "toch",
+    "tr": "yine de"
+   },
+   {
+    "nl": "en",
+    "tr": "ve"
+   },
+   {
+    "nl": "maar",
+    "tr": "ama"
+   },
+   {
+    "nl": "want",
+    "tr": "çünkü (ana cümle sırası)"
+   },
+   {
+    "nl": "omdat",
+    "tr": "çünkü (fiil sona gider)"
+   },
+   {
+    "nl": "als",
+    "tr": "-ince, eğer"
+   },
+   {
+    "nl": "toen",
+    "tr": "-dığında (geçmiş)"
+   }
+  ],
+  "cumleler": [
+   {
+    "simdi": {
+     "nl": "Mijn zoon voetbalt nu op het veld.",
+     "tr": "Oğlum şimdi sahada futbol oynuyor.",
+     "soru": {
+      "nl": "Wat doet jouw zoon nu?",
+      "tr": "Oğlun şimdi ne yapıyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Mijn zoon heeft gisteren gevoetbald.",
+     "tr": "Oğlum dün futbol oynadı.",
+     "soru": {
+      "nl": "Wat heeft jouw zoon gisteren gedaan?",
+      "tr": "Oğlun dün ne yaptı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Mijn zoon gaat zaterdag weer voetballen.",
+     "tr": "Oğlum cumartesi yine futbol oynayacak.",
+     "soru": {
+      "nl": "Wat gaat jouw zoon zaterdag doen?",
+      "tr": "Oğlun cumartesi ne yapacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ons team wint nu met twee-één.",
+     "tr": "Takımımız şimdi iki-bir kazanıyor.",
+     "soru": {
+      "nl": "Wie wint er nu?",
+      "tr": "Şimdi kim kazanıyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ons team heeft vorige week verloren.",
+     "tr": "Takımımız geçen hafta kaybetti.",
+     "soru": {
+      "nl": "Wie heeft er vorige week verloren?",
+      "tr": "Geçen hafta kim kaybetti?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ons team gaat zaterdag winnen!",
+     "tr": "Takımımız cumartesi kazanacak!",
+     "soru": {
+      "nl": "Wie gaat er zaterdag winnen?",
+      "tr": "Cumartesi kim kazanacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Hij scoort nu een doelpunt!",
+     "tr": "Şimdi gol atıyor!",
+     "soru": {
+      "nl": "Wat doet hij nu?",
+      "tr": "O şimdi ne yapıyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Hij heeft gisteren twee doelpunten gescoord.",
+     "tr": "Dün iki gol attı.",
+     "soru": {
+      "nl": "Hoeveel doelpunten heeft hij gisteren gescoord?",
+      "tr": "Dün kaç gol attı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Hij gaat zaterdag vast weer scoren.",
+     "tr": "Cumartesi kesin yine gol atacak.",
+     "soru": {
+      "nl": "Gaat hij zaterdag weer scoren?",
+      "tr": "Cumartesi yine gol atacak mı?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik train nu in de sportschool.",
+     "tr": "Şimdi spor salonunda antrenman yapıyorum.",
+     "soru": {
+      "nl": "Waar train jij nu?",
+      "tr": "Şimdi nerede antrenman yapıyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik heb gisteren een uur getraind.",
+     "tr": "Dün bir saat antrenman yaptım.",
+     "soru": {
+      "nl": "Hoe lang heb jij gisteren getraind?",
+      "tr": "Dün ne kadar antrenman yaptın?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik ga morgen weer naar de sportschool.",
+     "tr": "Yarın yine spor salonuna gideceğim.",
+     "soru": {
+      "nl": "Waar ga jij morgen naartoe?",
+      "tr": "Yarın nereye gideceksin?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "De kinderen zwemmen nu in het zwembad.",
+     "tr": "Çocuklar şimdi havuzda yüzüyor.",
+     "soru": {
+      "nl": "Waar zwemmen de kinderen nu?",
+      "tr": "Çocuklar şimdi nerede yüzüyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "De kinderen hebben gisteren in het zwembad gezwommen.",
+     "tr": "Çocuklar dün havuzda yüzdü.",
+     "soru": {
+      "nl": "Waar hebben de kinderen gisteren gezwommen?",
+      "tr": "Çocuklar dün nerede yüzdü?"
+     }
+    },
+    "gelecek": {
+     "nl": "De kinderen gaan morgen in het zwembad zwemmen.",
+     "tr": "Çocuklar yarın havuzda yüzecek.",
+     "soru": {
+      "nl": "Waar gaan de kinderen morgen zwemmen?",
+      "tr": "Çocuklar yarın nerede yüzecek?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Alle mensen juichen nu.",
+     "tr": "Bütün insanlar şimdi sevinçle bağırıyor.",
+     "soru": {
+      "nl": "Wat doen de mensen nu?",
+      "tr": "İnsanlar şimdi ne yapıyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Iedereen heeft gejuicht toen we wonnen.",
+     "tr": "Kazandığımızda herkes sevinçle bağırdı.",
+     "soru": {
+      "nl": "Wanneer heeft iedereen gejuicht?",
+      "tr": "Herkes ne zaman sevinçle bağırdı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Als we zaterdag winnen, gaan we weer juichen.",
+     "tr": "Cumartesi kazanırsak yine sevinçle bağıracağız.",
+     "soru": {
+      "nl": "Wanneer gaan jullie weer juichen?",
+      "tr": "Ne zaman yine sevinçle bağıracaksınız?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "De coach praat nu met het team.",
+     "tr": "Antrenör şimdi takımla konuşuyor.",
+     "soru": {
+      "nl": "Met wie praat de coach nu?",
+      "tr": "Antrenör şimdi kiminle konuşuyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "De coach heeft na de wedstrijd met het team gepraat.",
+     "tr": "Antrenör maçtan sonra takımla konuştu.",
+     "soru": {
+      "nl": "Wanneer heeft de coach met het team gepraat?",
+      "tr": "Antrenör takımla ne zaman konuştu?"
+     }
+    },
+    "gelecek": {
+     "nl": "De coach gaat voor de wedstrijd met het team praten.",
+     "tr": "Antrenör maçtan önce takımla konuşacak.",
+     "soru": {
+      "nl": "Wanneer gaat de coach met het team praten?",
+      "tr": "Antrenör takımla ne zaman konuşacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik fiets nu elke dag naar mijn werk.",
+     "tr": "Artık her gün işe bisikletle gidiyorum.",
+     "soru": {
+      "nl": "Hoe ga jij nu naar je werk?",
+      "tr": "Artık işe nasıl gidiyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Vroeger ging ik met de auto.",
+     "tr": "Eskiden arabayla giderdim.",
+     "soru": {
+      "nl": "Hoe ging jij vroeger naar je werk?",
+      "tr": "Eskiden işe nasıl giderdin?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik blijf fietsen, want het is gezond.",
+     "tr": "Bisiklete devam edeceğim, çünkü sağlıklı.",
+     "soru": {
+      "nl": "Waarom blijf jij fietsen?",
+      "tr": "Neden bisiklete devam edeceksin?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik ben nu fit en sterk.",
+     "tr": "Artık zinde ve güçlüyüm.",
+     "soru": {
+      "nl": "Ben jij nu fit?",
+      "tr": "Artık zinde misin?"
+     }
+    },
+    "gecmis": {
+     "nl": "Vorig jaar was ik niet zo fit.",
+     "tr": "Geçen yıl o kadar zinde değildim.",
+     "soru": {
+      "nl": "Was jij vorig jaar fit?",
+      "tr": "Geçen yıl zinde miydin?"
+     }
+    },
+    "gelecek": {
+     "nl": "Als ik blijf sporten, word ik nog sterker.",
+     "tr": "Spora devam edersem daha da güçleneceğim.",
+     "soru": {
+      "nl": "Wat gebeurt er als jij blijft sporten?",
+      "tr": "Spora devam edersen ne olacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik kan nog niet goed zwemmen.",
+     "tr": "Henüz iyi yüzemiyorum.",
+     "soru": {
+      "nl": "Kan jij goed zwemmen?",
+      "tr": "İyi yüzebiliyor musun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Als kind heb ik nooit leren zwemmen.",
+     "tr": "Çocukken hiç yüzmeyi öğrenmedim.",
+     "soru": {
+      "nl": "Heb jij als kind leren zwemmen?",
+      "tr": "Çocukken yüzmeyi öğrendin mi?"
+     }
+    },
+    "gelecek": {
+     "nl": "Dit jaar ga ik zwemles nemen.",
+     "tr": "Bu yıl yüzme dersi alacağım.",
+     "soru": {
+      "nl": "Wat ga jij dit jaar doen?",
+      "tr": "Bu yıl ne yapacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik heb vandaag geen zin om te sporten.",
+     "tr": "Bugün spor yapmaya hiç hevesim yok.",
+     "soru": {
+      "nl": "Heb jij vandaag zin om te sporten?",
+      "tr": "Bugün spor yapmaya hevesin var mı?"
+     }
+    },
+    "gecmis": {
+     "nl": "Gisteren had ik ook geen zin, maar ik ben toch gegaan.",
+     "tr": "Dün de hevesim yoktu ama yine de gittim.",
+     "soru": {
+      "nl": "Ben jij gisteren toch gegaan?",
+      "tr": "Dün yine de gittin mi?"
+     }
+    },
+    "gelecek": {
+     "nl": "Morgen ga ik zeker, ook als ik geen zin heb.",
+     "tr": "Yarın hevesim olmasa bile kesin gideceğim.",
+     "soru": {
+      "nl": "Ga jij morgen zeker?",
+      "tr": "Yarın kesin gidecek misin?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Omdat het regent, trainen we binnen.",
+     "tr": "Yağmur yağdığı için içeride antrenman yapıyoruz.",
+     "soru": {
+      "nl": "Waarom trainen jullie binnen?",
+      "tr": "Neden içeride antrenman yapıyorsunuz?"
+     }
+    },
+    "gecmis": {
+     "nl": "Omdat het regende, hebben we binnen getraind.",
+     "tr": "Yağmur yağdığı için içeride antrenman yaptık.",
+     "soru": {
+      "nl": "Waarom hebben jullie binnen getraind?",
+      "tr": "Neden içeride antrenman yaptınız?"
+     }
+    },
+    "gelecek": {
+     "nl": "Als het morgen regent, trainen we weer binnen.",
+     "tr": "Yarın yağmur yağarsa yine içeride antrenman yapacağız.",
+     "soru": {
+      "nl": "Waar trainen jullie als het morgen regent?",
+      "tr": "Yarın yağmur yağarsa nerede antrenman yapacaksınız?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Na het sporten neem ik een douche, want ik zweet veel.",
+     "tr": "Spordan sonra duş alıyorum, çünkü çok terliyorum.",
+     "soru": {
+      "nl": "Waarom neem jij een douche na het sporten?",
+      "tr": "Spordan sonra neden duş alıyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Na het sporten heb ik gedoucht, want ik had veel gezweet.",
+     "tr": "Spordan sonra duş aldım, çünkü çok terlemiştim.",
+     "soru": {
+      "nl": "Waarom heb jij gedoucht?",
+      "tr": "Neden duş aldın?"
+     }
+    },
+    "gelecek": {
+     "nl": "Na het sporten ga ik meteen douchen.",
+     "tr": "Spordan sonra hemen duş alacağım.",
+     "soru": {
+      "nl": "Wat ga jij na het sporten doen?",
+      "tr": "Spordan sonra ne yapacaksın?"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "bolum": 28,
+  "baslik": "Ulaşım ve yolculuk",
+  "kelimeler": [
+   {
+    "nl": "de trein",
+    "tr": "tren"
+   },
+   {
+    "nl": "het station",
+    "tr": "istasyon"
+   },
+   {
+    "nl": "het perron",
+    "tr": "peron"
+   },
+   {
+    "nl": "de tram",
+    "tr": "tramvay"
+   },
+   {
+    "nl": "de metro",
+    "tr": "metro"
+   },
+   {
+    "nl": "het vliegtuig",
+    "tr": "uçak"
+   },
+   {
+    "nl": "het kaartje",
+    "tr": "bilet"
+   },
+   {
+    "nl": "inchecken",
+    "tr": "giriş okutmak (kart)"
+   },
+   {
+    "nl": "uitchecken",
+    "tr": "çıkış okutmak (kart)"
+   },
+   {
+    "nl": "overstappen",
+    "tr": "aktarma yapmak"
+   },
+   {
+    "nl": "de vertraging",
+    "tr": "rötar, gecikme"
+   },
+   {
+    "nl": "vertrekken",
+    "tr": "kalkmak, ayrılmak"
+   },
+   {
+    "nl": "aankomen",
+    "tr": "varmak"
+   },
+   {
+    "nl": "de reis",
+    "tr": "yolculuk"
+   },
+   {
+    "nl": "duren",
+    "tr": "sürmek (zaman)"
+   },
+   {
+    "nl": "want",
+    "tr": "çünkü (ana cümle sırası)"
+   },
+   {
+    "nl": "omdat",
+    "tr": "çünkü (fiil sona gider)"
+   },
+   {
+    "nl": "als",
+    "tr": "-ince, eğer"
+   },
+   {
+    "nl": "terwijl",
+    "tr": "-ken, iken"
+   }
+  ],
+  "cumleler": [
+   {
+    "simdi": {
+     "nl": "Ik neem nu de trein naar Utrecht.",
+     "tr": "Şimdi Utrecht'e trenle gidiyorum.",
+     "soru": {
+      "nl": "Waar ga jij nu naartoe?",
+      "tr": "Şimdi nereye gidiyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik heb gisteren de trein naar Utrecht genomen.",
+     "tr": "Dün Utrecht'e trenle gittim.",
+     "soru": {
+      "nl": "Waar ben jij gisteren naartoe gegaan?",
+      "tr": "Dün nereye gittin?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik neem morgen de trein naar Utrecht.",
+     "tr": "Yarın Utrecht'e trenle gideceğim.",
+     "soru": {
+      "nl": "Waar ga jij morgen naartoe?",
+      "tr": "Yarın nereye gideceksin?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik check nu in bij de poortjes.",
+     "tr": "Şimdi turnikelerde giriş okutuyorum.",
+     "soru": {
+      "nl": "Wat doe jij nu bij de poortjes?",
+      "tr": "Şimdi turnikelerde ne yapıyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik ben gisteren vergeten uit te checken.",
+     "tr": "Dün çıkış okutmayı unuttum.",
+     "soru": {
+      "nl": "Wat ben jij gisteren vergeten?",
+      "tr": "Dün neyi unuttun?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik ga morgen niet vergeten uit te checken.",
+     "tr": "Yarın çıkış okutmayı unutmayacağım.",
+     "soru": {
+      "nl": "Wat ga jij morgen niet vergeten?",
+      "tr": "Yarın neyi unutmayacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "De trein vertrekt nu van perron vijf.",
+     "tr": "Tren şimdi beşinci perondan kalkıyor.",
+     "soru": {
+      "nl": "Van welk perron vertrekt de trein nu?",
+      "tr": "Tren şimdi hangi perondan kalkıyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "De trein is gisteren van perron drie vertrokken.",
+     "tr": "Tren dün üçüncü perondan kalktı.",
+     "soru": {
+      "nl": "Van welk perron is de trein gisteren vertrokken?",
+      "tr": "Tren dün hangi perondan kalktı?"
+     }
+    },
+    "gelecek": {
+     "nl": "De trein vertrekt morgen van perron vier.",
+     "tr": "Tren yarın dördüncü perondan kalkacak.",
+     "soru": {
+      "nl": "Van welk perron vertrekt de trein morgen?",
+      "tr": "Tren yarın hangi perondan kalkacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "De trein heeft nu tien minuten vertraging.",
+     "tr": "Tren şimdi on dakika rötarlı.",
+     "soru": {
+      "nl": "Hoeveel vertraging heeft de trein nu?",
+      "tr": "Tren şimdi ne kadar rötarlı?"
+     }
+    },
+    "gecmis": {
+     "nl": "Gisteren had de trein een half uur vertraging.",
+     "tr": "Dün tren yarım saat rötarlıydı.",
+     "soru": {
+      "nl": "Hoeveel vertraging had de trein gisteren?",
+      "tr": "Dün tren ne kadar rötarlıydı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Morgen is er misschien weer vertraging.",
+     "tr": "Yarın belki yine rötar olur.",
+     "soru": {
+      "nl": "Is er morgen weer vertraging?",
+      "tr": "Yarın yine rötar olacak mı?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik stap nu over op de tram.",
+     "tr": "Şimdi tramvaya aktarma yapıyorum.",
+     "soru": {
+      "nl": "Waar stap jij nu op over?",
+      "tr": "Şimdi neye aktarma yapıyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik ben in Amsterdam overgestapt op de metro.",
+     "tr": "Amsterdam'da metroya aktarma yaptım.",
+     "soru": {
+      "nl": "Waar ben jij in Amsterdam op overgestapt?",
+      "tr": "Amsterdam'da neye aktarma yaptın?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik moet morgen in Utrecht overstappen.",
+     "tr": "Yarın Utrecht'te aktarma yapmam lazım.",
+     "soru": {
+      "nl": "Waar moet jij morgen overstappen?",
+      "tr": "Yarın nerede aktarma yapman lazım?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Wij komen nu aan in Rotterdam.",
+     "tr": "Şimdi Rotterdam'a varıyoruz.",
+     "soru": {
+      "nl": "Waar komen jullie nu aan?",
+      "tr": "Şimdi nereye varıyorsunuz?"
+     }
+    },
+    "gecmis": {
+     "nl": "Wij zijn om vijf uur in Rotterdam aangekomen.",
+     "tr": "Saat beşte Rotterdam'a vardık.",
+     "soru": {
+      "nl": "Hoe laat zijn jullie in Rotterdam aangekomen?",
+      "tr": "Rotterdam'a saat kaçta vardınız?"
+     }
+    },
+    "gelecek": {
+     "nl": "Wij komen morgen om zes uur in Rotterdam aan.",
+     "tr": "Yarın saat altıda Rotterdam'a varacağız.",
+     "soru": {
+      "nl": "Hoe laat komen jullie morgen in Rotterdam aan?",
+      "tr": "Yarın Rotterdam'a saat kaçta varacaksınız?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik koop nu een kaartje bij de automaat.",
+     "tr": "Şimdi otomattan bilet alıyorum.",
+     "soru": {
+      "nl": "Wat koop jij nu?",
+      "tr": "Şimdi ne alıyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik heb gisteren een kaartje bij de automaat gekocht.",
+     "tr": "Dün otomattan bilet aldım.",
+     "soru": {
+      "nl": "Wat heb jij gisteren gekocht?",
+      "tr": "Dün ne aldın?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik ga morgen een kaartje bij de automaat kopen.",
+     "tr": "Yarın otomattan bilet alacağım.",
+     "soru": {
+      "nl": "Wat ga jij morgen kopen?",
+      "tr": "Yarın ne alacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Wij vliegen nu naar Istanbul.",
+     "tr": "Şimdi İstanbul'a uçuyoruz.",
+     "soru": {
+      "nl": "Waar vliegen jullie nu naartoe?",
+      "tr": "Şimdi nereye uçuyorsunuz?"
+     }
+    },
+    "gecmis": {
+     "nl": "Wij zijn vorige zomer naar Istanbul gevlogen.",
+     "tr": "Geçen yaz İstanbul'a uçtuk.",
+     "soru": {
+      "nl": "Waar zijn jullie vorige zomer naartoe gevlogen?",
+      "tr": "Geçen yaz nereye uçtunuz?"
+     }
+    },
+    "gelecek": {
+     "nl": "Wij vliegen deze zomer weer naar Istanbul.",
+     "tr": "Bu yaz yine İstanbul'a uçacağız.",
+     "soru": {
+      "nl": "Waar vliegen jullie deze zomer naartoe?",
+      "tr": "Bu yaz nereye uçacaksınız?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Hij rijdt nu met de auto naar zijn werk.",
+     "tr": "O şimdi arabayla işe gidiyor.",
+     "soru": {
+      "nl": "Hoe gaat hij nu naar zijn werk?",
+      "tr": "O şimdi işe nasıl gidiyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Hij is gisteren met de auto naar zijn werk gereden.",
+     "tr": "O dün arabayla işe gitti.",
+     "soru": {
+      "nl": "Hoe is hij gisteren naar zijn werk gegaan?",
+      "tr": "O dün işe nasıl gitti?"
+     }
+    },
+    "gelecek": {
+     "nl": "Hij gaat morgen met de auto naar zijn werk.",
+     "tr": "O yarın arabayla işe gidecek.",
+     "soru": {
+      "nl": "Hoe gaat hij morgen naar zijn werk?",
+      "tr": "O yarın işe nasıl gidecek?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Snel, anders missen we de trein!",
+     "tr": "Çabuk, yoksa treni kaçıracağız!"
+    },
+    "gecmis": {
+     "nl": "Ik heb gisteren de trein gemist.",
+     "tr": "Dün treni kaçırdım.",
+     "soru": {
+      "nl": "Wat heb jij gisteren gemist?",
+      "tr": "Dün neyi kaçırdın?"
+     }
+    },
+    "gelecek": {
+     "nl": "Morgen ga ik eerder weg, dan mis ik de trein niet.",
+     "tr": "Yarın daha erken çıkacağım, o zaman treni kaçırmam.",
+     "soru": {
+      "nl": "Waarom ga jij morgen eerder weg?",
+      "tr": "Yarın neden daha erken çıkacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "De reis duurt twee uur.",
+     "tr": "Yolculuk iki saat sürüyor.",
+     "soru": {
+      "nl": "Hoe lang duurt de reis?",
+      "tr": "Yolculuk ne kadar sürüyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "De reis duurde gisteren drie uur, want er was vertraging.",
+     "tr": "Yolculuk dün üç saat sürdü, çünkü rötar vardı.",
+     "soru": {
+      "nl": "Hoe lang duurde de reis gisteren?",
+      "tr": "Yolculuk dün ne kadar sürdü?"
+     }
+    },
+    "gelecek": {
+     "nl": "Morgen duurt de reis hopelijk korter.",
+     "tr": "Umarım yarın yolculuk daha kısa sürer.",
+     "soru": {
+      "nl": "Hoe lang duurt de reis morgen?",
+      "tr": "Yolculuk yarın ne kadar sürecek?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik lees een boek, terwijl ik in de trein zit.",
+     "tr": "Trende otururken kitap okuyorum.",
+     "soru": {
+      "nl": "Wat doe jij terwijl je in de trein zit?",
+      "tr": "Trende otururken ne yapıyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik las een boek, terwijl ik in de trein zat.",
+     "tr": "Trende otururken kitap okuyordum.",
+     "soru": {
+      "nl": "Wat deed jij terwijl je in de trein zat?",
+      "tr": "Trende otururken ne yapıyordun?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik ga een boek lezen, terwijl ik in de trein zit.",
+     "tr": "Trende otururken kitap okuyacağım.",
+     "soru": {
+      "nl": "Wat ga jij doen terwijl je in de trein zit?",
+      "tr": "Trende otururken ne yapacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Als de trein vertraging heeft, kom ik te laat.",
+     "tr": "Tren rötar yaparsa geç kalırım.",
+     "soru": {
+      "nl": "Wat gebeurt er als de trein vertraging heeft?",
+      "tr": "Tren rötar yaparsa ne olur?"
+     }
+    },
+    "gecmis": {
+     "nl": "Omdat de trein vertraging had, kwam ik te laat.",
+     "tr": "Tren rötar yaptığı için geç kaldım.",
+     "soru": {
+      "nl": "Waarom kwam jij te laat?",
+      "tr": "Neden geç kaldın?"
+     }
+    },
+    "gelecek": {
+     "nl": "Als de trein morgen weer vertraging heeft, neem ik de bus.",
+     "tr": "Tren yarın yine rötar yaparsa otobüse bineceğim.",
+     "soru": {
+      "nl": "Wat doe jij als de trein morgen vertraging heeft?",
+      "tr": "Tren yarın rötar yaparsa ne yapacaksın?"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "bolum": 29,
+  "baslik": "Okulda dersler",
+  "kelimeler": [
+   {
+    "nl": "rekenen",
+    "tr": "hesap yapmak, matematik"
+   },
+   {
+    "nl": "de som",
+    "tr": "(matematik) işlem, soru"
+   },
+   {
+    "nl": "het huiswerk",
+    "tr": "ev ödevi"
+   },
+   {
+    "nl": "de toets",
+    "tr": "sınav, test"
+   },
+   {
+    "nl": "het cijfer",
+    "tr": "not, rakam"
+   },
+   {
+    "nl": "oefenen",
+    "tr": "alıştırma yapmak, çalışmak"
+   },
+   {
+    "nl": "uitleggen",
+    "tr": "açıklamak"
+   },
+   {
+    "nl": "het dictee",
+    "tr": "dikte"
+   },
+   {
+    "nl": "de spelling",
+    "tr": "yazım (imla)"
+   },
+   {
+    "nl": "hardop",
+    "tr": "yüksek sesle"
+   },
+   {
+    "nl": "het rapport",
+    "tr": "karne"
+   },
+   {
+    "nl": "het examen",
+    "tr": "sınav (büyük)"
+   },
+   {
+    "nl": "slagen",
+    "tr": "(sınavı) geçmek"
+   },
+   {
+    "nl": "halen",
+    "tr": "(not) almak, getirmek"
+   },
+   {
+    "nl": "af",
+    "tr": "bitmiş"
+   },
+   {
+    "nl": "pas",
+    "tr": "ancak, ancak o zaman"
+   },
+   {
+    "nl": "maar",
+    "tr": "ama"
+   },
+   {
+    "nl": "omdat",
+    "tr": "çünkü (fiil sona gider)"
+   },
+   {
+    "nl": "als",
+    "tr": "-ince, eğer"
+   },
+   {
+    "nl": "toen",
+    "tr": "-dığında (geçmiş)"
+   }
+  ],
+  "cumleler": [
+   {
+    "simdi": {
+     "nl": "Ik maak nu mijn huiswerk.",
+     "tr": "Şimdi ödevimi yapıyorum.",
+     "soru": {
+      "nl": "Wat doe jij nu?",
+      "tr": "Şimdi ne yapıyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik heb gisteren mijn huiswerk gemaakt.",
+     "tr": "Dün ödevimi yaptım.",
+     "soru": {
+      "nl": "Heb jij gisteren je huiswerk gemaakt?",
+      "tr": "Dün ödevini yaptın mı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik ga na het eten mijn huiswerk maken.",
+     "tr": "Yemekten sonra ödevimi yapacağım.",
+     "soru": {
+      "nl": "Wanneer ga jij je huiswerk maken?",
+      "tr": "Ödevini ne zaman yapacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Wij rekenen nu in de klas.",
+     "tr": "Şimdi sınıfta matematik yapıyoruz.",
+     "soru": {
+      "nl": "Wat doen jullie nu in de klas?",
+      "tr": "Şimdi sınıfta ne yapıyorsunuz?"
+     }
+    },
+    "gecmis": {
+     "nl": "Wij hebben vanochtend gerekend.",
+     "tr": "Bu sabah matematik yaptık.",
+     "soru": {
+      "nl": "Wat hebben jullie vanochtend gedaan?",
+      "tr": "Bu sabah ne yaptınız?"
+     }
+    },
+    "gelecek": {
+     "nl": "Wij gaan straks rekenen.",
+     "tr": "Birazdan matematik yapacağız.",
+     "soru": {
+      "nl": "Wat gaan jullie straks doen?",
+      "tr": "Birazdan ne yapacaksınız?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "De juf legt nu de som uit.",
+     "tr": "Öğretmen şimdi işlemi açıklıyor.",
+     "soru": {
+      "nl": "Wat legt de juf nu uit?",
+      "tr": "Öğretmen şimdi neyi açıklıyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "De juf heeft de som twee keer uitgelegd.",
+     "tr": "Öğretmen işlemi iki kez açıkladı.",
+     "soru": {
+      "nl": "Hoe vaak heeft de juf de som uitgelegd?",
+      "tr": "Öğretmen işlemi kaç kez açıkladı?"
+     }
+    },
+    "gelecek": {
+     "nl": "De juf gaat de som morgen nog een keer uitleggen.",
+     "tr": "Öğretmen işlemi yarın bir kez daha açıklayacak.",
+     "soru": {
+      "nl": "Wat gaat de juf morgen nog een keer uitleggen?",
+      "tr": "Öğretmen yarın neyi bir kez daha açıklayacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Wij hebben nu een toets.",
+     "tr": "Şimdi sınavımız var.",
+     "soru": {
+      "nl": "Wat hebben jullie nu?",
+      "tr": "Şimdi neyiniz var?"
+     }
+    },
+    "gecmis": {
+     "nl": "Wij hadden gisteren een toets voor spelling.",
+     "tr": "Dün yazım sınavımız vardı.",
+     "soru": {
+      "nl": "Wat hadden jullie gisteren?",
+      "tr": "Dün neyiniz vardı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Wij krijgen vrijdag een toets voor rekenen.",
+     "tr": "Cuma matematik sınavımız olacak.",
+     "soru": {
+      "nl": "Wanneer krijgen jullie een toets voor rekenen?",
+      "tr": "Matematik sınavınız ne zaman?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik oefen nu voor het dictee.",
+     "tr": "Şimdi dikte için çalışıyorum.",
+     "soru": {
+      "nl": "Waar oefen jij nu voor?",
+      "tr": "Şimdi ne için çalışıyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik heb gisteren een uur geoefend.",
+     "tr": "Dün bir saat çalıştım.",
+     "soru": {
+      "nl": "Hoe lang heb jij gisteren geoefend?",
+      "tr": "Dün ne kadar çalıştın?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik ga morgen nog meer oefenen.",
+     "tr": "Yarın daha da çok çalışacağım.",
+     "soru": {
+      "nl": "Ga jij morgen nog meer oefenen?",
+      "tr": "Yarın daha çok çalışacak mısın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik krijg nu mijn cijfer: een acht!",
+     "tr": "Şimdi notumu alıyorum: sekiz!",
+     "soru": {
+      "nl": "Welk cijfer krijg jij nu?",
+      "tr": "Şimdi kaç alıyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik heb gisteren een zes gekregen voor rekenen.",
+     "tr": "Dün matematikten altı aldım.",
+     "soru": {
+      "nl": "Welk cijfer heb jij gisteren gekregen?",
+      "tr": "Dün kaç aldın?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik hoop dat ik morgen een negen krijg.",
+     "tr": "Umarım yarın dokuz alırım.",
+     "soru": {
+      "nl": "Welk cijfer hoop jij morgen te krijgen?",
+      "tr": "Yarın kaç almayı umuyorsun?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Sara krijgt vandaag haar rapport.",
+     "tr": "Sara bugün karnesini alıyor.",
+     "soru": {
+      "nl": "Wat krijgt Sara vandaag?",
+      "tr": "Sara bugün ne alıyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Sara heeft vorig jaar een goed rapport gekregen.",
+     "tr": "Sara geçen yıl iyi bir karne aldı.",
+     "soru": {
+      "nl": "Wat voor rapport heeft Sara vorig jaar gekregen?",
+      "tr": "Sara geçen yıl nasıl bir karne aldı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Sara krijgt in juni haar volgende rapport.",
+     "tr": "Sara bir sonraki karnesini haziranda alacak.",
+     "soru": {
+      "nl": "Wanneer krijgt Sara haar volgende rapport?",
+      "tr": "Sara bir sonraki karnesini ne zaman alacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Tim leest nu hardop voor in de klas.",
+     "tr": "Tim şimdi sınıfta yüksek sesle okuyor.",
+     "soru": {
+      "nl": "Wat doet Tim nu in de klas?",
+      "tr": "Tim şimdi sınıfta ne yapıyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Tim heeft gisteren hardop voorgelezen.",
+     "tr": "Tim dün yüksek sesle okudu.",
+     "soru": {
+      "nl": "Wat heeft Tim gisteren gedaan?",
+      "tr": "Tim dün ne yaptı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Tim gaat morgen weer hardop voorlezen.",
+     "tr": "Tim yarın yine yüksek sesle okuyacak.",
+     "soru": {
+      "nl": "Wat gaat Tim morgen doen?",
+      "tr": "Tim yarın ne yapacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik vind rekenen makkelijk, maar spelling vind ik moeilijk.",
+     "tr": "Matematiği kolay buluyorum ama yazımı zor buluyorum.",
+     "soru": {
+      "nl": "Wat vind jij moeilijk?",
+      "tr": "Neyi zor buluyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Vroeger vond ik rekenen ook moeilijk.",
+     "tr": "Eskiden matematiği de zor bulurdum.",
+     "soru": {
+      "nl": "Wat vond jij vroeger moeilijk?",
+      "tr": "Eskiden neyi zor bulurdun?"
+     }
+    },
+    "gelecek": {
+     "nl": "Met veel oefenen wordt spelling ook makkelijk.",
+     "tr": "Çok çalışınca yazım da kolaylaşacak.",
+     "soru": {
+      "nl": "Hoe wordt spelling makkelijk?",
+      "tr": "Yazım nasıl kolaylaşır?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik begrijp deze som niet. Kunt u het nog een keer uitleggen?",
+     "tr": "Bu işlemi anlamıyorum. Bir kez daha açıklayabilir misiniz?",
+     "soru": {
+      "nl": "Begrijp jij deze som?",
+      "tr": "Bu işlemi anlıyor musun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik begreep de som pas na de uitleg.",
+     "tr": "İşlemi ancak açıklamadan sonra anladım.",
+     "soru": {
+      "nl": "Wanneer begreep jij de som?",
+      "tr": "İşlemi ne zaman anladın?"
+     }
+    },
+    "gelecek": {
+     "nl": "Morgen vraag ik de juf om hulp.",
+     "tr": "Yarın öğretmenden yardım isteyeceğim.",
+     "soru": {
+      "nl": "Wie vraag jij morgen om hulp?",
+      "tr": "Yarın kimden yardım isteyeceksin?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Mijn broer doet nu examen.",
+     "tr": "Ağabeyim şimdi sınava giriyor.",
+     "soru": {
+      "nl": "Wat doet jouw broer nu?",
+      "tr": "Ağabeyin şimdi ne yapıyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Hij is gisteren geslaagd!",
+     "tr": "Dün sınavı geçti!",
+     "soru": {
+      "nl": "Is hij gisteren geslaagd?",
+      "tr": "Dün sınavı geçti mi?"
+     }
+    },
+    "gelecek": {
+     "nl": "Volgend jaar gaat hij naar de universiteit.",
+     "tr": "Gelecek yıl üniversiteye gidecek.",
+     "soru": {
+      "nl": "Waar gaat hij volgend jaar naartoe?",
+      "tr": "Gelecek yıl nereye gidecek?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik mag pas spelen als mijn huiswerk af is.",
+     "tr": "Ancak ödevim bitince oynayabilirim.",
+     "soru": {
+      "nl": "Wanneer mag jij spelen?",
+      "tr": "Ne zaman oynayabilirsin?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik mocht gisteren pas spelen toen mijn huiswerk af was.",
+     "tr": "Dün ancak ödevim bitince oynayabildim.",
+     "soru": {
+      "nl": "Wanneer mocht jij gisteren spelen?",
+      "tr": "Dün ne zaman oynayabildin?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik mag morgen ook pas spelen als mijn huiswerk af is.",
+     "tr": "Yarın da ancak ödevim bitince oynayabileceğim.",
+     "soru": {
+      "nl": "Wanneer mag jij morgen spelen?",
+      "tr": "Yarın ne zaman oynayabileceksin?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Omdat ik goed oefen, haal ik goede cijfers.",
+     "tr": "İyi çalıştığım için iyi notlar alıyorum.",
+     "soru": {
+      "nl": "Waarom haal jij goede cijfers?",
+      "tr": "Neden iyi notlar alıyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Omdat ik goed had geoefend, heb ik een goed cijfer gehaald.",
+     "tr": "İyi çalışmış olduğum için iyi bir not aldım.",
+     "soru": {
+      "nl": "Waarom heb jij een goed cijfer gehaald?",
+      "tr": "Neden iyi bir not aldın?"
+     }
+    },
+    "gelecek": {
+     "nl": "Als ik goed oefen, haal ik morgen een goed cijfer.",
+     "tr": "İyi çalışırsam yarın iyi bir not alacağım.",
+     "soru": {
+      "nl": "Wanneer haal jij morgen een goed cijfer?",
+      "tr": "Yarın hangi durumda iyi not alacaksın?"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "bolum": 30,
+  "baslik": "Ev işleri ve tamir",
+  "kelimeler": [
+   {
+    "nl": "schoonmaken",
+    "tr": "temizlemek"
+   },
+   {
+    "nl": "stofzuigen",
+    "tr": "elektrik süpürgesiyle süpürmek"
+   },
+   {
+    "nl": "de afwas doen",
+    "tr": "bulaşık yıkamak"
+   },
+   {
+    "nl": "de was doen",
+    "tr": "çamaşır yıkamak"
+   },
+   {
+    "nl": "strijken",
+    "tr": "ütülemek"
+   },
+   {
+    "nl": "opruimen",
+    "tr": "toplamak, ortalığı düzeltmek"
+   },
+   {
+    "nl": "de vuilnis",
+    "tr": "çöp"
+   },
+   {
+    "nl": "buitenzetten",
+    "tr": "(çöpü) dışarı çıkarmak"
+   },
+   {
+    "nl": "kapot",
+    "tr": "bozuk, kırık"
+   },
+   {
+    "nl": "repareren",
+    "tr": "tamir etmek"
+   },
+   {
+    "nl": "de lamp",
+    "tr": "lamba"
+   },
+   {
+    "nl": "de kraan",
+    "tr": "musluk"
+   },
+   {
+    "nl": "lekken",
+    "tr": "sızdırmak, damlatmak"
+   },
+   {
+    "nl": "de monteur",
+    "tr": "tamirci, teknisyen"
+   },
+   {
+    "nl": "het gereedschap",
+    "tr": "alet, takım"
+   },
+   {
+    "nl": "vies",
+    "tr": "kirli"
+   },
+   {
+    "nl": "schoon",
+    "tr": "temiz"
+   },
+   {
+    "nl": "en",
+    "tr": "ve"
+   },
+   {
+    "nl": "maar",
+    "tr": "ama"
+   },
+   {
+    "nl": "want",
+    "tr": "çünkü (ana cümle sırası)"
+   },
+   {
+    "nl": "dus",
+    "tr": "bu yüzden (sonra fiil gelir)"
+   },
+   {
+    "nl": "als",
+    "tr": "-ince, eğer"
+   },
+   {
+    "nl": "terwijl",
+    "tr": "-ken, iken"
+   },
+   {
+    "nl": "voordat",
+    "tr": "-meden önce"
+   },
+   {
+    "nl": "eerst",
+    "tr": "önce"
+   },
+   {
+    "nl": "daarna",
+    "tr": "sonra"
+   }
+  ],
+  "cumleler": [
+   {
+    "simdi": {
+     "nl": "Ik maak nu de keuken schoon.",
+     "tr": "Şimdi mutfağı temizliyorum.",
+     "soru": {
+      "nl": "Wat maak jij nu schoon?",
+      "tr": "Şimdi neyi temizliyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik heb gisteren de keuken schoongemaakt.",
+     "tr": "Dün mutfağı temizledim.",
+     "soru": {
+      "nl": "Wat heb jij gisteren schoongemaakt?",
+      "tr": "Dün neyi temizledin?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik ga zaterdag de keuken schoonmaken.",
+     "tr": "Cumartesi mutfağı temizleyeceğim.",
+     "soru": {
+      "nl": "Wat ga jij zaterdag schoonmaken?",
+      "tr": "Cumartesi neyi temizleyeceksin?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Mijn vrouw stofzuigt nu de woonkamer.",
+     "tr": "Eşim şimdi salonu süpürüyor.",
+     "soru": {
+      "nl": "Wie stofzuigt er nu?",
+      "tr": "Şimdi kim süpürüyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Mijn vrouw heeft vanochtend de woonkamer gestofzuigd.",
+     "tr": "Eşim bu sabah salonu süpürdü.",
+     "soru": {
+      "nl": "Wie heeft vanochtend gestofzuigd?",
+      "tr": "Bu sabah kim süpürdü?"
+     }
+    },
+    "gelecek": {
+     "nl": "Mijn vrouw gaat straks de woonkamer stofzuigen.",
+     "tr": "Eşim birazdan salonu süpürecek.",
+     "soru": {
+      "nl": "Wie gaat er straks stofzuigen?",
+      "tr": "Birazdan kim süpürecek?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Wie doet vandaag de afwas?",
+     "tr": "Bugün bulaşığı kim yıkıyor?",
+     "soru": {
+      "nl": "Doe jij vandaag de afwas?",
+      "tr": "Bugün bulaşığı sen mi yıkıyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik heb gisteren de afwas gedaan, dus vandaag ben jij.",
+     "tr": "Dün bulaşığı ben yıkadım, yani bugün sıra sende.",
+     "soru": {
+      "nl": "Wie heeft gisteren de afwas gedaan?",
+      "tr": "Dün bulaşığı kim yıkadı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Morgen doe ik de afwas weer.",
+     "tr": "Yarın bulaşığı yine ben yıkarım.",
+     "soru": {
+      "nl": "Wie doet morgen de afwas?",
+      "tr": "Yarın bulaşığı kim yıkayacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik doe de was en daarna strijk ik.",
+     "tr": "Çamaşırı yıkıyorum, sonra ütü yapıyorum.",
+     "soru": {
+      "nl": "Wat doe jij na de was?",
+      "tr": "Çamaşırdan sonra ne yapıyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik heb de was gedaan en daarna heb ik gestreken.",
+     "tr": "Çamaşırı yıkadım, sonra ütü yaptım.",
+     "soru": {
+      "nl": "Wat heb jij na de was gedaan?",
+      "tr": "Çamaşırdan sonra ne yaptın?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik ga eerst de was doen en daarna ga ik strijken.",
+     "tr": "Önce çamaşırı yıkayacağım, sonra ütü yapacağım.",
+     "soru": {
+      "nl": "Wat ga jij na de was doen?",
+      "tr": "Çamaşırdan sonra ne yapacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik zet nu de vuilnis buiten.",
+     "tr": "Şimdi çöpü dışarı çıkarıyorum.",
+     "soru": {
+      "nl": "Wat zet jij nu buiten?",
+      "tr": "Şimdi neyi dışarı çıkarıyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik ben vergeten de vuilnis buiten te zetten.",
+     "tr": "Çöpü dışarı çıkarmayı unuttum.",
+     "soru": {
+      "nl": "Wat ben jij vergeten?",
+      "tr": "Neyi unuttun?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik zet de vuilnis vanavond buiten, want morgen komt de vuilniswagen.",
+     "tr": "Çöpü bu akşam dışarı çıkaracağım, çünkü yarın çöp kamyonu geliyor.",
+     "soru": {
+      "nl": "Waarom zet jij de vuilnis vanavond buiten?",
+      "tr": "Çöpü neden bu akşam dışarı çıkaracaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "De kraan lekt. Hij moet gerepareerd worden.",
+     "tr": "Musluk damlatıyor. Tamir edilmesi lazım.",
+     "soru": {
+      "nl": "Wat is er met de kraan?",
+      "tr": "Musluğa ne oldu?"
+     }
+    },
+    "gecmis": {
+     "nl": "De kraan lekte de hele nacht, dus ik kon niet slapen.",
+     "tr": "Musluk bütün gece damlattı, o yüzden uyuyamadım.",
+     "soru": {
+      "nl": "Waarom kon jij niet slapen?",
+      "tr": "Neden uyuyamadın?"
+     }
+    },
+    "gelecek": {
+     "nl": "De monteur komt morgen de kraan repareren.",
+     "tr": "Tamirci yarın musluğu tamir etmeye gelecek.",
+     "soru": {
+      "nl": "Wie komt morgen de kraan repareren?",
+      "tr": "Yarın musluğu kim tamir etmeye gelecek?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "De lamp in de gang is kapot.",
+     "tr": "Koridordaki lamba bozuk.",
+     "soru": {
+      "nl": "Welke lamp is kapot?",
+      "tr": "Hangi lamba bozuk?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik heb gisteren een nieuwe lamp gekocht.",
+     "tr": "Dün yeni bir lamba aldım.",
+     "soru": {
+      "nl": "Wat heb jij gisteren gekocht?",
+      "tr": "Dün ne aldın?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik ga hem straks vervangen.",
+     "tr": "Birazdan onu değiştireceğim.",
+     "soru": {
+      "nl": "Wat ga jij straks doen?",
+      "tr": "Birazdan ne yapacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik zoek mijn gereedschap, maar ik kan het niet vinden.",
+     "tr": "Aletlerimi arıyorum ama bulamıyorum.",
+     "soru": {
+      "nl": "Wat zoek jij?",
+      "tr": "Ne arıyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik zocht mijn gereedschap, maar ik kon het niet vinden.",
+     "tr": "Aletlerimi aradım ama bulamadım.",
+     "soru": {
+      "nl": "Wat zocht jij?",
+      "tr": "Ne arıyordun?"
+     }
+    },
+    "gelecek": {
+     "nl": "Als ik mijn gereedschap vind, repareer ik de stoel.",
+     "tr": "Aletlerimi bulursam sandalyeyi tamir edeceğim.",
+     "soru": {
+      "nl": "Wat repareer jij als je het gereedschap vindt?",
+      "tr": "Aletleri bulursan neyi tamir edeceksin?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ruim je kamer op! Hij is heel vies.",
+     "tr": "Odanı topla! Çok pis.",
+     "soru": {
+      "nl": "Hoe is de kamer?",
+      "tr": "Oda nasıl?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik heb mijn kamer opgeruimd. Nu is hij schoon.",
+     "tr": "Odamı topladım. Şimdi temiz.",
+     "soru": {
+      "nl": "Heb jij je kamer opgeruimd?",
+      "tr": "Odanı topladın mı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik ruim mijn kamer op voordat de gasten komen.",
+     "tr": "Misafirler gelmeden önce odamı toplayacağım.",
+     "soru": {
+      "nl": "Wanneer ruim jij je kamer op?",
+      "tr": "Odanı ne zaman toplayacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik heb geen zin om schoon te maken.",
+     "tr": "Temizlik yapmaya hiç hevesim yok.",
+     "soru": {
+      "nl": "Heb jij zin om schoon te maken?",
+      "tr": "Temizlik yapmaya hevesin var mı?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik had geen zin, maar ik heb het toch gedaan.",
+     "tr": "Hevesim yoktu ama yine de yaptım.",
+     "soru": {
+      "nl": "Heb jij het toch gedaan?",
+      "tr": "Yine de yaptın mı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Als ik klaar ben, ga ik lekker op de bank zitten.",
+     "tr": "Bitirince keyifle kanepeye oturacağım.",
+     "soru": {
+      "nl": "Wat ga jij doen als je klaar bent?",
+      "tr": "Bitirince ne yapacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Terwijl de wasmachine draait, doe ik de afwas.",
+     "tr": "Çamaşır makinesi çalışırken bulaşığı yıkıyorum.",
+     "soru": {
+      "nl": "Wat doe jij terwijl de wasmachine draait?",
+      "tr": "Çamaşır makinesi çalışırken ne yapıyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Terwijl de wasmachine draaide, deed ik de afwas.",
+     "tr": "Çamaşır makinesi çalışırken bulaşığı yıkıyordum.",
+     "soru": {
+      "nl": "Wat deed jij terwijl de wasmachine draaide?",
+      "tr": "Çamaşır makinesi çalışırken ne yapıyordun?"
+     }
+    },
+    "gelecek": {
+     "nl": "Terwijl de wasmachine draait, ga ik de afwas doen.",
+     "tr": "Çamaşır makinesi çalışırken bulaşığı yıkayacağım.",
+     "soru": {
+      "nl": "Wat ga jij doen terwijl de wasmachine draait?",
+      "tr": "Çamaşır makinesi çalışırken ne yapacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Kun jij me even helpen? Ik kan dit niet alleen.",
+     "tr": "Bana biraz yardım edebilir misin? Bunu tek başıma yapamıyorum.",
+     "soru": {
+      "nl": "Wat kun jij niet alleen?",
+      "tr": "Neyi tek başına yapamıyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Mijn buurman heeft me gisteren geholpen met de kast.",
+     "tr": "Komşum dün dolapla ilgili bana yardım etti.",
+     "soru": {
+      "nl": "Wie heeft jou gisteren geholpen?",
+      "tr": "Dün sana kim yardım etti?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik help hem volgende week met zijn tuin.",
+     "tr": "Gelecek hafta ben de ona bahçesinde yardım edeceğim.",
+     "soru": {
+      "nl": "Waarmee help jij hem volgende week?",
+      "tr": "Gelecek hafta ona ne konuda yardım edeceksin?"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "bolum": 31,
+  "baslik": "Doktor ve eczane",
+  "kelimeler": [
+   {
+    "nl": "de huisarts",
+    "tr": "aile hekimi"
+   },
+   {
+    "nl": "de assistente",
+    "tr": "(doktor) asistanı, sekreter"
+   },
+   {
+    "nl": "de afspraak",
+    "tr": "randevu"
+   },
+   {
+    "nl": "de klacht",
+    "tr": "şikâyet"
+   },
+   {
+    "nl": "de koorts",
+    "tr": "ateş"
+   },
+   {
+    "nl": "de hoest",
+    "tr": "öksürük"
+   },
+   {
+    "nl": "de keel",
+    "tr": "boğaz"
+   },
+   {
+    "nl": "duizelig",
+    "tr": "başı dönen"
+   },
+   {
+    "nl": "het recept",
+    "tr": "reçete"
+   },
+   {
+    "nl": "de apotheek",
+    "tr": "eczane"
+   },
+   {
+    "nl": "de pil",
+    "tr": "hap"
+   },
+   {
+    "nl": "innemen",
+    "tr": "(ilaç) almak, içmek"
+   },
+   {
+    "nl": "onderzoeken",
+    "tr": "muayene etmek"
+   },
+   {
+    "nl": "doorverwijzen",
+    "tr": "sevk etmek"
+   },
+   {
+    "nl": "de specialist",
+    "tr": "uzman doktor"
+   },
+   {
+    "nl": "beter worden",
+    "tr": "iyileşmek"
+   },
+   {
+    "nl": "ziek",
+    "tr": "hasta"
+   },
+   {
+    "nl": "en",
+    "tr": "ve"
+   },
+   {
+    "nl": "omdat",
+    "tr": "çünkü (fiil sona gider)"
+   },
+   {
+    "nl": "als",
+    "tr": "-ince, eğer"
+   },
+   {
+    "nl": "nadat",
+    "tr": "-dikten sonra"
+   },
+   {
+    "nl": "dat",
+    "tr": "ki, -dığını"
+   }
+  ],
+  "cumleler": [
+   {
+    "simdi": {
+     "nl": "Ik bel de huisarts voor een afspraak.",
+     "tr": "Randevu için aile hekimini arıyorum.",
+     "soru": {
+      "nl": "Wie bel jij?",
+      "tr": "Kimi arıyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik heb vanochtend de huisarts gebeld.",
+     "tr": "Bu sabah aile hekimini aradım.",
+     "soru": {
+      "nl": "Wie heb jij vanochtend gebeld?",
+      "tr": "Bu sabah kimi aradın?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik ga morgen vroeg de huisarts bellen.",
+     "tr": "Yarın erkenden aile hekimini arayacağım.",
+     "soru": {
+      "nl": "Wanneer ga jij de huisarts bellen?",
+      "tr": "Aile hekimini ne zaman arayacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Wat zijn uw klachten?",
+     "tr": "Şikâyetleriniz neler?",
+     "soru": {
+      "nl": "Heeft u klachten?",
+      "tr": "Şikâyetiniz var mı?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik heb sinds drie dagen hoofdpijn en koorts.",
+     "tr": "Üç gündür başım ağrıyor ve ateşim var.",
+     "soru": {
+      "nl": "Sinds wanneer heeft u koorts?",
+      "tr": "Ne zamandan beri ateşiniz var?"
+     }
+    },
+    "gelecek": {
+     "nl": "Als het niet beter wordt, moet u terugkomen.",
+     "tr": "İyileşmezse tekrar gelmeniz gerekiyor.",
+     "soru": {
+      "nl": "Wanneer moet ik terugkomen?",
+      "tr": "Ne zaman tekrar gelmem gerekiyor?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik heb pijn in mijn keel en ik hoest veel.",
+     "tr": "Boğazım ağrıyor ve çok öksürüyorum.",
+     "soru": {
+      "nl": "Waar heeft u pijn?",
+      "tr": "Neresi ağrıyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik heb de hele nacht gehoest.",
+     "tr": "Bütün gece öksürdüm.",
+     "soru": {
+      "nl": "Heeft u vannacht gehoest?",
+      "tr": "Bu gece öksürdünüz mü?"
+     }
+    },
+    "gelecek": {
+     "nl": "Met deze siroop wordt de hoest snel minder.",
+     "tr": "Bu şurupla öksürük çabuk azalır.",
+     "soru": {
+      "nl": "Wat helpt tegen de hoest?",
+      "tr": "Öksürüğe ne iyi gelir?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "De dokter onderzoekt mij nu.",
+     "tr": "Doktor şimdi beni muayene ediyor.",
+     "soru": {
+      "nl": "Wat doet de dokter nu?",
+      "tr": "Doktor şimdi ne yapıyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "De dokter heeft mij goed onderzocht.",
+     "tr": "Doktor beni iyice muayene etti.",
+     "soru": {
+      "nl": "Wat heeft de dokter gedaan?",
+      "tr": "Doktor ne yaptı?"
+     }
+    },
+    "gelecek": {
+     "nl": "De dokter gaat u zo onderzoeken.",
+     "tr": "Doktor sizi birazdan muayene edecek.",
+     "soru": {
+      "nl": "Wanneer gaat de dokter mij onderzoeken?",
+      "tr": "Doktor beni ne zaman muayene edecek?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik ben soms duizelig als ik opsta.",
+     "tr": "Ayağa kalkınca bazen başım dönüyor.",
+     "soru": {
+      "nl": "Wanneer bent u duizelig?",
+      "tr": "Ne zaman başınız dönüyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Gisteren was ik zo duizelig dat ik moest gaan zitten.",
+     "tr": "Dün başım o kadar döndü ki oturmak zorunda kaldım.",
+     "soru": {
+      "nl": "Wat gebeurde er gisteren?",
+      "tr": "Dün ne oldu?"
+     }
+    },
+    "gelecek": {
+     "nl": "U moet meer water drinken, dan wordt het beter.",
+     "tr": "Daha çok su içmelisiniz, o zaman düzelir.",
+     "soru": {
+      "nl": "Wat moet ik doen?",
+      "tr": "Ne yapmalıyım?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "De dokter schrijft een recept.",
+     "tr": "Doktor reçete yazıyor.",
+     "soru": {
+      "nl": "Wat schrijft de dokter?",
+      "tr": "Doktor ne yazıyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik heb het recept opgehaald bij de apotheek.",
+     "tr": "Reçeteyi eczaneden aldım.",
+     "soru": {
+      "nl": "Waar heb jij het recept opgehaald?",
+      "tr": "Reçeteyi nereden aldın?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik haal de medicijnen morgen bij de apotheek.",
+     "tr": "İlaçları yarın eczaneden alacağım.",
+     "soru": {
+      "nl": "Wanneer haal jij de medicijnen?",
+      "tr": "İlaçları ne zaman alacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik neem drie keer per dag een pil in.",
+     "tr": "Günde üç kez hap alıyorum.",
+     "soru": {
+      "nl": "Hoe vaak neemt u de pil in?",
+      "tr": "Hapı ne sıklıkla alıyorsunuz?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik ben vergeten mijn pil in te nemen.",
+     "tr": "Hapımı almayı unuttum.",
+     "soru": {
+      "nl": "Wat ben jij vergeten?",
+      "tr": "Neyi unuttun?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik neem de pil in na het eten.",
+     "tr": "Hapı yemekten sonra alacağım.",
+     "soru": {
+      "nl": "Wanneer neem jij de pil in?",
+      "tr": "Hapı ne zaman alacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik begrijp niet hoe ik dit moet innemen.",
+     "tr": "Bunu nasıl almam gerektiğini anlamıyorum.",
+     "soru": {
+      "nl": "Wat begrijp jij niet?",
+      "tr": "Neyi anlamıyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "De apotheker heeft het goed uitgelegd.",
+     "tr": "Eczacı bunu iyi açıkladı.",
+     "soru": {
+      "nl": "Wie heeft het uitgelegd?",
+      "tr": "Bunu kim açıkladı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Kunt u het nog een keer langzaam uitleggen?",
+     "tr": "Bir kez daha yavaşça açıklayabilir misiniz?",
+     "soru": {
+      "nl": "Wat vraag jij aan de apotheker?",
+      "tr": "Eczacıya ne soruyorsun?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "De huisarts verwijst mij door naar een specialist.",
+     "tr": "Aile hekimi beni bir uzmana sevk ediyor.",
+     "soru": {
+      "nl": "Waar verwijst de huisarts u naartoe?",
+      "tr": "Aile hekimi sizi nereye sevk ediyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik ben vorige week doorverwezen naar het ziekenhuis.",
+     "tr": "Geçen hafta hastaneye sevk edildim.",
+     "soru": {
+      "nl": "Waar bent u naartoe doorverwezen?",
+      "tr": "Nereye sevk edildiniz?"
+     }
+    },
+    "gelecek": {
+     "nl": "Over twee weken heb ik een afspraak bij de specialist.",
+     "tr": "İki hafta sonra uzmanda randevum var.",
+     "soru": {
+      "nl": "Wanneer heeft u een afspraak bij de specialist?",
+      "tr": "Uzmanda ne zaman randevunuz var?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik blijf vandaag thuis, omdat ik ziek ben.",
+     "tr": "Bugün evde kalıyorum, çünkü hastayım.",
+     "soru": {
+      "nl": "Waarom blijf jij thuis?",
+      "tr": "Neden evde kalıyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik ben gisteren thuisgebleven, omdat ik ziek was.",
+     "tr": "Dün evde kaldım, çünkü hastaydım.",
+     "soru": {
+      "nl": "Waarom ben jij gisteren thuisgebleven?",
+      "tr": "Dün neden evde kaldın?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik ga pas weer werken als ik beter ben.",
+     "tr": "Ancak iyileşince tekrar işe gideceğim.",
+     "soru": {
+      "nl": "Wanneer ga jij weer werken?",
+      "tr": "Ne zaman tekrar işe gideceksin?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik voel me al veel beter.",
+     "tr": "Kendimi şimdiden çok daha iyi hissediyorum.",
+     "soru": {
+      "nl": "Hoe voel jij je nu?",
+      "tr": "Şimdi kendini nasıl hissediyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Vorige week voelde ik me heel slecht.",
+     "tr": "Geçen hafta kendimi çok kötü hissediyordum.",
+     "soru": {
+      "nl": "Hoe voelde jij je vorige week?",
+      "tr": "Geçen hafta kendini nasıl hissediyordun?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik hoop dat ik volgende week helemaal beter ben.",
+     "tr": "Umarım gelecek hafta tamamen iyileşmiş olurum.",
+     "soru": {
+      "nl": "Wat hoop jij?",
+      "tr": "Ne umuyorsun?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Nadat ik de pil heb ingenomen, ga ik slapen.",
+     "tr": "Hapı aldıktan sonra uyuyorum.",
+     "soru": {
+      "nl": "Wat doe jij nadat je de pil hebt ingenomen?",
+      "tr": "Hapı aldıktan sonra ne yapıyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Nadat ik de pil had ingenomen, ben ik gaan slapen.",
+     "tr": "Hapı aldıktan sonra uyumaya gittim.",
+     "soru": {
+      "nl": "Wat heb jij gedaan nadat je de pil had ingenomen?",
+      "tr": "Hapı aldıktan sonra ne yaptın?"
+     }
+    },
+    "gelecek": {
+     "nl": "Nadat ik de pil heb ingenomen, ga ik meteen slapen.",
+     "tr": "Hapı aldıktan sonra hemen uyuyacağım.",
+     "soru": {
+      "nl": "Wat ga jij doen nadat je de pil hebt ingenomen?",
+      "tr": "Hapı aldıktan sonra ne yapacaksın?"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "bolum": 32,
+  "baslik": "Belediye ve resmi işler",
+  "kelimeler": [
+   {
+    "nl": "de gemeente",
+    "tr": "belediye"
+   },
+   {
+    "nl": "het gemeentehuis",
+    "tr": "belediye binası"
+   },
+   {
+    "nl": "de balie",
+    "tr": "gişe, kontuar"
+   },
+   {
+    "nl": "het loket",
+    "tr": "gişe"
+   },
+   {
+    "nl": "het formulier",
+    "tr": "form"
+   },
+   {
+    "nl": "invullen",
+    "tr": "doldurmak"
+   },
+   {
+    "nl": "ondertekenen",
+    "tr": "imzalamak"
+   },
+   {
+    "nl": "de handtekening",
+    "tr": "imza"
+   },
+   {
+    "nl": "het paspoort",
+    "tr": "pasaport"
+   },
+   {
+    "nl": "het identiteitsbewijs",
+    "tr": "kimlik belgesi"
+   },
+   {
+    "nl": "verlengen",
+    "tr": "uzatmak, yenilemek"
+   },
+   {
+    "nl": "zich inschrijven",
+    "tr": "kaydolmak, adres kaydı yaptırmak"
+   },
+   {
+    "nl": "het adres",
+    "tr": "adres"
+   },
+   {
+    "nl": "de brief",
+    "tr": "mektup"
+   },
+   {
+    "nl": "aanvragen",
+    "tr": "başvurmak, talep etmek"
+   },
+   {
+    "nl": "de toeslag",
+    "tr": "(devlet) ödeneği, yardım"
+   },
+   {
+    "nl": "de belasting",
+    "tr": "vergi"
+   },
+   {
+    "nl": "en",
+    "tr": "ve"
+   },
+   {
+    "nl": "maar",
+    "tr": "ama"
+   },
+   {
+    "nl": "dus",
+    "tr": "bu yüzden (sonra fiil gelir)"
+   },
+   {
+    "nl": "als",
+    "tr": "-ince, eğer"
+   },
+   {
+    "nl": "voordat",
+    "tr": "-meden önce"
+   },
+   {
+    "nl": "zodat",
+    "tr": "-sın diye, ki"
+   },
+   {
+    "nl": "zodra",
+    "tr": "-ir -mez"
+   },
+   {
+    "nl": "dat",
+    "tr": "ki, -dığını"
+   }
+  ],
+  "cumleler": [
+   {
+    "simdi": {
+     "nl": "Ik maak een afspraak bij de gemeente.",
+     "tr": "Belediyeden randevu alıyorum.",
+     "soru": {
+      "nl": "Waar maak jij een afspraak?",
+      "tr": "Nereden randevu alıyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik heb online een afspraak gemaakt.",
+     "tr": "İnternetten randevu aldım.",
+     "soru": {
+      "nl": "Hoe heb jij een afspraak gemaakt?",
+      "tr": "Randevuyu nasıl aldın?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik moet volgende dinsdag naar het gemeentehuis.",
+     "tr": "Gelecek salı belediye binasına gitmem gerekiyor.",
+     "soru": {
+      "nl": "Wanneer moet jij naar het gemeentehuis?",
+      "tr": "Belediye binasına ne zaman gitmen gerekiyor?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik vul het formulier in.",
+     "tr": "Formu dolduruyorum.",
+     "soru": {
+      "nl": "Wat vul jij in?",
+      "tr": "Ne dolduruyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik heb het formulier gisteren ingevuld.",
+     "tr": "Formu dün doldurdum.",
+     "soru": {
+      "nl": "Wanneer heb jij het formulier ingevuld?",
+      "tr": "Formu ne zaman doldurdun?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik vul het formulier vanavond in.",
+     "tr": "Formu bu akşam dolduracağım.",
+     "soru": {
+      "nl": "Wanneer vul jij het formulier in?",
+      "tr": "Formu ne zaman dolduracaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Waar moet ik tekenen?",
+     "tr": "Nereyi imzalamam gerekiyor?",
+     "soru": {
+      "nl": "Moet ik hier tekenen?",
+      "tr": "Buraya mı imza atmam gerekiyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik ben vergeten het formulier te ondertekenen.",
+     "tr": "Formu imzalamayı unuttum.",
+     "soru": {
+      "nl": "Wat ben jij vergeten?",
+      "tr": "Neyi unuttun?"
+     }
+    },
+    "gelecek": {
+     "nl": "Zet uw handtekening hier onderaan.",
+     "tr": "İmzanızı buraya, en alta atın.",
+     "soru": {
+      "nl": "Waar zet ik mijn handtekening?",
+      "tr": "İmzamı nereye atayım?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Mijn paspoort is bijna verlopen.",
+     "tr": "Pasaportumun süresi neredeyse doldu.",
+     "soru": {
+      "nl": "Wanneer verloopt jouw paspoort?",
+      "tr": "Pasaportunun süresi ne zaman doluyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Mijn paspoort is vorige maand verlopen.",
+     "tr": "Pasaportumun süresi geçen ay doldu.",
+     "soru": {
+      "nl": "Wanneer is jouw paspoort verlopen?",
+      "tr": "Pasaportunun süresi ne zaman doldu?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik ga mijn paspoort volgende week verlengen.",
+     "tr": "Gelecek hafta pasaportumu yenileyeceğim.",
+     "soru": {
+      "nl": "Wat ga jij volgende week verlengen?",
+      "tr": "Gelecek hafta neyi yenileyeceksin?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Neem uw identiteitsbewijs mee.",
+     "tr": "Kimlik belgenizi yanınızda getirin.",
+     "soru": {
+      "nl": "Wat moet ik meenemen?",
+      "tr": "Yanımda ne getirmeliyim?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik had mijn identiteitsbewijs niet bij me, dus ik moest terugkomen.",
+     "tr": "Kimliğim yanımda değildi, o yüzden tekrar gelmem gerekti.",
+     "soru": {
+      "nl": "Waarom moest jij terugkomen?",
+      "tr": "Neden tekrar gelmen gerekti?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik neem morgen alles mee, zodat ik niet terug hoef.",
+     "tr": "Yarın her şeyi götüreceğim, tekrar gitmek zorunda kalmayayım diye.",
+     "soru": {
+      "nl": "Wat neem jij morgen mee?",
+      "tr": "Yarın yanında ne götüreceksin?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "We zijn verhuisd, dus ik moet me inschrijven op het nieuwe adres.",
+     "tr": "Taşındık, o yüzden yeni adrese kayıt yaptırmam lazım.",
+     "soru": {
+      "nl": "Waarom moet jij je inschrijven?",
+      "tr": "Neden kayıt yaptırman gerekiyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik heb me vorige week ingeschreven bij de gemeente.",
+     "tr": "Geçen hafta belediyeye kaydımı yaptırdım.",
+     "soru": {
+      "nl": "Wanneer heb jij je ingeschreven?",
+      "tr": "Kaydını ne zaman yaptırdın?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik schrijf me in zodra we de sleutel hebben.",
+     "tr": "Anahtarı alır almaz kaydımı yaptıracağım.",
+     "soru": {
+      "nl": "Wanneer schrijf jij je in?",
+      "tr": "Kaydını ne zaman yaptıracaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik heb een brief van de gemeente gekregen, maar ik begrijp hem niet.",
+     "tr": "Belediyeden bir mektup aldım ama anlamıyorum.",
+     "soru": {
+      "nl": "Begrijp jij de brief?",
+      "tr": "Mektubu anlıyor musun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Mijn buurvrouw heeft de brief voor mij gelezen.",
+     "tr": "Komşum mektubu benim için okudu.",
+     "soru": {
+      "nl": "Wie heeft de brief gelezen?",
+      "tr": "Mektubu kim okudu?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik ga de gemeente bellen en vragen wat het betekent.",
+     "tr": "Belediyeyi arayıp ne anlama geldiğini soracağım.",
+     "soru": {
+      "nl": "Wat ga jij de gemeente vragen?",
+      "tr": "Belediyeye ne soracaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik vraag huurtoeslag aan.",
+     "tr": "Kira yardımına başvuruyorum.",
+     "soru": {
+      "nl": "Wat vraag jij aan?",
+      "tr": "Neye başvuruyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik heb vorig jaar toeslag aangevraagd.",
+     "tr": "Geçen yıl ödeneğe başvurdum.",
+     "soru": {
+      "nl": "Wat heb jij vorig jaar aangevraagd?",
+      "tr": "Geçen yıl neye başvurdun?"
+     }
+    },
+    "gelecek": {
+     "nl": "Als ik recht heb op toeslag, vraag ik het aan.",
+     "tr": "Ödeneğe hakkım varsa başvuracağım.",
+     "soru": {
+      "nl": "Wanneer vraag jij toeslag aan?",
+      "tr": "Ödeneğe hangi durumda başvuracaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik moet mijn belasting voor 1 mei invullen.",
+     "tr": "Vergi beyannamemi 1 Mayıs'tan önce doldurmam lazım.",
+     "soru": {
+      "nl": "Wanneer moet jij je belasting invullen?",
+      "tr": "Vergi beyannameni ne zamana kadar doldurman lazım?"
+     }
+    },
+    "gecmis": {
+     "nl": "Mijn zoon heeft vorig jaar mijn belasting ingevuld.",
+     "tr": "Geçen yıl vergi beyannamemi oğlum doldurdu.",
+     "soru": {
+      "nl": "Wie heeft jouw belasting ingevuld?",
+      "tr": "Vergi beyannameni kim doldurdu?"
+     }
+    },
+    "gelecek": {
+     "nl": "Dit jaar wil ik het zelf proberen.",
+     "tr": "Bu yıl kendim denemek istiyorum.",
+     "soru": {
+      "nl": "Wat wil jij dit jaar proberen?",
+      "tr": "Bu yıl ne denemek istiyorsun?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik sta in de rij voor het loket.",
+     "tr": "Gişenin önünde sırada bekliyorum.",
+     "soru": {
+      "nl": "Waar sta jij?",
+      "tr": "Nerede duruyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik heb een uur in de rij gestaan.",
+     "tr": "Bir saat sırada bekledim.",
+     "soru": {
+      "nl": "Hoe lang heb jij in de rij gestaan?",
+      "tr": "Ne kadar sırada bekledin?"
+     }
+    },
+    "gelecek": {
+     "nl": "Als ik een afspraak maak, hoef ik niet in de rij te staan.",
+     "tr": "Randevu alırsam sırada beklemem gerekmeyecek.",
+     "soru": {
+      "nl": "Wat moet jij doen om niet te wachten?",
+      "tr": "Beklememek için ne yapmalısın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Mevrouw aan de balie zegt dat het formulier niet klopt.",
+     "tr": "Gişedeki hanım formun doğru olmadığını söylüyor.",
+     "soru": {
+      "nl": "Wat zegt de mevrouw aan de balie?",
+      "tr": "Gişedeki hanım ne diyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ze zei dat ik mijn adres verkeerd had geschreven.",
+     "tr": "Adresimi yanlış yazdığımı söyledi.",
+     "soru": {
+      "nl": "Wat zei ze?",
+      "tr": "Ne dedi?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik ga het opnieuw invullen voordat ik weer kom.",
+     "tr": "Tekrar gelmeden önce yeniden dolduracağım.",
+     "soru": {
+      "nl": "Wat ga jij doen voordat je weer komt?",
+      "tr": "Tekrar gelmeden önce ne yapacaksın?"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "bolum": 33,
+  "baslik": "İş hayatı",
+  "kelimeler": [
+   {
+    "nl": "de baan",
+    "tr": "iş (kadrolu)"
+   },
+   {
+    "nl": "solliciteren",
+    "tr": "iş başvurusu yapmak"
+   },
+   {
+    "nl": "het sollicitatiegesprek",
+    "tr": "iş görüşmesi"
+   },
+   {
+    "nl": "de vacature",
+    "tr": "açık pozisyon, iş ilanı"
+   },
+   {
+    "nl": "de collega",
+    "tr": "iş arkadaşı"
+   },
+   {
+    "nl": "de baas",
+    "tr": "patron"
+   },
+   {
+    "nl": "de leidinggevende",
+    "tr": "amir, yönetici"
+   },
+   {
+    "nl": "het contract",
+    "tr": "sözleşme"
+   },
+   {
+    "nl": "de vergadering",
+    "tr": "toplantı"
+   },
+   {
+    "nl": "de pauze",
+    "tr": "mola"
+   },
+   {
+    "nl": "het rooster",
+    "tr": "(çalışma) çizelgesi"
+   },
+   {
+    "nl": "de dienst",
+    "tr": "vardiya"
+   },
+   {
+    "nl": "vrij nemen",
+    "tr": "izin almak"
+   },
+   {
+    "nl": "ontslagen worden",
+    "tr": "işten çıkarılmak"
+   },
+   {
+    "nl": "druk",
+    "tr": "yoğun"
+   },
+   {
+    "nl": "moe",
+    "tr": "yorgun"
+   },
+   {
+    "nl": "het salaris",
+    "tr": "maaş"
+   },
+   {
+    "nl": "want",
+    "tr": "çünkü (ana cümle sırası)"
+   },
+   {
+    "nl": "omdat",
+    "tr": "çünkü (fiil sona gider)"
+   },
+   {
+    "nl": "dus",
+    "tr": "bu yüzden (sonra fiil gelir)"
+   },
+   {
+    "nl": "als",
+    "tr": "-ince, eğer"
+   },
+   {
+    "nl": "toen",
+    "tr": "-dığında (geçmiş)"
+   },
+   {
+    "nl": "eerst",
+    "tr": "önce"
+   },
+   {
+    "nl": "dat",
+    "tr": "ki, -dığını"
+   }
+  ],
+  "cumleler": [
+   {
+    "simdi": {
+     "nl": "Ik zoek een nieuwe baan.",
+     "tr": "Yeni bir iş arıyorum.",
+     "soru": {
+      "nl": "Wat zoek jij?",
+      "tr": "Ne arıyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik heb vorige maand een nieuwe baan gezocht.",
+     "tr": "Geçen ay yeni bir iş aradım.",
+     "soru": {
+      "nl": "Wat heb jij vorige maand gezocht?",
+      "tr": "Geçen ay ne aradın?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik ga volgend jaar een nieuwe baan zoeken.",
+     "tr": "Gelecek yıl yeni bir iş arayacağım.",
+     "soru": {
+      "nl": "Wat ga jij volgend jaar zoeken?",
+      "tr": "Gelecek yıl ne arayacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik solliciteer op deze vacature.",
+     "tr": "Bu ilana başvuruyorum.",
+     "soru": {
+      "nl": "Waarop solliciteer jij?",
+      "tr": "Neye başvuruyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik heb op drie vacatures gesolliciteerd.",
+     "tr": "Üç ilana başvurdum.",
+     "soru": {
+      "nl": "Op hoeveel vacatures heb jij gesolliciteerd?",
+      "tr": "Kaç ilana başvurdun?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik solliciteer morgen op die baan bij de bakkerij.",
+     "tr": "Yarın fırındaki o işe başvuracağım.",
+     "soru": {
+      "nl": "Waarop solliciteer jij morgen?",
+      "tr": "Yarın neye başvuracaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik ben zenuwachtig, want ik heb een sollicitatiegesprek.",
+     "tr": "Heyecanlıyım, çünkü iş görüşmem var.",
+     "soru": {
+      "nl": "Waarom ben jij zenuwachtig?",
+      "tr": "Neden heyecanlısın?"
+     }
+    },
+    "gecmis": {
+     "nl": "Het sollicitatiegesprek ging goed.",
+     "tr": "İş görüşmesi iyi geçti.",
+     "soru": {
+      "nl": "Hoe ging het sollicitatiegesprek?",
+      "tr": "İş görüşmesi nasıl geçti?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ze bellen me volgende week of ik de baan krijg.",
+     "tr": "İşi alıp almadığımı gelecek hafta arayıp söyleyecekler.",
+     "soru": {
+      "nl": "Wanneer bellen ze jou?",
+      "tr": "Seni ne zaman arayacaklar?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik teken vandaag mijn contract.",
+     "tr": "Bugün sözleşmemi imzalıyorum.",
+     "soru": {
+      "nl": "Wat teken jij vandaag?",
+      "tr": "Bugün ne imzalıyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik heb gisteren mijn contract getekend.",
+     "tr": "Dün sözleşmemi imzaladım.",
+     "soru": {
+      "nl": "Wat heb jij gisteren getekend?",
+      "tr": "Dün ne imzaladın?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik begin op 1 februari bij mijn nieuwe werk.",
+     "tr": "1 Şubat'ta yeni işime başlayacağım.",
+     "soru": {
+      "nl": "Wanneer begin jij bij je nieuwe werk?",
+      "tr": "Yeni işine ne zaman başlayacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Mijn collega's zijn heel aardig.",
+     "tr": "İş arkadaşlarım çok nazik.",
+     "soru": {
+      "nl": "Hoe zijn jouw collega's?",
+      "tr": "İş arkadaşların nasıl?"
+     }
+    },
+    "gecmis": {
+     "nl": "Mijn collega heeft me de eerste dag alles laten zien.",
+     "tr": "İş arkadaşım ilk gün bana her şeyi gösterdi.",
+     "soru": {
+      "nl": "Wie heeft jou alles laten zien?",
+      "tr": "Sana her şeyi kim gösterdi?"
+     }
+    },
+    "gelecek": {
+     "nl": "Vrijdag gaan we met de collega's samen eten.",
+     "tr": "Cuma iş arkadaşlarıyla birlikte yemeğe gideceğiz.",
+     "soru": {
+      "nl": "Wat gaan jullie vrijdag doen?",
+      "tr": "Cuma ne yapacaksınız?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "We hebben om tien uur een vergadering.",
+     "tr": "Saat onda toplantımız var.",
+     "soru": {
+      "nl": "Hoe laat hebben jullie een vergadering?",
+      "tr": "Saat kaçta toplantınız var?"
+     }
+    },
+    "gecmis": {
+     "nl": "De vergadering duurde twee uur, dus ik was moe.",
+     "tr": "Toplantı iki saat sürdü, o yüzden yoruldum.",
+     "soru": {
+      "nl": "Hoe lang duurde de vergadering?",
+      "tr": "Toplantı ne kadar sürdü?"
+     }
+    },
+    "gelecek": {
+     "nl": "Na de vergadering ga ik pauze nemen.",
+     "tr": "Toplantıdan sonra mola vereceğim.",
+     "soru": {
+      "nl": "Wat ga jij na de vergadering doen?",
+      "tr": "Toplantıdan sonra ne yapacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik heb het deze week heel druk op mijn werk.",
+     "tr": "Bu hafta işte çok yoğunum.",
+     "soru": {
+      "nl": "Heb jij het druk?",
+      "tr": "Yoğun musun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Vorige week had ik het ook heel druk.",
+     "tr": "Geçen hafta da çok yoğundum.",
+     "soru": {
+      "nl": "Had jij het vorige week druk?",
+      "tr": "Geçen hafta yoğun muydun?"
+     }
+    },
+    "gelecek": {
+     "nl": "Volgende week wordt het rustiger.",
+     "tr": "Gelecek hafta daha sakin olacak.",
+     "soru": {
+      "nl": "Hoe wordt het volgende week?",
+      "tr": "Gelecek hafta nasıl olacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Wat staat er op het rooster? Ik heb deze week twee avonddiensten.",
+     "tr": "Çizelgede ne var? Bu hafta iki akşam vardiyam var.",
+     "soru": {
+      "nl": "Hoeveel avonddiensten heb jij?",
+      "tr": "Kaç akşam vardiyan var?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik heb gisteren een late dienst gehad.",
+     "tr": "Dün geç vardiyadaydım.",
+     "soru": {
+      "nl": "Wat voor dienst had jij gisteren?",
+      "tr": "Dün hangi vardiyadaydın?"
+     }
+    },
+    "gelecek": {
+     "nl": "Morgen heb ik een vroege dienst, dus ik ga vroeg slapen.",
+     "tr": "Yarın erken vardiyam var, o yüzden erken yatacağım.",
+     "soru": {
+      "nl": "Waarom ga jij vroeg slapen?",
+      "tr": "Neden erken yatacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik vraag mijn leidinggevende of ik vrij mag nemen.",
+     "tr": "Amirime izin alıp alamayacağımı soruyorum.",
+     "soru": {
+      "nl": "Wat vraag jij aan je leidinggevende?",
+      "tr": "Amirine ne soruyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik heb een week vrij genomen.",
+     "tr": "Bir hafta izin aldım.",
+     "soru": {
+      "nl": "Hoeveel vrij heb jij genomen?",
+      "tr": "Ne kadar izin aldın?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik neem in de zomer drie weken vrij.",
+     "tr": "Yazın üç hafta izin alacağım.",
+     "soru": {
+      "nl": "Wanneer neem jij vrij?",
+      "tr": "Ne zaman izin alacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Mijn baas zegt dat ik goed werk.",
+     "tr": "Patronum iyi çalıştığımı söylüyor.",
+     "soru": {
+      "nl": "Wat zegt jouw baas?",
+      "tr": "Patronun ne diyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Mijn baas zei dat ik meer salaris krijg.",
+     "tr": "Patronum daha fazla maaş alacağımı söyledi.",
+     "soru": {
+      "nl": "Wat zei jouw baas?",
+      "tr": "Patronun ne dedi?"
+     }
+    },
+    "gelecek": {
+     "nl": "Vanaf volgende maand krijg ik meer salaris.",
+     "tr": "Gelecek aydan itibaren daha çok maaş alacağım.",
+     "soru": {
+      "nl": "Wanneer krijg jij meer salaris?",
+      "tr": "Ne zamandan itibaren daha çok maaş alacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Mijn vriend is bang dat hij ontslagen wordt.",
+     "tr": "Arkadaşım işten çıkarılmaktan korkuyor.",
+     "soru": {
+      "nl": "Waar is jouw vriend bang voor?",
+      "tr": "Arkadaşın neyden korkuyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Vorig jaar is hij ontslagen, omdat het bedrijf failliet ging.",
+     "tr": "Geçen yıl şirket iflas ettiği için işten çıkarıldı.",
+     "soru": {
+      "nl": "Waarom is hij ontslagen?",
+      "tr": "Neden işten çıkarıldı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Hij hoopt dat hij snel weer werk vindt.",
+     "tr": "Yakında yeniden iş bulmayı umuyor.",
+     "soru": {
+      "nl": "Wat hoopt hij?",
+      "tr": "Ne umuyor?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Als ik thuiskom, ben ik altijd moe.",
+     "tr": "Eve geldiğimde hep yorgun oluyorum.",
+     "soru": {
+      "nl": "Hoe ben jij als je thuiskomt?",
+      "tr": "Eve geldiğinde nasıl oluyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Toen ik gisteren thuiskwam, ben ik meteen gaan slapen.",
+     "tr": "Dün eve geldiğimde hemen uyudum.",
+     "soru": {
+      "nl": "Wat deed jij toen je gisteren thuiskwam?",
+      "tr": "Dün eve geldiğinde ne yaptın?"
+     }
+    },
+    "gelecek": {
+     "nl": "Als ik vanavond thuiskom, ga ik eerst douchen.",
+     "tr": "Bu akşam eve gelince önce duş alacağım.",
+     "soru": {
+      "nl": "Wat ga jij doen als je vanavond thuiskomt?",
+      "tr": "Bu akşam eve gelince ne yapacaksın?"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "bolum": 34,
+  "baslik": "Fikir ve düşünce",
+  "kelimeler": [
+   {
+    "nl": "denken",
+    "tr": "düşünmek, sanmak"
+   },
+   {
+    "nl": "vinden",
+    "tr": "(fikir olarak) bulmak, düşünmek"
+   },
+   {
+    "nl": "het eens zijn",
+    "tr": "aynı fikirde olmak"
+   },
+   {
+    "nl": "de mening",
+    "tr": "fikir, görüş"
+   },
+   {
+    "nl": "geloven",
+    "tr": "inanmak, sanmak"
+   },
+   {
+    "nl": "hopen",
+    "tr": "ummak"
+   },
+   {
+    "nl": "twijfelen",
+    "tr": "tereddüt etmek, emin olamamak"
+   },
+   {
+    "nl": "zeker",
+    "tr": "emin"
+   },
+   {
+    "nl": "beslissen",
+    "tr": "karar vermek"
+   },
+   {
+    "nl": "het idee",
+    "tr": "fikir"
+   },
+   {
+    "nl": "onthouden",
+    "tr": "aklında tutmak"
+   },
+   {
+    "nl": "vergeten",
+    "tr": "unutmak"
+   },
+   {
+    "nl": "zich herinneren",
+    "tr": "hatırlamak"
+   },
+   {
+    "nl": "eerlijk",
+    "tr": "dürüst, açıkça"
+   },
+   {
+    "nl": "belangrijk",
+    "tr": "önemli"
+   },
+   {
+    "nl": "gelijk hebben",
+    "tr": "haklı olmak"
+   },
+   {
+    "nl": "en",
+    "tr": "ve"
+   },
+   {
+    "nl": "maar",
+    "tr": "ama"
+   },
+   {
+    "nl": "want",
+    "tr": "çünkü (ana cümle sırası)"
+   },
+   {
+    "nl": "als",
+    "tr": "-ince, eğer"
+   },
+   {
+    "nl": "toen",
+    "tr": "-dığında (geçmiş)"
+   },
+   {
+    "nl": "eerst",
+    "tr": "önce"
+   },
+   {
+    "nl": "zodat",
+    "tr": "-sın diye, ki"
+   },
+   {
+    "nl": "dat",
+    "tr": "ki, -dığını"
+   }
+  ],
+  "cumleler": [
+   {
+    "simdi": {
+     "nl": "Wat vind jij van dit huis?",
+     "tr": "Bu ev hakkında ne düşünüyorsun?",
+     "soru": {
+      "nl": "Vind jij het huis mooi?",
+      "tr": "Evi güzel buluyor musun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Wat vond jij van de film gisteren?",
+     "tr": "Dünkü film hakkında ne düşündün?",
+     "soru": {
+      "nl": "Vond jij de film goed?",
+      "tr": "Filmi beğendin mi?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik zeg het je morgen, als ik er goed over heb nagedacht.",
+     "tr": "Yarın söylerim, üzerine iyice düşündükten sonra.",
+     "soru": {
+      "nl": "Wanneer zeg jij het?",
+      "tr": "Ne zaman söyleyeceksin?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik denk dat het morgen gaat regenen.",
+     "tr": "Bence yarın yağmur yağacak.",
+     "soru": {
+      "nl": "Wat denk jij?",
+      "tr": "Sen ne düşünüyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik dacht dat het gisteren zou regenen, maar het was droog.",
+     "tr": "Dün yağmur yağacak sanmıştım ama kuru geçti.",
+     "soru": {
+      "nl": "Wat dacht jij gisteren?",
+      "tr": "Dün ne sanmıştın?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik denk dat het volgende week warmer wordt.",
+     "tr": "Bence gelecek hafta hava ısınacak.",
+     "soru": {
+      "nl": "Hoe wordt het volgende week, denk jij?",
+      "tr": "Sence gelecek hafta hava nasıl olacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik ben het met je eens.",
+     "tr": "Seninle aynı fikirdeyim.",
+     "soru": {
+      "nl": "Ben jij het met mij eens?",
+      "tr": "Benimle aynı fikirde misin?"
+     }
+    },
+    "gecmis": {
+     "nl": "Eerst was ik het niet met hem eens, maar nu wel.",
+     "tr": "Önce onunla aynı fikirde değildim ama şimdi öyleyim.",
+     "soru": {
+      "nl": "Was jij het eerst met hem eens?",
+      "tr": "Önce onunla aynı fikirde miydin?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik denk niet dat zij het met ons eens zal zijn.",
+     "tr": "Onun bizimle aynı fikirde olacağını sanmıyorum.",
+     "soru": {
+      "nl": "Zal zij het met ons eens zijn?",
+      "tr": "O bizimle aynı fikirde olacak mı?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Je hebt gelijk.",
+     "tr": "Haklısın.",
+     "soru": {
+      "nl": "Heb ik gelijk?",
+      "tr": "Haklı mıyım?"
+     }
+    },
+    "gecmis": {
+     "nl": "Je had gelijk, het was te duur.",
+     "tr": "Haklıydın, çok pahalıydı.",
+     "soru": {
+      "nl": "Had ik gelijk?",
+      "tr": "Haklı mıydım?"
+     }
+    },
+    "gelecek": {
+     "nl": "Je zult zien dat ik gelijk heb.",
+     "tr": "Haklı olduğumu göreceksin.",
+     "soru": {
+      "nl": "Wat zal ik zien?",
+      "tr": "Ne göreceğim?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik twijfel nog. Ik weet het niet zeker.",
+     "tr": "Hâlâ kararsızım. Emin değilim.",
+     "soru": {
+      "nl": "Weet jij het zeker?",
+      "tr": "Emin misin?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik twijfelde lang, maar toen heb ik ja gezegd.",
+     "tr": "Uzun süre tereddüt ettim ama sonra evet dedim.",
+     "soru": {
+      "nl": "Wat heb jij uiteindelijk gezegd?",
+      "tr": "Sonunda ne dedin?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik beslis morgen, want ik wil er een nacht over slapen.",
+     "tr": "Yarın karar vereceğim, çünkü bir gece üzerine düşünmek istiyorum.",
+     "soru": {
+      "nl": "Wanneer beslis jij?",
+      "tr": "Ne zaman karar vereceksin?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik heb een goed idee!",
+     "tr": "Güzel bir fikrim var!",
+     "soru": {
+      "nl": "Wat is jouw idee?",
+      "tr": "Fikrin ne?"
+     }
+    },
+    "gecmis": {
+     "nl": "Wie had dat idee?",
+     "tr": "O fikir kimindi?",
+     "soru": {
+      "nl": "Was het jouw idee?",
+      "tr": "Senin fikrin miydi?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik vertel je mijn idee als we elkaar zien.",
+     "tr": "Görüşünce sana fikrimi anlatacağım.",
+     "soru": {
+      "nl": "Wanneer vertel jij je idee?",
+      "tr": "Fikrini ne zaman anlatacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik kan zijn naam niet onthouden.",
+     "tr": "Adını aklımda tutamıyorum.",
+     "soru": {
+      "nl": "Wat kun jij niet onthouden?",
+      "tr": "Neyi aklında tutamıyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik ben zijn naam weer vergeten.",
+     "tr": "Adını yine unuttum.",
+     "soru": {
+      "nl": "Wat ben jij vergeten?",
+      "tr": "Neyi unuttun?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik schrijf het op, zodat ik het niet vergeet.",
+     "tr": "Unutmayayım diye yazacağım.",
+     "soru": {
+      "nl": "Waarom schrijf jij het op?",
+      "tr": "Neden yazıyorsun?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Herinner jij je onze eerste dag in Nederland?",
+     "tr": "Hollanda'daki ilk günümüzü hatırlıyor musun?",
+     "soru": {
+      "nl": "Wat herinner jij je?",
+      "tr": "Neyi hatırlıyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Toen we aankwamen, regende het en was het koud.",
+     "tr": "Geldiğimizde yağmur yağıyordu ve soğuktu.",
+     "soru": {
+      "nl": "Hoe was het weer toen jullie aankwamen?",
+      "tr": "Geldiğinizde hava nasıldı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Dat zal ik nooit vergeten.",
+     "tr": "Bunu asla unutmayacağım.",
+     "soru": {
+      "nl": "Wat zal jij nooit vergeten?",
+      "tr": "Neyi asla unutmayacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik hoop dat je snel beter wordt.",
+     "tr": "Umarım çabuk iyileşirsin.",
+     "soru": {
+      "nl": "Wat hoop jij?",
+      "tr": "Ne umuyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik hoopte dat je zou komen.",
+     "tr": "Geleceğini umuyordum.",
+     "soru": {
+      "nl": "Wat hoopte jij?",
+      "tr": "Ne umuyordun?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik hoop dat we elkaar volgend jaar weer zien.",
+     "tr": "Umarım gelecek yıl yine görüşürüz.",
+     "soru": {
+      "nl": "Wat hoop jij voor volgend jaar?",
+      "tr": "Gelecek yıl için ne umuyorsun?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Eerlijk gezegd begrijp ik je niet.",
+     "tr": "Açıkçası seni anlamıyorum.",
+     "soru": {
+      "nl": "Begrijp jij mij?",
+      "tr": "Beni anlıyor musun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Eerlijk gezegd begreep ik er niets van.",
+     "tr": "Açıkçası ondan hiçbir şey anlamadım.",
+     "soru": {
+      "nl": "Begreep jij het?",
+      "tr": "Anladın mı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Leg het me nog eens uit, dan begrijp ik het misschien.",
+     "tr": "Bana bir daha anlat, belki o zaman anlarım.",
+     "soru": {
+      "nl": "Wat moet ik doen?",
+      "tr": "Ne yapmalıyım?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Het is belangrijk dat je elke dag Nederlands luistert.",
+     "tr": "Her gün Hollandaca dinlemen önemli.",
+     "soru": {
+      "nl": "Wat is belangrijk?",
+      "tr": "Ne önemli?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik wist niet dat het zo belangrijk was.",
+     "tr": "Bunun bu kadar önemli olduğunu bilmiyordum.",
+     "soru": {
+      "nl": "Wist jij dat het belangrijk was?",
+      "tr": "Önemli olduğunu biliyor muydun?"
+     }
+    },
+    "gelecek": {
+     "nl": "Als ik elke dag luister, spreek ik over een jaar goed Nederlands.",
+     "tr": "Her gün dinlersem bir yıl sonra iyi Hollandaca konuşacağım.",
+     "soru": {
+      "nl": "Hoe spreek jij over een jaar Nederlands?",
+      "tr": "Bir yıl sonra nasıl Hollandaca konuşacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik geloof niet dat hij de waarheid zegt.",
+     "tr": "Doğruyu söylediğine inanmıyorum.",
+     "soru": {
+      "nl": "Geloof jij hem?",
+      "tr": "Ona inanıyor musun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik geloofde hem eerst, maar hij loog.",
+     "tr": "Önce ona inandım ama yalan söyledi.",
+     "soru": {
+      "nl": "Geloofde jij hem eerst?",
+      "tr": "Önce ona inandın mı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik geloof hem pas als ik het zelf zie.",
+     "tr": "Ancak kendi gözümle görünce ona inanacağım.",
+     "soru": {
+      "nl": "Wanneer geloof jij hem?",
+      "tr": "Ona ne zaman inanacaksın?"
+     }
+    }
+   }
+  ]
  }
 ]
