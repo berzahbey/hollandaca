@@ -16,12 +16,12 @@ import time
 from contextlib import asynccontextmanager
 from pathlib import Path
 
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, Request
 from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 
-from . import news
+from . import books, news
 from .tts import NL_VOICES, TR_VOICES, TTS
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(name)s %(message)s")
@@ -43,6 +43,7 @@ DEFAULT_SETTINGS = {
 
 tts = TTS(DATA)
 NEWS_DIR = DATA / "news"
+library = books.Library(DATA)
 status = {"pregen": "bekliyor", "news": "bekliyor"}
 
 
@@ -155,6 +156,23 @@ def news_playlist(news_id: str, rnd: int) -> list[dict]:
             else:
                 parts += [nl(c["nl"]), pause(1200)]
             items.append({"id": f"h{h}-{i}", "parts": parts})
+    return items
+
+
+def book_playlist(bid: str, part: int, rnd: int) -> list[dict]:
+    """1. tur cümle cümle (Hollandaca, Türkçe, yavaş Hollandaca);
+    sonraki turlar: önce parçanın tamamı akıcı Hollandaca, sonra cümle cümle."""
+    cs = library.part(bid, part)
+    items = []
+    if rnd > 0:
+        full = []
+        for c in cs:
+            full += [nl(c["nl"]), pause(450)]
+        items.append({"id": "tam", "parts": full + [pause(2000)]})
+    for i, c in enumerate(cs):
+        parts = [nl(c["nl"]), pause(800), tr(c["tr"]), pause(800)]
+        parts += [nl(c["nl"], True), pause(1500)] if rnd == 0 else [nl(c["nl"]), pause(1200)]
+        items.append({"id": f"c{i}", "parts": parts})
     return items
 
 
@@ -360,6 +378,67 @@ def api_news_refresh():
                      daemon=True).start()
     status["news"] = "hazırlanıyor"
     return {"ok": True}
+
+
+@app.get("/api/books")
+def api_books():
+    return {"list": library.all(), "state": meta_get("book_state", None)}
+
+
+@app.get("/api/book_round")
+def api_book_round(id: str, part: int, round: int, gap: float = 1.0):
+    if round < 0 or not 0.3 <= gap <= 3:
+        raise HTTPException(400, "geçersiz")
+    try:
+        items = book_playlist(id, part, round)
+    except FileNotFoundError:
+        raise HTTPException(404, "kitap ya da parça yok")
+    except Exception as e:
+        log.exception("book")
+        raise HTTPException(503, f"kitap hazırlanamadı: {e}")
+    # sonraki parçanın çevirisini arka planda hazırla
+    threading.Thread(target=lambda: _safe(library.part, id, part + 1), daemon=True).start()
+    try:
+        path, starts = render(items, f"book-{Path(id).name}-{part}-{round}", gap)
+    except Exception as e:
+        log.exception("book round")
+        raise HTTPException(503, f"ses hazırlanamadı: {e}")
+    return {"url": f"api/round_audio/{path.name}", "starts": starts}
+
+
+def _safe(fn, *a):
+    try:
+        fn(*a)
+    except Exception:
+        pass
+
+
+class BookState(BaseModel):
+    id: str
+    part: int
+    round: int
+    index: int
+
+
+@app.post("/api/book_state")
+def api_book_state(st: BookState):
+    meta_set("book_state", st.model_dump())
+    return st
+
+
+@app.post("/api/books/upload")
+async def api_book_upload(name: str, request: Request):
+    data = await request.body()
+    if not data or len(data) > 100 * 1024 * 1024:
+        raise HTTPException(400, "dosya boş ya da çok büyük")
+    try:
+        bid = library.save_upload(name, data)
+        info = library.index(bid)
+    except ValueError as e:
+        raise HTTPException(400, str(e))
+    except Exception as e:
+        raise HTTPException(400, f"kitap okunamadı: {e}")
+    return {"id": bid, "baslik": info["baslik"], "parca_sayisi": info["parca_sayisi"]}
 
 
 @app.get("/api/round_audio/{name}")

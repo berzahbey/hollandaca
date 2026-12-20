@@ -2,3 +2,4 @@ fastapi==0.168.3
 uvicorn[standard]==0.58.0
 piper-tts==1.9.2
 edge-tts==7.4.2
+pypdf==7.4.2

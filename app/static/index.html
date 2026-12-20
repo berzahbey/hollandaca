@@ -29,6 +29,9 @@
   #next { background:#2b4a7a; flex:2; }
   #modes button.on { background:#2b4a7a; }
   [hidden] { display:none !important; }
+  #bookbar { display:flex; gap:10px; }
+  #bookbar select { flex:1; max-width:none; padding:12px; }
+  .upload { background:var(--card); border-radius:10px; padding:12px; white-space:nowrap; }
   details { background:var(--card); border-radius:14px; padding:12px; color:var(--muted); }
   details label { display:flex; justify-content:space-between; align-items:center; gap:10px; margin:10px 0; color:var(--fg); }
   select { font-size:16px; background:var(--bg); color:var(--fg); border:1px solid #333; border-radius:8px; padding:6px; max-width:62%; }
@@ -37,7 +40,12 @@
 <body>
 <div class="row" id="modes">
   <button id="m_les" class="on">Dersler</button>
-  <button id="m_news">Bugünün haberleri</button>
+  <button id="m_news">Haberler</button>
+  <button id="m_book">Kitaplar</button>
+</div>
+<div id="bookbar" hidden>
+  <select id="bookSel"></select>
+  <label class="upload">+ Kitap yükle<input id="bookFile" type="file" accept=".epub,.pdf,.txt" hidden></label>
 </div>
 <div id="title">
   <div class="no" id="no">Yükleniyor…</div>
@@ -68,17 +76,27 @@ const $ = (id) => document.getElementById(id);
 const audio = $("audio");
 const local = Object.assign({ rate: "1", gap: "1" }, JSON.parse(localStorage.getItem("hl2") || "{}"));
 let st = null, playing = false, cur = null, nextRound = null;
-let mode = "les", lesSt = null, newsSt = null;  // dersler / haberler ayrı ilerler
+let mode = "les", lesSt = null, newsSt = null, bookSt = null, bookList = [];  // dersler / haberler ayrı ilerler
 
 // Bir tur = tek MP3 (aralar dahil). iPhone kilitliyken de kesintisiz çalar.
 async function getRound(lesson, round) {
-  const r = await fetch(mode === "news"
-    ? `api/news_round?id=${encodeURIComponent(lesson)}&round=${round}&gap=${local.gap}`
-    : `api/round?lesson=${lesson}&round=${round}&gap=${local.gap}`);
+  let url = `api/round?lesson=${lesson}&round=${round}&gap=${local.gap}`;
+  if (mode === "news") url = `api/news_round?id=${encodeURIComponent(lesson)}&round=${round}&gap=${local.gap}`;
+  if (mode === "book") {  // lesson = "kitapId|parça"
+    const [id, part] = String(lesson).split("|");
+    url = `api/book_round?id=${id}&part=${part}&round=${round}&gap=${local.gap}`;
+  }
+  const r = await fetch(url);
   if (!r.ok) throw new Error((await r.json()).detail || r.status);
   return { lesson, round, ...(await r.json()) };
 }
 function save() {
+  if (mode === "book") {
+    const [id, part] = String(st.lesson).split("|");
+    fetch("api/book_state", { method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ id, part: Number(part), round: st.round, index: st.index }) });
+    return;
+  }
   if (mode === "news") {
     fetch("api/news_state", { method: "POST", headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ id: st.lesson, round: st.round, index: st.index }) });
@@ -89,6 +107,19 @@ function save() {
 }
 function show(msg) {
   $("prev").parentElement.hidden = mode === "news";
+  $("bookbar").hidden = mode !== "book";
+  if (mode === "book") {
+    const part = Number(String(st.lesson).split("|")[1]);
+    $("no").textContent = `Parça ${part} / ${st.parca_sayisi}`;
+    $("name").textContent = st.baslik;
+    $("sub").textContent = msg || (st.round === 0 ? "1. tur (cümle cümle)" : `${st.round + 1}. tur (önce parçanın tamamı)`);
+    $("prev").disabled = part <= 1;
+    $("next").disabled = part >= st.parca_sayisi;
+    $("prev").textContent = "← Önceki parça";
+    $("next").textContent = part >= st.parca_sayisi ? "Kitap bitti" : "Sonraki parça →";
+    return;
+  }
+  $("prev").textContent = "← Önceki";
   if (mode === "news") {
     $("no").textContent = "Haber dinleme";
     $("name").textContent = st.baslik;
@@ -147,6 +178,7 @@ audio.addEventListener("ended", () => {
   } else if (playing) start();
 });
 function setPlaying(on) {
+  if (on && !st) return;
   playing = on;
   $("play").classList.toggle("on", on);
   $("play").innerHTML = on ? "❚❚<small>Durdur</small>" : "▶<small>Devam et</small>";
@@ -160,24 +192,40 @@ $("play").onclick = () => setPlaying(!playing);
 async function changeLesson(dir) {
   const wasPlaying = playing;
   setPlaying(false);
-  const r = await (await fetch(`api/lesson/${dir}`, { method: "POST" })).json();
-  st = { ...st, ...r };
+  if (mode === "book") {
+    const [id, part] = String(st.lesson).split("|");
+    const np = Math.min(Math.max(1, Number(part) + (dir === "next" ? 1 : -1)), st.parca_sayisi);
+    st = { ...st, lesson: `${id}|${np}`, round: 0, index: 0 };
+    save();
+  } else {
+    const r = await (await fetch(`api/lesson/${dir}`, { method: "POST" })).json();
+    st = { ...st, ...r };
+  }
   cur = null; nextRound = null; show();
   if (wasPlaying || dir === "next") setPlaying(true);
 }
 $("next").onclick = () => {
-  if (confirm(`Bölüm ${st.lesson + 1}'e geçilsin mi?`)) changeLesson("next");
+  if (mode === "book" || confirm(`Bölüm ${st.lesson + 1}'e geçilsin mi?`)) changeLesson("next");
 };
 $("prev").onclick = () => changeLesson("prev");
 
 async function switchMode(m) {
   if (m === mode) return;
   setPlaying(false);
-  if (mode === "les") lesSt = st; else newsSt = st;
+  if (mode === "les") lesSt = st; else if (mode === "news") newsSt = st; else bookSt = st;
+  if (m === "book" && !(await loadBooks())) {
+    mode = "book"; st = null; cur = null;
+    markModes();
+    $("bookbar").hidden = false; $("prev").parentElement.hidden = true;
+    $("no").textContent = "Kitaplar"; $("name").textContent = "Henüz kitap yok";
+    $("sub").textContent = "Hollandaca bir EPUB ya da TXT yükleyin.";
+    return;
+  }
   if (m === "news") {
     const n = await (await fetch("api/news")).json();
     if (!n.list.length) {
-      show(`Haberler henüz hazır değil (${n.status}). Biraz sonra tekrar deneyin.`);
+      $("no").textContent = "Haber dinleme"; $("name").textContent = "";
+      $("sub").textContent = `Haberler henüz hazır değil (${n.status}). Biraz sonra tekrar deneyin.`;
       return;
     }
     const today = n.list[0];
@@ -186,15 +234,58 @@ async function switchMode(m) {
       baslik: today.baslik, adet: today.haberler.length };
   }
   mode = m;
-  st = m === "news" ? newsSt : lesSt;
+  st = m === "news" ? newsSt : m === "book" ? bookSt : lesSt;
   cur = null; nextRound = null;
-  $("m_les").classList.toggle("on", m === "les");
-  $("m_news").classList.toggle("on", m === "news");
+  markModes();
   $("play").innerHTML = "▶<small>Dinlemeye başla</small>";
   show();
 }
 $("m_les").onclick = () => switchMode("les");
 $("m_news").onclick = () => switchMode("news");
+$("m_book").onclick = () => switchMode("book");
+function markModes() {
+  for (const [id, m] of [["m_les", "les"], ["m_news", "news"], ["m_book", "book"]])
+    $(id).classList.toggle("on", mode === m);
+}
+
+// ------------------------------------------------------------------ kitaplar
+function bookState(b, saved) {
+  const same = saved && saved.id === b.id;
+  return { lesson: `${b.id}|${same ? saved.part : 1}`, round: same ? saved.round : 0,
+    index: same ? saved.index : 0, baslik: b.baslik, parca_sayisi: b.parca_sayisi };
+}
+async function loadBooks(selectId) {
+  const r = await (await fetch("api/books")).json();
+  bookList = r.list.filter((b) => b.parca_sayisi > 0);
+  $("bookSel").innerHTML = "";
+  for (const b of bookList) $("bookSel").add(new Option(`${b.baslik} (${b.parca_sayisi} parça)`, b.id));
+  if (!bookList.length) return false;
+  const want = selectId || (bookSt && String(bookSt.lesson).split("|")[0]) || (r.state && r.state.id);
+  const b = bookList.find((x) => x.id === want) || bookList[0];
+  $("bookSel").value = b.id;
+  if (!bookSt || String(bookSt.lesson).split("|")[0] !== b.id) bookSt = bookState(b, r.state);
+  return true;
+}
+$("bookSel").onchange = async (e) => {
+  setPlaying(false);
+  const r = await (await fetch("api/books")).json();
+  const b = bookList.find((x) => x.id === e.target.value);
+  st = bookSt = bookState(b, r.state);
+  cur = null; nextRound = null; save(); show();
+};
+$("bookFile").onchange = async (e) => {
+  const f = e.target.files[0];
+  if (!f) return;
+  $("sub").textContent = "Kitap yükleniyor…";
+  const r = await fetch(`api/books/upload?name=${encodeURIComponent(f.name)}`, { method: "POST", body: f });
+  const j = await r.json();
+  if (!r.ok) { $("sub").textContent = `Yüklenemedi: ${j.detail}`; return; }
+  setPlaying(false);
+  bookSt = null;
+  await loadBooks(j.id);
+  mode = "book"; st = bookSt; cur = null; nextRound = null; markModes(); save(); show();
+  e.target.value = "";
+};
 
 if ("mediaSession" in navigator) {
   navigator.mediaSession.metadata = new MediaMetadata({ title: "Hollandaca dinle", artist: "Bölüm dersleri" });

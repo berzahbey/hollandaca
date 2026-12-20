@@ -24,6 +24,14 @@ Sonraki turlarda önce haberin tamamı akıcı Hollandaca okunur (gerçek haber 
 Haberler her sabah kendiliğinden hazırlanır. Çeviri için `OLLAMA_URL` verilirse sunucudaki yerel
 yapay zekâ kullanılır, verilmezse Google'ın ücretsiz çevirisi.
 
+## Kitaplar
+
+**"Kitaplar"** bölümünden telefonla EPUB, PDF ya da TXT kitap yükleyin (en temizi EPUB).
+Kitaplar `/DATA/AppData/hollandaca/boeken` klasörüne de doğrudan konabilir.
+Türkçe kitaplar cümle cümle Hollandacaya çevrilir; Hollandaca kitaplar Türkçeye. Kitap 20 cümlelik
+parçalara bölünür. 1. tur cümle cümle: Hollandaca → Türkçe → yavaş Hollandaca; sonraki turlarda
+önce parçanın tamamı Hollandaca, sonra cümle cümle. "Sonraki parça" ile ilerlersiniz, kaldığı yer saklanır.
+
 ## Neler kullanılıyor (hepsi ücretsiz, açık kaynak)
 
 | Parça | Ne işe yarar |

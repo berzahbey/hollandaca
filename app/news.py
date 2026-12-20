@@ -65,13 +65,17 @@ def fetch_articles(feed_url: str) -> list[dict]:
     return items
 
 
-def translate(text: str) -> str:
+LANG_NAMES = {"nl": "Dutch", "tr": "Turkish"}
+
+
+def translate(text: str, src: str = "nl", tgt: str = "tr") -> str:
     if OLLAMA_URL:
         try:
             body = json.dumps({
                 "model": OLLAMA_MODEL, "stream": False,
-                "prompt": ("Translate this Dutch sentence into simple, natural Turkish. "
-                           "Reply with only the Turkish translation.\n\n" + text),
+                "prompt": (f"Translate this {LANG_NAMES[src]} sentence into simple, natural "
+                           f"{LANG_NAMES[tgt]}. Reply with only the {LANG_NAMES[tgt]} translation."
+                           "\n\n" + text),
                 "options": {"temperature": 0.1},
             }).encode()
             r = json.loads(_get(OLLAMA_URL + "/api/generate", timeout=120, data=body,
@@ -81,7 +85,7 @@ def translate(text: str) -> str:
                 return out
         except Exception as e:
             log.warning("ollama çeviri hatası: %s", e)
-    url = ("https://translate.googleapis.com/translate_a/single?client=gtx&sl=nl&tl=tr&dt=t&q="
+    url = (f"https://translate.googleapis.com/translate_a/single?client=gtx&sl={src}&tl={tgt}&dt=t&q="
            + urllib.parse.quote(text))
     data = json.loads(_get(url))
     return "".join(seg[0] for seg in data[0] if seg and seg[0]).strip()
