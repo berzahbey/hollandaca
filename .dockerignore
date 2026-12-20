@@ -1,0 +1,4 @@
+.git
+*.pdf
+*.rtf
+__pycache__

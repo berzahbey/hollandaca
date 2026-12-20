@@ -1,0 +1,23 @@
+# ZimaOS: App Store > "+" > Install a customized app > Import > bu dosyayı yapıştırın.
+name: hollandaca
+services:
+  hollandaca:
+    image: ghcr.io/berzahbey/hollandaca:latest
+    container_name: hollandaca
+    restart: unless-stopped
+    ports:
+      - "8090:8090"
+    volumes:
+      - /DATA/AppData/hollandaca:/data
+    environment:
+      TZ: Europe/Amsterdam
+      NEW_PER_DAY: "15"
+      NL_VOICE: nl_NL-mls-medium
+      TR_VOICE: tr_TR-dfki-medium
+    x-casaos:
+      title:
+        en_us: Hollandaca
+      category: Education
+      port_map: "8090"
+      scheme: http
+      index: /

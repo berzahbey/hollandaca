@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#111418">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.json">
+<title>Hollandaca dinle</title>
+<style>
+  :root { --bg:#111418; --fg:#e8eaed; --muted:#8a9099; --no:#c0392b; --yes:#1e8e4f; --acc:#3b82f6; }
+  * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  html,body { margin:0; height:100%; background:var(--bg); color:var(--fg);
+    font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
+  body { display:flex; flex-direction:column; }
+  header { display:flex; gap:6px; padding:10px; padding-top:max(10px,env(safe-area-inset-top)); }
+  header button { flex:1; padding:12px 4px; font-size:15px; border:0; border-radius:10px;
+    background:#1f242b; color:var(--fg); }
+  header button.on { background:var(--acc); }
+  #info { text-align:center; color:var(--muted); font-size:14px; padding:4px 10px 8px; min-height:22px; }
+  main { flex:1; display:flex; flex-direction:column; gap:10px; padding:0 10px 10px;
+    padding-bottom:max(10px,env(safe-area-inset-bottom)); }
+  .big { flex:1; border:0; border-radius:18px; font-size:30px; font-weight:600; color:#fff; }
+  #no { background:var(--no); } #yes { background:var(--yes); }
+  #play { background:#1f242b; }
+  .big small { display:block; font-size:15px; font-weight:400; opacity:.8; margin-top:6px; }
+  .pane { display:none; flex:1; flex-direction:column; gap:10px; }
+  .pane.on { display:flex; }
+  #settings label { display:flex; justify-content:space-between; align-items:center; gap:10px;
+    background:#1f242b; padding:12px; border-radius:10px; }
+  #settings select, #settings input { font-size:16px; background:#111418; color:var(--fg);
+    border:1px solid #333; border-radius:8px; padding:6px; max-width:60%; }
+  .row { display:flex; gap:8px; } .row button { flex:1; padding:12px; border:0; border-radius:10px;
+    background:#2a3038; color:var(--fg); font-size:15px; }
+  #stats { color:var(--muted); font-size:14px; line-height:1.6; white-space:pre-line; }
+  .pulse { animation:p 1.2s infinite; } @keyframes p { 50% { opacity:.55; } }
+</style>
+</head>
+<body>
+<header>
+  <button data-mode="learn" class="on">Öğren</button>
+  <button data-mode="radio">Radyo</button>
+  <button data-mode="settings">Ayarlar</button>
+</header>
+<div id="info">Yükleniyor…</div>
+<main>
+  <!-- Öğren: yazı yok, sadece ses. Bildim / Bilmedim -->
+  <section class="pane on" id="learn">
+    <button class="big" id="start">▶ Başla<small>Kulaklığınızı takın</small></button>
+    <button class="big" id="no" hidden>Bilmedim<small>kulaklık: geri tuşu  ·  klavye: ←</small></button>
+    <button class="big" id="yes" hidden>Bildim<small>kulaklık: ileri tuşu  ·  klavye: →</small></button>
+  </section>
+  <!-- Radyo: eller serbest, dokunma yok -->
+  <section class="pane" id="radio">
+    <button class="big" id="play">▶ Radyoyu başlat<small>Telefon kilitliyken de çalar</small></button>
+  </section>
+  <section class="pane" id="settings">
+    <label>Günlük yeni kelime <input id="s_new" type="number" min="1" max="100"></label>
+    <label>Hollandaca ses <select id="s_nl"></select></label>
+    <label>Türkçe ses <select id="s_tr"></select></label>
+    <label>Konuşma hızı <select id="s_rate">
+      <option value="0.8">Yavaş</option><option value="0.9">Biraz yavaş</option>
+      <option value="1" selected>Normal</option><option value="1.1">Hızlı</option></select></label>
+    <label>Düşünme arası <select id="s_think">
+      <option value="1500">1,5 sn</option><option value="3000" selected>3 sn</option>
+      <option value="5000">5 sn</option></select></label>
+    <div class="row"><button id="test_nl">Hollandaca sesi dene</button><button id="test_tr">Türkçe sesi dene</button></div>
+    <div id="stats"></div>
+  </section>
+</main>
+<audio id="audio" preload="auto"></audio>
+<script>
+const $ = (id) => document.getElementById(id);
+const audio = $("audio");
+const local = JSON.parse(localStorage.getItem("hl") || '{"rate":1,"think":3000}');
+let mode = "learn", token = 0, paused = false, status = null;
+
+// ------------------------------------------------------------------ ses
+function play(url) {
+  const my = token;
+  return new Promise((resolve) => {
+    if (my !== token) return resolve(false);
+    audio.src = url;
+    audio.playbackRate = Number(local.rate) || 1;
+    audio.onended = () => resolve(my === token);
+    audio.onerror = () => resolve(my === token);
+    audio.play().catch(() => resolve(my === token));
+  });
+}
+function wait(ms) {
+  const my = token;
+  return new Promise((r) => setTimeout(() => r(my === token), ms));
+}
+const tts = (text, lang, slow) =>
+  `api/tts?lang=${lang}&slow=${slow ? 1 : 0}&text=${encodeURIComponent(text)}`;
+async function sayNl(t, slow) { return play(tts(t, "nl", slow)); }
+async function sayTr(t) { return play(tts(t, "tr")); }
+async function saySentence(s) {
+  if (s.has_audio) {  // gerçek insan sesi (Tatoeba)
+    const ok = await play(`api/sentence_audio/${s.id}`);
+    if (audio.error == null) return ok;
+  }
+  return sayNl(s.nl);
+}
+function stop() { token++; audio.pause(); }
+
+// Bir kelime: Hollandaca → ara → Türkçe → Hollandaca (→ cümle → Türkçesi → cümle)
+async function sequence(w) {
+  const think = Number(local.think) || 3000;
+  if (!await sayNl(w.speak)) return false;
+  if (!await wait(700)) return false;
+  if (!await sayNl(w.speak, true)) return false;
+  if (!await wait(think)) return false;
+  if (!await sayTr(w.tr)) return false;
+  if (!await wait(600)) return false;
+  if (!await sayNl(w.speak)) return false;
+  for (const s of w.sentences.slice(0, 1)) {
+    if (!await wait(1200)) return false;
+    if (!await saySentence(s)) return false;
+    if (s.tr) {
+      if (!await wait(600)) return false;
+      if (!await sayTr(s.tr)) return false;
+    }
+    if (!await wait(600)) return false;
+    if (!await sayNl(s.nl, true)) return false;
+  }
+  return true;
+}
+
+// ------------------------------------------------------------------ Öğren
+let queue = [], current = null;
+async function nextCard() {
+  stop();
+  if (!queue.length) queue = await (await fetch("api/next?n=10")).json();
+  current = queue.shift();
+  refresh();
+  if (!current) {
+    $("info").textContent = "Bugünlük bitti. Radyo moduyla dinlemeye devam edebilirsiniz.";
+    await sayTr("Bugünlük bitti. Aferin!");
+    return;
+  }
+  const done = await sequence(current);
+  if (done) {  // cevap bekle; 20 sn sonra bir daha çal
+    if (await wait(20000) && mode === "learn") sequence(current);
+  }
+}
+async function rate(r) {
+  if (!current || mode !== "learn") return;
+  const w = current; current = null;
+  stop();
+  navigator.vibrate?.(r === 1 ? [60, 40, 60] : 40);
+  await fetch("api/review", { method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ word_id: w.id, rating: r }) });
+  if (r === 1) queue.splice(Math.min(3, queue.length), 0, w);  // bilinmeyen birazdan tekrar gelir
+  nextCard();
+}
+$("start").onclick = () => {
+  $("start").hidden = true; $("no").hidden = false; $("yes").hidden = false;
+  nextCard();
+};
+$("no").onclick = () => rate(1);
+$("yes").onclick = () => rate(3);
+
+// ------------------------------------------------------------------ Radyo
+let radioOn = false;
+async function radio() {
+  radioOn = true;
+  $("play").innerHTML = "❚❚ Durdur<small>Hollandaca → Türkçe → Hollandaca</small>";
+  $("play").classList.add("pulse");
+  while (radioOn && mode === "radio") {
+    const list = await (await fetch("api/listen?n=30")).json();
+    if (!list.length) break;
+    for (const w of list) {
+      if (!radioOn || mode !== "radio") return;
+      if (!await sequence(w)) return;
+      if (!await wait(1800)) return;
+    }
+  }
+}
+function radioStop() {
+  radioOn = false; stop();
+  $("play").innerHTML = "▶ Radyoyu başlat<small>Telefon kilitliyken de çalar</small>";
+  $("play").classList.remove("pulse");
+}
+$("play").onclick = () => (radioOn ? radioStop() : radio());
+
+// ------------------------------------------------------- kulaklık / klavye
+if ("mediaSession" in navigator) {
+  navigator.mediaSession.metadata = new MediaMetadata({ title: "Hollandaca dinle", artist: "Kelime" });
+  navigator.mediaSession.setActionHandler("nexttrack", () => rate(3));
+  navigator.mediaSession.setActionHandler("previoustrack", () => rate(1));
+  navigator.mediaSession.setActionHandler("pause", () => { audio.pause(); paused = true; });
+  navigator.mediaSession.setActionHandler("play", () => { audio.play(); paused = false; });
+}
+document.addEventListener("keydown", (e) => {
+  if (e.target.tagName === "INPUT" || e.target.tagName === "SELECT") return;
+  if (e.key === "ArrowLeft") rate(1);
+  if (e.key === "ArrowRight") rate(3);
+  if (e.key === " ") { e.preventDefault(); if (current) { stop(); sequence(current); } }
+});
+
+// ------------------------------------------------------------------ menü
+document.querySelectorAll("header button").forEach((b) => b.onclick = () => {
+  mode = b.dataset.mode;
+  document.querySelectorAll("header button").forEach((x) => x.classList.toggle("on", x === b));
+  document.querySelectorAll(".pane").forEach((p) => p.classList.toggle("on", p.id === mode));
+  radioStop();
+  if (mode === "learn" && current) sequence(current);
+  refresh();
+});
+
+// ------------------------------------------------------------------ ayarlar
+async function refresh() {
+  status = await (await fetch("api/status")).json();
+  const s = status, st = s.stage;
+  if (mode !== "settings")
+    $("info").textContent = `${st.name} · tekrar ${s.due} · yeni ${s.new_left}`;
+  $("stats").textContent =
+    `Seviye ${st.level}: ${st.name}\nÖğrenilen kelime: ${st.learned}` +
+    (st.next ? ` / sonraki seviye ${st.next}` : "") +
+    `\nListedeki kelime: ${s.total} · görülen: ${s.seen}\nBugünkü cevap: ${s.reviews_today}` +
+    `\nÖrnek cümle: ${s.sentences} (Tatoeba: ${s.tatoeba})\nSes hazırlığı: ${s.pregen}`;
+  if (!$("s_nl").options.length) {
+    for (const v of s.voices.nl) $("s_nl").add(new Option(v, v));
+    for (const v of s.voices.tr) $("s_tr").add(new Option(v, v));
+  }
+  $("s_nl").value = s.settings.nl_voice; $("s_tr").value = s.settings.tr_voice;
+  $("s_new").value = s.settings.new_per_day;
+  $("s_rate").value = String(local.rate); $("s_think").value = String(local.think);
+}
+async function saveServer(body) {
+  await fetch("api/settings", { method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(body) });
+  refresh();
+}
+$("s_new").onchange = (e) => saveServer({ new_per_day: Number(e.target.value) });
+$("s_nl").onchange = (e) => saveServer({ nl_voice: e.target.value });
+$("s_tr").onchange = (e) => saveServer({ tr_voice: e.target.value });
+$("s_rate").onchange = (e) => { local.rate = e.target.value; localStorage.setItem("hl", JSON.stringify(local)); };
+$("s_think").onchange = (e) => { local.think = e.target.value; localStorage.setItem("hl", JSON.stringify(local)); };
+$("test_nl").onclick = () => { stop(); play(`api/tts?lang=nl&voice=${$("s_nl").value}&text=` +
+  encodeURIComponent("Goedemorgen! Ik woon in Nederland en ik leer Nederlands.")); };
+$("test_tr").onclick = () => { stop(); play(`api/tts?lang=tr&voice=${$("s_tr").value}&text=` +
+  encodeURIComponent("Günaydın! Hollanda'da yaşıyorum ve Hollandaca öğreniyorum.")); };
+
+refresh();
+setInterval(() => mode === "settings" && refresh(), 5000);
+</script>
+</body>
+</html>
