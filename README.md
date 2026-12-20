@@ -16,6 +16,14 @@
 
 Dersler `data/lessen/lessen.json` dosyasındadır; yeni bölüm eklenebilir.
 
+### Aralıklı tekrar
+
+Karışık turların (2. turdan itibaren) sonunda iki kısa ek bölüm gelir:
+- **Konuşmada zorlandığın cümleler:** Konuş'ta yanlış söylediğin cümleler (en fazla 4) yavaş haliyle birlikte
+  tekrar dinletilir. Konuş'ta doğru söyleyince listeden düşer.
+- **Önceki bölümlerden tekrar:** 1, 2, 4, 8, 16, 32 bölüm gerideki derslerden her turda başka 3 bölüm seçilir,
+  her birinden bir kelime ve bir cümle gelir. Böylece eski bölümler unutulmaz.
+
 ## Bugünün haberleri
 
 Üstteki **"Bugünün haberleri"** düğmesi NOS Jeugdjournaal'ın (çocuklar için kolay haberler) ve
@@ -27,6 +35,12 @@ yapay zekâ kullanılır, verilmezse Google'ın ücretsiz çevirisi.
 Ayrıca **Türkçe haberler** seçeneği var: BBC Türkçe ve DW Türkçe'nin günlük haberleri
 Hollandacaya çevrilip aynı şekilde dinletilir (konusu tanıdık olduğu için takip etmesi kolaydır).
 Haberler ekranındaki listeden seçilir.
+
+### Kolaylık etiketi
+
+Haber ve kitap listelerinde her birinin yanında "kolay / orta / zor %…" yazar. Yüzde, metindeki kelimelerin
+ne kadarını derslerde (bulunduğun bölüme kadar) duyduğunu gösterir. %85 ve üstü kolay, %70–85 orta, altı zor.
+Derslerde ilerledikçe yüzdeler kendiliğinden artar. Türkçe kitaplarda yüzde, dinlenip çevrilmiş parçalara göre hesaplanır.
 
 ## Kitaplar
 

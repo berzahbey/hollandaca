@@ -313,7 +313,7 @@ async function switchMode(m) {
     }
     newsList = n.list; newsSaved = n.state;
     $("newsSel").innerHTML = "";
-    for (const x of n.list) $("newsSel").add(new Option(x.baslik, x.id));
+    for (const x of n.list) $("newsSel").add(new Option(x.baslik + easeTag(x), x.id));
     const want = (newsSt && newsSt.lesson) || (n.state && n.state.id);
     const pick = n.list.find((x) => x.id === want) || n.list[0];
     $("newsSel").value = pick.id;
@@ -576,6 +576,8 @@ function markModes() {
 }
 
 // ------------------------------------------------------------------ kitaplar
+// Kolaylık: metnin yüzde kaçını derslerden tanıyorsun (bulunduğun bölüme kadar)
+const easeTag = (x) => (x.kolaylik == null ? "" : ` · ${x.seviye} %${x.kolaylik}`);
 function bookState(b, saved) {
   const same = saved && saved.id === b.id;
   return { lesson: `${b.id}|${same ? saved.part : 1}`, round: same ? saved.round : 0,
@@ -585,7 +587,7 @@ async function loadBooks(selectId) {
   const r = await (await fetch("api/books")).json();
   bookList = r.list.filter((b) => b.parca_sayisi > 0);
   $("bookSel").innerHTML = "";
-  for (const b of bookList) $("bookSel").add(new Option(`${b.baslik} (${b.parca_sayisi} parça)`, b.id));
+  for (const b of bookList) $("bookSel").add(new Option(`${b.baslik} (${b.parca_sayisi} parça)${easeTag(b)}`, b.id));
   if (!bookList.length) return false;
   const want = selectId || (bookSt && String(bookSt.lesson).split("|")[0]) || (r.state && r.state.id);
   const b = bookList.find((x) => x.id === want) || bookList[0];

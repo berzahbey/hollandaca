@@ -22,7 +22,7 @@ from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 
-from . import books, news, speech
+from . import books, news, seviye, speech
 from .tts import NL_VOICES, TR_VOICES, TTS
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(name)s %(message)s")
@@ -37,7 +37,7 @@ DB_PATH = DATA / "app.db"
 LESSONS = json.loads((CONTENT / "lessen" / "lessen.json").read_text(encoding="utf-8"))
 TENSES = ("simdi", "gecmis", "gelecek")
 
-VERSION = "2026-12-21 02:00"  # Ayarlar'da görünür: güncellemenin kurulduğunu doğrulamak için
+VERSION = "2026-12-21 03:00"  # Ayarlar'da görünür: güncellemenin kurulduğunu doğrulamak için
 
 DEFAULT_SETTINGS = {
     "nl_voice": os.environ.get("NL_VOICE", "edge:nl-NL-FennaNeural"),
@@ -147,7 +147,47 @@ def playlist(lesson_no: int, rnd: int) -> list[dict]:
                 parts += [nl(n, True), pause(1200)]
             parts += [tr(t), pause(800), nl(n), pause(1600)]
             items.append({"id": iid, "parts": parts})
+        items += review_items(lesson_no, rnd)
     return items
+
+
+SPACING = (1, 2, 4, 8, 16, 32)  # kaç bölüm geriden tekrar: aralıklı tekrar
+
+
+def review_items(lesson_no: int, rnd: int) -> list[dict]:
+    """Karışık turların sonuna: (1) konuşmada zorlandığın cümleler, (2) önceki bölümlerden aralıklı tekrar
+    (1, 2, 4, 8, 16... bölüm geriden; her turda farklı bölümler ve farklı kelime/cümleler)."""
+    out = []
+    rng = random.Random(f"tekrar-{lesson_no}-{rnd}")
+    wrong = meta_get("speak_wrong", {})
+    hard = []
+    for sid, n in sorted(wrong.items(), key=lambda x: -x[1]):
+        try:
+            if int(sid.split("-")[0]) <= lesson_no:
+                hard.append(speak_item(sid))
+        except Exception:
+            continue
+        if len(hard) >= 4:
+            break
+    if hard:
+        out.append({"id": "zor", "parts": [tr("Konuşmada zorlandığın cümleler."), pause(1000)]})
+        for it in hard:
+            out.append({"id": "zor-" + it["id"], "parts": [
+                nl(it["nl"]), pause(800), nl(it["nl"], True), pause(1200), tr(it["tr"]), pause(800),
+                nl(it["nl"]), pause(1600)]})
+    back = [lesson_no - d for d in SPACING if lesson_no - d >= 1]
+    if back:
+        k = len(back)
+        picks = [back[(rnd + i) % k] for i in range(min(3, k))]
+        out.append({"id": "tekrar", "parts": [tr("Şimdi önceki bölümlerden tekrar."), pause(1000)]})
+        for no in picks:
+            les = LESSONS[no - 1]
+            w = rng.choice(les["kelimeler"])
+            ci = rng.randrange(len(les["cumleler"]))
+            c = les["cumleler"][ci][rng.choice(TENSES)]
+            for iid, n, t in ((f"t{no}-k", w["nl"], w["tr"]), (f"t{no}-c{ci}", c["nl"], c["tr"])):
+                out.append({"id": iid, "parts": [nl(n), pause(800), tr(t), pause(800), nl(n), pause(1600)]})
+    return out
 
 
 def news_playlist(news_id: str, rnd: int) -> list[dict]:
@@ -373,10 +413,33 @@ def api_round(lesson: int, round: int, gap: float = 1.0):
     return {"url": f"api/round_audio/{path.name}", "starts": starts}
 
 
+_cov_cache: dict = {}
+
+
+def ease(kind: str, key: str, stamp, texts_fn) -> dict:
+    """Metnin ne kadarını derslerden tanıyorsun (bulunduğun bölüme kadar): {"kolaylik": %, "seviye": etiket}."""
+    lesson = get_state()["lesson"]
+    ck = (kind, key, stamp, lesson)
+    if ck not in _cov_cache:
+        known = _cov_cache.get(("known", lesson))
+        if known is None:
+            known = _cov_cache[("known", lesson)] = seviye.known_words(LESSONS, lesson)
+        try:
+            pct = seviye.coverage(texts_fn(), known)
+        except Exception:
+            pct = None
+        _cov_cache[ck] = {"kolaylik": pct, "seviye": seviye.label(pct)}
+    return _cov_cache[ck]
+
+
 @app.get("/api/news")
 def api_news():
-    return {"status": status["news"], "list": news.list_news(NEWS_DIR) if NEWS_DIR.exists() else [],
-            "state": meta_get("news_state", None)}
+    lst = news.list_news(NEWS_DIR) if NEWS_DIR.exists() else []
+    for n in lst:
+        f = NEWS_DIR / f"{n['id']}.json"
+        n.update(ease("news", n["id"], f.stat().st_mtime if f.exists() else 0,
+                      lambda i=n["id"]: [c["nl"] for h in news.load(NEWS_DIR, i)["haberler"] for c in h["cumleler"]]))
+    return {"status": status["news"], "list": lst, "state": meta_get("news_state", None)}
 
 
 @app.get("/api/news_round")
@@ -420,9 +483,24 @@ def api_news_refresh():
     return {"ok": True}
 
 
+def _book_texts(bid: str) -> list[str]:
+    d = library.index(bid)
+    if d.get("dil", "nl") == "nl":
+        return d["cumleler"]
+    # Türkçe kitap: Hollandacası yalnızca çevrilmiş (dinlenmiş) parçalarda var
+    out = []
+    for f in sorted((library.cache / bid).glob("parca-*.json")):
+        out += [c["nl"] for c in json.loads(f.read_text(encoding="utf-8"))]
+    return out
+
+
 @app.get("/api/books")
 def api_books():
-    return {"list": library.all(), "state": meta_get("book_state", None)}
+    lst = library.all()
+    for b in lst:
+        stamp = len(list((library.cache / b["id"]).glob("parca-*.json"))) if b.get("dil") == "tr" else 0
+        b.update(ease("book", b["id"], stamp, lambda i=b["id"]: _book_texts(i)))
+    return {"list": lst, "state": meta_get("book_state", None)}
 
 
 @app.get("/api/book_round")
@@ -654,6 +732,16 @@ async def api_speak_check(id: str, request: Request, only_cmd: bool = False):
     stats["dogru"] += int(res["ok"])
     meta_set("speak_stats", stats)
     progress_add("speak", str(it["bolum"]), said=1, correct=int(res["ok"]))
+    # Yanlış söylenen cümleler dinleme turlarında tekrar edilir; doğru söyleyince listeden düşer.
+    wrong = meta_get("speak_wrong", {})
+    if res["ok"]:
+        if wrong.get(it["id"], 0) > 1:
+            wrong[it["id"]] -= 1
+        else:
+            wrong.pop(it["id"], None)
+    elif heard and it["seviye"] > 1:
+        wrong[it["id"]] = wrong.get(it["id"], 0) + 1
+    meta_set("speak_wrong", dict(sorted(wrong.items(), key=lambda x: -x[1])[:30]))
     new = speak_record(it["seviye"] if it["id"][-1] not in "ab" else 2, res["ok"])
     if new:
         res["yeni_seviye"] = new
