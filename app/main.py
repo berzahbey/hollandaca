@@ -96,6 +96,8 @@ def playlist(lesson_no: int, rnd: int) -> list[dict]:
     words = [(f"k{i}", w["nl"], w["tr"]) for i, w in enumerate(les["kelimeler"])]
     sents = [(f"c{i}-{t}", c[t]["nl"], c[t]["tr"])
              for i, c in enumerate(les["cumleler"]) for t in TENSES]
+    questions = {f"c{i}-{t}": c[t]["soru"]
+                 for i, c in enumerate(les["cumleler"]) for t in TENSES if "soru" in c[t]}
     items = []
     if rnd == 0:
         # İlk tur: sırayla, Hollandaca üç kez (normal, yavaş, normal)
@@ -113,8 +115,16 @@ def playlist(lesson_no: int, rnd: int) -> list[dict]:
     else:
         # Sonraki turlar: karışık; 2. turda cümleler hâlâ iki kez Hollandaca
         mixed = words + sents
-        random.Random(f"{lesson_no}-{rnd}").shuffle(mixed)
+        rng = random.Random(f"{lesson_no}-{rnd}")
+        rng.shuffle(mixed)
         for iid, n, t in mixed:
+            q = questions.get(iid)
+            if q and rng.random() < 0.5:
+                # Soru-cevap: soru -> Türkçesi -> düşünme arası -> cevap
+                items.append({"id": iid + "-soru", "parts": [
+                    nl(q["nl"]), pause(800), tr(q["tr"]), pause(2500),
+                    nl(n), pause(800), tr(t), pause(800), nl(n), pause(1600)]})
+                continue
             parts = [nl(n), pause(800)]
             if rnd == 1 and iid.startswith("c"):
                 parts += [nl(n, True), pause(1200)]
@@ -125,7 +135,7 @@ def playlist(lesson_no: int, rnd: int) -> list[dict]:
 
 def lesson_texts(lesson_no: int):
     seen = set()
-    for rnd in (0, 1):
+    for rnd in (0, 1, 2, 3):
         for it in playlist(lesson_no, rnd):
             for p in it["parts"]:
                 if "text" in p:
