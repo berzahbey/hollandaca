@@ -2,7 +2,7 @@
 name: hollandaca
 services:
   hollandaca:
-    image: DOCKERHUB_KULLANICI/hollandaca:latest  # kendi Docker Hub adınızı yazın
+    image: berzahbey/hollandaca:latest
     container_name: hollandaca
     restart: unless-stopped
     ports:
@@ -12,6 +12,7 @@ services:
     environment:
       TZ: Europe/Amsterdam
       NEW_PER_DAY: "15"
+      NEW_ZIN_PER_DAY: "8"
       NL_VOICE: nl_NL-mls-medium
       TR_VOICE: tr_TR-dfki-medium
     x-casaos:

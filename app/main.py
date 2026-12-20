@@ -34,6 +34,7 @@ DB_PATH = DATA / "app.db"
 
 DEFAULT_SETTINGS = {
     "new_per_day": int(os.environ.get("NEW_PER_DAY", 15)),
+    "new_zin_per_day": int(os.environ.get("NEW_ZIN_PER_DAY", 8)),
     "nl_voice": os.environ.get("NL_VOICE", "nl_NL-mls-medium"),
     "tr_voice": os.environ.get("TR_VOICE", "tr_TR-dfki-medium"),
 }
@@ -87,6 +88,39 @@ def difficulty(p: dict) -> float:
             + (0 if p["article"] else 2) + (1 if p["plural"] else 0))
 
 
+def migrate(con):
+    cols = {r[1] for r in con.execute("PRAGMA table_info(words)")}
+    if "kind" not in cols:
+        con.execute("ALTER TABLE words ADD COLUMN kind TEXT DEFAULT 'woord'")
+    if "niveau" not in cols:
+        con.execute("ALTER TABLE words ADD COLUMN niveau INTEGER DEFAULT 0")
+
+
+NIVEAUS = {n["niveau"]: n for n in json.loads(
+    (WORDLIST_DIR / "zinnen" / "niveaus.json").read_text(encoding="utf-8"))}
+
+
+def import_zinnen():
+    """data/zinnen/zinnen.tsv: niveau<TAB>turkce<TAB>hollandaca (Cümle kur bölümü)."""
+    with _db_lock, db() as con:
+        pos = con.execute("SELECT COALESCE(MAX(pos),0) FROM words").fetchone()[0]
+        added = 0
+        for line in (WORDLIST_DIR / "zinnen" / "zinnen.tsv").read_text(encoding="utf-8").splitlines()[1:]:
+            parts = line.split("\t")
+            if len(parts) != 3 or not parts[0].isdigit():
+                continue
+            niv, tr, nl = int(parts[0]), parts[1].strip(), parts[2].strip()
+            if con.execute("SELECT 1 FROM words WHERE raw=?", (nl,)).fetchone():
+                continue
+            pos += 1
+            con.execute(
+                "INSERT INTO words(raw,tr,speak,match,pos,source,difficulty,kind,niveau)"
+                " VALUES(?,?,?,?,?,?,?,?,?)",
+                (nl, tr, nl, "[]", pos, "zinnen.tsv", niv, "zin", niv))
+            added += 1
+        log.info("cümle kalıpları: %d yeni cümle", added)
+
+
 def import_wordlists():
     """data/ klasöründeki tüm .tsv dosyalarını (hollandaca<TAB>turkce) içe aktarır."""
     with _db_lock, db() as con:
@@ -123,7 +157,7 @@ def link_sentences(con):
             index.setdefault(t, set()).add(r["id"])
 
     con.execute("DELETE FROM word_sentences")
-    for w in con.execute("SELECT id, match FROM words").fetchall():
+    for w in con.execute("SELECT id, match FROM words WHERE kind='woord'").fetchall():
         cands = set()
         for phrase in json.loads(w["match"]):
             pt = tatoeba.tokens(phrase)
@@ -177,10 +211,12 @@ def pregen_job():
         try:
             with db() as con:
                 s = settings(con)
+                lvl = zin_level(con)
                 rows = con.execute(
                     """SELECT w.id, w.speak, w.tr FROM words w LEFT JOIN cards c ON c.word_id=w.id
-                       ORDER BY (c.due IS NULL), c.due, w.difficulty, w.pos LIMIT 60""").fetchall()
-                items = []
+                       WHERE NOT (w.kind='zin' AND c.due IS NULL AND w.niveau>?)
+                       ORDER BY (c.due IS NULL), c.due, w.difficulty, w.pos LIMIT 80""", (lvl,)).fetchall()
+                items = [(NIVEAUS[n]["uitleg"], s["tr_voice"]) for n in NIVEAUS if n <= lvl]
                 for r in rows:
                     items.append((r["speak"], s["nl_voice"]))
                     items.append((r["tr"], s["tr_voice"]))
@@ -205,7 +241,9 @@ def pregen_job():
 async def lifespan(app):
     with db() as con:
         con.executescript(SCHEMA)
+        migrate(con)
     import_wordlists()
+    import_zinnen()
 
     def tatoeba_loop():
         while True:
@@ -234,7 +272,8 @@ def today_start() -> str:
 
 def stage(con) -> dict:
     """Çocuk gibi ilerleme: önce sadece kelime, sonra kısa cümle, sonra uzun cümle."""
-    learned = con.execute("SELECT COUNT(*) FROM cards WHERE reps>=3").fetchone()[0]
+    learned = con.execute("SELECT COUNT(*) FROM cards c JOIN words w ON w.id=c.word_id"
+                          " WHERE w.kind='woord' AND c.reps>=3").fetchone()[0]
     if learned < 50:
         return {"level": 1, "name": "Bebek: tek kelimeler", "max_words": 5, "learned": learned, "next": 50}
     if learned < 200:
@@ -252,65 +291,104 @@ def word_item(con, wid: int, is_new: bool, max_words: int | None = None) -> dict
         max_words = stage(con)["max_words"]
     sents = []
     # Kelime önce tek başına duyulur; 2. karşılaşmadan sonra cümle içinde
+    if w["kind"] == "zin":
+        return {"id": w["id"], "kind": "zin", "speak": w["speak"], "tr": w["tr"], "is_new": is_new,
+                "reps": reps, "niveau": w["niveau"], "sentences": []}
     if reps >= 2:
         rows = con.execute(
             """SELECT s.id, s.nl, s.tr, s.has_audio FROM word_sentences ws
                JOIN sentences s ON s.id=ws.sentence_id WHERE ws.word_id=? ORDER BY rank""",
             (wid,)).fetchall()
         sents = [dict(s) for s in rows if len(s["nl"].split()) <= max_words][:3]
-    return {"id": w["id"], "speak": w["speak"], "tr": w["tr"], "is_new": is_new,
+    return {"id": w["id"], "kind": "woord", "speak": w["speak"], "tr": w["tr"], "is_new": is_new,
             "reps": reps, "sentences": sents}
+
+
+def zin_level(con=None) -> int:
+    """Açık olan en yüksek cümle seviyesi: önceki seviyenin %80'i bilinince sonraki açılır."""
+    own = con is None
+    con = con or db()
+    try:
+        level = 1
+        for niv in sorted(NIVEAUS):
+            total, known = con.execute(
+                """SELECT COUNT(*), SUM(CASE WHEN c.reps>=2 THEN 1 ELSE 0 END) FROM words w
+                   LEFT JOIN cards c ON c.word_id=w.id WHERE w.kind='zin' AND w.niveau=?""",
+                (niv,)).fetchone()
+            level = niv
+            if total and (known or 0) < 0.8 * total:
+                break
+        return level
+    finally:
+        if own:
+            con.close()
+
+
+def kind_counts(con, kind: str) -> dict:
+    s = settings(con)
+    limit = s["new_per_day"] if kind == "woord" else s["new_zin_per_day"]
+    q = "SELECT COUNT(*) FROM cards c JOIN words w ON w.id=c.word_id WHERE w.kind=? AND "
+    total = con.execute("SELECT COUNT(*) FROM words WHERE kind=?", (kind,)).fetchone()[0]
+    seen = con.execute(q + "1", (kind,)).fetchone()[0]
+    due = con.execute(q + "c.due<=?", (kind, now().isoformat())).fetchone()[0]
+    new_today = con.execute(q + "c.first_seen>=?", (kind, today_start())).fetchone()[0]
+    return {"total": total, "seen": seen, "due": due, "new_today": new_today,
+            "new_left": max(0, min(limit - new_today, total - seen))}
 
 
 # ---------------------------------------------------------------------- API
 @app.get("/api/status")
 def api_status():
     with db() as con:
-        total = con.execute("SELECT COUNT(*) FROM words").fetchone()[0]
-        seen = con.execute("SELECT COUNT(*) FROM cards").fetchone()[0]
-        due = con.execute("SELECT COUNT(*) FROM cards WHERE due<=?", (now().isoformat(),)).fetchone()[0]
-        new_today = con.execute("SELECT COUNT(*) FROM cards WHERE first_seen>=?", (today_start(),)).fetchone()[0]
+        woord, zin = kind_counts(con, "woord"), kind_counts(con, "zin")
+        lvl = zin_level(con)
         reviews_today = con.execute("SELECT COUNT(*) FROM reviews WHERE ts>=?", (today_start(),)).fetchone()[0]
         sentences = con.execute("SELECT COUNT(*) FROM sentences").fetchone()[0]
-        s = settings(con)
-    return {
-        "total": total, "seen": seen, "due": due,
-        "new_left": max(0, min(s["new_per_day"] - new_today, total - seen)),
-        "reviews_today": reviews_today, "sentences": sentences,
-        "tatoeba": status["tatoeba"], "pregen": status["pregen"], "settings": s,
-        "voices": {"nl": NL_VOICES, "tr": TR_VOICES}, "stage": stage(con),
-    }
+        return {
+            **woord, "zin": {**zin, "level": lvl, "naam": NIVEAUS[lvl]["naam"], "levels": len(NIVEAUS)},
+            "reviews_today": reviews_today, "sentences": sentences,
+            "tatoeba": status["tatoeba"], "pregen": status["pregen"], "settings": settings(con),
+            "voices": {"nl": NL_VOICES, "tr": TR_VOICES}, "stage": stage(con),
+        }
 
 
 @app.get("/api/next")
-def api_next(n: int = 10):
-    """Önce vakti gelen tekrarlar, sonra günlük sınır kadar yeni kelime."""
+def api_next(n: int = 10, kind: str = "woord"):
+    """Önce vakti gelen tekrarlar, sonra günlük sınır kadar yeni kelime/cümle."""
+    if kind not in ("woord", "zin"):
+        raise HTTPException(400, "kind")
     with db() as con:
-        s = settings(con)
         items = []
-        for r in con.execute("SELECT word_id FROM cards WHERE due<=? ORDER BY due LIMIT ?",
-                             (now().isoformat(), n)):
+        for r in con.execute(
+                """SELECT c.word_id FROM cards c JOIN words w ON w.id=c.word_id
+                   WHERE w.kind=? AND c.due<=? ORDER BY c.due LIMIT ?""", (kind, now().isoformat(), n)):
             items.append(word_item(con, r["word_id"], False))
-        new_today = con.execute("SELECT COUNT(*) FROM cards WHERE first_seen>=?", (today_start(),)).fetchone()[0]
-        room = min(n - len(items), s["new_per_day"] - new_today)
+        room = min(n - len(items), kind_counts(con, kind)["new_left"])
         if room > 0:
+            lvl = zin_level(con) if kind == "zin" else 0
+            started = {r[0] for r in con.execute(
+                "SELECT DISTINCT w.niveau FROM words w JOIN cards c ON c.word_id=w.id WHERE w.kind='zin'")}
             for r in con.execute(
-                    "SELECT id FROM words WHERE id NOT IN (SELECT word_id FROM cards) ORDER BY difficulty, pos LIMIT ?",
-                    (room,)):
-                items.append(word_item(con, r["id"], True))
+                    """SELECT id FROM words WHERE kind=? AND (?='woord' OR niveau<=?)
+                       AND id NOT IN (SELECT word_id FROM cards) ORDER BY difficulty, pos LIMIT ?""",
+                    (kind, kind, lvl, room)):
+                it = word_item(con, r["id"], True)
+                if kind == "zin" and it["niveau"] not in started:  # yeni seviye: önce açıklama
+                    it["uitleg"] = NIVEAUS[it["niveau"]]["uitleg"]
+                    started.add(it["niveau"])
+                items.append(it)
     return items
 
 
 @app.get("/api/listen")
 def api_listen(n: int = 40):
-    """Eller serbest dinleme: öğrenilmekte olan kelimeler (en zayıflar önce) + biraz yeni."""
+    """Eller serbest dinleme: öğrenilmekte olan kelime ve cümleler + biraz yeni kelime."""
     with db() as con:
-        ids = [r[0] for r in con.execute(
-            "SELECT word_id FROM cards ORDER BY due LIMIT ?", (n,))]
+        ids = [r[0] for r in con.execute("SELECT word_id FROM cards ORDER BY due LIMIT ?", (n,))]
         if len(ids) < n:
             ids += [r[0] for r in con.execute(
-                "SELECT id FROM words WHERE id NOT IN (SELECT word_id FROM cards) ORDER BY difficulty, pos LIMIT ?",
-                (n - len(ids),))]
+                """SELECT id FROM words WHERE kind='woord' AND id NOT IN (SELECT word_id FROM cards)
+                   ORDER BY difficulty, pos LIMIT ?""", (n - len(ids),))]
         return [word_item(con, i, False) for i in ids]
 
 
@@ -338,6 +416,7 @@ def api_review(r: Review):
 
 class Settings(BaseModel):
     new_per_day: int | None = None
+    new_zin_per_day: int | None = None
     nl_voice: str | None = None
     tr_voice: str | None = None
 
@@ -356,7 +435,7 @@ def api_settings(body: Settings):
 def api_words(q: str = ""):
     with db() as con:
         rows = con.execute(
-            """SELECT w.id, w.raw, w.tr, c.due, c.reps FROM words w LEFT JOIN cards c ON c.word_id=w.id
+            """SELECT w.id, w.kind, w.raw, w.tr, c.due, c.reps FROM words w LEFT JOIN cards c ON c.word_id=w.id
                WHERE w.raw LIKE ? OR w.tr LIKE ? ORDER BY w.pos LIMIT 300""",
             (f"%{q}%", f"%{q}%")).fetchall()
         return [dict(r) for r in rows]

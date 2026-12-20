@@ -38,7 +38,8 @@
 </head>
 <body>
 <header>
-  <button data-mode="learn" class="on">Öğren</button>
+  <button data-mode="learn" data-kind="woord" class="on">Kelime</button>
+  <button data-mode="learn" data-kind="zin">Cümle kur</button>
   <button data-mode="radio">Radyo</button>
   <button data-mode="settings">Ayarlar</button>
 </header>
@@ -56,6 +57,7 @@
   </section>
   <section class="pane" id="settings">
     <label>Günlük yeni kelime <input id="s_new" type="number" min="1" max="100"></label>
+    <label>Günlük yeni cümle <input id="s_newzin" type="number" min="1" max="50"></label>
     <label>Hollandaca ses <select id="s_nl"></select></label>
     <label>Türkçe ses <select id="s_tr"></select></label>
     <label>Konuşma hızı <select id="s_rate">
@@ -73,7 +75,7 @@
 const $ = (id) => document.getElementById(id);
 const audio = $("audio");
 const local = JSON.parse(localStorage.getItem("hl") || '{"rate":1,"think":3000}');
-let mode = "learn", token = 0, paused = false, status = null;
+let mode = "learn", kind = "woord", token = 0, paused = false, status = null;
 
 // ------------------------------------------------------------------ ses
 function play(url) {
@@ -104,6 +106,23 @@ async function saySentence(s) {
 }
 function stop() { token++; audio.pause(); }
 
+// Cümle kur: Türkçe → içinizden kurun → Hollandaca (normal, yavaş, normal)
+async function zinSequence(w, withUitleg) {
+  const think = (Number(local.think) || 3000) * 1.7;
+  if (withUitleg && w.uitleg) {
+    if (!await sayTr(w.uitleg)) return false;
+    if (!await wait(1500)) return false;
+  }
+  if (!await sayTr(w.tr)) return false;
+  if (!await wait(think)) return false;
+  if (!await sayNl(w.speak)) return false;
+  if (!await wait(900)) return false;
+  if (!await sayNl(w.speak, true)) return false;
+  if (!await wait(900)) return false;
+  return sayNl(w.speak);
+}
+const run = (w, first) => (w.kind === "zin" ? zinSequence(w, first) : sequence(w));
+
 // Bir kelime: Hollandaca → ara → Türkçe → Hollandaca (→ cümle → Türkçesi → cümle)
 async function sequence(w) {
   const think = Number(local.think) || 3000;
@@ -131,7 +150,7 @@ async function sequence(w) {
 let queue = [], current = null;
 async function nextCard() {
   stop();
-  if (!queue.length) queue = await (await fetch("api/next?n=10")).json();
+  if (!queue.length) queue = await (await fetch(`api/next?n=10&kind=${kind}`)).json();
   current = queue.shift();
   refresh();
   if (!current) {
@@ -139,9 +158,9 @@ async function nextCard() {
     await sayTr("Bugünlük bitti. Aferin!");
     return;
   }
-  const done = await sequence(current);
+  const done = await run(current, true);
   if (done) {  // cevap bekle; 20 sn sonra bir daha çal
-    if (await wait(20000) && mode === "learn") sequence(current);
+    if (await wait(20000) && mode === "learn") run(current, false);
   }
 }
 async function rate(r) {
@@ -172,7 +191,7 @@ async function radio() {
     if (!list.length) break;
     for (const w of list) {
       if (!radioOn || mode !== "radio") return;
-      if (!await sequence(w)) return;
+      if (!await run(w, false)) return;
       if (!await wait(1800)) return;
     }
   }
@@ -196,16 +215,20 @@ document.addEventListener("keydown", (e) => {
   if (e.target.tagName === "INPUT" || e.target.tagName === "SELECT") return;
   if (e.key === "ArrowLeft") rate(1);
   if (e.key === "ArrowRight") rate(3);
-  if (e.key === " ") { e.preventDefault(); if (current) { stop(); sequence(current); } }
+  if (e.key === " ") { e.preventDefault(); if (current) { stop(); run(current, false); } }
 });
 
 // ------------------------------------------------------------------ menü
 document.querySelectorAll("header button").forEach((b) => b.onclick = () => {
+  const newKind = b.dataset.kind || kind;
   mode = b.dataset.mode;
   document.querySelectorAll("header button").forEach((x) => x.classList.toggle("on", x === b));
   document.querySelectorAll(".pane").forEach((p) => p.classList.toggle("on", p.id === mode));
   radioStop();
-  if (mode === "learn" && current) sequence(current);
+  if (mode === "learn" && newKind !== kind) {  // kelime <-> cümle geçişi
+    kind = newKind; queue = []; current = null;
+    if ($("start").hidden) nextCard();
+  } else if (mode === "learn" && current) run(current, false);
   refresh();
 });
 
@@ -214,10 +237,13 @@ async function refresh() {
   status = await (await fetch("api/status")).json();
   const s = status, st = s.stage;
   if (mode !== "settings")
-    $("info").textContent = `${st.name} · tekrar ${s.due} · yeni ${s.new_left}`;
+    $("info").textContent = kind === "zin"
+      ? `Seviye ${s.zin.level}/${s.zin.levels}: ${s.zin.naam} · tekrar ${s.zin.due} · yeni ${s.zin.new_left}`
+      : `${st.name} · tekrar ${s.due} · yeni ${s.new_left}`;
   $("stats").textContent =
     `Seviye ${st.level}: ${st.name}\nÖğrenilen kelime: ${st.learned}` +
     (st.next ? ` / sonraki seviye ${st.next}` : "") +
+    `\nCümle seviyesi: ${s.zin.level}/${s.zin.levels} (${s.zin.naam}) · görülen cümle: ${s.zin.seen}/${s.zin.total}` +
     `\nListedeki kelime: ${s.total} · görülen: ${s.seen}\nBugünkü cevap: ${s.reviews_today}` +
     `\nÖrnek cümle: ${s.sentences} (Tatoeba: ${s.tatoeba})\nSes hazırlığı: ${s.pregen}`;
   if (!$("s_nl").options.length) {
@@ -226,6 +252,7 @@ async function refresh() {
   }
   $("s_nl").value = s.settings.nl_voice; $("s_tr").value = s.settings.tr_voice;
   $("s_new").value = s.settings.new_per_day;
+  $("s_newzin").value = s.settings.new_zin_per_day;
   $("s_rate").value = String(local.rate); $("s_think").value = String(local.think);
 }
 async function saveServer(body) {
@@ -234,6 +261,7 @@ async function saveServer(body) {
   refresh();
 }
 $("s_new").onchange = (e) => saveServer({ new_per_day: Number(e.target.value) });
+$("s_newzin").onchange = (e) => saveServer({ new_zin_per_day: Number(e.target.value) });
 $("s_nl").onchange = (e) => saveServer({ nl_voice: e.target.value });
 $("s_tr").onchange = (e) => saveServer({ tr_voice: e.target.value });
 $("s_rate").onchange = (e) => { local.rate = e.target.value; localStorage.setItem("hl", JSON.stringify(local)); };

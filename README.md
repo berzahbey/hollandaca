@@ -20,6 +20,12 @@ Seviyeler: Bebek (tek kelime) → Çocuk (kısa cümle) → Okul → Yetişkin.
 - **Öğren:** Kulaklığı takın, Başla'ya basın. Kelimeyi biliyorsanız ekranın alt yarısına
   (**Bildim**), bilmiyorsanız üst yarısına (**Bilmedim**) dokunun. Kulaklıkta ileri tuşu = Bildim,
   geri tuşu = Bilmedim. Bilmediğiniz kelime birkaç kelime sonra tekrar gelir.
+- **Cümle kur:** Türkçe cümleyi duyarsınız, birkaç saniye içinizden Hollandacasını kurarsınız,
+  sonra doğrusunu üç kez duyarsınız (normal, yavaş, normal). 12 seviye: ben/var → şimdiki zaman →
+  soru → niet/geen → fiil ikinci sırada → willen/kunnen/moeten → gelecek (gaan) →
+  geçmiş zaman (hebben/zijn + ge-fiil) → dün/geçen hafta → hikâye (was/had/ging) → omdat/dat.
+  Her seviyenin başında kural Türkçe sesle anlatılır. Bir seviyenin %80'ini bilince sonraki açılır.
+  Cümleler `data/zinnen/zinnen.tsv` dosyasında; yeni satır ekleyebilirsiniz.
 - **Radyo:** Hiç dokunmadan dinleme. Telefon kilitliyken de çalar.
 - **Ayarlar:** Günlük yeni kelime sayısı, sesler, hız, düşünme arası.
 
@@ -39,7 +45,7 @@ Uygulama yeniden başlarken yeni kelimeleri ekler; eski ilerlemeniz silinmez.
    - `DOCKERHUB_TOKEN` = az önce kopyaladığınız token
 3. Kodu GitHub'a gönderin. **Actions** sekmesinde "docker" işi yeşil olunca imaj
    Docker Hub'da `KULLANICI/hollandaca:latest` olarak hazırdır (~5 dk).
-4. `docker-compose.yml` içinde `DOCKERHUB_KULLANICI` yerine kendi adınızı yazın.
+4. `docker-compose.yml` imajı: `berzahbey/hollandaca:latest`.
 5. ZimaOS > **App Store** > sağ üstte **+** > **Install a customized app** > **Import** >
    compose içeriğini yapıştırın > **Install**.
 6. Tarayıcıda `http://ZIMAOS-IP:8090` adresini açın.
