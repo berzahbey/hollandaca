@@ -15262,5 +15262,1793 @@
     }
    }
   ]
+ },
+ {
+  "bolum": 35,
+  "baslik": "Haber: hava raporu",
+  "kelimeler": [
+   {
+    "nl": "het weerbericht",
+    "tr": "hava raporu"
+   },
+   {
+    "nl": "de voorspelling",
+    "tr": "tahmin"
+   },
+   {
+    "nl": "voorspellen",
+    "tr": "tahmin etmek"
+   },
+   {
+    "nl": "de bui",
+    "tr": "sağanak"
+   },
+   {
+    "nl": "het onweer",
+    "tr": "gök gürültülü fırtına"
+   },
+   {
+    "nl": "de storm",
+    "tr": "fırtına"
+   },
+   {
+    "nl": "de windkracht",
+    "tr": "rüzgâr şiddeti"
+   },
+   {
+    "nl": "de temperatuur",
+    "tr": "sıcaklık"
+   },
+   {
+    "nl": "graden",
+    "tr": "derece"
+   },
+   {
+    "nl": "het vriespunt",
+    "tr": "donma noktası"
+   },
+   {
+    "nl": "de gladheid",
+    "tr": "buzlanma, kaygan yol"
+   },
+   {
+    "nl": "de code oranje",
+    "tr": "turuncu alarm"
+   },
+   {
+    "nl": "waarschuwen",
+    "tr": "uyarmak"
+   },
+   {
+    "nl": "opklaren",
+    "tr": "(hava) açmak"
+   },
+   {
+    "nl": "zonnig",
+    "tr": "güneşli"
+   },
+   {
+    "nl": "bewolkt",
+    "tr": "bulutlu"
+   },
+   {
+    "nl": "droog",
+    "tr": "kuru"
+   },
+   {
+    "nl": "maar",
+    "tr": "ama"
+   },
+   {
+    "nl": "dus",
+    "tr": "bu yüzden (sonra fiil gelir)"
+   },
+   {
+    "nl": "als",
+    "tr": "-ince, eğer"
+   },
+   {
+    "nl": "voordat",
+    "tr": "-meden önce"
+   },
+   {
+    "nl": "dat",
+    "tr": "ki, -dığını"
+   }
+  ],
+  "cumleler": [
+   {
+    "simdi": {
+     "nl": "Volgens het weerbericht wordt het vandaag zonnig.",
+     "tr": "Hava raporuna göre bugün hava güneşli olacak.",
+     "soru": {
+      "nl": "Hoe wordt het weer vandaag?",
+      "tr": "Bugün hava nasıl olacak?"
+     }
+    },
+    "gecmis": {
+     "nl": "Het weerbericht had zon voorspeld, maar het regende de hele dag.",
+     "tr": "Hava raporu güneş tahmin etmişti ama bütün gün yağmur yağdı.",
+     "soru": {
+      "nl": "Wat had het weerbericht voorspeld?",
+      "tr": "Hava raporu ne tahmin etmişti?"
+     }
+    },
+    "gelecek": {
+     "nl": "Morgen wordt het bewolkt, maar het blijft droog.",
+     "tr": "Yarın hava bulutlu olacak ama yağış olmayacak.",
+     "soru": {
+      "nl": "Gaat het morgen regenen?",
+      "tr": "Yarın yağmur yağacak mı?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Het is nu twaalf graden in Amsterdam.",
+     "tr": "Amsterdam'da şu an on iki derece.",
+     "soru": {
+      "nl": "Hoe warm is het nu?",
+      "tr": "Şu an hava kaç derece?"
+     }
+    },
+    "gecmis": {
+     "nl": "Gisteren was het maar vijf graden.",
+     "tr": "Dün sadece beş dereceydi.",
+     "soru": {
+      "nl": "Hoe warm was het gisteren?",
+      "tr": "Dün kaç dereceydi?"
+     }
+    },
+    "gelecek": {
+     "nl": "Vannacht daalt de temperatuur tot onder het vriespunt.",
+     "tr": "Bu gece sıcaklık sıfırın altına düşecek.",
+     "soru": {
+      "nl": "Hoe koud wordt het vannacht?",
+      "tr": "Bu gece hava ne kadar soğuk olacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Het KNMI waarschuwt voor gladheid.",
+     "tr": "KNMI (meteoroloji) buzlanmaya karşı uyarıyor.",
+     "soru": {
+      "nl": "Waarvoor waarschuwt het KNMI?",
+      "tr": "KNMI neye karşı uyarıyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Door de gladheid zijn vanochtend veel ongelukken gebeurd.",
+     "tr": "Buzlanma yüzünden bu sabah çok kaza oldu.",
+     "soru": {
+      "nl": "Waarom zijn er veel ongelukken gebeurd?",
+      "tr": "Neden çok kaza oldu?"
+     }
+    },
+    "gelecek": {
+     "nl": "Morgenochtend kan het weer glad zijn, dus wees voorzichtig.",
+     "tr": "Yarın sabah yollar yine kaygan olabilir, o yüzden dikkatli olun.",
+     "soru": {
+      "nl": "Hoe kunnen de wegen morgenochtend zijn?",
+      "tr": "Yarın sabah yollar nasıl olabilir?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Er geldt code oranje vanwege de storm.",
+     "tr": "Fırtına nedeniyle turuncu alarm geçerli.",
+     "soru": {
+      "nl": "Welke code geldt er?",
+      "tr": "Hangi alarm geçerli?"
+     }
+    },
+    "gecmis": {
+     "nl": "Tijdens de storm zijn er veel bomen omgewaaid.",
+     "tr": "Fırtına sırasında birçok ağaç devrildi.",
+     "soru": {
+      "nl": "Wat is er tijdens de storm gebeurd?",
+      "tr": "Fırtına sırasında ne oldu?"
+     }
+    },
+    "gelecek": {
+     "nl": "De storm bereikt vanavond de kust met windkracht negen.",
+     "tr": "Fırtına bu akşam dokuz kuvvetinde rüzgârla kıyıya ulaşacak.",
+     "soru": {
+      "nl": "Wanneer bereikt de storm de kust?",
+      "tr": "Fırtına kıyıya ne zaman ulaşacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Er trekken vandaag buien over het land, soms met onweer.",
+     "tr": "Bugün ülke genelinde sağanaklar geçiyor, yer yer gök gürültülü.",
+     "soru": {
+      "nl": "Wat voor weer is het vandaag?",
+      "tr": "Bugün hava nasıl?"
+     }
+    },
+    "gecmis": {
+     "nl": "Gisteravond was er zwaar onweer in het zuiden.",
+     "tr": "Dün akşam güneyde şiddetli fırtına vardı.",
+     "soru": {
+      "nl": "Waar was er gisteren onweer?",
+      "tr": "Dün nerede fırtına vardı?"
+     }
+    },
+    "gelecek": {
+     "nl": "In de loop van de middag klaart het op.",
+     "tr": "Öğleden sonra hava açacak.",
+     "soru": {
+      "nl": "Wanneer klaart het op?",
+      "tr": "Hava ne zaman açacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Het is de warmste dag van het jaar.",
+     "tr": "Yılın en sıcak günü.",
+     "soru": {
+      "nl": "Is het vandaag warm?",
+      "tr": "Bugün hava sıcak mı?"
+     }
+    },
+    "gecmis": {
+     "nl": "Het was de warmste dag sinds het begin van de metingen.",
+     "tr": "Ölçümler başladığından beri en sıcak gündü.",
+     "soru": {
+      "nl": "Hoe warm was het?",
+      "tr": "Ne kadar sıcaktı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Het KNMI verwacht dat het nog warmer wordt.",
+     "tr": "KNMI havanın daha da ısınmasını bekliyor.",
+     "soru": {
+      "nl": "Wat verwacht het KNMI?",
+      "tr": "KNMI ne bekliyor?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik kijk altijd naar het weerbericht voordat ik fiets.",
+     "tr": "Bisiklete binmeden önce hep hava raporuna bakarım.",
+     "soru": {
+      "nl": "Wanneer kijk jij naar het weerbericht?",
+      "tr": "Hava raporuna ne zaman bakarsın?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik had het weerbericht niet gezien, dus ik werd nat.",
+     "tr": "Hava raporunu görmemiştim, o yüzden ıslandım.",
+     "soru": {
+      "nl": "Waarom werd jij nat?",
+      "tr": "Neden ıslandın?"
+     }
+    },
+    "gelecek": {
+     "nl": "Als het morgen regent, neem ik de bus.",
+     "tr": "Yarın yağmur yağarsa otobüse bineceğim.",
+     "soru": {
+      "nl": "Wat doe jij als het morgen regent?",
+      "tr": "Yarın yağmur yağarsa ne yapacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "De voorspelling klopt bijna nooit.",
+     "tr": "Tahmin neredeyse hiç tutmuyor.",
+     "soru": {
+      "nl": "Klopt de voorspelling?",
+      "tr": "Tahmin tutuyor mu?"
+     }
+    },
+    "gecmis": {
+     "nl": "Deze keer klopte de voorspelling precies.",
+     "tr": "Bu sefer tahmin tam tuttu.",
+     "soru": {
+      "nl": "Klopte de voorspelling deze keer?",
+      "tr": "Bu sefer tahmin tuttu mu?"
+     }
+    },
+    "gelecek": {
+     "nl": "We zullen zien of het morgen klopt.",
+     "tr": "Yarın tutup tutmadığını göreceğiz.",
+     "soru": {
+      "nl": "Wat zullen we zien?",
+      "tr": "Neyi göreceğiz?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Er komt een hittegolf aan.",
+     "tr": "Bir sıcak hava dalgası geliyor.",
+     "soru": {
+      "nl": "Wat komt er aan?",
+      "tr": "Ne geliyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Vorige zomer hadden we twee hittegolven.",
+     "tr": "Geçen yaz iki sıcak hava dalgası yaşadık.",
+     "soru": {
+      "nl": "Hoeveel hittegolven waren er vorige zomer?",
+      "tr": "Geçen yaz kaç sıcak hava dalgası oldu?"
+     }
+    },
+    "gelecek": {
+     "nl": "De hittegolf duurt waarschijnlijk tot zondag.",
+     "tr": "Sıcak hava dalgası muhtemelen pazara kadar sürecek.",
+     "soru": {
+      "nl": "Hoe lang duurt de hittegolf?",
+      "tr": "Sıcak hava dalgası ne kadar sürecek?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Het weekend begint droog, maar zondag gaat het regenen.",
+     "tr": "Hafta sonu kuru başlıyor ama pazar günü yağmur yağacak.",
+     "soru": {
+      "nl": "Hoe wordt het weekend?",
+      "tr": "Hafta sonu hava nasıl olacak?"
+     }
+    },
+    "gecmis": {
+     "nl": "Het weekend begon droog, maar zondag ging het regenen.",
+     "tr": "Hafta sonu kuru başladı ama pazar günü yağmur yağdı.",
+     "soru": {
+      "nl": "Hoe was het weekend?",
+      "tr": "Hafta sonu hava nasıldı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Volgend weekend wordt het waarschijnlijk beter.",
+     "tr": "Gelecek hafta sonu hava muhtemelen daha iyi olacak.",
+     "soru": {
+      "nl": "Hoe wordt het volgend weekend?",
+      "tr": "Gelecek hafta sonu hava nasıl olacak?"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "bolum": 36,
+  "baslik": "Haber: trafik",
+  "kelimeler": [
+   {
+    "nl": "de file",
+    "tr": "trafik sıkışıklığı, kuyruk"
+   },
+   {
+    "nl": "het verkeer",
+    "tr": "trafik"
+   },
+   {
+    "nl": "de snelweg",
+    "tr": "otoyol"
+   },
+   {
+    "nl": "de afrit",
+    "tr": "otoyol çıkışı"
+   },
+   {
+    "nl": "de afsluiting",
+    "tr": "(yol) kapanması"
+   },
+   {
+    "nl": "de omleiding",
+    "tr": "alternatif güzergâh, sapma"
+   },
+   {
+    "nl": "het ongeluk",
+    "tr": "kaza"
+   },
+   {
+    "nl": "de vertraging",
+    "tr": "gecikme"
+   },
+   {
+    "nl": "de storing",
+    "tr": "arıza"
+   },
+   {
+    "nl": "de wegwerkzaamheden",
+    "tr": "yol çalışması"
+   },
+   {
+    "nl": "de ANWB",
+    "tr": "(Hollanda otomobil kurumu)"
+   },
+   {
+    "nl": "de NS",
+    "tr": "(Hollanda demiryolları)"
+   },
+   {
+    "nl": "het spoor",
+    "tr": "demiryolu, ray"
+   },
+   {
+    "nl": "rijden",
+    "tr": "(araç) gitmek, sürmek"
+   },
+   {
+    "nl": "staan",
+    "tr": "(trafikte) beklemek, durmak"
+   },
+   {
+    "nl": "uitwijken",
+    "tr": "başka yoldan gitmek"
+   },
+   {
+    "nl": "kilometer",
+    "tr": "kilometre"
+   },
+   {
+    "nl": "en",
+    "tr": "ve"
+   },
+   {
+    "nl": "want",
+    "tr": "çünkü (ana cümle sırası)"
+   },
+   {
+    "nl": "omdat",
+    "tr": "çünkü (fiil sona gider)"
+   },
+   {
+    "nl": "dus",
+    "tr": "bu yüzden (sonra fiil gelir)"
+   },
+   {
+    "nl": "voordat",
+    "tr": "-meden önce"
+   },
+   {
+    "nl": "zodat",
+    "tr": "-sın diye, ki"
+   },
+   {
+    "nl": "dat",
+    "tr": "ki, -dığını"
+   }
+  ],
+  "cumleler": [
+   {
+    "simdi": {
+     "nl": "Er staat een file van tien kilometer op de A2.",
+     "tr": "A2'de on kilometrelik kuyruk var.",
+     "soru": {
+      "nl": "Hoe lang is de file?",
+      "tr": "Kuyruk ne kadar uzun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik heb vanochtend een uur in de file gestaan.",
+     "tr": "Bu sabah bir saat trafikte bekledim.",
+     "soru": {
+      "nl": "Hoe lang heb jij in de file gestaan?",
+      "tr": "Ne kadar trafikte bekledin?"
+     }
+    },
+    "gelecek": {
+     "nl": "Morgen wordt het druk op de weg, want het is de eerste schooldag.",
+     "tr": "Yarın yollar kalabalık olacak, çünkü okulun ilk günü.",
+     "soru": {
+      "nl": "Waarom wordt het morgen druk?",
+      "tr": "Yarın neden kalabalık olacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Door een ongeluk is de snelweg dicht.",
+     "tr": "Bir kaza yüzünden otoyol kapalı.",
+     "soru": {
+      "nl": "Waarom is de snelweg dicht?",
+      "tr": "Otoyol neden kapalı?"
+     }
+    },
+    "gecmis": {
+     "nl": "Bij het ongeluk raakten twee mensen gewond.",
+     "tr": "Kazada iki kişi yaralandı.",
+     "soru": {
+      "nl": "Hoeveel mensen raakten gewond?",
+      "tr": "Kaç kişi yaralandı?"
+     }
+    },
+    "gelecek": {
+     "nl": "De weg gaat over een uur weer open.",
+     "tr": "Yol bir saat sonra yeniden açılacak.",
+     "soru": {
+      "nl": "Wanneer gaat de weg weer open?",
+      "tr": "Yol ne zaman yeniden açılacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Volg de omleiding via Utrecht.",
+     "tr": "Utrecht üzerinden alternatif güzergâhı izleyin.",
+     "soru": {
+      "nl": "Welke omleiding moet ik volgen?",
+      "tr": "Hangi güzergâhı izlemeliyim?"
+     }
+    },
+    "gecmis": {
+     "nl": "We moesten omrijden, omdat de brug dicht was.",
+     "tr": "Köprü kapalı olduğu için dolambaçlı yoldan gitmek zorunda kaldık.",
+     "soru": {
+      "nl": "Waarom moesten jullie omrijden?",
+      "tr": "Neden dolambaçlı yoldan gitmek zorunda kaldınız?"
+     }
+    },
+    "gelecek": {
+     "nl": "Dit weekend wordt de afrit afgesloten vanwege wegwerkzaamheden.",
+     "tr": "Bu hafta sonu yol çalışması nedeniyle çıkış kapatılacak.",
+     "soru": {
+      "nl": "Waarom wordt de afrit afgesloten?",
+      "tr": "Çıkış neden kapatılacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Er rijden minder treinen door een storing.",
+     "tr": "Bir arıza yüzünden daha az tren işliyor.",
+     "soru": {
+      "nl": "Waarom rijden er minder treinen?",
+      "tr": "Neden daha az tren işliyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Door de storing had mijn trein een half uur vertraging.",
+     "tr": "Arıza yüzünden trenim yarım saat gecikti.",
+     "soru": {
+      "nl": "Hoeveel vertraging had jouw trein?",
+      "tr": "Trenin ne kadar gecikti?"
+     }
+    },
+    "gelecek": {
+     "nl": "De NS verwacht dat de storing vanmiddag is opgelost.",
+     "tr": "NS arızanın öğleden sonra giderilmesini bekliyor.",
+     "soru": {
+      "nl": "Wanneer is de storing opgelost?",
+      "tr": "Arıza ne zaman giderilecek?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Tussen Amsterdam en Utrecht rijden vandaag geen treinen.",
+     "tr": "Bugün Amsterdam ile Utrecht arasında tren yok.",
+     "soru": {
+      "nl": "Waar rijden vandaag geen treinen?",
+      "tr": "Bugün nerede tren yok?"
+     }
+    },
+    "gecmis": {
+     "nl": "Gisteren reden er ook al geen treinen, dus ik ben met de bus gegaan.",
+     "tr": "Dün de tren yoktu, o yüzden otobüsle gittim.",
+     "soru": {
+      "nl": "Hoe ben jij gisteren gegaan?",
+      "tr": "Dün nasıl gittin?"
+     }
+    },
+    "gelecek": {
+     "nl": "Reizigers moeten rekening houden met extra reistijd.",
+     "tr": "Yolcular ek yolculuk süresini hesaba katmalı.",
+     "soru": {
+      "nl": "Waar moeten reizigers rekening mee houden?",
+      "tr": "Yolcular neyi hesaba katmalı?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik luister in de auto altijd naar het verkeer op de radio.",
+     "tr": "Arabada hep radyodan trafik bilgisini dinlerim.",
+     "soru": {
+      "nl": "Waar luister jij naar in de auto?",
+      "tr": "Arabada neyi dinlersin?"
+     }
+    },
+    "gecmis": {
+     "nl": "Op de radio zeiden ze dat er een file was, dus ik ben uitgeweken.",
+     "tr": "Radyoda kuyruk olduğunu söylediler, o yüzden başka yoldan gittim.",
+     "soru": {
+      "nl": "Wat zeiden ze op de radio?",
+      "tr": "Radyoda ne dediler?"
+     }
+    },
+    "gelecek": {
+     "nl": "Voordat ik wegga, kijk ik op de site van de ANWB.",
+     "tr": "Yola çıkmadan önce ANWB sitesine bakacağım.",
+     "soru": {
+      "nl": "Wat doe jij voordat je weggaat?",
+      "tr": "Yola çıkmadan önce ne yapacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Het is nu rustig op de weg.",
+     "tr": "Şu an yollar sakin.",
+     "soru": {
+      "nl": "Is het druk op de weg?",
+      "tr": "Yollar kalabalık mı?"
+     }
+    },
+    "gecmis": {
+     "nl": "Het was gisteravond heel druk door de voetbalwedstrijd.",
+     "tr": "Dün akşam futbol maçı yüzünden çok kalabalıktı.",
+     "soru": {
+      "nl": "Waarom was het gisteren druk?",
+      "tr": "Dün neden kalabalıktı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Vanmiddag in de spits wordt het weer druk.",
+     "tr": "Bu öğleden sonra iş çıkışı saatinde yine kalabalık olacak.",
+     "soru": {
+      "nl": "Wanneer wordt het weer druk?",
+      "tr": "Ne zaman yine kalabalık olacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Een vrachtwagen is gekanteld en verliest lading.",
+     "tr": "Bir kamyon devrildi ve yükü dökülüyor.",
+     "soru": {
+      "nl": "Wat is er met de vrachtwagen?",
+      "tr": "Kamyona ne oldu?"
+     }
+    },
+    "gecmis": {
+     "nl": "De chauffeur is met lichte verwondingen naar het ziekenhuis gebracht.",
+     "tr": "Şoför hafif yaralı olarak hastaneye götürüldü.",
+     "soru": {
+      "nl": "Waar is de chauffeur naartoe gebracht?",
+      "tr": "Şoför nereye götürüldü?"
+     }
+    },
+    "gelecek": {
+     "nl": "Het opruimen gaat nog een paar uur duren.",
+     "tr": "Temizlik birkaç saat daha sürecek.",
+     "soru": {
+      "nl": "Hoe lang gaat het opruimen duren?",
+      "tr": "Temizlik ne kadar sürecek?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik kom te laat, want ik sta in de file.",
+     "tr": "Geç kalıyorum, çünkü trafikte bekliyorum.",
+     "soru": {
+      "nl": "Waarom kom jij te laat?",
+      "tr": "Neden geç kalıyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik kwam te laat, omdat ik in de file stond.",
+     "tr": "Geç kaldım, çünkü trafikte bekliyordum.",
+     "soru": {
+      "nl": "Waarom kwam jij te laat?",
+      "tr": "Neden geç kaldın?"
+     }
+    },
+    "gelecek": {
+     "nl": "Morgen ga ik eerder weg, zodat ik niet in de file sta.",
+     "tr": "Yarın trafiğe takılmamak için daha erken çıkacağım.",
+     "soru": {
+      "nl": "Waarom ga jij morgen eerder weg?",
+      "tr": "Yarın neden daha erken çıkacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Er wordt gewerkt aan het spoor, dus er rijden bussen.",
+     "tr": "Raylarda çalışma var, o yüzden otobüsler çalışıyor.",
+     "soru": {
+      "nl": "Waarom rijden er bussen?",
+      "tr": "Neden otobüsler çalışıyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Vorig weekend werd er ook aan het spoor gewerkt.",
+     "tr": "Geçen hafta sonu da raylarda çalışma vardı.",
+     "soru": {
+      "nl": "Werd er vorig weekend ook gewerkt?",
+      "tr": "Geçen hafta sonu da çalışma var mıydı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Vanaf maandag rijden de treinen weer normaal.",
+     "tr": "Pazartesiden itibaren trenler yine normal işleyecek.",
+     "soru": {
+      "nl": "Wanneer rijden de treinen weer normaal?",
+      "tr": "Trenler ne zaman yine normal işleyecek?"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "bolum": 37,
+  "baslik": "Haber: politika",
+  "kelimeler": [
+   {
+    "nl": "de regering",
+    "tr": "hükümet"
+   },
+   {
+    "nl": "het kabinet",
+    "tr": "kabine, hükümet"
+   },
+   {
+    "nl": "de minister",
+    "tr": "bakan"
+   },
+   {
+    "nl": "de minister-president",
+    "tr": "başbakan"
+   },
+   {
+    "nl": "de Tweede Kamer",
+    "tr": "(Hollanda) Meclis"
+   },
+   {
+    "nl": "de partij",
+    "tr": "parti"
+   },
+   {
+    "nl": "de verkiezingen",
+    "tr": "seçimler"
+   },
+   {
+    "nl": "stemmen",
+    "tr": "oy vermek"
+   },
+   {
+    "nl": "de stem",
+    "tr": "oy, ses"
+   },
+   {
+    "nl": "winnen",
+    "tr": "kazanmak"
+   },
+   {
+    "nl": "verliezen",
+    "tr": "kaybetmek"
+   },
+   {
+    "nl": "de wet",
+    "tr": "yasa"
+   },
+   {
+    "nl": "het plan",
+    "tr": "plan"
+   },
+   {
+    "nl": "het debat",
+    "tr": "tartışma, oturum"
+   },
+   {
+    "nl": "besluiten",
+    "tr": "karar vermek"
+   },
+   {
+    "nl": "de oppositie",
+    "tr": "muhalefet"
+   },
+   {
+    "nl": "de gemeenteraad",
+    "tr": "belediye meclisi"
+   },
+   {
+    "nl": "maar",
+    "tr": "ama"
+   },
+   {
+    "nl": "omdat",
+    "tr": "çünkü (fiil sona gider)"
+   },
+   {
+    "nl": "voordat",
+    "tr": "-meden önce"
+   },
+   {
+    "nl": "nadat",
+    "tr": "-dikten sonra"
+   },
+   {
+    "nl": "dat",
+    "tr": "ki, -dığını"
+   }
+  ],
+  "cumleler": [
+   {
+    "simdi": {
+     "nl": "Vandaag zijn er verkiezingen.",
+     "tr": "Bugün seçim var.",
+     "soru": {
+      "nl": "Wanneer zijn de verkiezingen?",
+      "tr": "Seçimler ne zaman?"
+     }
+    },
+    "gecmis": {
+     "nl": "Gisteren waren de verkiezingen voor de Tweede Kamer.",
+     "tr": "Dün Meclis seçimleri yapıldı.",
+     "soru": {
+      "nl": "Wanneer waren de verkiezingen?",
+      "tr": "Seçimler ne zamandı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Over vier jaar zijn er weer verkiezingen.",
+     "tr": "Dört yıl sonra yine seçim olacak.",
+     "soru": {
+      "nl": "Wanneer zijn er weer verkiezingen?",
+      "tr": "Ne zaman yine seçim olacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik ga nu stemmen.",
+     "tr": "Şimdi oy vermeye gidiyorum.",
+     "soru": {
+      "nl": "Wat ga jij nu doen?",
+      "tr": "Şimdi ne yapacaksın?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik heb vanochtend gestemd.",
+     "tr": "Bu sabah oy verdim.",
+     "soru": {
+      "nl": "Heb jij al gestemd?",
+      "tr": "Oy verdin mi?"
+     }
+    },
+    "gelecek": {
+     "nl": "Mag ik bij de gemeenteraadsverkiezingen ook stemmen?",
+     "tr": "Belediye seçimlerinde ben de oy verebilir miyim?",
+     "soru": {
+      "nl": "Mag jij ook stemmen?",
+      "tr": "Sen de oy verebiliyor musun?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Deze partij wint veel zetels, maar die partij verliest.",
+     "tr": "Bu parti çok sandalye kazanıyor ama şu parti kaybediyor.",
+     "soru": {
+      "nl": "Welke partij wint?",
+      "tr": "Hangi parti kazanıyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "De grootste partij heeft de verkiezingen gewonnen.",
+     "tr": "En büyük parti seçimleri kazandı.",
+     "soru": {
+      "nl": "Wie heeft de verkiezingen gewonnen?",
+      "tr": "Seçimleri kim kazandı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Volgens de peilingen gaat deze partij winnen.",
+     "tr": "Anketlere göre bu parti kazanacak.",
+     "soru": {
+      "nl": "Wie gaat er winnen volgens de peilingen?",
+      "tr": "Anketlere göre kim kazanacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "De partijen praten over een nieuw kabinet.",
+     "tr": "Partiler yeni bir hükümet hakkında görüşüyor.",
+     "soru": {
+      "nl": "Waarover praten de partijen?",
+      "tr": "Partiler ne hakkında görüşüyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Het duurde maanden voordat er een nieuw kabinet was.",
+     "tr": "Yeni bir hükümet kurulana kadar aylar geçti.",
+     "soru": {
+      "nl": "Hoe lang duurde het?",
+      "tr": "Ne kadar sürdü?"
+     }
+    },
+    "gelecek": {
+     "nl": "Het nieuwe kabinet wordt volgende week beëdigd.",
+     "tr": "Yeni hükümet gelecek hafta yemin edecek.",
+     "soru": {
+      "nl": "Wanneer wordt het kabinet beëdigd?",
+      "tr": "Hükümet ne zaman yemin edecek?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "De minister-president geeft een persconferentie.",
+     "tr": "Başbakan basın toplantısı yapıyor.",
+     "soru": {
+      "nl": "Wat doet de minister-president?",
+      "tr": "Başbakan ne yapıyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "De minister zei dat de regering meer geld geeft aan de zorg.",
+     "tr": "Bakan, hükümetin sağlığa daha çok para vereceğini söyledi.",
+     "soru": {
+      "nl": "Wat zei de minister?",
+      "tr": "Bakan ne dedi?"
+     }
+    },
+    "gelecek": {
+     "nl": "Vanavond spreekt de minister-president het land toe.",
+     "tr": "Bu akşam başbakan ulusa seslenecek.",
+     "soru": {
+      "nl": "Wie spreekt vanavond het land toe?",
+      "tr": "Bu akşam ulusa kim seslenecek?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "In de Tweede Kamer is een debat over wonen.",
+     "tr": "Meclis'te konut konusunda bir oturum var.",
+     "soru": {
+      "nl": "Waarover is het debat?",
+      "tr": "Oturum ne hakkında?"
+     }
+    },
+    "gecmis": {
+     "nl": "Het debat duurde tot diep in de nacht.",
+     "tr": "Oturum gece yarısını çok geçene kadar sürdü.",
+     "soru": {
+      "nl": "Hoe lang duurde het debat?",
+      "tr": "Oturum ne kadar sürdü?"
+     }
+    },
+    "gelecek": {
+     "nl": "De Kamer stemt dinsdag over het plan.",
+     "tr": "Meclis salı günü plan hakkında oylama yapacak.",
+     "soru": {
+      "nl": "Wanneer stemt de Kamer?",
+      "tr": "Meclis ne zaman oylama yapacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "De oppositie is het niet eens met het plan.",
+     "tr": "Muhalefet planla aynı fikirde değil.",
+     "soru": {
+      "nl": "Wie is het niet eens met het plan?",
+      "tr": "Planla kim aynı fikirde değil?"
+     }
+    },
+    "gecmis": {
+     "nl": "De oppositie zei dat het plan te duur was.",
+     "tr": "Muhalefet planın çok pahalı olduğunu söyledi.",
+     "soru": {
+      "nl": "Wat zei de oppositie?",
+      "tr": "Muhalefet ne dedi?"
+     }
+    },
+    "gelecek": {
+     "nl": "De oppositie gaat tegen de wet stemmen.",
+     "tr": "Muhalefet yasaya karşı oy verecek.",
+     "soru": {
+      "nl": "Hoe gaat de oppositie stemmen?",
+      "tr": "Muhalefet nasıl oy verecek?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Er komt een nieuwe wet, omdat de huren te hoog zijn.",
+     "tr": "Kiralar çok yüksek olduğu için yeni bir yasa geliyor.",
+     "soru": {
+      "nl": "Waarom komt er een nieuwe wet?",
+      "tr": "Neden yeni bir yasa geliyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "De wet is vorig jaar aangenomen.",
+     "tr": "Yasa geçen yıl kabul edildi.",
+     "soru": {
+      "nl": "Wanneer is de wet aangenomen?",
+      "tr": "Yasa ne zaman kabul edildi?"
+     }
+    },
+    "gelecek": {
+     "nl": "De nieuwe wet gaat op 1 januari in.",
+     "tr": "Yeni yasa 1 Ocak'ta yürürlüğe girecek.",
+     "soru": {
+      "nl": "Wanneer gaat de wet in?",
+      "tr": "Yasa ne zaman yürürlüğe girecek?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "De regering besluit om de belasting te verlagen.",
+     "tr": "Hükümet vergiyi düşürmeye karar veriyor.",
+     "soru": {
+      "nl": "Wat besluit de regering?",
+      "tr": "Hükümet neye karar veriyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "De regering heeft besloten om meer huizen te bouwen.",
+     "tr": "Hükümet daha çok ev inşa etmeye karar verdi.",
+     "soru": {
+      "nl": "Wat heeft de regering besloten?",
+      "tr": "Hükümet neye karar verdi?"
+     }
+    },
+    "gelecek": {
+     "nl": "Het kabinet besluit vrijdag wat er gebeurt.",
+     "tr": "Hükümet cuma günü ne olacağına karar verecek.",
+     "soru": {
+      "nl": "Wanneer besluit het kabinet?",
+      "tr": "Hükümet ne zaman karar verecek?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik begrijp niet waarom de minister is opgestapt.",
+     "tr": "Bakanın neden istifa ettiğini anlamıyorum.",
+     "soru": {
+      "nl": "Wat begrijp jij niet?",
+      "tr": "Neyi anlamıyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "De minister stapte op, nadat er fouten waren gemaakt.",
+     "tr": "Hatalar yapıldıktan sonra bakan istifa etti.",
+     "soru": {
+      "nl": "Wanneer stapte de minister op?",
+      "tr": "Bakan ne zaman istifa etti?"
+     }
+    },
+    "gelecek": {
+     "nl": "Volgende week wordt er een nieuwe minister gekozen.",
+     "tr": "Gelecek hafta yeni bir bakan seçilecek.",
+     "soru": {
+      "nl": "Wanneer wordt er een nieuwe minister gekozen?",
+      "tr": "Yeni bakan ne zaman seçilecek?"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "bolum": 38,
+  "baslik": "Haber: ekonomi",
+  "kelimeler": [
+   {
+    "nl": "de economie",
+    "tr": "ekonomi"
+   },
+   {
+    "nl": "de prijs",
+    "tr": "fiyat"
+   },
+   {
+    "nl": "stijgen",
+    "tr": "yükselmek, artmak"
+   },
+   {
+    "nl": "dalen",
+    "tr": "düşmek, azalmak"
+   },
+   {
+    "nl": "de inflatie",
+    "tr": "enflasyon"
+   },
+   {
+    "nl": "de huur",
+    "tr": "kira"
+   },
+   {
+    "nl": "de energierekening",
+    "tr": "enerji faturası"
+   },
+   {
+    "nl": "de boodschappen",
+    "tr": "market alışverişi"
+   },
+   {
+    "nl": "het bedrijf",
+    "tr": "şirket"
+   },
+   {
+    "nl": "de werkloosheid",
+    "tr": "işsizlik"
+   },
+   {
+    "nl": "de lening",
+    "tr": "kredi, borç"
+   },
+   {
+    "nl": "de rente",
+    "tr": "faiz"
+   },
+   {
+    "nl": "het pensioen",
+    "tr": "emeklilik maaşı"
+   },
+   {
+    "nl": "duur",
+    "tr": "pahalı"
+   },
+   {
+    "nl": "goedkoop",
+    "tr": "ucuz"
+   },
+   {
+    "nl": "besparen",
+    "tr": "tasarruf etmek"
+   },
+   {
+    "nl": "failliet gaan",
+    "tr": "iflas etmek"
+   },
+   {
+    "nl": "omdat",
+    "tr": "çünkü (fiil sona gider)"
+   },
+   {
+    "nl": "dus",
+    "tr": "bu yüzden (sonra fiil gelir)"
+   },
+   {
+    "nl": "als",
+    "tr": "-ince, eğer"
+   },
+   {
+    "nl": "voordat",
+    "tr": "-meden önce"
+   },
+   {
+    "nl": "dat",
+    "tr": "ki, -dığını"
+   }
+  ],
+  "cumleler": [
+   {
+    "simdi": {
+     "nl": "De prijzen in de supermarkt stijgen.",
+     "tr": "Süpermarketteki fiyatlar artıyor.",
+     "soru": {
+      "nl": "Wat stijgt er?",
+      "tr": "Ne artıyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "De boodschappen zijn vorig jaar veel duurder geworden.",
+     "tr": "Market alışverişi geçen yıl çok pahalandı.",
+     "soru": {
+      "nl": "Wat is er duurder geworden?",
+      "tr": "Ne pahalandı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Economen verwachten dat de prijzen volgend jaar minder hard stijgen.",
+     "tr": "Ekonomistler fiyatların gelecek yıl daha yavaş artmasını bekliyor.",
+     "soru": {
+      "nl": "Wat verwachten economen?",
+      "tr": "Ekonomistler ne bekliyor?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "De inflatie is nu drie procent.",
+     "tr": "Enflasyon şu an yüzde üç.",
+     "soru": {
+      "nl": "Hoe hoog is de inflatie?",
+      "tr": "Enflasyon ne kadar?"
+     }
+    },
+    "gecmis": {
+     "nl": "Twee jaar geleden was de inflatie veel hoger.",
+     "tr": "İki yıl önce enflasyon çok daha yüksekti.",
+     "soru": {
+      "nl": "Hoe was de inflatie twee jaar geleden?",
+      "tr": "İki yıl önce enflasyon nasıldı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Het CBS maakt morgen de nieuwe cijfers bekend.",
+     "tr": "CBS (istatistik kurumu) yarın yeni rakamları açıklayacak.",
+     "soru": {
+      "nl": "Wie maakt morgen de cijfers bekend?",
+      "tr": "Yarın rakamları kim açıklayacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Mijn energierekening is te hoog.",
+     "tr": "Enerji faturam çok yüksek.",
+     "soru": {
+      "nl": "Hoe is jouw energierekening?",
+      "tr": "Enerji faturan nasıl?"
+     }
+    },
+    "gecmis": {
+     "nl": "Vorige winter betaalde ik bijna tweehonderd euro per maand.",
+     "tr": "Geçen kış ayda neredeyse iki yüz euro ödüyordum.",
+     "soru": {
+      "nl": "Hoeveel betaalde jij vorige winter?",
+      "tr": "Geçen kış ne kadar ödüyordun?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik wil energie besparen, dus ik zet de verwarming lager.",
+     "tr": "Enerji tasarrufu yapmak istiyorum, o yüzden kaloriferi kısacağım.",
+     "soru": {
+      "nl": "Hoe wil jij energie besparen?",
+      "tr": "Nasıl enerji tasarrufu yapmak istiyorsun?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "De huren stijgen elk jaar.",
+     "tr": "Kiralar her yıl artıyor.",
+     "soru": {
+      "nl": "Wat stijgt elk jaar?",
+      "tr": "Her yıl ne artıyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Mijn huur is in juli met vijf procent gestegen.",
+     "tr": "Kiram temmuzda yüzde beş arttı.",
+     "soru": {
+      "nl": "Hoeveel is jouw huur gestegen?",
+      "tr": "Kiran ne kadar arttı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Volgend jaar mag de huur maximaal vier procent omhoog.",
+     "tr": "Gelecek yıl kira en fazla yüzde dört artabilecek.",
+     "soru": {
+      "nl": "Hoeveel mag de huur volgend jaar omhoog?",
+      "tr": "Kira gelecek yıl ne kadar artabilecek?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "De rente daalt, dus een lening wordt goedkoper.",
+     "tr": "Faiz düşüyor, o yüzden kredi ucuzluyor.",
+     "soru": {
+      "nl": "Waarom wordt een lening goedkoper?",
+      "tr": "Kredi neden ucuzluyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Vorig jaar was de rente nog hoog.",
+     "tr": "Geçen yıl faiz hâlâ yüksekti.",
+     "soru": {
+      "nl": "Hoe was de rente vorig jaar?",
+      "tr": "Geçen yıl faiz nasıldı?"
+     }
+    },
+    "gelecek": {
+     "nl": "De bank verwacht dat de rente verder daalt.",
+     "tr": "Banka faizin daha da düşmesini bekliyor.",
+     "soru": {
+      "nl": "Wat verwacht de bank?",
+      "tr": "Banka ne bekliyor?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Veel bedrijven zoeken personeel.",
+     "tr": "Birçok şirket eleman arıyor.",
+     "soru": {
+      "nl": "Wat zoeken veel bedrijven?",
+      "tr": "Birçok şirket ne arıyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "De werkloosheid is vorig jaar gedaald.",
+     "tr": "İşsizlik geçen yıl düştü.",
+     "soru": {
+      "nl": "Wat is er vorig jaar gedaald?",
+      "tr": "Geçen yıl ne düştü?"
+     }
+    },
+    "gelecek": {
+     "nl": "Het tekort aan personeel blijft de komende jaren groot.",
+     "tr": "Eleman sıkıntısı önümüzdeki yıllarda da büyük kalacak.",
+     "soru": {
+      "nl": "Wat blijft groot?",
+      "tr": "Ne büyük kalacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Een bekende winkelketen gaat failliet.",
+     "tr": "Tanınmış bir mağaza zinciri iflas ediyor.",
+     "soru": {
+      "nl": "Wat gaat er failliet?",
+      "tr": "Ne iflas ediyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Het bedrijf ging failliet, omdat er te weinig klanten waren.",
+     "tr": "Müşteri çok az olduğu için şirket iflas etti.",
+     "soru": {
+      "nl": "Waarom ging het bedrijf failliet?",
+      "tr": "Şirket neden iflas etti?"
+     }
+    },
+    "gelecek": {
+     "nl": "Honderden mensen verliezen hun baan.",
+     "tr": "Yüzlerce kişi işini kaybedecek.",
+     "soru": {
+      "nl": "Wie verliezen hun baan?",
+      "tr": "Kimler işini kaybedecek?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Mijn vader krijgt pensioen.",
+     "tr": "Babam emekli maaşı alıyor.",
+     "soru": {
+      "nl": "Wie krijgt pensioen?",
+      "tr": "Kim emekli maaşı alıyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Hij heeft veertig jaar gewerkt voordat hij met pensioen ging.",
+     "tr": "Emekli olmadan önce kırk yıl çalıştı.",
+     "soru": {
+      "nl": "Hoe lang heeft hij gewerkt?",
+      "tr": "Ne kadar çalıştı?"
+     }
+    },
+    "gelecek": {
+     "nl": "De AOW-leeftijd gaat omhoog naar zevenenzestig jaar.",
+     "tr": "Devlet emeklilik yaşı altmış yediye çıkacak.",
+     "soru": {
+      "nl": "Hoe hoog wordt de AOW-leeftijd?",
+      "tr": "Emeklilik yaşı kaç olacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik koop het, omdat het in de aanbieding is.",
+     "tr": "İndirimde olduğu için alıyorum.",
+     "soru": {
+      "nl": "Waarom koop jij het?",
+      "tr": "Neden alıyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik heb het gekocht, omdat het goedkoop was.",
+     "tr": "Ucuz olduğu için aldım.",
+     "soru": {
+      "nl": "Waarom heb jij het gekocht?",
+      "tr": "Neden aldın?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik koop het pas als het goedkoper wordt.",
+     "tr": "Ancak ucuzlayınca alacağım.",
+     "soru": {
+      "nl": "Wanneer koop jij het?",
+      "tr": "Ne zaman alacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Het gaat goed met de Nederlandse economie.",
+     "tr": "Hollanda ekonomisi iyi gidiyor.",
+     "soru": {
+      "nl": "Hoe gaat het met de economie?",
+      "tr": "Ekonomi nasıl gidiyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "De economie is vorig kwartaal gegroeid.",
+     "tr": "Ekonomi geçen çeyrekte büyüdü.",
+     "soru": {
+      "nl": "Is de economie gegroeid?",
+      "tr": "Ekonomi büyüdü mü?"
+     }
+    },
+    "gelecek": {
+     "nl": "Het CPB denkt dat de economie volgend jaar minder groeit.",
+     "tr": "CPB ekonominin gelecek yıl daha az büyüyeceğini düşünüyor.",
+     "soru": {
+      "nl": "Wat denkt het CPB?",
+      "tr": "CPB ne düşünüyor?"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "bolum": 39,
+  "baslik": "Haber: olaylar",
+  "kelimeler": [
+   {
+    "nl": "het nieuws",
+    "tr": "haberler"
+   },
+   {
+    "nl": "het bericht",
+    "tr": "haber, mesaj"
+   },
+   {
+    "nl": "de politie",
+    "tr": "polis"
+   },
+   {
+    "nl": "de brandweer",
+    "tr": "itfaiye"
+   },
+   {
+    "nl": "de ambulance",
+    "tr": "ambulans"
+   },
+   {
+    "nl": "de brand",
+    "tr": "yangın"
+   },
+   {
+    "nl": "uitbreken",
+    "tr": "(yangın vb.) çıkmak"
+   },
+   {
+    "nl": "de inbraak",
+    "tr": "hırsızlık (eve girme)"
+   },
+   {
+    "nl": "de verdachte",
+    "tr": "şüpheli"
+   },
+   {
+    "nl": "aanhouden",
+    "tr": "gözaltına almak"
+   },
+   {
+    "nl": "gewond",
+    "tr": "yaralı"
+   },
+   {
+    "nl": "het slachtoffer",
+    "tr": "kurban, mağdur"
+   },
+   {
+    "nl": "de getuige",
+    "tr": "tanık"
+   },
+   {
+    "nl": "onderzoeken",
+    "tr": "soruşturmak"
+   },
+   {
+    "nl": "gebeuren",
+    "tr": "olmak, meydana gelmek"
+   },
+   {
+    "nl": "volgens",
+    "tr": "-e göre"
+   },
+   {
+    "nl": "de rechter",
+    "tr": "hâkim"
+   },
+   {
+    "nl": "omdat",
+    "tr": "çünkü (fiil sona gider)"
+   },
+   {
+    "nl": "als",
+    "tr": "-ince, eğer"
+   },
+   {
+    "nl": "toen",
+    "tr": "-dığında (geçmiş)"
+   },
+   {
+    "nl": "terwijl",
+    "tr": "-ken, iken"
+   },
+   {
+    "nl": "dat",
+    "tr": "ki, -dığını"
+   }
+  ],
+  "cumleler": [
+   {
+    "simdi": {
+     "nl": "Ik kijk elke avond naar het nieuws.",
+     "tr": "Her akşam haberleri izliyorum.",
+     "soru": {
+      "nl": "Wanneer kijk jij naar het nieuws?",
+      "tr": "Haberleri ne zaman izliyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Heb jij het nieuws gisteren gezien?",
+     "tr": "Dün haberleri gördün mü?",
+     "soru": {
+      "nl": "Wat heb jij gisteren gezien?",
+      "tr": "Dün ne gördün?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik kijk straks naar het journaal van acht uur.",
+     "tr": "Birazdan saat sekiz haberlerini izleyeceğim.",
+     "soru": {
+      "nl": "Naar welk journaal kijk jij straks?",
+      "tr": "Birazdan hangi haberleri izleyeceksin?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "In een flat in Rotterdam is brand uitgebroken.",
+     "tr": "Rotterdam'da bir apartmanda yangın çıktı.",
+     "soru": {
+      "nl": "Waar is brand uitgebroken?",
+      "tr": "Nerede yangın çıktı?"
+     }
+    },
+    "gecmis": {
+     "nl": "De brandweer had het vuur na twee uur onder controle.",
+     "tr": "İtfaiye yangını iki saat sonra kontrol altına aldı.",
+     "soru": {
+      "nl": "Wanneer had de brandweer het vuur onder controle?",
+      "tr": "İtfaiye yangını ne zaman kontrol altına aldı?"
+     }
+    },
+    "gelecek": {
+     "nl": "De bewoners kunnen voorlopig niet terug naar huis.",
+     "tr": "Sakinler şimdilik evlerine dönemeyecek.",
+     "soru": {
+      "nl": "Kunnen de bewoners terug naar huis?",
+      "tr": "Sakinler evlerine dönebilecek mi?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "De politie onderzoekt wat er is gebeurd.",
+     "tr": "Polis ne olduğunu araştırıyor.",
+     "soru": {
+      "nl": "Wat onderzoekt de politie?",
+      "tr": "Polis neyi araştırıyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Volgens de politie is de brand aangestoken.",
+     "tr": "Polise göre yangın kasten çıkarıldı.",
+     "soru": {
+      "nl": "Wat zegt de politie?",
+      "tr": "Polis ne diyor?"
+     }
+    },
+    "gelecek": {
+     "nl": "De politie gaat camerabeelden bekijken.",
+     "tr": "Polis kamera görüntülerini inceleyecek.",
+     "soru": {
+      "nl": "Wat gaat de politie bekijken?",
+      "tr": "Polis neyi inceleyecek?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Er is ingebroken bij onze buren.",
+     "tr": "Komşularımızın evine hırsız girmiş.",
+     "soru": {
+      "nl": "Waar is er ingebroken?",
+      "tr": "Nereye hırsız girmiş?"
+     }
+    },
+    "gecmis": {
+     "nl": "De inbrekers kwamen binnen terwijl de familie op vakantie was.",
+     "tr": "Hırsızlar aile tatildeyken içeri girdi.",
+     "soru": {
+      "nl": "Wanneer kwamen de inbrekers binnen?",
+      "tr": "Hırsızlar ne zaman içeri girdi?"
+     }
+    },
+    "gelecek": {
+     "nl": "We doen voortaan de deur altijd op slot.",
+     "tr": "Bundan sonra kapıyı hep kilitleyeceğiz.",
+     "soru": {
+      "nl": "Wat doen jullie voortaan?",
+      "tr": "Bundan sonra ne yapacaksınız?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "De politie heeft een verdachte aangehouden.",
+     "tr": "Polis bir şüpheliyi gözaltına aldı.",
+     "soru": {
+      "nl": "Wie heeft de politie aangehouden?",
+      "tr": "Polis kimi gözaltına aldı?"
+     }
+    },
+    "gecmis": {
+     "nl": "De man werd gisteravond in zijn huis aangehouden.",
+     "tr": "Adam dün akşam evinde gözaltına alındı.",
+     "soru": {
+      "nl": "Waar werd de man aangehouden?",
+      "tr": "Adam nerede gözaltına alındı?"
+     }
+    },
+    "gelecek": {
+     "nl": "De verdachte moet volgende week voor de rechter verschijnen.",
+     "tr": "Şüpheli gelecek hafta hâkim karşısına çıkacak.",
+     "soru": {
+      "nl": "Wanneer verschijnt de verdachte voor de rechter?",
+      "tr": "Şüpheli ne zaman hâkim karşısına çıkacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Bij een ongeluk in Utrecht is een fietser gewond geraakt.",
+     "tr": "Utrecht'te bir kazada bir bisikletli yaralandı.",
+     "soru": {
+      "nl": "Wie is er gewond geraakt?",
+      "tr": "Kim yaralandı?"
+     }
+    },
+    "gecmis": {
+     "nl": "Een ambulance bracht het slachtoffer naar het ziekenhuis.",
+     "tr": "Bir ambulans yaralıyı hastaneye götürdü.",
+     "soru": {
+      "nl": "Wie bracht het slachtoffer naar het ziekenhuis?",
+      "tr": "Yaralıyı hastaneye kim götürdü?"
+     }
+    },
+    "gelecek": {
+     "nl": "Hij moet een paar dagen in het ziekenhuis blijven.",
+     "tr": "Birkaç gün hastanede kalması gerekecek.",
+     "soru": {
+      "nl": "Hoe lang moet hij blijven?",
+      "tr": "Ne kadar kalması gerekecek?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "De politie zoekt getuigen.",
+     "tr": "Polis tanık arıyor.",
+     "soru": {
+      "nl": "Wie zoekt de politie?",
+      "tr": "Polis kimi arıyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Een getuige zag dat de auto door rood reed.",
+     "tr": "Bir tanık arabanın kırmızıda geçtiğini gördü.",
+     "soru": {
+      "nl": "Wat zag de getuige?",
+      "tr": "Tanık ne gördü?"
+     }
+    },
+    "gelecek": {
+     "nl": "Wie iets heeft gezien, kan de politie bellen.",
+     "tr": "Bir şey gören polisi arayabilir.",
+     "soru": {
+      "nl": "Wie kan de politie bellen?",
+      "tr": "Polisi kim arayabilir?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik schrik altijd van zulk nieuws.",
+     "tr": "Böyle haberlerden hep korkuyorum.",
+     "soru": {
+      "nl": "Waarvan schrik jij?",
+      "tr": "Neyden korkuyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik schrok toen ik hoorde dat het in onze straat was.",
+     "tr": "Bizim sokakta olduğunu duyunca korktum.",
+     "soru": {
+      "nl": "Wanneer schrok jij?",
+      "tr": "Ne zaman korktun?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik hoop dat het niet nog een keer gebeurt.",
+     "tr": "Umarım bir daha olmaz.",
+     "soru": {
+      "nl": "Wat hoop jij?",
+      "tr": "Ne umuyorsun?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik lees het nieuws op mijn telefoon.",
+     "tr": "Haberleri telefonumdan okuyorum.",
+     "soru": {
+      "nl": "Waar lees jij het nieuws?",
+      "tr": "Haberleri nereden okuyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik las het bericht vanochtend in de trein.",
+     "tr": "Haberi bu sabah trende okudum.",
+     "soru": {
+      "nl": "Wanneer las jij het bericht?",
+      "tr": "Haberi ne zaman okudun?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik vertel het je als ik meer weet.",
+     "tr": "Daha fazlasını öğrenince sana anlatırım.",
+     "soru": {
+      "nl": "Wanneer vertel jij het mij?",
+      "tr": "Bana ne zaman anlatacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik begrijp het nieuws steeds beter, omdat ik elke dag luister.",
+     "tr": "Her gün dinlediğim için haberleri gittikçe daha iyi anlıyorum.",
+     "soru": {
+      "nl": "Waarom begrijp jij het nieuws beter?",
+      "tr": "Haberleri neden daha iyi anlıyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Vorig jaar begreep ik bijna niets van het journaal.",
+     "tr": "Geçen yıl haberlerden neredeyse hiçbir şey anlamıyordum.",
+     "soru": {
+      "nl": "Hoeveel begreep jij vorig jaar?",
+      "tr": "Geçen yıl ne kadar anlıyordun?"
+     }
+    },
+    "gelecek": {
+     "nl": "Over een jaar begrijp ik bijna alles.",
+     "tr": "Bir yıl sonra neredeyse her şeyi anlayacağım.",
+     "soru": {
+      "nl": "Hoeveel begrijp jij over een jaar?",
+      "tr": "Bir yıl sonra ne kadar anlayacaksın?"
+     }
+    }
+   }
+  ]
  }
 ]

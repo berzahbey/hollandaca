@@ -6,7 +6,11 @@
 <meta name="theme-color" content="#111418">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="manifest" href="manifest.json">
-<title>Hollandaca dinle</title>
+<title>Dedplay Hollandaca</title>
+<meta name="apple-mobile-web-app-title" content="Hollandaca">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="icon" type="image/svg+xml" href="icons/icon.svg">
 <style>
   :root { --bg:#111418; --fg:#e8eaed; --muted:#8a9099; --acc:#1e8e4f; --card:#1f242b; }
   * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
@@ -481,7 +485,8 @@ $("bookFile").onchange = async (e) => {
 };
 
 if ("mediaSession" in navigator) {
-  navigator.mediaSession.metadata = new MediaMetadata({ title: "Hollandaca dinle", artist: "Bölüm dersleri" });
+  navigator.mediaSession.metadata = new MediaMetadata({ title: "Dedplay Hollandaca", artist: "Bölüm dersleri",
+    artwork: [{ src: "icons/icon-512.png", sizes: "512x512", type: "image/png" }] });
   navigator.mediaSession.setActionHandler("play", () => setPlaying(true));
   navigator.mediaSession.setActionHandler("pause", () => setPlaying(false));
 }

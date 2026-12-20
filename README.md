@@ -1,4 +1,4 @@
-# Hollandaca dinle
+# Dedplay Hollandaca
 
 Çocuk gibi, **sadece dinleyerek** Hollandaca öğrenme. Ekranda ders yazısı yok, tek bir Oynat düğmesi var.
 

@@ -22,7 +22,8 @@ services:
 x-casaos:
   main: hollandaca
   title:
-    en_us: Hollandaca
+    en_us: Dedplay Hollandaca
+  icon: https://raw.githubusercontent.com/berzahbey/hollandaca/main/app/static/icons/icon-512.png
   category: Education
   port_map: "8055"
   scheme: http
