@@ -1,6 +1,7 @@
-# NVIDIA GPU'lu sunucu için doğal ses servisi (Chatterbox Multilingual)
-FROM python:3.11-slim
-RUN apt-get update && apt-get install -y --no-install-recommends ffmpeg libsndfile1 \
+# NVIDIA GPU'lu sunucu için doğal ses servisi (Chatterbox Multilingual).
+# Torch + CUDA hazır gelen resmi PyTorch imajı (Python 3.11, torch 2.6.0).
+FROM pytorch/pytorch:2.6.0-cuda12.4-cudnn9-runtime
+RUN apt-get update && apt-get install -y --no-install-recommends ffmpeg libsndfile1 build-essential \
  && rm -rf /var/lib/apt/lists/*
 WORKDIR /srv
 COPY requirements.txt .

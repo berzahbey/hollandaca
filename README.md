@@ -57,6 +57,7 @@ altında görürsünüz. Verileriniz `/DATA/AppData/hollandaca` klasöründe dur
 
 ## Ekran kartıyla doğal ses (isteğe bağlı)
 
+Önce GitHub > Actions > **gpu** > **Run workflow** ile GPU imajını bir kez kurun (~15 dk).
 `docker-compose.gpu.yml` uygulamaya ikinci bir servis ekler: Chatterbox, NVIDIA kartta çalışır.
 İlk açılışta modeli (~3 GB) indirir. Sonra Ayarlar'da "Chatterbox" sesini seçin.
 Belirli bir sesin tınısını isterseniz `/DATA/AppData/hollandaca/gpu/ref_nl.wav` (5-10 sn temiz
