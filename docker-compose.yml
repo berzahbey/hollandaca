@@ -6,20 +6,20 @@ services:
     container_name: hollandaca
     restart: unless-stopped
     ports:
-      - "8090:8090"
+      - "8055:8090"
     volumes:
       - /DATA/AppData/hollandaca:/data
     environment:
       TZ: Europe/Amsterdam
       NEW_PER_DAY: "15"
       NEW_ZIN_PER_DAY: "8"
-      NL_VOICE: nl_NL-mls-medium
-      TR_VOICE: tr_TR-dfki-medium
+      NL_VOICE: "edge:nl-NL-FennaNeural"
+      TR_VOICE: "edge:tr-TR-EmelNeural"
 x-casaos:
   main: hollandaca
   title:
     en_us: Hollandaca
   category: Education
-  port_map: "8090"
+  port_map: "8055"
   scheme: http
   index: /

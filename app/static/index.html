@@ -247,8 +247,10 @@ async function refresh() {
     `\nListedeki kelime: ${s.total} · görülen: ${s.seen}\nBugünkü cevap: ${s.reviews_today}` +
     `\nÖrnek cümle: ${s.sentences} (Tatoeba: ${s.tatoeba})\nSes hazırlığı: ${s.pregen}`;
   if (!$("s_nl").options.length) {
-    for (const v of s.voices.nl) $("s_nl").add(new Option(v, v));
-    for (const v of s.voices.tr) $("s_tr").add(new Option(v, v));
+    const label = (v) => v.startsWith("edge:") ? `${v.split("-")[2].replace("Neural", "")} (en doğal, internet)`
+      : v.startsWith("chatterbox:") ? "Chatterbox (doğal, ekran kartı)" : `${v} (çevrimdışı)`;
+    for (const v of s.voices.nl) $("s_nl").add(new Option(label(v), v));
+    for (const v of s.voices.tr) $("s_tr").add(new Option(label(v), v));
   }
   $("s_nl").value = s.settings.nl_voice; $("s_tr").value = s.settings.tr_voice;
   $("s_new").value = s.settings.new_per_day;

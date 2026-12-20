@@ -35,8 +35,8 @@ DB_PATH = DATA / "app.db"
 DEFAULT_SETTINGS = {
     "new_per_day": int(os.environ.get("NEW_PER_DAY", 15)),
     "new_zin_per_day": int(os.environ.get("NEW_ZIN_PER_DAY", 8)),
-    "nl_voice": os.environ.get("NL_VOICE", "nl_NL-mls-medium"),
-    "tr_voice": os.environ.get("TR_VOICE", "tr_TR-dfki-medium"),
+    "nl_voice": os.environ.get("NL_VOICE", "edge:nl-NL-FennaNeural"),
+    "tr_voice": os.environ.get("TR_VOICE", "edge:tr-TR-EmelNeural"),
 }
 
 tts = TTS(DATA)
@@ -236,7 +236,8 @@ def pregen_job():
             status["pregen"] = f"{len(todo)} ses hazırlanacak" if todo else "hazır"
             for text, voice in todo[:20]:
                 tts.speak(text, voice)
-            time.sleep(2 if todo else 60)
+            # internet sesi çalışmıyorsa bir süre zorlamayalım
+            time.sleep(300 if time.time() - tts.failed_at < 300 else (2 if todo else 60))
         except Exception as e:
             status["pregen"] = f"hata: {e}"
             log.exception("pregen")

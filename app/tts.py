@@ -2,6 +2,7 @@
 import hashlib
 import io
 import logging
+import os
 import subprocess
 import threading
 import urllib.request
@@ -13,12 +14,23 @@ log = logging.getLogger("tts")
 VOICE_URL = ("https://huggingface.co/rhasspy/piper-voices/resolve/main/"
              "{family}/{code}/{name}/{quality}/{code}-{name}-{quality}{ext}?download=true")
 
+CHATTERBOX_URL = os.environ.get("CHATTERBOX_URL", "").rstrip("/")
+
+# Sıra: en doğal olan önce. edge: Microsoft'un ücretsiz çevrimiçi sinir ağı sesleri (GPU gerekmez).
+# chatterbox: kendi NVIDIA GPU'nuzda çalışan açık kaynak model (isteğe bağlı ikinci servis).
+# Piper: tamamen çevrimdışı yedek.
 NL_VOICES = [
+    "edge:nl-NL-FennaNeural",
+    "edge:nl-NL-ColetteNeural",
+    "edge:nl-NL-MaartenNeural",
+    *(["chatterbox:nl"] if CHATTERBOX_URL else []),
     "nl_NL-mls-medium",
     "nl_BE-nathalie-medium",
     "nl_BE-rdh-medium",
 ]
-TR_VOICES = ["tr_TR-dfki-medium", "tr_TR-fahrettin-medium", "tr_TR-fettah-medium"]
+FALLBACK = {"nl": "nl_NL-mls-medium", "tr": "tr_TR-dfki-medium"}
+TR_VOICES = ["edge:tr-TR-EmelNeural", "edge:tr-TR-AhmetNeural",
+             *(["chatterbox:tr"] if CHATTERBOX_URL else []), "tr_TR-dfki-medium", "tr_TR-fahrettin-medium", "tr_TR-fettah-medium"]
 
 
 class TTS:
@@ -28,7 +40,8 @@ class TTS:
         self.voice_dir.mkdir(parents=True, exist_ok=True)
         self.cache_dir.mkdir(parents=True, exist_ok=True)
         self._voices = {}
-        self._lock = threading.Lock()  # Piper aynı anda tek iş yapsın (CPU)
+        self._lock = threading.Lock()
+        self.failed_at = 0.0  # Piper aynı anda tek iş yapsın (CPU)
 
     def _download_voice(self, voice: str) -> Path:
         code, name, quality = voice.split("-", 2)
@@ -67,6 +80,47 @@ class TTS:
         out = self.cache_path(text, voice, slow)
         if out.exists():
             return out
+        out.parent.mkdir(parents=True, exist_ok=True)
+        try:
+            if voice.startswith("edge:"):
+                return self._edge(text, voice[5:], slow, out)
+            if voice.startswith("chatterbox:"):
+                return self._chatterbox(text, voice[11:], slow, out)
+        except Exception as e:
+            fb = FALLBACK["tr" if voice.startswith(("edge:tr", "chatterbox:tr")) else "nl"]
+            log.warning("%s çalışmadı (%s), Piper yedeğine geçiliyor", voice, e)
+            self.failed_at = __import__("time").time()
+            return self.speak(text, fb, slow)
+        return self._piper(text, voice, slow, out)
+
+    def _edge(self, text, name, slow, out: Path) -> Path:
+        import edge_tts
+        tmp = out.with_suffix(".tmp.mp3")
+        edge_tts.Communicate(text, name, rate="-25%" if slow else "-5%").save_sync(str(tmp))
+        if tmp.stat().st_size < 500:
+            raise RuntimeError("boş ses")
+        tmp.rename(out)
+        return out
+
+    def _chatterbox(self, text, lang, slow, out: Path) -> Path:
+        import json
+        req = urllib.request.Request(
+            CHATTERBOX_URL + "/tts", data=json.dumps({"text": text, "lang": lang}).encode(),
+            headers={"Content-Type": "application/json"})
+        with urllib.request.urlopen(req, timeout=180) as r:
+            wav = r.read()
+        self._to_mp3(wav, out, "atempo=0.8" if slow else None)
+        return out
+
+    def _to_mp3(self, wav: bytes, out: Path, afilter: str | None = None):
+        tmp = out.with_suffix(".tmp.mp3")
+        cmd = ["ffmpeg", "-loglevel", "error", "-y", "-f", "wav", "-i", "pipe:0", "-ac", "1"]
+        if afilter:
+            cmd += ["-filter:a", afilter]
+        subprocess.run(cmd + ["-codec:a", "libmp3lame", "-q:a", "5", str(tmp)], input=wav, check=True)
+        tmp.rename(out)
+
+    def _piper(self, text, voice, slow, out: Path) -> Path:
         from piper_tts import SynthesisConfig
         with self._lock:
             if out.exists():
@@ -76,11 +130,5 @@ class TTS:
             with wave.open(buf, "wb") as wf:
                 cfg = SynthesisConfig(length_scale=1.35 if slow else 1.0)
                 v.synthesize_wav(text, wf, syn_config=cfg)
-            out.parent.mkdir(parents=True, exist_ok=True)
-            tmp = out.with_suffix(".tmp.mp3")
-            subprocess.run(
-                ["ffmpeg", "-loglevel", "error", "-y", "-f", "wav", "-i", "pipe:0",
-                 "-ac", "1", "-codec:a", "libmp3lame", "-q:a", "5", str(tmp)],
-                input=buf.getvalue(), check=True)
-            tmp.rename(out)
+            self._to_mp3(buf.getvalue(), out)
         return out

@@ -10,7 +10,9 @@ Seviyeler: Bebek (tek kelime) → Çocuk (kısa cümle) → Okul → Yetişkin.
 
 | Parça | Ne işe yarar |
 |---|---|
-| [Piper](https://github.com/OHF-Voice/piper1-gpl) | Sunucuda çevrimdışı Hollandaca ve Türkçe seslendirme |
+| [edge-tts](https://github.com/rany2/edge-tts) | Varsayılan ses: Microsoft'un ücretsiz, çok doğal sesleri (Fenna, Colette, Maarten / Emel, Ahmet). İnternet ister. |
+| [Chatterbox Multilingual](https://github.com/resemble-ai/chatterbox) | İsteğe bağlı: NVIDIA ekran kartında çalışan açık kaynak doğal ses (MIT). `docker-compose.gpu.yml` |
+| [Piper](https://github.com/OHF-Voice/piper1-gpl) | Çevrimdışı yedek ses. İnternet yoksa otomatik devreye girer. |
 | [Tatoeba](https://tatoeba.org/downloads) | Hollandaca örnek cümleler, Türkçe/İngilizce çevirileri, gerçek insan sesleri (CC BY 2.0 FR) |
 | [FSRS](https://github.com/open-spaced-repetition/py-fsrs) | Anki'nin tekrar algoritması: unutacağınız anda tekrar çalar |
 | `data/kelimeler.tsv` | Sizin 1000 kelimelik listeniz |
@@ -48,10 +50,17 @@ Uygulama yeniden başlarken yeni kelimeleri ekler; eski ilerlemeniz silinmez.
 4. `docker-compose.yml` imajı: `berzahbey/hollandaca:latest`.
 5. ZimaOS > **App Store** > sağ üstte **+** > **Install a customized app** > **Import** >
    compose içeriğini yapıştırın > **Install**.
-6. Tarayıcıda `http://ZIMAOS-IP:8090` adresini açın.
+6. Tarayıcıda `http://ZIMAOS-IP:8055` adresini açın.
 
 İlk açılışta sunucu sesleri (~60 MB) ve Tatoeba cümlelerini indirir. Durumu **Ayarlar** sayfasının
 altında görürsünüz. Verileriniz `/DATA/AppData/hollandaca` klasöründe durur.
+
+## Ekran kartıyla doğal ses (isteğe bağlı)
+
+`docker-compose.gpu.yml` uygulamaya ikinci bir servis ekler: Chatterbox, NVIDIA kartta çalışır.
+İlk açılışta modeli (~3 GB) indirir. Sonra Ayarlar'da "Chatterbox" sesini seçin.
+Belirli bir sesin tınısını isterseniz `/DATA/AppData/hollandaca/gpu/ref_nl.wav` (5-10 sn temiz
+Hollandaca konuşma) koyun.
 
 ## Güncelleme
 
