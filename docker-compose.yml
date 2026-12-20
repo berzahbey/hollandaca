@@ -2,7 +2,7 @@
 name: hollandaca
 services:
   hollandaca:
-    image: ghcr.io/berzahbey/hollandaca:latest
+    image: DOCKERHUB_KULLANICI/hollandaca:latest  # kendi Docker Hub adınızı yazın
     container_name: hollandaca
     restart: unless-stopped
     ports:

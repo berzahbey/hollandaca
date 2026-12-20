@@ -30,21 +30,26 @@ Seviyeler: Bebek (tek kelime) → Çocuk (kısa cümle) → Okul → Yetişkin.
 `data/` klasörüne `hollandaca<TAB>turkce` biçiminde yeni bir `.tsv` dosyası koyup GitHub'a gönderin.
 Uygulama yeniden başlarken yeni kelimeleri ekler; eski ilerlemeniz silinmez.
 
-## İlk kurulum (ZimaOS)
+## İlk kurulum (ZimaOS, elle)
 
-1. Kodu GitHub'a gönderin. GitHub **Actions** sekmesinde "docker" işi yeşil olana kadar bekleyin (~5 dk).
-2. GitHub > profiliniz > **Packages** > `hollandaca` > **Package settings** > en altta
-   **Change visibility** > **Public**. (Bir kere yapılır; ZimaOS'un imajı indirebilmesi için.)
-3. ZimaOS web arayüzü > **App Store** > sağ üstte **+** > **Install a customized app** >
-   sağ üstte **Import** > `docker-compose.yml` dosyasının içeriğini yapıştırın > **Submit** > **Install**.
-4. Tarayıcıda `http://ZIMAOS-IP:8090` adresini açın.
+1. **Docker Hub:** hub.docker.com > Account settings > Personal access tokens > Generate
+   (izin: Read & Write). Token'ı kopyalayın.
+2. **GitHub:** repo > Settings > Secrets and variables > Actions > New repository secret:
+   - `DOCKERHUB_USERNAME` = Docker Hub kullanıcı adınız
+   - `DOCKERHUB_TOKEN` = az önce kopyaladığınız token
+3. Kodu GitHub'a gönderin. **Actions** sekmesinde "docker" işi yeşil olunca imaj
+   Docker Hub'da `KULLANICI/hollandaca:latest` olarak hazırdır (~5 dk).
+4. `docker-compose.yml` içinde `DOCKERHUB_KULLANICI` yerine kendi adınızı yazın.
+5. ZimaOS > **App Store** > sağ üstte **+** > **Install a customized app** > **Import** >
+   compose içeriğini yapıştırın > **Install**.
+6. Tarayıcıda `http://ZIMAOS-IP:8090` adresini açın.
 
 İlk açılışta sunucu sesleri (~60 MB) ve Tatoeba cümlelerini indirir. Durumu **Ayarlar** sayfasının
 altında görürsünüz. Verileriniz `/DATA/AppData/hollandaca` klasöründe durur.
 
 ## Güncelleme
 
-Siz kodu GitHub'a gönderdikten ve Actions bittikten sonra ZimaOS'ta (SSH ile):
+Kodu GitHub'a gönderin, Actions bitince yeni imaj Docker Hub'a gelir. ZimaOS'ta (SSH ile):
 
 ```sh
 cd /var/lib/casaos/apps/hollandaca && docker compose pull && docker compose up -d
