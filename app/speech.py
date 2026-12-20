@@ -42,8 +42,14 @@ def words(text: str) -> list[str]:
     return [w for w in out if w]
 
 
+ARTICLES = {"de", "het", "een", "'t"}
+
+
 def score(heard: str, expected: str) -> float:
     a, b = words(heard), words(expected)
+    if len(b) <= 3:  # tek kelime: "het water" yerine "water" demek de doğru sayılır
+        a = [w for w in a if w not in ARTICLES] or a
+        b = [w for w in b if w not in ARTICLES] or b
     if not a or not b:
         return 0.0
     return difflib.SequenceMatcher(None, a, b).ratio()
@@ -161,6 +167,8 @@ COMMANDS = {
     "sonraki": ["sonraki", "geç", "gec", "atla", "volgende", "verder", "skip", "overslaan"],
     "bilmiyorum": ["bilmiyorum", "bilmiyom", "bilmem", "weetikniet", "ikweethetniet", "geenidee"],
     "dur": ["dur", "durdur", "stop", "stoppen", "pauze"],
+    "kolay": ["kolay", "dahakolay", "makkelijk", "makkelijker"],
+    "zor": ["zor", "dahazor", "moeilijk", "moeilijker"],
     "devam": ["devam", "devamet", "başla", "basla", "doorgaan", "start", "begin", "gaverder"],
 }
 
@@ -201,3 +209,45 @@ def check(tr_text: str, expected: str, heard: str) -> dict:
             return res
     res["aciklama"] = diff_hint(heard, expected)
     return res
+
+
+# ------------------------------------------------------------ kolaydan zora
+# Seviyeler: 1 kelime, 2 kısa basit cümle (şimdiki zaman), 3 basit cümle (geçmiş/gelecek),
+# 4 soru-cevap, 5 bağlaçlı / birleşik cümle. Bir seviyede son 8 denemenin 6'sı doğruysa bir üste geçilir.
+SEVIYE_ADLARI = {1: "kelimeler", 2: "kısa cümleler", 3: "geçmiş ve gelecek zaman",
+                 4: "soru cevap", 5: "bağlaçlı cümleler"}
+COMPLEX = re.compile(r",|;|\b(want|maar|omdat|dus|als|toen|die|terwijl|wanneer|nadat|voordat|zodat|"
+                     r"hoewel|of|en|daarna)\b", re.I)
+
+
+def level(nl: str, tense: str, kind: str) -> int:
+    if kind == "k":
+        return 1
+    if COMPLEX.search(nl.rstrip(".!?")) or nl.strip().rstrip(".!?").count(".") or nl.count("?") > 1:
+        return 5
+    if kind == "s":
+        return 4
+    return 2 if tense == "simdi" and len(nl.split()) <= 7 else 3
+
+
+SUBJ = r"(ik|jij|je|hij|zij|ze|wij|we|jullie|u|het|de|het|mijn|onze|ons|zijn|haar|er|dat|dit)"
+NL_SPLIT = re.compile(rf"^(.+?),?\s+(want|maar)\s+({SUBJ}\b.+)$", re.I)
+TR_SPLIT = re.compile(r"^(.+?),?\s+(çünkü|ama|fakat|ancak)\s+(.+)$", re.I)
+PAIR = {"want": ("çünkü",), "maar": ("ama", "fakat", "ancak")}
+
+
+def _sentence(t: str) -> str:
+    t = t.strip().strip(",").strip()
+    t = t[0].upper() + t[1:] if t else t
+    return t if t.endswith((".", "!", "?")) else t + "."
+
+
+def split_conj(nl: str, tr: str):
+    """Bağlaçlı cümleyi iki kısa cümleye böl: (nlA, trA, nlB, trB) ya da bölünemiyorsa None.
+    Yalnızca kelime sırası bozulmayan bağlaçlar (want, maar) bölünür."""
+    m, n = NL_SPLIT.match(nl.strip()), TR_SPLIT.match(tr.strip())
+    if not m or not n or n.group(2).lower() not in PAIR[m.group(2).lower()]:
+        return None
+    if len(m.group(1).split()) < 2 or len(m.group(3).split()) < 2:
+        return None
+    return _sentence(m.group(1)), _sentence(n.group(1)), _sentence(m.group(3)), _sentence(n.group(3))

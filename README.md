@@ -49,6 +49,9 @@ değilse doğrusunu yavaş ve normal hızda söyler, sonra sen bir daha denersin
 bölümden ve önceki bölümlerden gelir.
 
 - Sessiz kalırsan "bilmiyorum" sayılır: doğrusunu söyler, bir kere daha dener, yine sessizsen sonraki cümleye geçer.
+- Kolaydan zora 5 seviye: 1 kelimeler, 2 kısa cümleler, 3 geçmiş ve gelecek zaman, 4 soru cevap, 5 bağlaçlı
+  cümleler. Bir seviyede son 8 denemenin 6'sı doğruysa kendiliğinden üst seviyeye geçer. Bağlaçlı cümlede önce
+  iki kısa cümle ayrı ayrı söylenir, sonra birleştirilir. "kolay" / "zor" diyerek seviyeyi elle değiştirebilirsin.
 - Sesli komutlar (Türkçe ya da Hollandaca): **tekrar** / opnieuw, **yavaş** / langzaam, **sonraki** / volgende,
   **bilmiyorum** / weet ik niet, **dur** / stop (mikrofon açık bekler), **devam** / verder.
 - İlk açılışta konuşma tanıma modeli (small, yaklaşık 500 MB) /DATA/AppData/hollandaca/models

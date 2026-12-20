@@ -37,7 +37,7 @@ DB_PATH = DATA / "app.db"
 LESSONS = json.loads((CONTENT / "lessen" / "lessen.json").read_text(encoding="utf-8"))
 TENSES = ("simdi", "gecmis", "gelecek")
 
-VERSION = "2026-12-21 01:30"  # Ayarlar'da görünür: güncellemenin kurulduğunu doğrulamak için
+VERSION = "2026-12-21 02:00"  # Ayarlar'da görünür: güncellemenin kurulduğunu doğrulamak için
 
 DEFAULT_SETTINGS = {
     "nl_voice": os.environ.get("NL_VOICE", "edge:nl-NL-FennaNeural"),
@@ -525,42 +525,110 @@ _recent_speak: list[str] = []
 
 
 def speak_item(item_id: str) -> dict:
-    """id = "bölüm-cümle-zaman-tür"; tür: c (Türkçe cümle) ya da s (Hollandaca soru + ipucu)."""
+    """id = "bölüm-sıra-zaman-tür". tür: c Türkçe cümle, s Hollandaca soru + ipucu, k kelime,
+    a / b bağlaçlı cümlenin birinci / ikinci yarısı."""
     no, ci, tense, kind = item_id.split("-")
     les = LESSONS[int(no) - 1]
-    c = les["cumleler"][int(ci)][tense]
-    soru = c.get("soru") if kind == "s" else None
-    return {"id": item_id, "bolum": int(no), "tr": c["tr"], "nl": c["nl"],
-            "soru_nl": soru["nl"] if soru else "", "soru_tr": soru["tr"] if soru else "",
+    base = {"id": item_id, "bolum": int(no), "soru_nl": "", "soru_tr": "",
             "ipucu": " ".join(w["nl"] for w in les["kelimeler"])[:400]}
+    if kind == "k":
+        w = les["kelimeler"][int(ci)]
+        return {**base, "tr": w["tr"], "nl": w["nl"], "seviye": 1}
+    c = les["cumleler"][int(ci)][tense]
+    if kind in ("a", "b"):
+        nlA, trA, nlB, trB = speech.split_conj(c["nl"], c["tr"])
+        return {**base, "tr": trA if kind == "a" else trB, "nl": nlA if kind == "a" else nlB, "seviye": 5}
+    soru = c.get("soru") if kind == "s" else None
+    return {**base, "tr": c["tr"], "nl": c["nl"], "seviye": speech.level(c["nl"], tense, kind),
+            "soru_nl": soru["nl"] if soru else "", "soru_tr": soru["tr"] if soru else ""}
+
+
+def speak_pool() -> list[tuple[str, int, int]]:
+    """Tüm pratik öğeleri: (id, seviye, bölüm)."""
+    out = []
+    for no, les in enumerate(LESSONS, 1):
+        for wi, w in enumerate(les["kelimeler"]):
+            if len(w["nl"].split()) <= 3:
+                out.append((f"{no}-{wi}-w-k", 1, no))
+        for ci, c in enumerate(les["cumleler"]):
+            for tense in TENSES:
+                lv = speech.level(c[tense]["nl"], tense, "c")
+                out.append((f"{no}-{ci}-{tense}-c", lv, no))
+                if c[tense].get("soru") and lv < 5:
+                    out.append((f"{no}-{ci}-{tense}-s", 4, no))
+    return out
+
+
+SPEAK_POOL = speak_pool()
+
+
+def speak_level() -> int:
+    return min(max(1, meta_get("speak_level", 1)), 5)
+
+
+def speak_record(lv: int, ok: bool) -> int | None:
+    """Sonucu kaydet; şu anki seviyede son 8 denemenin 6'sı doğruysa bir üst seviyeye geç."""
+    hist = meta_get("speak_hist", {})
+    h = (hist.get(str(lv), []) + [int(ok)])[-8:]
+    hist[str(lv)] = h
+    cur = speak_level()
+    new = None
+    if lv == cur and cur < 5 and len(h) >= 8 and sum(h) >= 6:
+        new = cur + 1
+        meta_set("speak_level", new)
+        hist[str(new)] = []
+    meta_set("speak_hist", hist)
+    return new
 
 
 @app.get("/api/speak/next")
 def api_speak_next():
-    """Sıradaki pratik cümlesi: çoğunlukla şu anki bölümden, bazen önceki bölümlerden."""
-    cur = get_state()["lesson"]
+    """Sıradaki pratik: çoğunlukla bulunduğun seviyeden, biraz da alt seviyelerden tekrar.
+    Bağlaçlı cümleler önce iki yarısı ayrı ayrı, sonra birleşik olarak gelir."""
+    cur, lv = get_state()["lesson"], speak_level()
     rng = random.Random()
-    for _ in range(20):
-        no = cur if cur == 1 or rng.random() < 0.65 else rng.randint(1, cur - 1)
-        les = LESSONS[no - 1]
-        ci = rng.randrange(len(les["cumleler"]))
-        tense = rng.choice(TENSES)
-        kind = "s" if les["cumleler"][ci][tense].get("soru") and rng.random() < 0.4 else "c"
-        item_id = f"{no}-{ci}-{tense}-{kind}"
-        if item_id not in _recent_speak:
-            break
+    pool = [p for p in SPEAK_POOL if p[2] <= cur]
+    want = lv if lv == 1 or rng.random() < 0.75 else rng.randint(1, lv - 1)
+    cands = [p for p in pool if p[1] == want] or [p for p in pool if p[1] <= lv] or pool
+    here = [p for p in cands if p[2] == cur]
+    if here and rng.random() < 0.6:
+        cands = here
+    fresh = [p for p in cands if p[0] not in _recent_speak] or cands
+    item_id = rng.choice(fresh)[0]
     _recent_speak.append(item_id)
-    del _recent_speak[:-15]
-    it = speak_item(item_id)
-    it.pop("ipucu")
-    return it
+    del _recent_speak[:-25]
+    chain = [item_id]
+    no, ci, tense, kind = item_id.split("-")
+    if kind == "c" and speech.level(speak_item(item_id)["nl"], tense, kind) == 5:
+        c = LESSONS[int(no) - 1]["cumleler"][int(ci)][tense]
+        if speech.split_conj(c["nl"], c["tr"]):
+            chain = [f"{no}-{ci}-{tense}-a", f"{no}-{ci}-{tense}-b", item_id]
+    items = []
+    for i in chain:
+        it = speak_item(i)
+        it.pop("ipucu")
+        items.append(it)
+    return {"seviye": lv, "seviye_adi": speech.SEVIYE_ADLARI[lv], "items": items}
+
+
+class SpeakLevel(BaseModel):
+    seviye: int | None = None
+    fark: int = 0
+
+
+@app.post("/api/speak/level")
+def api_speak_level(b: SpeakLevel):
+    lv = min(max(1, b.seviye if b.seviye else speak_level() + b.fark), 5)
+    meta_set("speak_level", lv)
+    return {"seviye": lv, "seviye_adi": speech.SEVIYE_ADLARI[lv]}
 
 
 @app.get("/api/speak/status")
 def api_speak_status():
     whisper.preload()
     return {"ready": whisper.model is not None, "loading": whisper.loading, "error": whisper.error,
-            "model": speech.WHISPER_MODEL, "llm": bool(speech.OLLAMA_URL)}
+            "model": speech.WHISPER_MODEL, "llm": bool(speech.OLLAMA_URL),
+            "seviye": speak_level(), "seviye_adi": speech.SEVIYE_ADLARI[speak_level()]}
 
 
 @app.post("/api/speak/check")
@@ -586,6 +654,10 @@ async def api_speak_check(id: str, request: Request, only_cmd: bool = False):
     stats["dogru"] += int(res["ok"])
     meta_set("speak_stats", stats)
     progress_add("speak", str(it["bolum"]), said=1, correct=int(res["ok"]))
+    new = speak_record(it["seviye"] if it["id"][-1] not in "ab" else 2, res["ok"])
+    if new:
+        res["yeni_seviye"] = new
+        res["seviye_adi"] = speech.SEVIYE_ADLARI[new]
     return {**res, "stats": stats}
 
 

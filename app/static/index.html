@@ -85,6 +85,7 @@
 <div id="speak" hidden>
   <div id="title2"><div class="no">Konuşma pratiği</div>
     <div class="sub" id="spSub">Türkçesini duyacaksın, sen Hollandacasını söyle.</div></div>
+  <div id="spLevel" class="sub"></div>
   <div id="spMark"></div>
   <button id="spBtn">🎤<small>Başla</small></button>
   <div id="spInfo"></div>
@@ -358,7 +359,7 @@ $("prog").addEventListener("toggle", () => { if ($("prog").open) loadProgress().
 // ------------------------------------------------ Konuşma pratiği (eller serbest döngü)
 // Bir kere "Başla"ya basılır; sonra: Türkçe cümle (ya da Hollandaca soru + Türkçe ipucu) -> bip ->
 // sen konuşursun (sessizlik olunca kayıt kendiliğinden biter) -> sunucu anlar, puanlar -> sesli düzeltme.
-const sp = { on: false, stream: null, ctx: null, item: null, tries: 0, rec: null };
+const sp = { on: false, stream: null, ctx: null, item: null, tries: 0, rec: null, queue: [], item0: null };
 const spAudio = $("spAudio");
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 function silentWav() {
@@ -372,6 +373,7 @@ function silentWav() {
 }
 async function spStatus() {
   const s = await (await fetch("api/speak/status")).json();
+  spLevel(s.seviye, s.seviye_adi);
   $("spInfo").textContent = s.error ? `Konuşma tanıma yüklenemedi: ${s.error}`
     : s.ready ? (s.llm ? "Hazır (yapay zekâ düzeltmesi açık)" : "Hazır")
     : "Konuşma tanıma modeli hazırlanıyor (ilk seferde birkaç dakika sürebilir)…";
@@ -440,7 +442,8 @@ async function spPaused() {
     } catch (e) { await sleep(2000); }
   }
 }
-const SP_SUB = "Türkçesini duyacaksın, sen Hollandacasını söyle. Komutlar: tekrar, yavaş, sonraki, bilmiyorum, dur.";
+const SP_SUB = "Türkçesini duyacaksın, sen Hollandacasını söyle. Komutlar: tekrar, yavaş, sonraki, bilmiyorum, kolay, zor, dur.";
+function spLevel(lv, name) { $("spLevel").textContent = `Seviye ${lv} / 5: ${name}`; }
 async function spLoop() {
   let t0 = performance.now(), silent = 0;
   $("spSub").textContent = SP_SUB;
@@ -448,7 +451,15 @@ async function spLoop() {
     const el = (performance.now() - t0) / 1000; t0 = performance.now();
     if (sp.item) progSend("speak", String(sp.item.bolum), Math.min(el, 120));
     if (!sp.item) {
-      sp.item = await (await fetch("api/speak/next")).json(); sp.tries = 0; silent = 0;
+      if (!sp.queue || !sp.queue.length) {
+        const n = await (await fetch("api/speak/next")).json();
+        sp.queue = n.items;
+        spLevel(n.seviye, n.seviye_adi);
+        if (n.items.length > 1) await say("tr", "Önce iki kısa cümle, sonra ikisini birleştireceğiz.");
+      }
+      const prev = sp.item0;
+      sp.item = sp.item0 = sp.queue.shift(); sp.tries = 0; silent = 0;
+      if (prev && prev.id.endsWith("-b") && sp.item.id.endsWith("-c")) await say("tr", "Şimdi ikisini birleştir.");
     }
     const it = sp.item;
     $("spMark").textContent = "🔊";
@@ -475,14 +486,26 @@ async function spLoop() {
       if (res.komut === "tekrar" || res.komut === "devam") continue;
       if (res.komut === "yavas") { await say("tr", it.tr); await say("nl", it.nl, true); continue; }
       if (res.komut === "bilmiyorum") { await giveAnswer(it); await say("tr", "Şimdi sen söyle."); continue; }
-      if (res.komut === "sonraki") { sp.item = null; await say("tr", "Tamam, sonraki."); continue; }
+      if (res.komut === "sonraki") { sp.item = null; sp.queue = []; await say("tr", "Tamam, sonraki."); continue; }
       if (res.komut === "dur") { await spPaused(); continue; }
+      if (res.komut === "kolay" || res.komut === "zor") {
+        const l = await (await fetch("api/speak/level", { method: "POST", headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ fark: res.komut === "kolay" ? -1 : 1 }) })).json();
+        spLevel(l.seviye, l.seviye_adi);
+        await say("tr", `Tamam. Seviye ${l.seviye}: ${l.seviye_adi}.`);
+        sp.item = null; sp.queue = []; continue;
+      }
     }
     $("spInfo").textContent = `Doğru: ${res.stats.dogru} / ${res.stats.toplam}`;
     if (res.ok) {
       $("spMark").textContent = "✅";
       await beep(1320, 0.12); await say("tr", "Doğru!"); await say("nl", it.nl);
       sp.item = null;
+      if (res.yeni_seviye) {
+        spLevel(res.yeni_seviye, res.seviye_adi); sp.queue = [];
+        await beep(1320, 0.1); await beep(1760, 0.15);
+        await say("tr", `Tebrikler! Yeni seviye: ${res.seviye_adi}.`);
+      }
     } else {
       $("spMark").textContent = "🔁";
       await giveAnswer(it);
