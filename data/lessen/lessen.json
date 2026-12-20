@@ -1,0 +1,1248 @@
+[
+ {
+  "bolum": 1,
+  "baslik": "Yemek ve içmek",
+  "kelimeler": [
+   {
+    "nl": "ik",
+    "tr": "ben"
+   },
+   {
+    "nl": "jij",
+    "tr": "sen"
+   },
+   {
+    "nl": "eten",
+    "tr": "yemek yemek"
+   },
+   {
+    "nl": "drinken",
+    "tr": "içmek"
+   },
+   {
+    "nl": "het brood",
+    "tr": "ekmek"
+   },
+   {
+    "nl": "het water",
+    "tr": "su"
+   },
+   {
+    "nl": "de koffie",
+    "tr": "kahve"
+   },
+   {
+    "nl": "de thee",
+    "tr": "çay"
+   },
+   {
+    "nl": "de melk",
+    "tr": "süt"
+   },
+   {
+    "nl": "de appel",
+    "tr": "elma"
+   },
+   {
+    "nl": "de kaas",
+    "tr": "peynir"
+   },
+   {
+    "nl": "met",
+    "tr": "ile"
+   },
+   {
+    "nl": "nu",
+    "tr": "şimdi"
+   },
+   {
+    "nl": "gisteren",
+    "tr": "dün"
+   },
+   {
+    "nl": "morgen",
+    "tr": "yarın"
+   }
+  ],
+  "cumleler": [
+   {
+    "simdi": {
+     "nl": "Ik eet nu brood.",
+     "tr": "Şimdi ekmek yiyorum."
+    },
+    "gecmis": {
+     "nl": "Ik heb gisteren brood gegeten.",
+     "tr": "Dün ekmek yedim."
+    },
+    "gelecek": {
+     "nl": "Ik ga morgen brood eten.",
+     "tr": "Yarın ekmek yiyeceğim."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik drink nu thee.",
+     "tr": "Şimdi çay içiyorum."
+    },
+    "gecmis": {
+     "nl": "Ik heb gisteren thee gedronken.",
+     "tr": "Dün çay içtim."
+    },
+    "gelecek": {
+     "nl": "Ik ga morgen thee drinken.",
+     "tr": "Yarın çay içeceğim."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Jij drinkt nu koffie.",
+     "tr": "Sen şimdi kahve içiyorsun."
+    },
+    "gecmis": {
+     "nl": "Jij hebt gisteren koffie gedronken.",
+     "tr": "Sen dün kahve içtin."
+    },
+    "gelecek": {
+     "nl": "Jij gaat morgen koffie drinken.",
+     "tr": "Sen yarın kahve içeceksin."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik eet nu een appel.",
+     "tr": "Şimdi bir elma yiyorum."
+    },
+    "gecmis": {
+     "nl": "Ik heb gisteren een appel gegeten.",
+     "tr": "Dün bir elma yedim."
+    },
+    "gelecek": {
+     "nl": "Ik ga morgen een appel eten.",
+     "tr": "Yarın bir elma yiyeceğim."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Jij eet nu kaas.",
+     "tr": "Sen şimdi peynir yiyorsun."
+    },
+    "gecmis": {
+     "nl": "Jij hebt gisteren kaas gegeten.",
+     "tr": "Sen dün peynir yedin."
+    },
+    "gelecek": {
+     "nl": "Jij gaat morgen kaas eten.",
+     "tr": "Sen yarın peynir yiyeceksin."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Drink jij nu melk?",
+     "tr": "Şimdi süt içiyor musun?"
+    },
+    "gecmis": {
+     "nl": "Heb jij gisteren melk gedronken?",
+     "tr": "Dün süt içtin mi?"
+    },
+    "gelecek": {
+     "nl": "Ga jij morgen melk drinken?",
+     "tr": "Yarın süt içecek misin?"
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik eet nu brood met kaas.",
+     "tr": "Şimdi peynirli ekmek yiyorum."
+    },
+    "gecmis": {
+     "nl": "Ik heb gisteren brood met kaas gegeten.",
+     "tr": "Dün peynirli ekmek yedim."
+    },
+    "gelecek": {
+     "nl": "Ik ga morgen brood met kaas eten.",
+     "tr": "Yarın peynirli ekmek yiyeceğim."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik drink nu water.",
+     "tr": "Şimdi su içiyorum."
+    },
+    "gecmis": {
+     "nl": "Ik heb gisteren water gedronken.",
+     "tr": "Dün su içtim."
+    },
+    "gelecek": {
+     "nl": "Ik ga morgen water drinken.",
+     "tr": "Yarın su içeceğim."
+    }
+   }
+  ]
+ },
+ {
+  "bolum": 2,
+  "baslik": "Evde",
+  "kelimeler": [
+   {
+    "nl": "wij",
+    "tr": "biz"
+   },
+   {
+    "nl": "hij",
+    "tr": "o (erkek)"
+   },
+   {
+    "nl": "zij",
+    "tr": "o (kadın)"
+   },
+   {
+    "nl": "koken",
+    "tr": "yemek pişirmek"
+   },
+   {
+    "nl": "slapen",
+    "tr": "uyumak"
+   },
+   {
+    "nl": "blijven",
+    "tr": "kalmak"
+   },
+   {
+    "nl": "thuis",
+    "tr": "evde"
+   },
+   {
+    "nl": "de keuken",
+    "tr": "mutfak"
+   },
+   {
+    "nl": "de kamer",
+    "tr": "oda"
+   },
+   {
+    "nl": "mijn",
+    "tr": "benim"
+   },
+   {
+    "nl": "in",
+    "tr": "içinde, -de"
+   },
+   {
+    "nl": "het huis",
+    "tr": "ev"
+   }
+  ],
+  "cumleler": [
+   {
+    "simdi": {
+     "nl": "Ik kook nu in de keuken.",
+     "tr": "Şimdi mutfakta yemek yapıyorum."
+    },
+    "gecmis": {
+     "nl": "Ik heb gisteren in de keuken gekookt.",
+     "tr": "Dün mutfakta yemek yaptım."
+    },
+    "gelecek": {
+     "nl": "Ik ga morgen in de keuken koken.",
+     "tr": "Yarın mutfakta yemek yapacağım."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Hij slaapt nu thuis.",
+     "tr": "O şimdi evde uyuyor."
+    },
+    "gecmis": {
+     "nl": "Hij heeft gisteren thuis geslapen.",
+     "tr": "O dün evde uyudu."
+    },
+    "gelecek": {
+     "nl": "Hij gaat morgen thuis slapen.",
+     "tr": "O yarın evde uyuyacak."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Zij kookt nu thuis.",
+     "tr": "O şimdi evde yemek yapıyor."
+    },
+    "gecmis": {
+     "nl": "Zij heeft gisteren thuis gekookt.",
+     "tr": "O dün evde yemek yaptı."
+    },
+    "gelecek": {
+     "nl": "Zij gaat morgen thuis koken.",
+     "tr": "O yarın evde yemek yapacak."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Wij eten nu in de keuken.",
+     "tr": "Şimdi mutfakta yemek yiyoruz."
+    },
+    "gecmis": {
+     "nl": "Wij hebben gisteren in de keuken gegeten.",
+     "tr": "Dün mutfakta yemek yedik."
+    },
+    "gelecek": {
+     "nl": "Wij gaan morgen in de keuken eten.",
+     "tr": "Yarın mutfakta yemek yiyeceğiz."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik slaap nu in mijn kamer.",
+     "tr": "Şimdi odamda uyuyorum."
+    },
+    "gecmis": {
+     "nl": "Ik heb gisteren in mijn kamer geslapen.",
+     "tr": "Dün odamda uyudum."
+    },
+    "gelecek": {
+     "nl": "Ik ga morgen in mijn kamer slapen.",
+     "tr": "Yarın odamda uyuyacağım."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Wij blijven nu thuis.",
+     "tr": "Şimdi evde kalıyoruz."
+    },
+    "gecmis": {
+     "nl": "Wij zijn gisteren thuis gebleven.",
+     "tr": "Dün evde kaldık."
+    },
+    "gelecek": {
+     "nl": "Wij gaan morgen thuis blijven.",
+     "tr": "Yarın evde kalacağız."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Hij blijft nu in het huis.",
+     "tr": "O şimdi evin içinde kalıyor."
+    },
+    "gecmis": {
+     "nl": "Hij is gisteren in het huis gebleven.",
+     "tr": "O dün evin içinde kaldı."
+    },
+    "gelecek": {
+     "nl": "Hij gaat morgen in het huis blijven.",
+     "tr": "O yarın evin içinde kalacak."
+    }
+   }
+  ]
+ },
+ {
+  "bolum": 3,
+  "baslik": "Dışarı çıkmak",
+  "kelimeler": [
+   {
+    "nl": "gaan",
+    "tr": "gitmek"
+   },
+   {
+    "nl": "komen",
+    "tr": "gelmek"
+   },
+   {
+    "nl": "naar",
+    "tr": "-e, -a doğru"
+   },
+   {
+    "nl": "naar huis",
+    "tr": "eve"
+   },
+   {
+    "nl": "de winkel",
+    "tr": "dükkân"
+   },
+   {
+    "nl": "de supermarkt",
+    "tr": "market"
+   },
+   {
+    "nl": "het werk",
+    "tr": "iş"
+   },
+   {
+    "nl": "de stad",
+    "tr": "şehir"
+   },
+   {
+    "nl": "fietsen",
+    "tr": "bisiklet sürmek"
+   },
+   {
+    "nl": "lopen",
+    "tr": "yürümek"
+   },
+   {
+    "nl": "de bus",
+    "tr": "otobüs"
+   },
+   {
+    "nl": "met de bus",
+    "tr": "otobüsle"
+   }
+  ],
+  "cumleler": [
+   {
+    "simdi": {
+     "nl": "Ik ga nu naar de supermarkt.",
+     "tr": "Şimdi markete gidiyorum."
+    },
+    "gecmis": {
+     "nl": "Ik ben gisteren naar de supermarkt gegaan.",
+     "tr": "Dün markete gittim."
+    },
+    "gelecek": {
+     "nl": "Ik ga morgen naar de supermarkt.",
+     "tr": "Yarın markete gideceğim."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik fiets nu naar mijn werk.",
+     "tr": "Şimdi bisikletle işe gidiyorum."
+    },
+    "gecmis": {
+     "nl": "Ik ben gisteren naar mijn werk gefietst.",
+     "tr": "Dün bisikletle işe gittim."
+    },
+    "gelecek": {
+     "nl": "Ik ga morgen naar mijn werk fietsen.",
+     "tr": "Yarın bisikletle işe gideceğim."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Hij komt nu met de bus.",
+     "tr": "O şimdi otobüsle geliyor."
+    },
+    "gecmis": {
+     "nl": "Hij is gisteren met de bus gekomen.",
+     "tr": "O dün otobüsle geldi."
+    },
+    "gelecek": {
+     "nl": "Hij komt morgen met de bus.",
+     "tr": "O yarın otobüsle gelecek."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Wij gaan nu naar de stad.",
+     "tr": "Şimdi şehre gidiyoruz."
+    },
+    "gecmis": {
+     "nl": "Wij zijn gisteren naar de stad gegaan.",
+     "tr": "Dün şehre gittik."
+    },
+    "gelecek": {
+     "nl": "Wij gaan morgen naar de stad.",
+     "tr": "Yarın şehre gideceğiz."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Zij loopt nu naar de winkel.",
+     "tr": "O şimdi dükkâna yürüyor."
+    },
+    "gecmis": {
+     "nl": "Zij is gisteren naar de winkel gelopen.",
+     "tr": "O dün dükkâna yürüdü."
+    },
+    "gelecek": {
+     "nl": "Zij gaat morgen naar de winkel lopen.",
+     "tr": "O yarın dükkâna yürüyecek."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Kom jij nu naar huis?",
+     "tr": "Şimdi eve geliyor musun?"
+    },
+    "gecmis": {
+     "nl": "Ben jij gisteren naar huis gekomen?",
+     "tr": "Dün eve geldin mi?"
+    },
+    "gelecek": {
+     "nl": "Kom jij morgen naar huis?",
+     "tr": "Yarın eve gelecek misin?"
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik ga nu met de bus naar huis.",
+     "tr": "Şimdi otobüsle eve gidiyorum."
+    },
+    "gecmis": {
+     "nl": "Ik ben gisteren met de bus naar huis gegaan.",
+     "tr": "Dün otobüsle eve gittim."
+    },
+    "gelecek": {
+     "nl": "Ik ga morgen met de bus naar huis.",
+     "tr": "Yarın otobüsle eve gideceğim."
+    }
+   }
+  ]
+ },
+ {
+  "bolum": 4,
+  "baslik": "Alışveriş",
+  "kelimeler": [
+   {
+    "nl": "kopen",
+    "tr": "satın almak"
+   },
+   {
+    "nl": "betalen",
+    "tr": "ödemek"
+   },
+   {
+    "nl": "pinnen",
+    "tr": "kartla ödemek"
+   },
+   {
+    "nl": "het geld",
+    "tr": "para"
+   },
+   {
+    "nl": "de groente",
+    "tr": "sebze"
+   },
+   {
+    "nl": "het fruit",
+    "tr": "meyve"
+   },
+   {
+    "nl": "de tas",
+    "tr": "çanta"
+   },
+   {
+    "nl": "veel",
+    "tr": "çok"
+   },
+   {
+    "nl": "een beetje",
+    "tr": "biraz"
+   },
+   {
+    "nl": "de kassa",
+    "tr": "kasa"
+   },
+   {
+    "nl": "bij",
+    "tr": "-de, yanında"
+   },
+   {
+    "nl": "hebben",
+    "tr": "sahip olmak"
+   }
+  ],
+  "cumleler": [
+   {
+    "simdi": {
+     "nl": "Ik koop nu groente.",
+     "tr": "Şimdi sebze alıyorum."
+    },
+    "gecmis": {
+     "nl": "Ik heb gisteren groente gekocht.",
+     "tr": "Dün sebze aldım."
+    },
+    "gelecek": {
+     "nl": "Ik ga morgen groente kopen.",
+     "tr": "Yarın sebze alacağım."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik betaal nu bij de kassa.",
+     "tr": "Şimdi kasada ödüyorum."
+    },
+    "gecmis": {
+     "nl": "Ik heb gisteren bij de kassa betaald.",
+     "tr": "Dün kasada ödedim."
+    },
+    "gelecek": {
+     "nl": "Ik ga morgen bij de kassa betalen.",
+     "tr": "Yarın kasada ödeyeceğim."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Wij kopen nu veel fruit.",
+     "tr": "Şimdi çok meyve alıyoruz."
+    },
+    "gecmis": {
+     "nl": "Wij hebben gisteren veel fruit gekocht.",
+     "tr": "Dün çok meyve aldık."
+    },
+    "gelecek": {
+     "nl": "Wij gaan morgen veel fruit kopen.",
+     "tr": "Yarın çok meyve alacağız."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Zij pint nu bij de kassa.",
+     "tr": "O şimdi kasada kartla ödüyor."
+    },
+    "gecmis": {
+     "nl": "Zij heeft gisteren bij de kassa gepind.",
+     "tr": "O dün kasada kartla ödedi."
+    },
+    "gelecek": {
+     "nl": "Zij gaat morgen bij de kassa pinnen.",
+     "tr": "O yarın kasada kartla ödeyecek."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Hij koopt nu een tas.",
+     "tr": "O şimdi bir çanta alıyor."
+    },
+    "gecmis": {
+     "nl": "Hij heeft gisteren een tas gekocht.",
+     "tr": "O dün bir çanta aldı."
+    },
+    "gelecek": {
+     "nl": "Hij gaat morgen een tas kopen.",
+     "tr": "O yarın bir çanta alacak."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik heb nu een beetje geld.",
+     "tr": "Şimdi biraz param var."
+    },
+    "gecmis": {
+     "nl": "Ik had gisteren een beetje geld.",
+     "tr": "Dün biraz param vardı."
+    },
+    "gelecek": {
+     "nl": "Ik heb morgen een beetje geld.",
+     "tr": "Yarın biraz param olacak."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Jij koopt nu een beetje groente.",
+     "tr": "Sen şimdi biraz sebze alıyorsun."
+    },
+    "gecmis": {
+     "nl": "Jij hebt gisteren een beetje groente gekocht.",
+     "tr": "Sen dün biraz sebze aldın."
+    },
+    "gelecek": {
+     "nl": "Jij gaat morgen een beetje groente kopen.",
+     "tr": "Sen yarın biraz sebze alacaksın."
+    }
+   }
+  ]
+ },
+ {
+  "bolum": 5,
+  "baslik": "Çalışmak ve öğrenmek",
+  "kelimeler": [
+   {
+    "nl": "werken",
+    "tr": "çalışmak"
+   },
+   {
+    "nl": "leren",
+    "tr": "öğrenmek"
+   },
+   {
+    "nl": "Nederlands",
+    "tr": "Hollandaca"
+   },
+   {
+    "nl": "praten",
+    "tr": "konuşmak"
+   },
+   {
+    "nl": "de collega",
+    "tr": "iş arkadaşı"
+   },
+   {
+    "nl": "de les",
+    "tr": "ders"
+   },
+   {
+    "nl": "lezen",
+    "tr": "okumak"
+   },
+   {
+    "nl": "schrijven",
+    "tr": "yazmak"
+   },
+   {
+    "nl": "het boek",
+    "tr": "kitap"
+   },
+   {
+    "nl": "de brief",
+    "tr": "mektup"
+   },
+   {
+    "nl": "hard",
+    "tr": "sıkı, çok"
+   }
+  ],
+  "cumleler": [
+   {
+    "simdi": {
+     "nl": "Ik werk nu.",
+     "tr": "Şimdi çalışıyorum."
+    },
+    "gecmis": {
+     "nl": "Ik heb gisteren gewerkt.",
+     "tr": "Dün çalıştım."
+    },
+    "gelecek": {
+     "nl": "Ik ga morgen werken.",
+     "tr": "Yarın çalışacağım."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik leer nu Nederlands.",
+     "tr": "Şimdi Hollandaca öğreniyorum."
+    },
+    "gecmis": {
+     "nl": "Ik heb gisteren Nederlands geleerd.",
+     "tr": "Dün Hollandaca öğrendim."
+    },
+    "gelecek": {
+     "nl": "Ik ga morgen Nederlands leren.",
+     "tr": "Yarın Hollandaca öğreneceğim."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik praat nu met mijn collega.",
+     "tr": "Şimdi iş arkadaşımla konuşuyorum."
+    },
+    "gecmis": {
+     "nl": "Ik heb gisteren met mijn collega gepraat.",
+     "tr": "Dün iş arkadaşımla konuştum."
+    },
+    "gelecek": {
+     "nl": "Ik ga morgen met mijn collega praten.",
+     "tr": "Yarın iş arkadaşımla konuşacağım."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Hij leest nu een boek.",
+     "tr": "O şimdi bir kitap okuyor."
+    },
+    "gecmis": {
+     "nl": "Hij heeft gisteren een boek gelezen.",
+     "tr": "O dün bir kitap okudu."
+    },
+    "gelecek": {
+     "nl": "Hij gaat morgen een boek lezen.",
+     "tr": "O yarın bir kitap okuyacak."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Zij schrijft nu een brief.",
+     "tr": "O şimdi bir mektup yazıyor."
+    },
+    "gecmis": {
+     "nl": "Zij heeft gisteren een brief geschreven.",
+     "tr": "O dün bir mektup yazdı."
+    },
+    "gelecek": {
+     "nl": "Zij gaat morgen een brief schrijven.",
+     "tr": "O yarın bir mektup yazacak."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Wij hebben nu les.",
+     "tr": "Şimdi dersimiz var."
+    },
+    "gecmis": {
+     "nl": "Wij hadden gisteren les.",
+     "tr": "Dün dersimiz vardı."
+    },
+    "gelecek": {
+     "nl": "Wij hebben morgen les.",
+     "tr": "Yarın dersimiz var."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Jij werkt nu hard.",
+     "tr": "Sen şimdi çok çalışıyorsun."
+    },
+    "gecmis": {
+     "nl": "Jij hebt gisteren hard gewerkt.",
+     "tr": "Sen dün çok çalıştın."
+    },
+    "gelecek": {
+     "nl": "Jij gaat morgen hard werken.",
+     "tr": "Sen yarın çok çalışacaksın."
+    }
+   }
+  ]
+ },
+ {
+  "bolum": 6,
+  "baslik": "Aile ve arkadaşlar",
+  "kelimeler": [
+   {
+    "nl": "de vader",
+    "tr": "baba"
+   },
+   {
+    "nl": "de moeder",
+    "tr": "anne"
+   },
+   {
+    "nl": "het kind",
+    "tr": "çocuk"
+   },
+   {
+    "nl": "de kinderen",
+    "tr": "çocuklar"
+   },
+   {
+    "nl": "de vriend",
+    "tr": "arkadaş"
+   },
+   {
+    "nl": "bellen",
+    "tr": "telefonla aramak"
+   },
+   {
+    "nl": "bezoeken",
+    "tr": "ziyaret etmek"
+   },
+   {
+    "nl": "helpen",
+    "tr": "yardım etmek"
+   },
+   {
+    "nl": "spelen",
+    "tr": "oynamak"
+   },
+   {
+    "nl": "zien",
+    "tr": "görmek"
+   },
+   {
+    "nl": "de tuin",
+    "tr": "bahçe"
+   }
+  ],
+  "cumleler": [
+   {
+    "simdi": {
+     "nl": "Ik bel nu mijn moeder.",
+     "tr": "Şimdi annemi arıyorum."
+    },
+    "gecmis": {
+     "nl": "Ik heb gisteren mijn moeder gebeld.",
+     "tr": "Dün annemi aradım."
+    },
+    "gelecek": {
+     "nl": "Ik ga morgen mijn moeder bellen.",
+     "tr": "Yarın annemi arayacağım."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "De kinderen spelen nu in de tuin.",
+     "tr": "Çocuklar şimdi bahçede oynuyor."
+    },
+    "gecmis": {
+     "nl": "De kinderen hebben gisteren in de tuin gespeeld.",
+     "tr": "Çocuklar dün bahçede oynadı."
+    },
+    "gelecek": {
+     "nl": "De kinderen gaan morgen in de tuin spelen.",
+     "tr": "Çocuklar yarın bahçede oynayacak."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Wij bezoeken nu mijn vader.",
+     "tr": "Şimdi babamı ziyaret ediyoruz."
+    },
+    "gecmis": {
+     "nl": "Wij hebben gisteren mijn vader bezocht.",
+     "tr": "Dün babamı ziyaret ettik."
+    },
+    "gelecek": {
+     "nl": "Wij gaan morgen mijn vader bezoeken.",
+     "tr": "Yarın babamı ziyaret edeceğiz."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik help nu mijn vriend.",
+     "tr": "Şimdi arkadaşıma yardım ediyorum."
+    },
+    "gecmis": {
+     "nl": "Ik heb gisteren mijn vriend geholpen.",
+     "tr": "Dün arkadaşıma yardım ettim."
+    },
+    "gelecek": {
+     "nl": "Ik ga morgen mijn vriend helpen.",
+     "tr": "Yarın arkadaşıma yardım edeceğim."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Zie jij nu het kind?",
+     "tr": "Çocuğu şimdi görüyor musun?"
+    },
+    "gecmis": {
+     "nl": "Heb jij gisteren het kind gezien?",
+     "tr": "Dün çocuğu gördün mü?"
+    },
+    "gelecek": {
+     "nl": "Ga jij morgen het kind zien?",
+     "tr": "Yarın çocuğu görecek misin?"
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Mijn vriend komt nu.",
+     "tr": "Arkadaşım şimdi geliyor."
+    },
+    "gecmis": {
+     "nl": "Mijn vriend is gisteren gekomen.",
+     "tr": "Arkadaşım dün geldi."
+    },
+    "gelecek": {
+     "nl": "Mijn vriend komt morgen.",
+     "tr": "Arkadaşım yarın gelecek."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Het kind helpt nu de moeder.",
+     "tr": "Çocuk şimdi anneye yardım ediyor."
+    },
+    "gecmis": {
+     "nl": "Het kind heeft gisteren de moeder geholpen.",
+     "tr": "Çocuk dün anneye yardım etti."
+    },
+    "gelecek": {
+     "nl": "Het kind gaat morgen de moeder helpen.",
+     "tr": "Çocuk yarın anneye yardım edecek."
+    }
+   }
+  ]
+ },
+ {
+  "bolum": 7,
+  "baslik": "Günlük rutin",
+  "kelimeler": [
+   {
+    "nl": "opstaan",
+    "tr": "kalkmak"
+   },
+   {
+    "nl": "douchen",
+    "tr": "duş almak"
+   },
+   {
+    "nl": "ontbijten",
+    "tr": "kahvaltı yapmak"
+   },
+   {
+    "nl": "poetsen",
+    "tr": "fırçalamak"
+   },
+   {
+    "nl": "de tanden",
+    "tr": "dişler"
+   },
+   {
+    "nl": "vroeg",
+    "tr": "erken"
+   },
+   {
+    "nl": "laat",
+    "tr": "geç"
+   },
+   {
+    "nl": "vandaag",
+    "tr": "bugün"
+   },
+   {
+    "nl": "thuiskomen",
+    "tr": "eve gelmek"
+   },
+   {
+    "nl": "tot",
+    "tr": "-e kadar"
+   },
+   {
+    "nl": "vijf uur",
+    "tr": "saat beş"
+   }
+  ],
+  "cumleler": [
+   {
+    "simdi": {
+     "nl": "Ik sta vandaag vroeg op.",
+     "tr": "Bugün erken kalkıyorum."
+    },
+    "gecmis": {
+     "nl": "Ik ben gisteren vroeg opgestaan.",
+     "tr": "Dün erken kalktım."
+    },
+    "gelecek": {
+     "nl": "Ik ga morgen vroeg opstaan.",
+     "tr": "Yarın erken kalkacağım."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik douche nu.",
+     "tr": "Şimdi duş alıyorum."
+    },
+    "gecmis": {
+     "nl": "Ik heb gisteren gedoucht.",
+     "tr": "Dün duş aldım."
+    },
+    "gelecek": {
+     "nl": "Ik ga morgen douchen.",
+     "tr": "Yarın duş alacağım."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Wij ontbijten nu.",
+     "tr": "Şimdi kahvaltı yapıyoruz."
+    },
+    "gecmis": {
+     "nl": "Wij hebben gisteren ontbeten.",
+     "tr": "Dün kahvaltı yaptık."
+    },
+    "gelecek": {
+     "nl": "Wij gaan morgen ontbijten.",
+     "tr": "Yarın kahvaltı yapacağız."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik poets nu mijn tanden.",
+     "tr": "Şimdi dişlerimi fırçalıyorum."
+    },
+    "gecmis": {
+     "nl": "Ik heb gisteren mijn tanden gepoetst.",
+     "tr": "Dün dişlerimi fırçaladım."
+    },
+    "gelecek": {
+     "nl": "Ik ga morgen mijn tanden poetsen.",
+     "tr": "Yarın dişlerimi fırçalayacağım."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Hij komt vandaag laat thuis.",
+     "tr": "O bugün eve geç geliyor."
+    },
+    "gecmis": {
+     "nl": "Hij is gisteren laat thuisgekomen.",
+     "tr": "O dün eve geç geldi."
+    },
+    "gelecek": {
+     "nl": "Hij komt morgen laat thuis.",
+     "tr": "O yarın eve geç gelecek."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik werk vandaag tot vijf uur.",
+     "tr": "Bugün saat beşe kadar çalışıyorum."
+    },
+    "gecmis": {
+     "nl": "Ik heb gisteren tot vijf uur gewerkt.",
+     "tr": "Dün saat beşe kadar çalıştım."
+    },
+    "gelecek": {
+     "nl": "Ik ga morgen tot vijf uur werken.",
+     "tr": "Yarın saat beşe kadar çalışacağım."
+    }
+   }
+  ]
+ },
+ {
+  "bolum": 8,
+  "baslik": "Hava durumu",
+  "kelimeler": [
+   {
+    "nl": "regenen",
+    "tr": "yağmur yağmak"
+   },
+   {
+    "nl": "sneeuwen",
+    "tr": "kar yağmak"
+   },
+   {
+    "nl": "waaien",
+    "tr": "rüzgâr esmek"
+   },
+   {
+    "nl": "de zon",
+    "tr": "güneş"
+   },
+   {
+    "nl": "schijnen",
+    "tr": "parlamak"
+   },
+   {
+    "nl": "koud",
+    "tr": "soğuk"
+   },
+   {
+    "nl": "warm",
+    "tr": "sıcak"
+   },
+   {
+    "nl": "buiten",
+    "tr": "dışarıda"
+   },
+   {
+    "nl": "wandelen",
+    "tr": "yürüyüş yapmak"
+   },
+   {
+    "nl": "de jas",
+    "tr": "mont, palto"
+   },
+   {
+    "nl": "dragen",
+    "tr": "giymek, taşımak"
+   },
+   {
+    "nl": "worden",
+    "tr": "olmak"
+   }
+  ],
+  "cumleler": [
+   {
+    "simdi": {
+     "nl": "Het regent nu.",
+     "tr": "Şimdi yağmur yağıyor."
+    },
+    "gecmis": {
+     "nl": "Het heeft gisteren geregend.",
+     "tr": "Dün yağmur yağdı."
+    },
+    "gelecek": {
+     "nl": "Het gaat morgen regenen.",
+     "tr": "Yarın yağmur yağacak."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "De zon schijnt nu.",
+     "tr": "Şimdi güneş parlıyor."
+    },
+    "gecmis": {
+     "nl": "De zon heeft gisteren geschenen.",
+     "tr": "Dün güneş parladı."
+    },
+    "gelecek": {
+     "nl": "De zon gaat morgen schijnen.",
+     "tr": "Yarın güneş parlayacak."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Het waait nu hard.",
+     "tr": "Şimdi sert rüzgâr esiyor."
+    },
+    "gecmis": {
+     "nl": "Het heeft gisteren hard gewaaid.",
+     "tr": "Dün sert rüzgâr esti."
+    },
+    "gelecek": {
+     "nl": "Het gaat morgen hard waaien.",
+     "tr": "Yarın sert rüzgâr esecek."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Het sneeuwt nu.",
+     "tr": "Şimdi kar yağıyor."
+    },
+    "gecmis": {
+     "nl": "Het heeft gisteren gesneeuwd.",
+     "tr": "Dün kar yağdı."
+    },
+    "gelecek": {
+     "nl": "Het gaat morgen sneeuwen.",
+     "tr": "Yarın kar yağacak."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Wij wandelen nu buiten.",
+     "tr": "Şimdi dışarıda yürüyüş yapıyoruz."
+    },
+    "gecmis": {
+     "nl": "Wij hebben gisteren buiten gewandeld.",
+     "tr": "Dün dışarıda yürüyüş yaptık."
+    },
+    "gelecek": {
+     "nl": "Wij gaan morgen buiten wandelen.",
+     "tr": "Yarın dışarıda yürüyüş yapacağız."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Het is nu koud.",
+     "tr": "Şimdi hava soğuk."
+    },
+    "gecmis": {
+     "nl": "Het was gisteren koud.",
+     "tr": "Dün hava soğuktu."
+    },
+    "gelecek": {
+     "nl": "Het wordt morgen koud.",
+     "tr": "Yarın hava soğuk olacak."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Het is nu warm.",
+     "tr": "Şimdi hava sıcak."
+    },
+    "gecmis": {
+     "nl": "Het was gisteren warm.",
+     "tr": "Dün hava sıcaktı."
+    },
+    "gelecek": {
+     "nl": "Het wordt morgen warm.",
+     "tr": "Yarın hava sıcak olacak."
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik draag nu een jas.",
+     "tr": "Şimdi mont giyiyorum."
+    },
+    "gecmis": {
+     "nl": "Ik heb gisteren een jas gedragen.",
+     "tr": "Dün mont giydim."
+    },
+    "gelecek": {
+     "nl": "Ik ga morgen een jas dragen.",
+     "tr": "Yarın mont giyeceğim."
+    }
+   }
+  ]
+ }
+]

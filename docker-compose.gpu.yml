@@ -13,8 +13,6 @@ services:
       - /DATA/AppData/hollandaca:/data
     environment:
       TZ: Europe/Amsterdam
-      NEW_PER_DAY: "15"
-      NEW_ZIN_PER_DAY: "8"
       NL_VOICE: "edge:nl-NL-FennaNeural"
       TR_VOICE: "edge:tr-TR-EmelNeural"
       CHATTERBOX_URL: http://hollandaca-gpu:8000

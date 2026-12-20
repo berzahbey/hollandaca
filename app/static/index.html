@@ -8,82 +8,66 @@
 <link rel="manifest" href="manifest.json">
 <title>Hollandaca dinle</title>
 <style>
-  :root { --bg:#111418; --fg:#e8eaed; --muted:#8a9099; --no:#c0392b; --yes:#1e8e4f; --acc:#3b82f6; }
+  :root { --bg:#111418; --fg:#e8eaed; --muted:#8a9099; --acc:#1e8e4f; --card:#1f242b; }
   * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
   html,body { margin:0; height:100%; background:var(--bg); color:var(--fg);
     font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
-  body { display:flex; flex-direction:column; }
-  header { display:flex; gap:6px; padding:10px; padding-top:max(10px,env(safe-area-inset-top)); }
-  header button { flex:1; padding:12px 4px; font-size:15px; border:0; border-radius:10px;
-    background:#1f242b; color:var(--fg); }
-  header button.on { background:var(--acc); }
-  #info { text-align:center; color:var(--muted); font-size:14px; padding:4px 10px 8px; min-height:22px; }
-  main { flex:1; display:flex; flex-direction:column; gap:10px; padding:0 10px 10px;
-    padding-bottom:max(10px,env(safe-area-inset-bottom)); }
-  .big { flex:1; border:0; border-radius:18px; font-size:30px; font-weight:600; color:#fff; }
-  #no { background:var(--no); } #yes { background:var(--yes); }
-  #play { background:#1f242b; }
-  .big small { display:block; font-size:15px; font-weight:400; opacity:.8; margin-top:6px; }
-  .pane { display:none; flex:1; flex-direction:column; gap:10px; }
-  .pane.on { display:flex; }
-  #settings label { display:flex; justify-content:space-between; align-items:center; gap:10px;
-    background:#1f242b; padding:12px; border-radius:10px; }
-  #settings select, #settings input { font-size:16px; background:#111418; color:var(--fg);
-    border:1px solid #333; border-radius:8px; padding:6px; max-width:60%; }
-  .row { display:flex; gap:8px; } .row button { flex:1; padding:12px; border:0; border-radius:10px;
-    background:#2a3038; color:var(--fg); font-size:15px; }
-  #stats { color:var(--muted); font-size:14px; line-height:1.6; white-space:pre-line; }
-  .pulse { animation:p 1.2s infinite; } @keyframes p { 50% { opacity:.55; } }
+  body { display:flex; flex-direction:column; gap:12px; padding:16px;
+    padding-top:max(16px,env(safe-area-inset-top)); padding-bottom:max(16px,env(safe-area-inset-bottom)); }
+  #title { text-align:center; }
+  #title .no { color:var(--muted); font-size:15px; }
+  #title .name { font-size:26px; font-weight:600; margin-top:4px; }
+  #title .sub { color:var(--muted); font-size:14px; margin-top:6px; min-height:18px; }
+  #play { flex:1; border:0; border-radius:24px; background:var(--card); color:#fff;
+    font-size:64px; min-height:220px; }
+  #play.on { background:var(--acc); }
+  #play small { display:block; font-size:17px; margin-top:10px; opacity:.85; }
+  .row { display:flex; gap:10px; }
+  .row button { flex:1; padding:16px 8px; border:0; border-radius:14px; background:var(--card);
+    color:var(--fg); font-size:16px; }
+  .row button:disabled { opacity:.4; }
+  #next { background:#2b4a7a; flex:2; }
+  details { background:var(--card); border-radius:14px; padding:12px; color:var(--muted); }
+  details label { display:flex; justify-content:space-between; align-items:center; gap:10px; margin:10px 0; color:var(--fg); }
+  select { font-size:16px; background:var(--bg); color:var(--fg); border:1px solid #333; border-radius:8px; padding:6px; max-width:62%; }
 </style>
 </head>
 <body>
-<header>
-  <button data-mode="learn" data-kind="woord" class="on">Kelime</button>
-  <button data-mode="learn" data-kind="zin">Cümle kur</button>
-  <button data-mode="radio">Radyo</button>
-  <button data-mode="settings">Ayarlar</button>
-</header>
-<div id="info">Yükleniyor…</div>
-<main>
-  <!-- Öğren: yazı yok, sadece ses. Bildim / Bilmedim -->
-  <section class="pane on" id="learn">
-    <button class="big" id="start">▶ Başla<small>Kulaklığınızı takın</small></button>
-    <button class="big" id="no" hidden>Bilmedim<small>kulaklık: geri tuşu  ·  klavye: ←</small></button>
-    <button class="big" id="yes" hidden>Bildim<small>kulaklık: ileri tuşu  ·  klavye: →</small></button>
-  </section>
-  <!-- Radyo: eller serbest, dokunma yok -->
-  <section class="pane" id="radio">
-    <button class="big" id="play">▶ Radyoyu başlat<small>Telefon kilitliyken de çalar</small></button>
-  </section>
-  <section class="pane" id="settings">
-    <label>Günlük yeni kelime <input id="s_new" type="number" min="1" max="100"></label>
-    <label>Günlük yeni cümle <input id="s_newzin" type="number" min="1" max="50"></label>
-    <label>Hollandaca ses <select id="s_nl"></select></label>
-    <label>Türkçe ses <select id="s_tr"></select></label>
-    <label>Konuşma hızı <select id="s_rate">
-      <option value="0.8">Yavaş</option><option value="0.9">Biraz yavaş</option>
-      <option value="1" selected>Normal</option><option value="1.1">Hızlı</option></select></label>
-    <label>Düşünme arası <select id="s_think">
-      <option value="1500">1,5 sn</option><option value="3000" selected>3 sn</option>
-      <option value="5000">5 sn</option></select></label>
-    <div class="row"><button id="test_nl">Hollandaca sesi dene</button><button id="test_tr">Türkçe sesi dene</button></div>
-    <div id="stats"></div>
-  </section>
-</main>
+<div id="title">
+  <div class="no" id="no">Yükleniyor…</div>
+  <div class="name" id="name"></div>
+  <div class="sub" id="sub"></div>
+</div>
+<button id="play">▶<small>Dinlemeye başla</small></button>
+<div class="row">
+  <button id="prev">← Önceki</button>
+  <button id="next">Öğrendim, sonraki bölüm →</button>
+</div>
+<details>
+  <summary>Ayarlar</summary>
+  <label>Hollandaca ses <select id="s_nl"></select></label>
+  <label>Türkçe ses <select id="s_tr"></select></label>
+  <label>Konuşma hızı <select id="s_rate">
+    <option value="0.8">Yavaş</option><option value="0.9">Biraz yavaş</option>
+    <option value="1">Normal</option><option value="1.1">Hızlı</option></select></label>
+  <label>Aralar <select id="s_gap">
+    <option value="0.7">Kısa</option><option value="1">Normal</option>
+    <option value="1.5">Uzun</option><option value="2">Çok uzun</option></select></label>
+  <div id="pregen"></div>
+</details>
 <audio id="audio" preload="auto"></audio>
 <script>
 const $ = (id) => document.getElementById(id);
 const audio = $("audio");
-const local = JSON.parse(localStorage.getItem("hl") || '{"rate":1,"think":3000}');
-let mode = "learn", kind = "woord", token = 0, paused = false, status = null;
+const local = Object.assign({ rate: "1", gap: "1" }, JSON.parse(localStorage.getItem("hl2") || "{}"));
+let st = null, list = [], playing = false, token = 0;
 
-// ------------------------------------------------------------------ ses
-function play(url) {
+const tts = (p) => `api/tts?lang=${p.lang}&slow=${p.slow ? 1 : 0}&text=${encodeURIComponent(p.text)}`;
+function playUrl(url) {
   const my = token;
   return new Promise((resolve) => {
-    if (my !== token) return resolve(false);
     audio.src = url;
-    audio.playbackRate = Number(local.rate) || 1;
+    audio.playbackRate = Number(local.rate);
     audio.onended = () => resolve(my === token);
     audio.onerror = () => resolve(my === token);
     audio.play().catch(() => resolve(my === token));
@@ -91,197 +75,99 @@ function play(url) {
 }
 function wait(ms) {
   const my = token;
-  return new Promise((r) => setTimeout(() => r(my === token), ms));
+  return new Promise((r) => setTimeout(() => r(my === token), ms * Number(local.gap)));
 }
-const tts = (text, lang, slow) =>
-  `api/tts?lang=${lang}&slow=${slow ? 1 : 0}&text=${encodeURIComponent(text)}`;
-async function sayNl(t, slow) { return play(tts(t, "nl", slow)); }
-async function sayTr(t) { return play(tts(t, "tr")); }
-async function saySentence(s) {
-  if (s.has_audio) {  // gerçek insan sesi (Tatoeba)
-    const ok = await play(`api/sentence_audio/${s.id}`);
-    if (audio.error == null) return ok;
-  }
-  return sayNl(s.nl);
-}
-function stop() { token++; audio.pause(); }
-
-// Cümle kur: Türkçe → içinizden kurun → Hollandaca (normal, yavaş, normal)
-async function zinSequence(w, withUitleg) {
-  const think = (Number(local.think) || 3000) * 1.7;
-  if (withUitleg && w.uitleg) {
-    if (!await sayTr(w.uitleg)) return false;
-    if (!await wait(1500)) return false;
-  }
-  if (!await sayTr(w.tr)) return false;
-  if (!await wait(think)) return false;
-  if (!await sayNl(w.speak)) return false;
-  if (!await wait(900)) return false;
-  if (!await sayNl(w.speak, true)) return false;
-  if (!await wait(900)) return false;
-  return sayNl(w.speak);
-}
-const run = (w, first) => (w.kind === "zin" ? zinSequence(w, first) : sequence(w));
-
-// Bir kelime: Hollandaca → ara → Türkçe → Hollandaca (→ cümle → Türkçesi → cümle)
-async function sequence(w) {
-  const think = Number(local.think) || 3000;
-  if (!await sayNl(w.speak)) return false;
-  if (!await wait(700)) return false;
-  if (!await sayNl(w.speak, true)) return false;
-  if (!await wait(think)) return false;
-  if (!await sayTr(w.tr)) return false;
-  if (!await wait(600)) return false;
-  if (!await sayNl(w.speak)) return false;
-  for (const s of w.sentences.slice(0, 1)) {
-    if (!await wait(1200)) return false;
-    if (!await saySentence(s)) return false;
-    if (s.tr) {
-      if (!await wait(600)) return false;
-      if (!await sayTr(s.tr)) return false;
-    }
-    if (!await wait(600)) return false;
-    if (!await sayNl(s.nl, true)) return false;
+async function playItem(item) {
+  for (const p of item.parts) {
+    const ok = p.pause ? await wait(p.pause) : await playUrl(tts(p));
+    if (!ok) return false;
   }
   return true;
 }
+function save() {
+  fetch("api/state", { method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ lesson: st.lesson, round: st.round, index: st.index }) });
+}
+function show() {
+  $("no").textContent = `Bölüm ${st.lesson} / ${st.toplam_bolum}`;
+  $("name").textContent = st.baslik;
+  $("sub").textContent = `${st.kelime} kelime · ${st.cumle} cümle · ` +
+    (st.round === 0 ? "1. tur (sıralı)" : `${st.round + 1}. tur (karışık)`);
+  $("prev").disabled = st.lesson <= 1;
+  $("next").disabled = st.lesson >= st.toplam_bolum;
+  $("next").textContent = st.lesson >= st.toplam_bolum ? "Son bölüm" : "Öğrendim, sonraki bölüm →";
+}
+async function loadList() {
+  list = await (await fetch(`api/playlist?lesson=${st.lesson}&round=${st.round}`)).json();
+  if (st.index >= list.length) st.index = 0;
+}
 
-// ------------------------------------------------------------------ Öğren
-let queue = [], current = null;
-async function nextCard() {
-  stop();
-  if (!queue.length) queue = await (await fetch(`api/next?n=10&kind=${kind}`)).json();
-  current = queue.shift();
-  refresh();
-  if (!current) {
-    $("info").textContent = "Bugünlük bitti. Radyo moduyla dinlemeye devam edebilirsiniz.";
-    await sayTr("Bugünlük bitti. Aferin!");
-    return;
-  }
-  const done = await run(current, true);
-  if (done) {  // cevap bekle; 20 sn sonra bir daha çal
-    if (await wait(20000) && mode === "learn") run(current, false);
+// Bölüm durdurulana kadar döner: tur bitince bir sonraki (karışık) tur başlar
+async function loop() {
+  const my = token;
+  while (playing && my === token) {
+    if (!list.length) await loadList();
+    if (my !== token) return;
+    save(); show();
+    const ok = await playItem(list[st.index]);
+    if (!ok || my !== token) return;
+    st.index++;
+    if (st.index >= list.length) { st.round++; st.index = 0; list = []; }
   }
 }
-async function rate(r) {
-  if (!current || mode !== "learn") return;
-  const w = current; current = null;
-  stop();
-  navigator.vibrate?.(r === 1 ? [60, 40, 60] : 40);
-  await fetch("api/review", { method: "POST", headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ word_id: w.id, rating: r }) });
-  if (r === 1) queue.splice(Math.min(3, queue.length), 0, w);  // bilinmeyen birazdan tekrar gelir
-  nextCard();
+function setPlaying(on) {
+  playing = on; token++;
+  if (!on) audio.pause();
+  $("play").classList.toggle("on", on);
+  $("play").innerHTML = on ? "❚❚<small>Durdur</small>" : "▶<small>Devam et</small>";
+  if ("mediaSession" in navigator) navigator.mediaSession.playbackState = on ? "playing" : "paused";
+  if (on) loop();
 }
-$("start").onclick = () => {
-  $("start").hidden = true; $("no").hidden = false; $("yes").hidden = false;
-  nextCard();
+$("play").onclick = () => setPlaying(!playing);
+
+async function changeLesson(dir) {
+  const wasPlaying = playing;
+  setPlaying(false);
+  const r = await (await fetch(`api/lesson/${dir}`, { method: "POST" })).json();
+  st = { ...st, ...r };
+  list = []; show();
+  if (wasPlaying || dir === "next") setPlaying(true);
+}
+$("next").onclick = () => {
+  if (confirm(`Bölüm ${st.lesson + 1}'e geçilsin mi?`)) changeLesson("next");
 };
-$("no").onclick = () => rate(1);
-$("yes").onclick = () => rate(3);
+$("prev").onclick = () => changeLesson("prev");
 
-// ------------------------------------------------------------------ Radyo
-let radioOn = false;
-async function radio() {
-  radioOn = true;
-  $("play").innerHTML = "❚❚ Durdur<small>Hollandaca → Türkçe → Hollandaca</small>";
-  $("play").classList.add("pulse");
-  while (radioOn && mode === "radio") {
-    const list = await (await fetch("api/listen?n=30")).json();
-    if (!list.length) break;
-    for (const w of list) {
-      if (!radioOn || mode !== "radio") return;
-      if (!await run(w, false)) return;
-      if (!await wait(1800)) return;
-    }
-  }
-}
-function radioStop() {
-  radioOn = false; stop();
-  $("play").innerHTML = "▶ Radyoyu başlat<small>Telefon kilitliyken de çalar</small>";
-  $("play").classList.remove("pulse");
-}
-$("play").onclick = () => (radioOn ? radioStop() : radio());
-
-// ------------------------------------------------------- kulaklık / klavye
 if ("mediaSession" in navigator) {
-  navigator.mediaSession.metadata = new MediaMetadata({ title: "Hollandaca dinle", artist: "Kelime" });
-  navigator.mediaSession.setActionHandler("nexttrack", () => rate(3));
-  navigator.mediaSession.setActionHandler("previoustrack", () => rate(1));
-  navigator.mediaSession.setActionHandler("pause", () => { audio.pause(); paused = true; });
-  navigator.mediaSession.setActionHandler("play", () => { audio.play(); paused = false; });
+  navigator.mediaSession.metadata = new MediaMetadata({ title: "Hollandaca dinle", artist: "Bölüm dersleri" });
+  navigator.mediaSession.setActionHandler("play", () => setPlaying(true));
+  navigator.mediaSession.setActionHandler("pause", () => setPlaying(false));
 }
-document.addEventListener("keydown", (e) => {
-  if (e.target.tagName === "INPUT" || e.target.tagName === "SELECT") return;
-  if (e.key === "ArrowLeft") rate(1);
-  if (e.key === "ArrowRight") rate(3);
-  if (e.key === " ") { e.preventDefault(); if (current) { stop(); run(current, false); } }
-});
 
-// ------------------------------------------------------------------ menü
-document.querySelectorAll("header button").forEach((b) => b.onclick = () => {
-  const newKind = b.dataset.kind || kind;
-  mode = b.dataset.mode;
-  document.querySelectorAll("header button").forEach((x) => x.classList.toggle("on", x === b));
-  document.querySelectorAll(".pane").forEach((p) => p.classList.toggle("on", p.id === mode));
-  radioStop();
-  if (mode === "learn" && newKind !== kind) {  // kelime <-> cümle geçişi
-    kind = newKind; queue = []; current = null;
-    if ($("start").hidden) nextCard();
-  } else if (mode === "learn" && current) run(current, false);
-  refresh();
-});
-
-// ------------------------------------------------------------------ ayarlar
-async function refresh() {
-  status = await (await fetch("api/status")).json();
-  const s = status, st = s.stage;
-  if (mode !== "settings")
-    $("info").textContent = kind === "zin"
-      ? `Seviye ${s.zin.level}/${s.zin.levels}: ${s.zin.naam} · tekrar ${s.zin.due} · yeni ${s.zin.new_left}`
-      : `${st.name} · tekrar ${s.due} · yeni ${s.new_left}`;
-  $("stats").textContent =
-    `Seviye ${st.level}: ${st.name}\nÖğrenilen kelime: ${st.learned}` +
-    (st.next ? ` / sonraki seviye ${st.next}` : "") +
-    `\nCümle seviyesi: ${s.zin.level}/${s.zin.levels} (${s.zin.naam}) · görülen cümle: ${s.zin.seen}/${s.zin.total}` +
-    `\nListedeki kelime: ${s.total} · görülen: ${s.seen}\nBugünkü cevap: ${s.reviews_today}` +
-    `\nÖrnek cümle: ${s.sentences} (Tatoeba: ${s.tatoeba})\nSes hazırlığı: ${s.pregen}`;
-  if (!$("s_nl").options.length) {
-    const label = (v) => v.startsWith("edge:") ? `${v.split("-")[2].replace("Neural", "")} (en doğal, internet)`
-      : v.startsWith("chatterbox:") ? "Chatterbox (doğal, ekran kartı)" : `${v} (çevrimdışı)`;
-    for (const v of s.voices.nl) $("s_nl").add(new Option(label(v), v));
-    for (const v of s.voices.tr) $("s_tr").add(new Option(label(v), v));
-  }
+// Ayarlar
+const label = (v) => v.startsWith("edge:") ? `${v.split("-")[2].replace("Neural", "")} (en doğal, internet)`
+  : v.startsWith("chatterbox:") ? "Chatterbox (doğal, ekran kartı)" : `${v} (çevrimdışı)`;
+async function init() {
+  const s = await (await fetch("api/state")).json();
+  st = { lesson: s.lesson, round: s.round, index: s.index, baslik: s.baslik,
+    toplam_bolum: s.toplam_bolum, kelime: s.kelime, cumle: s.cumle };
+  show();
+  for (const v of s.voices.nl) $("s_nl").add(new Option(label(v), v));
+  for (const v of s.voices.tr) $("s_tr").add(new Option(label(v), v));
   $("s_nl").value = s.settings.nl_voice; $("s_tr").value = s.settings.tr_voice;
-  $("s_new").value = s.settings.new_per_day;
-  $("s_newzin").value = s.settings.new_zin_per_day;
-  $("s_rate").value = String(local.rate); $("s_think").value = String(local.think);
+  $("s_rate").value = local.rate; $("s_gap").value = local.gap;
+  $("pregen").textContent = `Ses hazırlığı: ${s.pregen}`;
+  if (st.round > 0 || st.index > 0) $("play").innerHTML = "▶<small>Kaldığın yerden devam et</small>";
 }
-async function saveServer(body) {
+async function saveVoice(body) {
   await fetch("api/settings", { method: "POST", headers: { "Content-Type": "application/json" },
     body: JSON.stringify(body) });
-  refresh();
 }
-$("s_new").onchange = (e) => saveServer({ new_per_day: Number(e.target.value) });
-$("s_newzin").onchange = (e) => saveServer({ new_zin_per_day: Number(e.target.value) });
-$("s_nl").onchange = (e) => saveServer({ nl_voice: e.target.value });
-$("s_tr").onchange = (e) => saveServer({ tr_voice: e.target.value });
-$("s_rate").onchange = (e) => { local.rate = e.target.value; localStorage.setItem("hl", JSON.stringify(local)); };
-$("s_think").onchange = (e) => { local.think = e.target.value; localStorage.setItem("hl", JSON.stringify(local)); };
-async function testVoice(lang, voice, text) {
-  stop();
-  $("info").textContent = `${voice} hazırlanıyor… (ilk seferde indirilir)`;
-  const url = `api/tts?lang=${lang}&voice=${voice}&text=` + encodeURIComponent(text);
-  const r = await fetch(url);
-  if (!r.ok) { $("info").textContent = `${voice} çalışmadı: ${(await r.json()).detail || r.status}`; return; }
-  $("info").textContent = `${voice} çalıyor`;
-  play(url);
-}
-$("test_nl").onclick = () => testVoice("nl", $("s_nl").value, "Goedemorgen! Ik woon in Nederland en ik leer Nederlands.");
-$("test_tr").onclick = () => testVoice("tr", $("s_tr").value, "Günaydın! Hollanda'da yaşıyorum ve Hollandaca öğreniyorum.");
-
-refresh();
-setInterval(() => mode === "settings" && refresh(), 5000);
+$("s_nl").onchange = (e) => saveVoice({ nl_voice: e.target.value });
+$("s_tr").onchange = (e) => saveVoice({ tr_voice: e.target.value });
+$("s_rate").onchange = (e) => { local.rate = e.target.value; localStorage.setItem("hl2", JSON.stringify(local)); };
+$("s_gap").onchange = (e) => { local.gap = e.target.value; localStorage.setItem("hl2", JSON.stringify(local)); };
+init();
 </script>
 </body>
 </html>

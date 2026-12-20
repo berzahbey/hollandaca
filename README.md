@@ -1,10 +1,20 @@
 # Hollandaca dinle
 
-Çocuk gibi, **sadece dinleyerek** Hollandaca öğrenme uygulaması. Ekranda yazı yok.
-Her kelime: Hollandaca ses → düşünme arası → Türkçe anlamı → Hollandaca tekrar →
-(kelime ikinci kez geldiğinde) örnek cümle → Türkçesi → cümle yavaşça.
+Çocuk gibi, **sadece dinleyerek** Hollandaca öğrenme. Ekranda ders yazısı yok, tek bir Oynat düğmesi var.
 
-Seviyeler: Bebek (tek kelime) → Çocuk (kısa cümle) → Okul → Yetişkin.
+## Nasıl çalışır
+
+- Dersler **bölüm bölüm**. Her bölümde 10-15 kelime ve bu kelimelerle kurulmuş cümleler var.
+- Her cümlenin üç hali var: **şimdi** (nu), **geçmiş** (gisteren), **gelecek** (morgen).
+  Örnek: *Ik eet nu brood. / Ik heb gisteren brood gegeten. / Ik ga morgen brood eten.*
+- Her öğe: Hollandaca → Türkçe anlamı → Hollandaca.
+- **1. tur** sıralıdır: önce kelimeler, sonra cümleler; Hollandaca üç kez (normal, yavaş, normal).
+- **Sonraki turlar** karışıktır: kelimeler, cümleler ve zamanlar karışık sırayla gelir.
+  Siz durdurana kadar aynı bölüm döner.
+- Bölümü öğrendiğinizde **"Öğrendim, sonraki bölüm"** düğmesine basarsınız.
+- Uygulamayı kapatıp açınca **kaldığınız yerden** devam eder (sunucuda saklanır).
+
+Dersler `data/lessen/lessen.json` dosyasındadır; yeni bölüm eklenebilir.
 
 ## Neler kullanılıyor (hepsi ücretsiz, açık kaynak)
 
@@ -13,30 +23,7 @@ Seviyeler: Bebek (tek kelime) → Çocuk (kısa cümle) → Okul → Yetişkin.
 | [edge-tts](https://github.com/rany2/edge-tts) | Varsayılan ses: Microsoft'un ücretsiz, çok doğal sesleri (Fenna, Colette, Maarten / Emel, Ahmet). İnternet ister. |
 | [Chatterbox Multilingual](https://github.com/resemble-ai/chatterbox) | İsteğe bağlı: NVIDIA ekran kartında çalışan açık kaynak doğal ses (MIT). `docker-compose.gpu.yml` |
 | [Piper](https://github.com/OHF-Voice/piper1-gpl) | Çevrimdışı yedek ses. İnternet yoksa otomatik devreye girer. |
-| [Tatoeba](https://tatoeba.org/downloads) | Hollandaca örnek cümleler, Türkçe/İngilizce çevirileri, gerçek insan sesleri (CC BY 2.0 FR) |
-| [FSRS](https://github.com/open-spaced-repetition/py-fsrs) | Anki'nin tekrar algoritması: unutacağınız anda tekrar çalar |
-| `data/kelimeler.tsv` | Sizin 1000 kelimelik listeniz |
-
-## Kullanım
-
-- **Öğren:** Kulaklığı takın, Başla'ya basın. Kelimeyi biliyorsanız ekranın alt yarısına
-  (**Bildim**), bilmiyorsanız üst yarısına (**Bilmedim**) dokunun. Kulaklıkta ileri tuşu = Bildim,
-  geri tuşu = Bilmedim. Bilmediğiniz kelime birkaç kelime sonra tekrar gelir.
-- **Cümle kur:** Türkçe cümleyi duyarsınız, birkaç saniye içinizden Hollandacasını kurarsınız,
-  sonra doğrusunu üç kez duyarsınız (normal, yavaş, normal). 12 seviye: ben/var → şimdiki zaman →
-  soru → niet/geen → fiil ikinci sırada → willen/kunnen/moeten → gelecek (gaan) →
-  geçmiş zaman (hebben/zijn + ge-fiil) → dün/geçen hafta → hikâye (was/had/ging) → omdat/dat.
-  Her seviyenin başında kural Türkçe sesle anlatılır. Bir seviyenin %80'ini bilince sonraki açılır.
-  Cümleler `data/zinnen/zinnen.tsv` dosyasında; yeni satır ekleyebilirsiniz.
-- **Radyo:** Hiç dokunmadan dinleme. Telefon kilitliyken de çalar.
-- **Ayarlar:** Günlük yeni kelime sayısı, sesler, hız, düşünme arası.
-
-İpucu: Telefonda tarayıcı menüsünden "Ana ekrana ekle" deyin, uygulama gibi açılır.
-
-## Yeni kelime listesi eklemek
-
-`data/` klasörüne `hollandaca<TAB>turkce` biçiminde yeni bir `.tsv` dosyası koyup GitHub'a gönderin.
-Uygulama yeniden başlarken yeni kelimeleri ekler; eski ilerlemeniz silinmez.
+| `data/kelimeler.tsv` | Sizin 1000 kelimelik listeniz (yeni bölümler için kaynak) |
 
 ## İlk kurulum (ZimaOS, elle)
 
