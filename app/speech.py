@@ -153,6 +153,39 @@ def ask_llm(tr_text: str, expected: str, heard: str) -> dict | None:
         return None
 
 
+# Sesli komutlar (Türkçe ya da Hollandaca). Whisper Hollandaca dinlediği için Türkçe kelimeleri
+# biraz farklı yazabilir; boşluksuz harf dizisi üzerinden benzerlikle eşleştiriyoruz.
+COMMANDS = {
+    "tekrar": ["tekrar", "tekrarla", "birdaha", "opnieuw", "herhaal", "nogeenkeer", "nogeens", "wat"],
+    "yavas": ["yavaş", "yavas", "yavaşsöyle", "langzaam", "langzamer"],
+    "sonraki": ["sonraki", "geç", "gec", "atla", "volgende", "verder", "skip", "overslaan"],
+    "bilmiyorum": ["bilmiyorum", "bilmiyom", "bilmem", "weetikniet", "ikweethetniet", "geenidee"],
+    "dur": ["dur", "durdur", "stop", "stoppen", "pauze"],
+    "devam": ["devam", "devamet", "başla", "basla", "doorgaan", "start", "begin", "gaverder"],
+}
+
+
+def _letters(t: str) -> str:
+    return re.sub(r"[^a-zçğıöşüéëï]", "", t.lower())
+
+
+def command(heard: str, expected: str = "") -> str | None:
+    """Kısa bir söz bir komutsa komutun adı. Cevaba benziyorsa komut sayılmaz."""
+    w = words(heard)
+    if not w or len(w) > 4:
+        return None
+    if expected and score(heard, expected) >= 0.5:
+        return None
+    flat = _letters(heard)
+    best, best_r = None, 0.0
+    for name, keys in COMMANDS.items():
+        for k in keys:
+            r = difflib.SequenceMatcher(None, flat, _letters(k)).ratio()
+            if r > best_r:
+                best, best_r = name, r
+    return best if best_r >= 0.75 else None
+
+
 def check(tr_text: str, expected: str, heard: str) -> dict:
     s = score(heard, expected)
     res = {"heard": heard, "expected": expected, "score": round(s, 2), "ok": s >= OK_SCORE,

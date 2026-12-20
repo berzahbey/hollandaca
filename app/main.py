@@ -37,7 +37,7 @@ DB_PATH = DATA / "app.db"
 LESSONS = json.loads((CONTENT / "lessen" / "lessen.json").read_text(encoding="utf-8"))
 TENSES = ("simdi", "gecmis", "gelecek")
 
-VERSION = "2026-12-21 01:00"  # Ayarlar'da görünür: güncellemenin kurulduğunu doğrulamak için
+VERSION = "2026-12-21 01:30"  # Ayarlar'da görünür: güncellemenin kurulduğunu doğrulamak için
 
 DEFAULT_SETTINGS = {
     "nl_voice": os.environ.get("NL_VOICE", "edge:nl-NL-FennaNeural"),
@@ -564,7 +564,7 @@ def api_speak_status():
 
 
 @app.post("/api/speak/check")
-async def api_speak_check(id: str, request: Request):
+async def api_speak_check(id: str, request: Request, only_cmd: bool = False):
     try:
         it = speak_item(id)
     except Exception:
@@ -577,6 +577,9 @@ async def api_speak_check(id: str, request: Request):
     except Exception as e:
         log.exception("whisper")
         raise HTTPException(503, f"konuşma tanınamadı: {e}")
+    cmd = speech.command(heard, it["nl"])
+    if cmd or only_cmd:
+        return {"komut": cmd, "heard": heard}
     res = await asyncio.to_thread(speech.check, it["tr"], it["nl"], heard)
     stats = meta_get("speak_stats", {"toplam": 0, "dogru": 0})
     stats["toplam"] += 1

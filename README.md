@@ -41,13 +41,16 @@ hazır durur; bunlarda makine çevirisi değil, elle yazılmış Türkçe karş�
 
 ## Konuşma pratiği (Konuş)
 
-"Konuş" sekmesinde bir kere 🎤 düğmesine basılır, gerisi eller serbest yürür: uygulama bir cümlenin
+"Konuş" sekmesine dokunmak yeter, gerisi tamamen eller serbest yürür (durmadan döner): uygulama bir cümlenin
 Türkçesini söyler (bazen önce Hollandaca soruyu, sonra cevabın Türkçesini), bip sesinden sonra sen
 Hollandacasını söylersin. Susunca kayıt kendiliğinden biter. Konuşman sunucuda yazıya dökülür
 (faster-whisper, ücretsiz, çevrimdışı) ve doğru cümleyle karşılaştırılır. Doğruysa "Doğru!" der,
 değilse doğrusunu yavaş ve normal hızda söyler, sonra sen bir daha denersin. Cümleler bulunduğun
 bölümden ve önceki bölümlerden gelir.
 
+- Sessiz kalırsan "bilmiyorum" sayılır: doğrusunu söyler, bir kere daha dener, yine sessizsen sonraki cümleye geçer.
+- Sesli komutlar (Türkçe ya da Hollandaca): **tekrar** / opnieuw, **yavaş** / langzaam, **sonraki** / volgende,
+  **bilmiyorum** / weet ik niet, **dur** / stop (mikrofon açık bekler), **devam** / verder.
 - İlk açılışta konuşma tanıma modeli (small, yaklaşık 500 MB) /DATA/AppData/hollandaca/models
   klasörüne iner. Birkaç dakika sürebilir.
 - Kulaklıkla kullan. Ekran açık kalır; telefon kilitlenirse mikrofon durur.
