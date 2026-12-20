@@ -17,6 +17,7 @@
   #title { text-align:center; }
   #title .no { color:var(--muted); font-size:15px; }
   #title .name { font-size:26px; font-weight:600; margin-top:4px; }
+  #credit { color:var(--muted); font-size:11px; margin-top:8px; line-height:1.35; }
   #title .sub { color:var(--muted); font-size:14px; margin-top:6px; min-height:18px; }
   #play { flex:1; border:0; border-radius:24px; background:var(--card); color:#fff;
     font-size:64px; min-height:220px; }
@@ -52,6 +53,7 @@
   <div class="no" id="no">Yükleniyor…</div>
   <div class="name" id="name"></div>
   <div class="sub" id="sub"></div>
+  <div id="credit" hidden></div>
 </div>
 <button id="play">▶<small>Dinlemeye başla</small></button>
 <div class="row">
@@ -114,6 +116,10 @@ function show(msg) {
   $("prev").parentElement.hidden = mode === "news";
   $("bookbar").hidden = mode !== "book";
   $("newsbar").hidden = mode !== "news";
+  const cb = mode === "book" && st ? bookList.find((x) => x.id === String(st.lesson).split("|")[0]) : null;
+  const credit = cb && cb.kaynak ? cb.kaynak : "";
+  $("credit").textContent = credit;
+  $("credit").hidden = !credit;
   if (mode === "book") {
     const part = Number(String(st.lesson).split("|")[1]);
     $("no").textContent = `Parça ${part} / ${st.parca_sayisi}`;

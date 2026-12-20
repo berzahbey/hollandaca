@@ -155,8 +155,10 @@ class Library:
         out = []
         for bid in self.stories():
             d = self._story_index(bid)
+            h = self.stories()[bid]
             out.append({"id": bid, "baslik": d["baslik"], "parca_sayisi": d["parca_sayisi"],
-                        "dil": "nl", "hikaye": True})
+                        "dil": "nl", "hikaye": True,
+                        "kaynak": h.get("kaynak", ""), "lisans": h.get("lisans", "")})
         for bid, path in self.files().items():
             try:
                 d = self.index(bid)
