@@ -30,7 +30,7 @@
   #modes button.on { background:#2b4a7a; }
   [hidden] { display:none !important; }
   #bookbar { display:flex; gap:10px; }
-  #bookbar select { flex:1; max-width:none; padding:12px; }
+  #bookbar select, #newsSel { flex:1; width:100%; max-width:none; padding:12px; }
   .upload { background:var(--card); border-radius:10px; padding:12px; white-space:nowrap; }
   details { background:var(--card); border-radius:14px; padding:12px; color:var(--muted); }
   details label { display:flex; justify-content:space-between; align-items:center; gap:10px; margin:10px 0; color:var(--fg); }
@@ -43,6 +43,7 @@
   <button id="m_news">Haberler</button>
   <button id="m_book">Kitaplar</button>
 </div>
+<div id="newsbar" hidden><select id="newsSel"></select></div>
 <div id="bookbar" hidden>
   <select id="bookSel"></select>
   <label class="upload">+ Kitap yükle<input id="bookFile" type="file" accept=".epub,.pdf,.txt" hidden></label>
@@ -108,6 +109,7 @@ function save() {
 function show(msg) {
   $("prev").parentElement.hidden = mode === "news";
   $("bookbar").hidden = mode !== "book";
+  $("newsbar").hidden = mode !== "news";
   if (mode === "book") {
     const part = Number(String(st.lesson).split("|")[1]);
     $("no").textContent = `Parça ${part} / ${st.parca_sayisi}`;
@@ -216,9 +218,9 @@ async function switchMode(m) {
   if (m === "book" && !(await loadBooks())) {
     mode = "book"; st = null; cur = null;
     markModes();
-    $("bookbar").hidden = false; $("prev").parentElement.hidden = true;
+    $("bookbar").hidden = false; $("newsbar").hidden = true; $("prev").parentElement.hidden = true;
     $("no").textContent = "Kitaplar"; $("name").textContent = "Henüz kitap yok";
-    $("sub").textContent = "Hollandaca bir EPUB ya da TXT yükleyin.";
+    $("sub").textContent = "Bir EPUB, PDF ya da TXT kitap yükleyin (Türkçe ya da Hollandaca).";
     return;
   }
   if (m === "news") {
@@ -228,10 +230,13 @@ async function switchMode(m) {
       $("sub").textContent = `Haberler henüz hazır değil (${n.status}). Biraz sonra tekrar deneyin.`;
       return;
     }
-    const today = n.list[0];
-    const saved = n.state && n.state.id === today.id ? n.state : { id: today.id, round: 0, index: 0 };
-    newsSt = { lesson: today.id, round: saved.round, index: saved.index,
-      baslik: today.baslik, adet: today.haberler.length };
+    newsList = n.list; newsSaved = n.state;
+    $("newsSel").innerHTML = "";
+    for (const x of n.list) $("newsSel").add(new Option(x.baslik, x.id));
+    const want = (newsSt && newsSt.lesson) || (n.state && n.state.id);
+    const pick = n.list.find((x) => x.id === want) || n.list[0];
+    $("newsSel").value = pick.id;
+    newsSt = newsState(pick);
   }
   mode = m;
   st = m === "news" ? newsSt : m === "book" ? bookSt : lesSt;
@@ -243,6 +248,20 @@ async function switchMode(m) {
 $("m_les").onclick = () => switchMode("les");
 $("m_news").onclick = () => switchMode("news");
 $("m_book").onclick = () => switchMode("book");
+
+// ------------------------------------------------------------------ haberler
+let newsList = [], newsSaved = null;
+function newsState(x) {
+  const same = newsSaved && newsSaved.id === x.id;
+  return { lesson: x.id, round: same ? newsSaved.round : 0, index: same ? newsSaved.index : 0,
+    baslik: x.baslik, adet: x.haberler.length };
+}
+$("newsSel").onchange = (e) => {
+  setPlaying(false);
+  if (st) newsSaved = { id: st.lesson, round: st.round, index: st.index };
+  st = newsSt = newsState(newsList.find((x) => x.id === e.target.value));
+  cur = null; nextRound = null; save(); show();
+};
 function markModes() {
   for (const [id, m] of [["m_les", "les"], ["m_news", "news"], ["m_book", "book"]])
     $(id).classList.toggle("on", mode === m);

@@ -140,7 +140,8 @@ def news_playlist(news_id: str, rnd: int) -> list[dict]:
     """1. tur: cümle cümle (Hollandaca, Türkçe, yavaş Hollandaca).
     Sonraki turlar: önce haberin tamamı akıcı Hollandaca (gerçek haber gibi), sonra cümle cümle."""
     d = news.load(NEWS_DIR, news_id)
-    items = [{"id": "intro", "parts": [tr("Bugünün haberleri."), pause(1000)]}]
+    intro = "Bugünün Hollandaca haberleri." if d.get("dil", "nl") == "nl" else "Bugünün Türkçe haberleri, Hollandaca."
+    items = [{"id": "intro", "parts": [tr(intro), pause(1000)]}]
     for h, art in enumerate(d["haberler"]):
         cs = art["cumleler"]
         items.append({"id": f"h{h}", "parts": [tr(f"Haber {h + 1}."), pause(800)]})
@@ -176,14 +177,22 @@ def book_playlist(bid: str, part: int, rnd: int) -> list[dict]:
     return items
 
 
+def _try(fn, *a):
+    try:
+        return fn(*a)
+    except Exception:
+        log.exception("haber")
+        return None
+
+
 def news_job():
     """Her gün haberleri hazırla (6 saatte bir kontrol)."""
     time.sleep(20)
     while True:
         try:
             status["news"] = "hazırlanıyor"
-            f = news.build_today(NEWS_DIR)
-            status["news"] = "hazır" if f else "alınamadı"
+            ok = [lang for lang in ("nl", "tr") if _try(news.build_today, NEWS_DIR, lang)]
+            status["news"] = "hazır" if ok else "alınamadı"
         except Exception as e:
             status["news"] = f"hata: {e}"
             log.exception("news")
@@ -372,10 +381,13 @@ def api_news_state(st: NewsState):
 
 @app.post("/api/news_refresh")
 def api_news_refresh():
-    f = NEWS_DIR / f"{time.strftime('%Y-%m-%d')}.json"
-    f.unlink(missing_ok=True)
-    threading.Thread(target=lambda: status.update(news="hazır" if news.build_today(NEWS_DIR) else "alınamadı"),
-                     daemon=True).start()
+    for suffix in ("", "-tr"):
+        (NEWS_DIR / f"{time.strftime('%Y-%m-%d')}{suffix}.json").unlink(missing_ok=True)
+
+    def run():
+        ok = [lang for lang in ("nl", "tr") if _try(news.build_today, NEWS_DIR, lang)]
+        status["news"] = "hazır" if ok else "alınamadı"
+    threading.Thread(target=run, daemon=True).start()
     status["news"] = "hazırlanıyor"
     return {"ok": True}
 

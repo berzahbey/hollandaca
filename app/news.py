@@ -17,10 +17,15 @@ from pathlib import Path
 
 log = logging.getLogger("news")
 
-FEEDS = [
-    ("Jeugdjournaal", "https://feeds.nos.nl/jeugdjournaal"),
-    ("NOS", "https://feeds.nos.nl/nosnieuwsalgemeen"),
-]
+FEEDS = {
+    # Gerçek Hollandaca haberler (Türkçeye çevrilir)
+    "nl": [("Jeugdjournaal", "https://feeds.nos.nl/jeugdjournaal"),
+           ("NOS", "https://feeds.nos.nl/nosnieuwsalgemeen")],
+    # Türkçe haberler (Hollandacaya çevrilir): konusu tanıdık olduğu için takip etmesi kolay
+    "tr": [("BBC Türkçe", "https://feeds.bbci.co.uk/turkce/rss.xml"),
+           ("DW Türkçe", "https://rss.dw.com/rdf/rss-tur-all")],
+}
+MAX_ARTICLES_TR = 8
 OLLAMA_URL = os.environ.get("OLLAMA_URL", "").rstrip("/")
 OLLAMA_MODEL = os.environ.get("OLLAMA_MODEL", "qwen2.5:7b")
 UA = {"User-Agent": "Mozilla/5.0 (hollandaca-app)"}
@@ -45,7 +50,7 @@ def clean(text: str) -> str:
 
 
 def sentences(text: str) -> list[str]:
-    parts = re.split(r"(?<=[.!?])\s+(?=[A-Z\"'‘“0-9])", text)
+    parts = re.split(r"(?<=[.!?])\s+(?=[A-ZÀ-ÖØ-ÞÇĞİŞ\"'‘“0-9])", text)
     out = []
     for p in parts:
         p = p.strip()
@@ -57,11 +62,14 @@ def sentences(text: str) -> list[str]:
 def fetch_articles(feed_url: str) -> list[dict]:
     root = ET.fromstring(_get(feed_url))
     items = []
-    for it in root.iter("item"):
-        title = clean(it.findtext("title"))
-        body = clean(it.findtext("description"))
+    local = lambda e: e.tag.rsplit("}", 1)[-1]  # RSS 2.0 ve RDF (ad alanlı) için
+    for it in root.iter():
+        if local(it) != "item":
+            continue
+        f = {local(c): (c.text or "") for c in it}
+        title, body = clean(f.get("title", "")), clean(f.get("description", ""))
         if title and body:
-            items.append({"title": title, "body": body, "link": it.findtext("link") or ""})
+            items.append({"title": title, "body": body, "link": f.get("link", "")})
     return items
 
 
@@ -91,14 +99,17 @@ def translate(text: str, src: str = "nl", tgt: str = "tr") -> str:
     return "".join(seg[0] for seg in data[0] if seg and seg[0]).strip()
 
 
-def build_today(news_dir: Path) -> Path | None:
-    """Bugünün haber dersini oluşturur (zaten varsa dokunmaz)."""
+def build_today(news_dir: Path, lang: str = "nl") -> Path | None:
+    """Bugünün haber dersini oluşturur (zaten varsa dokunmaz).
+    lang="nl": Hollandaca haber, Türkçesi çevrilir. lang="tr": Türkçe haber, Hollandacası çevrilir."""
     news_dir.mkdir(parents=True, exist_ok=True)
-    out = news_dir / f"{date.today().isoformat()}.json"
+    today = date.today().isoformat()
+    out = news_dir / (f"{today}.json" if lang == "nl" else f"{today}-tr.json")
     if out.exists():
         return out
+    limit = MAX_ARTICLES if lang == "nl" else MAX_ARTICLES_TR
     articles = []
-    for source, url in FEEDS:
+    for source, url in FEEDS[lang]:
         try:
             for a in fetch_articles(url):
                 if any(x["title"] == a["title"] for x in articles):
@@ -107,15 +118,17 @@ def build_today(news_dir: Path) -> Path | None:
                 articles.append(a)
         except Exception as e:
             log.warning("haber alınamadı %s: %s", url, e)
-        if len(articles) >= MAX_ARTICLES:
+        if len(articles) >= limit:
             break
-    lesson = {"id": out.stem, "baslik": f"Haberler {out.stem}", "haberler": []}
-    for a in articles[:MAX_ARTICLES]:
+    baslik = f"Hollandaca haberler {today}" if lang == "nl" else f"Türkçe haberler {today} (Hollandacaya çevrildi)"
+    lesson = {"id": out.stem, "baslik": baslik, "dil": lang, "haberler": []}
+    for a in articles[:limit]:
         sents = sentences(clean(a["title"] + ". " + a["body"]))[:MAX_SENTENCES]
         pairs = []
         for s in sents:
             try:
-                pairs.append({"nl": s, "tr": translate(s)})
+                pairs.append({"nl": s, "tr": translate(s, "nl", "tr")} if lang == "nl"
+                             else {"nl": translate(s, "tr", "nl"), "tr": s})
             except Exception as e:
                 log.warning("çeviri hatası: %s", e)
         if pairs:
@@ -129,7 +142,7 @@ def build_today(news_dir: Path) -> Path | None:
 
 def list_news(news_dir: Path) -> list[dict]:
     out = []
-    for f in sorted(news_dir.glob("*.json"), reverse=True)[:14]:
+    for f in sorted(news_dir.glob("*.json"), reverse=True)[:20]:
         d = json.loads(f.read_text(encoding="utf-8"))
         out.append({"id": d["id"], "baslik": d["baslik"],
                     "haberler": [h["baslik"] for h in d["haberler"]]})

@@ -24,6 +24,10 @@ Sonraki turlarda önce haberin tamamı akıcı Hollandaca okunur (gerçek haber 
 Haberler her sabah kendiliğinden hazırlanır. Çeviri için `OLLAMA_URL` verilirse sunucudaki yerel
 yapay zekâ kullanılır, verilmezse Google'ın ücretsiz çevirisi.
 
+Ayrıca **Türkçe haberler** seçeneği var: BBC Türkçe ve DW Türkçe'nin günlük haberleri
+Hollandacaya çevrilip aynı şekilde dinletilir (konusu tanıdık olduğu için takip etmesi kolaydır).
+Haberler ekranındaki listeden seçilir.
+
 ## Kitaplar
 
 **"Kitaplar"** bölümünden telefonla EPUB, PDF ya da TXT kitap yükleyin (en temizi EPUB).
