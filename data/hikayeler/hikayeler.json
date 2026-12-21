@@ -1740,5 +1740,5325 @@
     "tr": "Her gün biraz, sonra gittikçe daha iyi oluyor."
    }
   ]
+ },
+ {
+  "no": 31,
+  "baslik": "Naar de markt",
+  "baslik_tr": "Pazara gidiyoruz",
+  "seviye": 2,
+  "bolumler": [
+   45,
+   56,
+   59
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Het is zaterdag.",
+    "tr": "Bugün cumartesi."
+   },
+   {
+    "nl": "Mama en Sara gaan naar de markt.",
+    "tr": "Annem ile Sara pazara gidiyor."
+   },
+   {
+    "nl": "Op de markt is het druk en gezellig.",
+    "tr": "Pazar kalabalık ve keyifli."
+   },
+   {
+    "nl": "Mama koopt eerst groente: tomaten, uien en een komkommer.",
+    "tr": "Annem önce sebze alıyor: domates, soğan ve bir salatalık."
+   },
+   {
+    "nl": "\"Hoeveel kost een kilo tomaten?\" vraagt mama.",
+    "tr": "\"Bir kilo domates ne kadar?\" diye soruyor annem."
+   },
+   {
+    "nl": "\"Twee euro,\" zegt de man.",
+    "tr": "\"İki euro,\" diyor adam."
+   },
+   {
+    "nl": "Daarna gaan ze naar de kaaskraam.",
+    "tr": "Sonra peynir tezgâhına gidiyorlar."
+   },
+   {
+    "nl": "Sara mag een stukje kaas proeven.",
+    "tr": "Sara bir parça peynirin tadına bakabiliyor."
+   },
+   {
+    "nl": "\"Lekker!\" zegt ze. \"Mogen we die kopen?\"",
+    "tr": "\"Lezzetli!\" diyor. \"Bundan alabilir miyiz?\""
+   },
+   {
+    "nl": "Mama koopt een half kilo jonge kaas.",
+    "tr": "Annem yarım kilo taze peynir alıyor."
+   },
+   {
+    "nl": "Bij de viskraam ruikt het naar vis.",
+    "tr": "Balık tezgâhında balık kokuyor."
+   },
+   {
+    "nl": "Sara houdt haar neus dicht, maar ze wil wel een kibbeling.",
+    "tr": "Sara burnunu tutuyor ama yine de bir kibbeling istiyor."
+   },
+   {
+    "nl": "Ze eten de warme vis met saus.",
+    "tr": "Sıcak balığı sosla yiyorlar."
+   },
+   {
+    "nl": "Tot slot koopt mama bloemen voor oma.",
+    "tr": "Son olarak annem babaanne için çiçek alıyor."
+   },
+   {
+    "nl": "De tassen zijn zwaar, dus Sara draagt de bloemen.",
+    "tr": "Çantalar ağır, o yüzden Sara çiçekleri taşıyor."
+   },
+   {
+    "nl": "Thuis zegt papa: \"Wat hebben jullie veel gekocht!\"",
+    "tr": "Evde babası, \"Ne çok şey almışsınız!\" diyor."
+   }
+  ]
+ },
+ {
+  "no": 32,
+  "baslik": "Een lekke band",
+  "baslik_tr": "Patlak lastik",
+  "seviye": 2,
+  "bolumler": [
+   28,
+   30
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Tim fietst elke ochtend naar school.",
+    "tr": "Tim her sabah bisikletle okula gidiyor."
+   },
+   {
+    "nl": "Vandaag regent het en het waait hard.",
+    "tr": "Bugün yağmur yağıyor ve rüzgâr sert esiyor."
+   },
+   {
+    "nl": "Halverwege hoort Tim een raar geluid.",
+    "tr": "Yolun yarısında Tim garip bir ses duyuyor."
+   },
+   {
+    "nl": "Pssss... Zijn achterband is lek!",
+    "tr": "Pssss... Arka lastiği patlamış!"
+   },
+   {
+    "nl": "Tim stapt af en kijkt naar de band.",
+    "tr": "Tim bisikletten iniyor ve lastiğe bakıyor."
+   },
+   {
+    "nl": "Er zit een stukje glas in.",
+    "tr": "İçinde bir cam parçası var."
+   },
+   {
+    "nl": "\"Nu kom ik te laat,\" denkt hij.",
+    "tr": "\"Şimdi geç kalacağım,\" diye düşünüyor."
+   },
+   {
+    "nl": "Hij loopt met zijn fiets naast zich verder.",
+    "tr": "Bisikletini yanında sürükleyerek yürümeye devam ediyor."
+   },
+   {
+    "nl": "Dan stopt er een auto. Het is de buurman.",
+    "tr": "Sonra bir araba duruyor. Komşuları."
+   },
+   {
+    "nl": "\"Zal ik je even naar school brengen?\" vraagt hij.",
+    "tr": "\"Seni okula bırakayım mı?\" diye soruyor."
+   },
+   {
+    "nl": "De fiets gaat achter in de auto.",
+    "tr": "Bisiklet arabanın arkasına konuyor."
+   },
+   {
+    "nl": "Tim komt precies op tijd op school.",
+    "tr": "Tim okula tam zamanında varıyor."
+   },
+   {
+    "nl": "Na school plakken Tim en papa samen de band.",
+    "tr": "Okuldan sonra Tim ile babası lastiği birlikte yamıyor."
+   },
+   {
+    "nl": "Eerst zoeken ze het gaatje in een bak water.",
+    "tr": "Önce bir kap suyun içinde deliği arıyorlar."
+   },
+   {
+    "nl": "Waar luchtbelletjes komen, zit het gat.",
+    "tr": "Hava kabarcıklarının çıktığı yerde delik var."
+   },
+   {
+    "nl": "Nu weet Tim hoe je een band plakt.",
+    "tr": "Artık Tim lastik yamamayı biliyor."
+   }
+  ]
+ },
+ {
+  "no": 33,
+  "baslik": "Bij de huisarts",
+  "baslik_tr": "Aile hekiminde",
+  "seviye": 3,
+  "bolumler": [
+   31,
+   52,
+   86
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Mama voelt zich al drie dagen niet lekker.",
+    "tr": "Annem üç gündür kendini iyi hissetmiyor."
+   },
+   {
+    "nl": "Ze heeft hoofdpijn en ze hoest veel.",
+    "tr": "Başı ağrıyor ve çok öksürüyor."
+   },
+   {
+    "nl": "Daarom belt ze 's ochtends de huisarts.",
+    "tr": "Bu yüzden sabah aile hekimini arıyor."
+   },
+   {
+    "nl": "De assistente vraagt: \"Heeft u koorts?\"",
+    "tr": "Asistan, \"Ateşiniz var mı?\" diye soruyor."
+   },
+   {
+    "nl": "\"Ja, gisteren had ik achtendertig graden,\" zegt mama.",
+    "tr": "\"Evet, dün otuz sekiz derece ateşim vardı,\" diyor annem."
+   },
+   {
+    "nl": "Ze mag om half elf langskomen.",
+    "tr": "Saat on buçukta gelebilir."
+   },
+   {
+    "nl": "In de wachtkamer zitten nog twee mensen.",
+    "tr": "Bekleme odasında iki kişi daha oturuyor."
+   },
+   {
+    "nl": "Dan roept de dokter haar naam.",
+    "tr": "Sonra doktor onun adını çağırıyor."
+   },
+   {
+    "nl": "De dokter luistert naar haar longen en kijkt in haar keel.",
+    "tr": "Doktor ciğerlerini dinliyor ve boğazına bakıyor."
+   },
+   {
+    "nl": "\"Het is een flinke verkoudheid, geen longontsteking,\" zegt hij.",
+    "tr": "\"Ağır bir soğuk algınlığı, zatürre değil,\" diyor."
+   },
+   {
+    "nl": "\"Je hoeft geen antibiotica te nemen.\"",
+    "tr": "\"Antibiyotik almanıza gerek yok.\""
+   },
+   {
+    "nl": "\"Neem paracetamol als je pijn hebt, en drink veel water.\"",
+    "tr": "\"Ağrınız olursa parasetamol alın ve bol su için.\""
+   },
+   {
+    "nl": "\"En je moet goed uitrusten.\"",
+    "tr": "\"Ve iyice dinlenmelisiniz.\""
+   },
+   {
+    "nl": "\"Als het over een week niet beter is, kom je terug.\"",
+    "tr": "\"Bir hafta sonra düzelmezse tekrar gelin.\""
+   },
+   {
+    "nl": "Thuis maakt papa thee met honing voor mama.",
+    "tr": "Evde babam anneme ballı çay yapıyor."
+   },
+   {
+    "nl": "Tim en Sara zijn die dag extra stil.",
+    "tr": "Tim ile Sara o gün daha da sessizler."
+   },
+   {
+    "nl": "Na vijf dagen voelt mama zich weer goed.",
+    "tr": "Beş gün sonra annem yeniden iyi hissediyor."
+   }
+  ]
+ },
+ {
+  "no": 34,
+  "baslik": "Met de trein naar oma",
+  "baslik_tr": "Trenle babaanneye",
+  "seviye": 3,
+  "bolumler": [
+   28,
+   63
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Oma woont in Utrecht, en Tim gaat voor het eerst alleen met de trein.",
+    "tr": "Babaanne Utrecht'te oturuyor ve Tim ilk kez trenle tek başına gidiyor."
+   },
+   {
+    "nl": "Papa brengt hem naar het station.",
+    "tr": "Babası onu istasyona götürüyor."
+   },
+   {
+    "nl": "Tim checkt in met zijn ov-kaart.",
+    "tr": "Tim toplu taşıma kartıyla giriş yapıyor."
+   },
+   {
+    "nl": "\"Je trein vertrekt van spoor vijf,\" zegt papa.",
+    "tr": "\"Trenin beşinci perondan kalkıyor,\" diyor babası."
+   },
+   {
+    "nl": "\"Je stapt uit bij Utrecht Centraal. Daar wacht oma op je.\"",
+    "tr": "\"Utrecht Merkez'de ineceksin. Babaannen orada seni bekliyor.\""
+   },
+   {
+    "nl": "De trein is op tijd, en Tim zoekt een plekje bij het raam.",
+    "tr": "Tren zamanında geliyor ve Tim pencere kenarında bir yer arıyor."
+   },
+   {
+    "nl": "Hij ziet weilanden, koeien en molens voorbij komen.",
+    "tr": "Çayırların, ineklerin ve yel değirmenlerinin geçtiğini görüyor."
+   },
+   {
+    "nl": "Na een kwartier stopt de trein ineens.",
+    "tr": "On beş dakika sonra tren birden duruyor."
+   },
+   {
+    "nl": "De conducteur zegt: \"Door een storing hebben we tien minuten vertraging.\"",
+    "tr": "Kondüktör, \"Bir arıza yüzünden on dakika gecikmemiz var,\" diyor."
+   },
+   {
+    "nl": "Tim wordt een beetje zenuwachtig.",
+    "tr": "Tim biraz geriliyor."
+   },
+   {
+    "nl": "Hij stuurt oma een berichtje: \"Ik kom tien minuten later.\"",
+    "tr": "Babaannesine bir mesaj atıyor: \"On dakika geç geleceğim.\""
+   },
+   {
+    "nl": "Oma stuurt meteen terug: \"Geen probleem, ik wacht.\"",
+    "tr": "Babaannesi hemen cevap yazıyor: \"Sorun değil, bekliyorum.\""
+   },
+   {
+    "nl": "Eindelijk rijdt de trein Utrecht binnen.",
+    "tr": "Sonunda tren Utrecht'e giriyor."
+   },
+   {
+    "nl": "Tim stapt uit en checkt uit.",
+    "tr": "Tim iniyor ve çıkış yapıyor."
+   },
+   {
+    "nl": "Op het perron staat oma te zwaaien.",
+    "tr": "Peronda babaannesi el sallıyor."
+   },
+   {
+    "nl": "\"Wat ben jij groot geworden!\" zegt ze, en ze geeft hem een knuffel.",
+    "tr": "\"Ne kadar büyümüşsün!\" diyor ve ona sarılıyor."
+   },
+   {
+    "nl": "Tim is trots, want hij heeft het helemaal zelf gedaan.",
+    "tr": "Tim gururlu, çünkü her şeyi tamamen kendisi yaptı."
+   }
+  ]
+ },
+ {
+  "no": 35,
+  "baslik": "Een nieuwe buurvrouw",
+  "baslik_tr": "Yeni komşu",
+  "seviye": 3,
+  "bolumler": [
+   40,
+   76
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Naast de familie van Tim staat al maanden een huis leeg.",
+    "tr": "Tim'in ailesinin yanındaki ev aylardır boş duruyor."
+   },
+   {
+    "nl": "Op maandag stopt er een grote verhuiswagen voor de deur.",
+    "tr": "Pazartesi kapının önünde büyük bir taşınma kamyonu duruyor."
+   },
+   {
+    "nl": "Een oude vrouw stapt uit met een kat in een mandje.",
+    "tr": "Sepette bir kediyle yaşlı bir kadın iniyor."
+   },
+   {
+    "nl": "\"Zullen we haar welkom heten?\" vraagt mama.",
+    "tr": "\"Ona hoş geldin diyelim mi?\" diye soruyor annem."
+   },
+   {
+    "nl": "Sara bakt samen met mama een appeltaart.",
+    "tr": "Sara annesiyle birlikte elmalı turta pişiriyor."
+   },
+   {
+    "nl": "'s Middags bellen ze aan bij de buurvrouw.",
+    "tr": "Öğleden sonra komşunun kapısını çalıyorlar."
+   },
+   {
+    "nl": "\"Goedemiddag, wij zijn uw nieuwe buren,\" zegt mama.",
+    "tr": "\"İyi günler, biz yeni komşularınızız,\" diyor annem."
+   },
+   {
+    "nl": "De vrouw lacht. \"Wat aardig! Ik ben mevrouw De Vries.\"",
+    "tr": "Kadın gülüyor. \"Ne kadar nazik! Ben Bayan De Vries.\""
+   },
+   {
+    "nl": "Ze vertelt dat ze vroeger lerares was.",
+    "tr": "Eskiden öğretmen olduğunu anlatıyor."
+   },
+   {
+    "nl": "Haar man is vorig jaar overleden, en nu woont ze alleen.",
+    "tr": "Kocası geçen yıl vefat etmiş, şimdi yalnız yaşıyor."
+   },
+   {
+    "nl": "\"Daarom wilde ik kleiner wonen,\" zegt ze.",
+    "tr": "\"Bu yüzden daha küçük bir evde oturmak istedim,\" diyor."
+   },
+   {
+    "nl": "De kat heet Moos en hij is erg nieuwsgierig.",
+    "tr": "Kedinin adı Moos ve çok meraklı."
+   },
+   {
+    "nl": "Sara mag hem aaien.",
+    "tr": "Sara onu okşayabiliyor."
+   },
+   {
+    "nl": "Sinds die dag gaat Sara elke woensdag bij mevrouw De Vries langs.",
+    "tr": "O günden beri Sara her çarşamba Bayan De Vries'e uğruyor."
+   },
+   {
+    "nl": "Ze leest haar een verhaal voor, en mevrouw De Vries helpt haar met rekenen.",
+    "tr": "Ona bir hikâye okuyor, Bayan De Vries de ona matematikte yardım ediyor."
+   },
+   {
+    "nl": "\"Een goede buur is beter dan een verre vriend,\" zegt mevrouw De Vries.",
+    "tr": "\"İyi bir komşu uzaktaki bir dosttan iyidir,\" diyor Bayan De Vries."
+   }
+  ]
+ },
+ {
+  "no": 36,
+  "baslik": "Het zwemdiploma",
+  "baslik_tr": "Yüzme diploması",
+  "seviye": 2,
+  "bolumler": [
+   27,
+   102
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Sara krijgt al een jaar zwemles.",
+    "tr": "Sara bir yıldır yüzme dersi alıyor."
+   },
+   {
+    "nl": "Elke zaterdag gaat ze met mama naar het zwembad.",
+    "tr": "Her cumartesi annesiyle yüzme havuzuna gidiyor."
+   },
+   {
+    "nl": "In het begin vond ze het water eng.",
+    "tr": "Başta sudan korkuyordu."
+   },
+   {
+    "nl": "Nu zwemt ze als een vis.",
+    "tr": "Şimdi balık gibi yüzüyor."
+   },
+   {
+    "nl": "Vandaag is het zover: ze doet af voor diploma A.",
+    "tr": "Bugün o gün: A diploması sınavına giriyor."
+   },
+   {
+    "nl": "Papa, mama en Tim zitten op de tribune.",
+    "tr": "Babası, annesi ve Tim tribünde oturuyor."
+   },
+   {
+    "nl": "Eerst moet Sara met kleren aan zwemmen.",
+    "tr": "Önce Sara'nın kıyafetleriyle yüzmesi gerekiyor."
+   },
+   {
+    "nl": "Dat is zwaar, want haar kleren worden nat en zwaar.",
+    "tr": "Bu zor, çünkü kıyafetleri ıslanıp ağırlaşıyor."
+   },
+   {
+    "nl": "Daarna moet ze onder water door een gat zwemmen.",
+    "tr": "Sonra su altında bir delikten geçmesi gerekiyor."
+   },
+   {
+    "nl": "Ze haalt diep adem en duikt.",
+    "tr": "Derin bir nefes alıp dalıyor."
+   },
+   {
+    "nl": "Het lukt! Iedereen klapt.",
+    "tr": "Başarıyor! Herkes alkışlıyor."
+   },
+   {
+    "nl": "Tot slot moet ze een minuut blijven drijven.",
+    "tr": "Son olarak bir dakika suyun üstünde kalması gerekiyor."
+   },
+   {
+    "nl": "Een minuut duurt heel lang, maar Sara houdt vol.",
+    "tr": "Bir dakika çok uzun sürüyor ama Sara dayanıyor."
+   },
+   {
+    "nl": "Dan fluit de badmeester: \"Gefeliciteerd, je bent geslaagd!\"",
+    "tr": "Sonra cankurtaran düdük çalıyor: \"Tebrikler, geçtin!\""
+   },
+   {
+    "nl": "Sara krijgt haar diploma en een medaille.",
+    "tr": "Sara diplomasını ve bir madalya alıyor."
+   },
+   {
+    "nl": "Thuis hangt papa het diploma aan de muur.",
+    "tr": "Evde babası diplomayı duvara asıyor."
+   },
+   {
+    "nl": "\"Volgend jaar doe ik diploma B,\" zegt Sara trots.",
+    "tr": "\"Gelecek yıl B diplomasını alacağım,\" diyor Sara gururla."
+   }
+  ]
+ },
+ {
+  "no": 37,
+  "baslik": "Sinterklaas komt",
+  "baslik_tr": "Sinterklaas geliyor",
+  "seviye": 2,
+  "bolumler": [
+   49,
+   96
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Het is november, en Sinterklaas komt met de boot naar Nederland.",
+    "tr": "Kasım ayı ve Sinterklaas gemiyle Hollanda'ya geliyor."
+   },
+   {
+    "nl": "Tim en Sara kijken samen naar de intocht op tv.",
+    "tr": "Tim ile Sara gelişini televizyonda birlikte izliyor."
+   },
+   {
+    "nl": "'s Avonds zetten ze hun schoen bij de deur.",
+    "tr": "Akşam ayakkabılarını kapının yanına koyuyorlar."
+   },
+   {
+    "nl": "Sara doet er een wortel in voor het paard.",
+    "tr": "Sara içine at için bir havuç koyuyor."
+   },
+   {
+    "nl": "Ze zingen een liedje en gaan dan naar bed.",
+    "tr": "Bir şarkı söyleyip yatmaya gidiyorlar."
+   },
+   {
+    "nl": "De volgende ochtend rennen ze naar beneden.",
+    "tr": "Ertesi sabah aşağı koşuyorlar."
+   },
+   {
+    "nl": "De wortel is weg!",
+    "tr": "Havuç gitmiş!"
+   },
+   {
+    "nl": "In de schoen liggen pepernoten en een chocoladeletter.",
+    "tr": "Ayakkabının içinde pepernoten ve çikolatadan bir harf var."
+   },
+   {
+    "nl": "Tim krijgt een T en Sara krijgt een S.",
+    "tr": "Tim bir T alıyor, Sara da bir S."
+   },
+   {
+    "nl": "Op vijf december is het pakjesavond.",
+    "tr": "Beş aralık hediye akşamı."
+   },
+   {
+    "nl": "Dan wordt er hard op de deur geklopt.",
+    "tr": "Sonra kapı sertçe çalınıyor."
+   },
+   {
+    "nl": "Voor de deur staat een grote zak met cadeaus.",
+    "tr": "Kapının önünde hediyelerle dolu büyük bir çuval duruyor."
+   },
+   {
+    "nl": "Bij elk cadeau hoort een gedichtje.",
+    "tr": "Her hediyenin bir şiiri var."
+   },
+   {
+    "nl": "Papa leest de gedichtjes voor, en iedereen lacht.",
+    "tr": "Babası şiirleri okuyor ve herkes gülüyor."
+   },
+   {
+    "nl": "Tim krijgt een voetbal, en Sara krijgt een tekenset.",
+    "tr": "Tim bir futbol topu, Sara da bir resim seti alıyor."
+   },
+   {
+    "nl": "\"Dank je wel, Sinterklaas!\" roepen ze naar buiten.",
+    "tr": "\"Teşekkürler, Sinterklaas!\" diye dışarıya sesleniyorlar."
+   }
+  ]
+ },
+ {
+  "no": 38,
+  "baslik": "Het Suikerfeest",
+  "baslik_tr": "Ramazan Bayramı",
+  "seviye": 3,
+  "bolumler": [
+   49,
+   96
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Een maand lang hebben papa en mama overdag niet gegeten.",
+    "tr": "Anne ve babaları bir ay boyunca gündüzleri yemek yemedi."
+   },
+   {
+    "nl": "Elke avond aten ze samen na zonsondergang.",
+    "tr": "Her akşam güneş battıktan sonra birlikte yediler."
+   },
+   {
+    "nl": "Vandaag is de ramadan voorbij, en het is Suikerfeest.",
+    "tr": "Bugün ramazan bitti ve Ramazan Bayramı."
+   },
+   {
+    "nl": "Tim en Sara trekken hun mooiste kleren aan.",
+    "tr": "Tim ile Sara en güzel kıyafetlerini giyiyor."
+   },
+   {
+    "nl": "Papa gaat 's ochtends vroeg naar de moskee.",
+    "tr": "Babaları sabah erkenden camiye gidiyor."
+   },
+   {
+    "nl": "Daarna gaat de hele familie op bezoek bij oma en opa.",
+    "tr": "Sonra bütün aile babaanne ile dedeyi ziyarete gidiyor."
+   },
+   {
+    "nl": "De kinderen kussen de hand van opa.",
+    "tr": "Çocuklar dedenin elini öpüyor."
+   },
+   {
+    "nl": "Opa geeft hun elk een envelop met geld.",
+    "tr": "Dede her birine içinde para olan bir zarf veriyor."
+   },
+   {
+    "nl": "Oma heeft baklava en börek gemaakt.",
+    "tr": "Babaanne baklava ve börek yapmış."
+   },
+   {
+    "nl": "Er komen steeds meer ooms, tantes, neven en nichten.",
+    "tr": "Gittikçe daha çok amca, teyze ve kuzen geliyor."
+   },
+   {
+    "nl": "Het huis is vol, en het is erg gezellig.",
+    "tr": "Ev dolu ve çok keyifli."
+   },
+   {
+    "nl": "'s Middags komt ook de buurvrouw, mevrouw De Vries.",
+    "tr": "Öğleden sonra komşu Bayan De Vries de geliyor."
+   },
+   {
+    "nl": "Ze vraagt: \"Wat vieren jullie vandaag precies?\"",
+    "tr": "\"Bugün tam olarak neyi kutluyorsunuz?\" diye soruyor."
+   },
+   {
+    "nl": "Sara legt het uit: \"Het is het feest na de vastenmaand.\"",
+    "tr": "Sara açıklıyor: \"Oruç ayından sonraki bayram.\""
+   },
+   {
+    "nl": "Mevrouw De Vries proeft de baklava.",
+    "tr": "Bayan De Vries baklavanın tadına bakıyor."
+   },
+   {
+    "nl": "\"Wat is dit lekker! Mag ik het recept?\" vraagt ze.",
+    "tr": "\"Bu ne kadar lezzetli! Tarifini alabilir miyim?\" diye soruyor."
+   },
+   {
+    "nl": "Oma lacht en zegt: \"Kom volgende week, dan maken we het samen.\"",
+    "tr": "Babaanne gülüp, \"Gelecek hafta gel, birlikte yaparız,\" diyor."
+   }
+  ]
+ },
+ {
+  "no": 39,
+  "baslik": "Papa heeft een sollicitatiegesprek",
+  "baslik_tr": "Babamın iş görüşmesi var",
+  "seviye": 3,
+  "bolumler": [
+   33,
+   70,
+   102
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Papa wil al lang een andere baan.",
+    "tr": "Tim'in babası uzun zamandır başka bir iş istiyor."
+   },
+   {
+    "nl": "Hij heeft op een vacature bij een groot bedrijf gereageerd.",
+    "tr": "Büyük bir şirketin iş ilanına başvurdu."
+   },
+   {
+    "nl": "Vandaag is zijn sollicitatiegesprek.",
+    "tr": "Bugün iş görüşmesi var."
+   },
+   {
+    "nl": "Hij is zenuwachtig, want het gesprek is in het Nederlands.",
+    "tr": "Gergin, çünkü görüşme Hollandaca."
+   },
+   {
+    "nl": "Gisteravond heeft hij met Tim geoefend.",
+    "tr": "Dün akşam Tim'le alıştırma yaptı."
+   },
+   {
+    "nl": "Tim speelde de baas en stelde vragen.",
+    "tr": "Tim patronu oynadı ve sorular sordu."
+   },
+   {
+    "nl": "\"Waarom wilt u hier werken?\"",
+    "tr": "\"Neden burada çalışmak istiyorsunuz?\""
+   },
+   {
+    "nl": "\"Wat zijn uw sterke punten?\"",
+    "tr": "\"Güçlü yönleriniz neler?\""
+   },
+   {
+    "nl": "Papa trekt zijn beste overhemd aan en vertrekt op tijd.",
+    "tr": "Babası en iyi gömleğini giyip zamanında çıkıyor."
+   },
+   {
+    "nl": "In het gesprek zitten twee mensen tegenover hem.",
+    "tr": "Görüşmede karşısında iki kişi oturuyor."
+   },
+   {
+    "nl": "Eerst begrijpt hij een vraag niet.",
+    "tr": "Önce bir soruyu anlamıyor."
+   },
+   {
+    "nl": "Hij zegt eerlijk: \"Sorry, kunt u dat iets langzamer zeggen?\"",
+    "tr": "Dürüstçe söylüyor: \"Pardon, biraz daha yavaş söyleyebilir misiniz?\""
+   },
+   {
+    "nl": "De vrouw herhaalt de vraag rustig, en nu begrijpt hij het wel.",
+    "tr": "Kadın soruyu sakince tekrarlıyor ve şimdi anlıyor."
+   },
+   {
+    "nl": "Hij vertelt over zijn ervaring en over zijn familie.",
+    "tr": "Deneyimini ve ailesini anlatıyor."
+   },
+   {
+    "nl": "Na een uur geven ze hem een hand: \"We bellen u vrijdag.\"",
+    "tr": "Bir saat sonra elini sıkıyorlar: \"Cuma günü sizi arayacağız.\""
+   },
+   {
+    "nl": "Vrijdag gaat de telefoon. Papa neemt meteen op.",
+    "tr": "Cuma telefon çalıyor. Babası hemen açıyor."
+   },
+   {
+    "nl": "\"Gefeliciteerd, u bent aangenomen!\"",
+    "tr": "\"Tebrikler, işe alındınız!\""
+   },
+   {
+    "nl": "Die avond eten ze taart, want papa heeft een nieuwe baan.",
+    "tr": "O akşam pasta yiyorlar, çünkü babanın yeni bir işi var."
+   }
+  ]
+ },
+ {
+  "no": 40,
+  "baslik": "Bij de tandarts",
+  "baslik_tr": "Dişçide",
+  "seviye": 2,
+  "bolumler": [
+   31,
+   52
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Tim moet vandaag naar de tandarts.",
+    "tr": "Tim'in bugün dişçiye gitmesi gerekiyor."
+   },
+   {
+    "nl": "Hij vindt het een beetje eng.",
+    "tr": "Biraz korkutucu buluyor."
+   },
+   {
+    "nl": "In de wachtkamer leest hij een stripboek.",
+    "tr": "Bekleme odasında bir çizgi roman okuyor."
+   },
+   {
+    "nl": "Dan zegt de assistente: \"Tim, kom maar.\"",
+    "tr": "Sonra asistan, \"Tim, gel bakalım,\" diyor."
+   },
+   {
+    "nl": "Tim gaat in de grote stoel liggen.",
+    "tr": "Tim büyük koltuğa uzanıyor."
+   },
+   {
+    "nl": "De stoel gaat omhoog en de lamp gaat aan.",
+    "tr": "Koltuk yukarı kalkıyor ve lamba yanıyor."
+   },
+   {
+    "nl": "\"Doe je mond maar wijd open,\" zegt de tandarts.",
+    "tr": "\"Ağzını kocaman aç bakalım,\" diyor dişçi."
+   },
+   {
+    "nl": "Ze telt zijn tanden met een klein spiegeltje.",
+    "tr": "Küçük bir aynayla dişlerini sayıyor."
+   },
+   {
+    "nl": "\"Je poetst goed, maar achterin zit een gaatje.\"",
+    "tr": "\"İyi fırçalıyorsun ama arkada küçük bir çürük var.\""
+   },
+   {
+    "nl": "Tim schrikt. \"Doet het pijn?\"",
+    "tr": "Tim korkuyor. \"Acıyacak mı?\""
+   },
+   {
+    "nl": "\"Nee hoor, je krijgt eerst een prikje, dan voel je niets.\"",
+    "tr": "\"Yok canım, önce küçük bir iğne yapacağım, sonra hiçbir şey hissetmeyeceksin.\""
+   },
+   {
+    "nl": "Het prikje voelt even raar, en dan voelt zijn wang dik en verdoofd.",
+    "tr": "İğne bir an tuhaf geliyor, sonra yanağı uyuşuyor."
+   },
+   {
+    "nl": "De tandarts boort heel even en vult het gaatje.",
+    "tr": "Dişçi çok kısa bir süre deliyor ve çürüğü dolduruyor."
+   },
+   {
+    "nl": "\"Klaar! Je was heel dapper,\" zegt ze.",
+    "tr": "\"Bitti! Çok cesurdun,\" diyor."
+   },
+   {
+    "nl": "Tim mag een cadeautje uit de doos kiezen.",
+    "tr": "Tim kutudan bir hediye seçebiliyor."
+   },
+   {
+    "nl": "Thuis zegt hij tegen Sara: \"Poets goed, anders moet je ook boren!\"",
+    "tr": "Evde Sara'ya diyor ki: \"İyi fırçala, yoksa senin dişini de delerler!\""
+   }
+  ]
+ },
+ {
+  "no": 41,
+  "baslik": "In de bibliotheek",
+  "baslik_tr": "Kütüphanede",
+  "seviye": 2,
+  "bolumler": [
+   24,
+   65
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Het regent al de hele dag.",
+    "tr": "Bütün gün yağmur yağıyor."
+   },
+   {
+    "nl": "Tim verveelt zich thuis.",
+    "tr": "Tim evde sıkılıyor."
+   },
+   {
+    "nl": "\"Zullen we naar de bibliotheek gaan?\" vraagt mama.",
+    "tr": "\"Kütüphaneye gidelim mi?\" diye soruyor annesi."
+   },
+   {
+    "nl": "In de bibliotheek is het warm en stil.",
+    "tr": "Kütüphane sıcak ve sessiz."
+   },
+   {
+    "nl": "Er staan duizenden boeken in lange kasten.",
+    "tr": "Uzun raflarda binlerce kitap duruyor."
+   },
+   {
+    "nl": "Tim zoekt een boek over dinosaurussen.",
+    "tr": "Tim dinozorlar hakkında bir kitap arıyor."
+   },
+   {
+    "nl": "Hij kan het niet vinden, dus hij vraagt het aan de mevrouw achter de balie.",
+    "tr": "Bulamıyor, o yüzden bankodaki hanıma soruyor."
+   },
+   {
+    "nl": "Ze loopt met hem mee en wijst naar de bovenste plank.",
+    "tr": "Onunla birlikte yürüyor ve en üst rafı gösteriyor."
+   },
+   {
+    "nl": "\"Daar staan alle boeken over dieren van vroeger.\"",
+    "tr": "\"Eski zamanların hayvanlarıyla ilgili bütün kitaplar orada.\""
+   },
+   {
+    "nl": "Tim kiest drie boeken uit.",
+    "tr": "Tim üç kitap seçiyor."
+   },
+   {
+    "nl": "Mama leent een boek in makkelijk Nederlands voor zichzelf.",
+    "tr": "Annesi kendisi için kolay Hollandaca yazılmış bir kitap ödünç alıyor."
+   },
+   {
+    "nl": "Bij de automaat scannen ze hun pasje en de boeken.",
+    "tr": "Makinede kartlarını ve kitapları okutuyorlar."
+   },
+   {
+    "nl": "\"Over drie weken moeten ze terug,\" zegt de mevrouw.",
+    "tr": "\"Üç hafta sonra geri getirilmeleri gerekiyor,\" diyor hanım."
+   },
+   {
+    "nl": "Thuis kruipt Tim met een deken op de bank.",
+    "tr": "Evde Tim bir battaniyeyle kanepeye kıvrılıyor."
+   },
+   {
+    "nl": "Hij leest tot het avondeten klaar is.",
+    "tr": "Akşam yemeği hazır olana kadar okuyor."
+   },
+   {
+    "nl": "\"Regen is eigenlijk best leuk,\" zegt hij.",
+    "tr": "\"Yağmur aslında oldukça güzel,\" diyor."
+   }
+  ]
+ },
+ {
+  "no": 42,
+  "baslik": "Koningsdag",
+  "baslik_tr": "Kral Günü",
+  "seviye": 2,
+  "bolumler": [
+   49,
+   96
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Op zevenentwintig april is het Koningsdag.",
+    "tr": "Yirmi yedi nisan Kral Günü."
+   },
+   {
+    "nl": "Dan viert heel Nederland de verjaardag van de koning.",
+    "tr": "O gün bütün Hollanda kralın doğum gününü kutlar."
+   },
+   {
+    "nl": "Iedereen draagt iets oranje.",
+    "tr": "Herkes turuncu bir şey giyer."
+   },
+   {
+    "nl": "Tim en Sara willen hun oude speelgoed verkopen op de vrijmarkt.",
+    "tr": "Tim ile Sara eski oyuncaklarını serbest pazarda satmak istiyor."
+   },
+   {
+    "nl": "Ze staan om zeven uur op en leggen een kleed op de stoep.",
+    "tr": "Saat yedide kalkıp kaldırıma bir örtü seriyorlar."
+   },
+   {
+    "nl": "Daarop leggen ze boeken, puzzels en een oude knuffel.",
+    "tr": "Üstüne kitaplar, yapbozlar ve eski bir peluş koyuyorlar."
+   },
+   {
+    "nl": "Sara schrijft de prijzen op kleine briefjes.",
+    "tr": "Sara fiyatları küçük kâğıtlara yazıyor."
+   },
+   {
+    "nl": "Een puzzel kost een euro, een boek vijftig cent.",
+    "tr": "Bir yapboz bir euro, bir kitap elli sent."
+   },
+   {
+    "nl": "Er komen veel mensen langs.",
+    "tr": "Çok insan uğruyor."
+   },
+   {
+    "nl": "Een jongetje koopt de knuffel en is er heel blij mee.",
+    "tr": "Küçük bir çocuk peluşu alıyor ve çok seviniyor."
+   },
+   {
+    "nl": "Een man vraagt: \"Mag ik deze twee boeken voor één euro?\"",
+    "tr": "Bir adam soruyor: \"Bu iki kitabı bir euroya alabilir miyim?\""
+   },
+   {
+    "nl": "Tim denkt even na en zegt: \"Oké, dat is goed.\"",
+    "tr": "Tim biraz düşünüp, \"Tamam, olur,\" diyor."
+   },
+   {
+    "nl": "Om twaalf uur is bijna alles verkocht.",
+    "tr": "Saat on ikide neredeyse her şey satılmış."
+   },
+   {
+    "nl": "Ze tellen hun geld: twaalf euro en vijftig cent!",
+    "tr": "Paralarını sayıyorlar: on iki euro elli sent!"
+   },
+   {
+    "nl": "Daarvan kopen ze een groot oranje ijsje.",
+    "tr": "Bununla büyük, turuncu bir dondurma alıyorlar."
+   },
+   {
+    "nl": "'s Middags gaan ze met papa naar de muziek op het plein.",
+    "tr": "Öğleden sonra babalarıyla meydandaki müziğe gidiyorlar."
+   }
+  ]
+ },
+ {
+  "no": 43,
+  "baslik": "Tim is zijn telefoon kwijt",
+  "baslik_tr": "Tim telefonunu kaybetti",
+  "seviye": 3,
+  "bolumler": [
+   29,
+   63,
+   102
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Tim heeft sinds zijn verjaardag een eigen telefoon.",
+    "tr": "Tim'in doğum gününden beri kendi telefonu var."
+   },
+   {
+    "nl": "Hij is er heel zuinig op.",
+    "tr": "Ona çok iyi bakıyor."
+   },
+   {
+    "nl": "Maar op een middag, als hij thuiskomt, voelt hij in zijn zak.",
+    "tr": "Ama bir öğleden sonra eve geldiğinde cebini yokluyor."
+   },
+   {
+    "nl": "Zijn zak is leeg!",
+    "tr": "Cebi boş!"
+   },
+   {
+    "nl": "Hij zoekt in zijn tas, in zijn jas en onder het bed.",
+    "tr": "Çantasında, montunda ve yatağın altında arıyor."
+   },
+   {
+    "nl": "Niets. De telefoon is weg.",
+    "tr": "Hiçbir şey yok. Telefon kaybolmuş."
+   },
+   {
+    "nl": "Tim wordt bang: \"Papa wordt vast boos.\"",
+    "tr": "Tim korkuyor: \"Babam kesin kızacak.\""
+   },
+   {
+    "nl": "Toch vertelt hij het eerlijk aan papa.",
+    "tr": "Yine de babasına dürüstçe anlatıyor."
+   },
+   {
+    "nl": "Papa blijft rustig. \"Waar was je vanmiddag allemaal?\"",
+    "tr": "Babası sakin kalıyor. \"Bu öğleden sonra nerelerdeydin?\""
+   },
+   {
+    "nl": "\"Op school, in de bus en in het park,\" zegt Tim.",
+    "tr": "\"Okulda, otobüste ve parkta,\" diyor Tim."
+   },
+   {
+    "nl": "Papa belt het nummer van Tim.",
+    "tr": "Babası Tim'in numarasını arıyor."
+   },
+   {
+    "nl": "Na een paar keer overgaan neemt iemand op.",
+    "tr": "Birkaç kez çaldıktan sonra biri açıyor."
+   },
+   {
+    "nl": "\"Hallo, met de buschauffeur. Ik heb deze telefoon in de bus gevonden.\"",
+    "tr": "\"Alo, ben otobüs şoförü. Bu telefonu otobüste buldum.\""
+   },
+   {
+    "nl": "Hij zegt dat Tim hem morgen bij het busstation kan ophalen.",
+    "tr": "Tim'in onu yarın otobüs garajından alabileceğini söylüyor."
+   },
+   {
+    "nl": "De volgende dag haalt Tim zijn telefoon op.",
+    "tr": "Ertesi gün Tim telefonunu alıyor."
+   },
+   {
+    "nl": "Hij geeft de chauffeur een kaartje: \"Heel erg bedankt!\"",
+    "tr": "Şoföre bir kart veriyor: \"Çok çok teşekkürler!\""
+   },
+   {
+    "nl": "Papa zegt: \"Zie je? Eerlijk zijn loont.\"",
+    "tr": "Babası diyor ki: \"Gördün mü? Dürüst olmak kazandırır.\""
+   }
+  ]
+ },
+ {
+  "no": 44,
+  "baslik": "Oma komt uit Turkije",
+  "baslik_tr": "Babaanne Türkiye'den geliyor",
+  "seviye": 3,
+  "bolumler": [
+   53,
+   63
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Oma woont in Izmir, en ze komt twee weken logeren.",
+    "tr": "Babaanne İzmir'de oturuyor ve iki hafta kalmaya geliyor."
+   },
+   {
+    "nl": "De hele familie gaat haar ophalen van Schiphol.",
+    "tr": "Bütün aile onu Schiphol'den almaya gidiyor."
+   },
+   {
+    "nl": "Sara heeft een bord gemaakt: \"Welkom, oma!\"",
+    "tr": "Sara bir pano yapmış: \"Hoş geldin, babaanne!\""
+   },
+   {
+    "nl": "Het vliegtuig heeft een half uur vertraging.",
+    "tr": "Uçağın yarım saat rötarı var."
+   },
+   {
+    "nl": "Eindelijk komt oma door de schuifdeuren met een grote koffer.",
+    "tr": "Sonunda babaanne büyük bir bavulla sürgülü kapılardan çıkıyor."
+   },
+   {
+    "nl": "Ze knuffelt iedereen en huilt een beetje van blijdschap.",
+    "tr": "Herkese sarılıyor ve sevinçten biraz ağlıyor."
+   },
+   {
+    "nl": "In haar koffer zit niet veel kleding.",
+    "tr": "Bavulunda pek kıyafet yok."
+   },
+   {
+    "nl": "Er zitten wel olijven, kaas, thee en zelfgemaakte jam in!",
+    "tr": "Ama zeytin, peynir, çay ve ev yapımı reçel var!"
+   },
+   {
+    "nl": "Oma spreekt geen Nederlands.",
+    "tr": "Babaanne Hollandaca konuşmuyor."
+   },
+   {
+    "nl": "Daarom vertalen Tim en Sara voor haar in de winkel.",
+    "tr": "Bu yüzden Tim ile Sara dükkânda onun için çeviri yapıyor."
+   },
+   {
+    "nl": "Oma is verbaasd dat iedereen hier fietst, ook in de regen.",
+    "tr": "Babaanne burada herkesin yağmurda bile bisiklete binmesine şaşırıyor."
+   },
+   {
+    "nl": "\"En waarom eten jullie zo vroeg?\" vraagt ze.",
+    "tr": "\"Peki neden bu kadar erken yemek yiyorsunuz?\" diye soruyor."
+   },
+   {
+    "nl": "\"Om zes uur is het hier etenstijd,\" lacht papa.",
+    "tr": "\"Burada saat altı yemek vakti,\" diye gülüyor babası."
+   },
+   {
+    "nl": "Oma leert de kinderen hoe je echte Turkse thee zet.",
+    "tr": "Babaanne çocuklara gerçek Türk çayının nasıl demlendiğini öğretiyor."
+   },
+   {
+    "nl": "Sara leert oma een paar Nederlandse woorden: dank je wel, lekker en doei.",
+    "tr": "Sara babaanneye birkaç Hollandaca kelime öğretiyor: teşekkürler, lezzetli ve hoşça kal."
+   },
+   {
+    "nl": "Als oma na twee weken weer vertrekt, zegt ze trots: \"Doei! Dank je wel!\"",
+    "tr": "İki hafta sonra babaanne giderken gururla, \"Hoşça kalın! Teşekkürler!\" diyor."
+   },
+   {
+    "nl": "Iedereen lacht, maar ook iedereen is een beetje verdrietig.",
+    "tr": "Herkes gülüyor ama herkes biraz da üzgün."
+   }
+  ]
+ },
+ {
+  "no": 45,
+  "baslik": "Op de camping",
+  "baslik_tr": "Kampta",
+  "seviye": 3,
+  "bolumler": [
+   63,
+   58,
+   87
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "In de zomervakantie gaat de familie kamperen in Zeeland.",
+    "tr": "Yaz tatilinde aile Zeeland'da kamp yapmaya gidiyor."
+   },
+   {
+    "nl": "De auto is vol: een tent, slaapzakken, stoelen en eten.",
+    "tr": "Araba dolu: bir çadır, uyku tulumları, sandalyeler ve yiyecek."
+   },
+   {
+    "nl": "Op de camping zetten papa en Tim samen de tent op.",
+    "tr": "Kamp alanında babası ile Tim çadırı birlikte kuruyor."
+   },
+   {
+    "nl": "Dat is moeilijker dan ze dachten.",
+    "tr": "Bu düşündüklerinden daha zor."
+   },
+   {
+    "nl": "De wind blaast de tent bijna weg!",
+    "tr": "Rüzgâr çadırı neredeyse uçuruyor!"
+   },
+   {
+    "nl": "Na een uur staat hij eindelijk.",
+    "tr": "Bir saat sonra nihayet ayakta."
+   },
+   {
+    "nl": "'s Middags fietsen ze naar het strand.",
+    "tr": "Öğleden sonra bisikletle plaja gidiyorlar."
+   },
+   {
+    "nl": "Sara bouwt een zandkasteel, en Tim zoekt schelpen.",
+    "tr": "Sara kumdan bir kale yapıyor, Tim de deniz kabuğu arıyor."
+   },
+   {
+    "nl": "Het water van de zee is koud, maar ze gaan er toch in.",
+    "tr": "Deniz suyu soğuk ama yine de giriyorlar."
+   },
+   {
+    "nl": "'s Avonds koken ze op een klein gasstel.",
+    "tr": "Akşam küçük bir gaz ocağında yemek pişiriyorlar."
+   },
+   {
+    "nl": "Ze eten buiten en kijken naar de sterren.",
+    "tr": "Dışarıda yemek yiyip yıldızlara bakıyorlar."
+   },
+   {
+    "nl": "Midden in de nacht begint het hard te regenen.",
+    "tr": "Gecenin ortasında şiddetli yağmur başlıyor."
+   },
+   {
+    "nl": "Druppels vallen op de tent: tik, tik, tik.",
+    "tr": "Damlalar çadırın üstüne düşüyor: tık, tık, tık."
+   },
+   {
+    "nl": "Sara wordt wakker en is een beetje bang.",
+    "tr": "Sara uyanıyor ve biraz korkuyor."
+   },
+   {
+    "nl": "Mama zegt zachtjes: \"Luister maar, het klinkt als muziek.\"",
+    "tr": "Annesi yavaşça söylüyor: \"Dinle bak, müzik gibi geliyor.\""
+   },
+   {
+    "nl": "Sara luistert en valt weer in slaap.",
+    "tr": "Sara dinliyor ve yeniden uykuya dalıyor."
+   },
+   {
+    "nl": "De volgende ochtend schijnt de zon weer.",
+    "tr": "Ertesi sabah güneş yine parlıyor."
+   },
+   {
+    "nl": "\"Volgend jaar gaan we weer kamperen!\" roept Tim.",
+    "tr": "\"Gelecek yıl yine kamp yapacağız!\" diye bağırıyor Tim."
+   }
+  ]
+ },
+ {
+  "no": 46,
+  "baslik": "Schaatsen op het ijs",
+  "baslik_tr": "Buzda paten",
+  "seviye": 3,
+  "bolumler": [
+   27,
+   29,
+   69
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Het heeft een week lang gevroren.",
+    "tr": "Bir hafta boyunca don oldu."
+   },
+   {
+    "nl": "Op het journaal zeggen ze: \"Het ijs is dik genoeg om te schaatsen!\"",
+    "tr": "Haberlerde, \"Buz paten kaymak için yeterince kalın!\" diyorlar."
+   },
+   {
+    "nl": "Heel Nederland wordt gek van blijdschap.",
+    "tr": "Bütün Hollanda sevinçten çılgına dönüyor."
+   },
+   {
+    "nl": "Papa heeft nog nooit geschaatst.",
+    "tr": "Babam daha önce hiç paten kaymadı."
+   },
+   {
+    "nl": "In Turkije, waar hij opgroeide, vroor het bijna nooit zo hard.",
+    "tr": "Büyüdüğü Türkiye'de neredeyse hiç bu kadar sert don olmazdı."
+   },
+   {
+    "nl": "De buurman leent hem een paar oude schaatsen.",
+    "tr": "Komşu ona bir çift eski paten ödünç veriyor."
+   },
+   {
+    "nl": "Op de vaart achter het dorp is het druk.",
+    "tr": "Köyün arkasındaki kanal kalabalık."
+   },
+   {
+    "nl": "Kinderen, ouders en opa's glijden over het ijs.",
+    "tr": "Çocuklar, anne babalar ve dedeler buzun üstünde kayıyor."
+   },
+   {
+    "nl": "Papa zet voorzichtig één voet op het ijs.",
+    "tr": "Babam dikkatle bir ayağını buza koyuyor."
+   },
+   {
+    "nl": "Meteen glijdt hij uit en valt op zijn billen.",
+    "tr": "Hemen kayıp popo üstü düşüyor."
+   },
+   {
+    "nl": "Tim en Sara lachen, maar ze helpen hem ook overeind.",
+    "tr": "Tim ile Sara gülüyor ama onu ayağa kaldırmaya da yardım ediyorlar."
+   },
+   {
+    "nl": "\"Duw een stoel voor je uit,\" zegt de buurman.",
+    "tr": "\"Önünde bir sandalye it,\" diyor komşu."
+   },
+   {
+    "nl": "Met de stoel gaat het beter.",
+    "tr": "Sandalyeyle daha iyi gidiyor."
+   },
+   {
+    "nl": "Na een uur durft papa zonder stoel te schaatsen.",
+    "tr": "Bir saat sonra babam sandalyesiz kaymaya cesaret ediyor."
+   },
+   {
+    "nl": "Hij valt nog drie keer, maar hij geeft niet op.",
+    "tr": "Üç kez daha düşüyor ama vazgeçmiyor."
+   },
+   {
+    "nl": "Bij een kraampje drinken ze warme chocolademelk.",
+    "tr": "Bir tezgâhta sıcak çikolata içiyorlar."
+   },
+   {
+    "nl": "\"Nu ben ik echt een Nederlander,\" zegt papa trots.",
+    "tr": "\"Artık gerçek bir Hollandalıyım,\" diyor babam gururla."
+   },
+   {
+    "nl": "De volgende dag heeft hij overal spierpijn.",
+    "tr": "Ertesi gün her yeri kas ağrısından sızlıyor."
+   }
+  ]
+ },
+ {
+  "no": 47,
+  "baslik": "De spreekbeurt van Sara",
+  "baslik_tr": "Sara'nın sunumu",
+  "seviye": 3,
+  "bolumler": [
+   65,
+   24
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Sara moet een spreekbeurt houden voor de klas.",
+    "tr": "Sara'nın sınıfa bir sunum yapması gerekiyor."
+   },
+   {
+    "nl": "Ze mag zelf een onderwerp kiezen.",
+    "tr": "Konuyu kendisi seçebiliyor."
+   },
+   {
+    "nl": "Ze kiest Turkije, het land waar haar ouders vandaan komen.",
+    "tr": "Annesiyle babasının geldiği ülke olan Türkiye'yi seçiyor."
+   },
+   {
+    "nl": "Thuis zoekt ze informatie op internet en in boeken.",
+    "tr": "Evde internette ve kitaplarda bilgi arıyor."
+   },
+   {
+    "nl": "Mama helpt haar met foto's van Istanbul en de zee.",
+    "tr": "Annesi İstanbul'un ve denizin fotoğraflarıyla ona yardım ediyor."
+   },
+   {
+    "nl": "Papa vertelt over het dorp van opa.",
+    "tr": "Babası dedenin köyünü anlatıyor."
+   },
+   {
+    "nl": "Sara maakt een poster en schrijft korte zinnen op kaartjes.",
+    "tr": "Sara bir poster yapıyor ve küçük kartlara kısa cümleler yazıyor."
+   },
+   {
+    "nl": "Elke avond oefent ze voor de spiegel.",
+    "tr": "Her akşam aynanın karşısında alıştırma yapıyor."
+   },
+   {
+    "nl": "Op de dag zelf heeft ze buikpijn van de zenuwen.",
+    "tr": "Sunum günü heyecandan karnı ağrıyor."
+   },
+   {
+    "nl": "Haar hart klopt snel als ze voor de klas staat.",
+    "tr": "Sınıfın önünde durunca kalbi hızlı atıyor."
+   },
+   {
+    "nl": "Maar dan begint ze te vertellen, en het gaat steeds beter.",
+    "tr": "Ama sonra anlatmaya başlıyor ve gittikçe daha iyi gidiyor."
+   },
+   {
+    "nl": "Ze laat zien waar Turkije op de kaart ligt.",
+    "tr": "Türkiye'nin haritada nerede olduğunu gösteriyor."
+   },
+   {
+    "nl": "Ze vertelt over het eten, de feesten en de taal.",
+    "tr": "Yemekleri, bayramları ve dili anlatıyor."
+   },
+   {
+    "nl": "Ze leert de klas een Turks woord: \"merhaba\".",
+    "tr": "Sınıfa Türkçe bir kelime öğretiyor: \"merhaba\"."
+   },
+   {
+    "nl": "Iedereen roept tegelijk: \"Merhaba!\"",
+    "tr": "Herkes aynı anda bağırıyor: \"Merhaba!\""
+   },
+   {
+    "nl": "Aan het eind deelt ze Turks lokum uit.",
+    "tr": "Sonunda lokum dağıtıyor."
+   },
+   {
+    "nl": "De juf geeft haar een acht en een half.",
+    "tr": "Öğretmen ona sekiz buçuk veriyor."
+   },
+   {
+    "nl": "\"Volgende keer ben ik vast minder zenuwachtig,\" zegt Sara.",
+    "tr": "\"Bir dahaki sefere kesin daha az heyecanlanırım,\" diyor Sara."
+   }
+  ]
+ },
+ {
+  "no": 48,
+  "baslik": "Een ongeluk met de fiets",
+  "baslik_tr": "Bisiklet kazası",
+  "seviye": 3,
+  "bolumler": [
+   62,
+   86,
+   31
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Op een donkere herfstavond fietst Tim naar huis.",
+    "tr": "Karanlık bir sonbahar akşamı Tim bisikletle eve dönüyor."
+   },
+   {
+    "nl": "Zijn fietslampje doet het niet.",
+    "tr": "Bisiklet lambası çalışmıyor."
+   },
+   {
+    "nl": "Bij een kruispunt komt er plotseling een auto van rechts.",
+    "tr": "Bir kavşakta birden sağdan bir araba geliyor."
+   },
+   {
+    "nl": "De auto remt, maar raakt Tim toch.",
+    "tr": "Araba fren yapıyor ama yine de Tim'e çarpıyor."
+   },
+   {
+    "nl": "Tim valt op straat en voelt een felle pijn in zijn arm.",
+    "tr": "Tim yola düşüyor ve kolunda keskin bir ağrı hissediyor."
+   },
+   {
+    "nl": "De bestuurder stapt geschrokken uit.",
+    "tr": "Sürücü korkuyla arabadan iniyor."
+   },
+   {
+    "nl": "\"Gaat het? Blijf maar liggen, ik bel 112.\"",
+    "tr": "\"İyi misin? Kıpırdama, 112'yi arıyorum.\""
+   },
+   {
+    "nl": "Al snel komt er een ambulance.",
+    "tr": "Kısa sürede bir ambulans geliyor."
+   },
+   {
+    "nl": "In het ziekenhuis maken ze een foto van zijn arm.",
+    "tr": "Hastanede kolunun röntgenini çekiyorlar."
+   },
+   {
+    "nl": "Zijn arm is gebroken.",
+    "tr": "Kolu kırılmış."
+   },
+   {
+    "nl": "Hij krijgt gips, en hij moet zes weken voorzichtig zijn.",
+    "tr": "Alçıya alınıyor ve altı hafta dikkatli olması gerekiyor."
+   },
+   {
+    "nl": "Papa en mama komen meteen naar het ziekenhuis.",
+    "tr": "Annesiyle babası hemen hastaneye geliyor."
+   },
+   {
+    "nl": "Mama is boos en blij tegelijk.",
+    "tr": "Annesi aynı anda hem kızgın hem mutlu."
+   },
+   {
+    "nl": "\"Waarom had je geen licht?\" vraagt ze.",
+    "tr": "\"Neden lamban yanmıyordu?\" diye soruyor."
+   },
+   {
+    "nl": "\"Het was kapot, en ik dacht: het is maar een klein stukje,\" zegt Tim.",
+    "tr": "\"Bozuktu, ben de kısa bir yol diye düşündüm,\" diyor Tim."
+   },
+   {
+    "nl": "De volgende dag koopt papa nieuwe lampjes voor alle fietsen.",
+    "tr": "Ertesi gün babası bütün bisikletlere yeni lamba alıyor."
+   },
+   {
+    "nl": "Op school schrijft iedereen zijn naam op het gips.",
+    "tr": "Okulda herkes adını alçının üstüne yazıyor."
+   },
+   {
+    "nl": "Tim zegt: \"Zonder licht fiets ik nooit meer.\"",
+    "tr": "Tim diyor ki: \"Artık ışıksız asla bisiklete binmem.\""
+   }
+  ]
+ },
+ {
+  "no": 49,
+  "baslik": "De verhuizing",
+  "baslik_tr": "Taşınma",
+  "seviye": 3,
+  "bolumler": [
+   43,
+   51,
+   111
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "De familie gaat verhuizen naar een groter huis.",
+    "tr": "Aile daha büyük bir eve taşınıyor."
+   },
+   {
+    "nl": "Het nieuwe huis heeft een tuin en drie slaapkamers.",
+    "tr": "Yeni evin bir bahçesi ve üç yatak odası var."
+   },
+   {
+    "nl": "Nu krijgen Tim en Sara elk een eigen kamer.",
+    "tr": "Artık Tim ile Sara'nın her birinin kendi odası olacak."
+   },
+   {
+    "nl": "Weken van tevoren beginnen ze met inpakken.",
+    "tr": "Haftalar öncesinden toplanmaya başlıyorlar."
+   },
+   {
+    "nl": "Overal in huis staan dozen.",
+    "tr": "Evin her yerinde kutular var."
+   },
+   {
+    "nl": "Op elke doos schrijft mama wat erin zit en in welke kamer hij moet.",
+    "tr": "Annesi her kutunun üstüne içinde ne olduğunu ve hangi odaya gideceğini yazıyor."
+   },
+   {
+    "nl": "Sara vindt bij het opruimen haar oude knuffels terug.",
+    "tr": "Sara toparlanırken eski peluşlarını buluyor."
+   },
+   {
+    "nl": "Tim gooit een hoop oud speelgoed weg.",
+    "tr": "Tim bir sürü eski oyuncağı atıyor."
+   },
+   {
+    "nl": "Op zaterdag komen ooms en vrienden helpen.",
+    "tr": "Cumartesi amcalar ve arkadaşlar yardıma geliyor."
+   },
+   {
+    "nl": "Ze dragen de bank, de kasten en het bed naar de bus.",
+    "tr": "Kanepeyi, dolapları ve yatağı minibüse taşıyorlar."
+   },
+   {
+    "nl": "De wasmachine is zo zwaar dat er vier mannen nodig zijn.",
+    "tr": "Çamaşır makinesi o kadar ağır ki dört adam gerekiyor."
+   },
+   {
+    "nl": "'s Middags eten ze pizza tussen de dozen.",
+    "tr": "Öğlen kutuların arasında pizza yiyorlar."
+   },
+   {
+    "nl": "In het nieuwe huis is alles nog leeg en het klinkt hol.",
+    "tr": "Yeni evde her şey henüz boş ve ses yankılanıyor."
+   },
+   {
+    "nl": "Papa zet de bedden in elkaar, zodat ze 's nachts kunnen slapen.",
+    "tr": "Babası geceleri uyuyabilsinler diye yatakları kuruyor."
+   },
+   {
+    "nl": "Sara mag haar kamer roze schilderen.",
+    "tr": "Sara odasını pembeye boyayabilecek."
+   },
+   {
+    "nl": "De eerste nacht kan Tim niet goed slapen; alles klinkt anders.",
+    "tr": "İlk gece Tim iyi uyuyamıyor; her şey farklı geliyor."
+   },
+   {
+    "nl": "Maar na een week voelt het nieuwe huis als thuis.",
+    "tr": "Ama bir hafta sonra yeni ev yuva gibi geliyor."
+   }
+  ]
+ },
+ {
+  "no": 50,
+  "baslik": "Tims eerste baantje",
+  "baslik_tr": "Tim'in ilk işi",
+  "seviye": 3,
+  "bolumler": [
+   33,
+   70,
+   72
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Tim is dertien en hij wil zelf geld verdienen.",
+    "tr": "Tim on üç yaşında ve kendi parasını kazanmak istiyor."
+   },
+   {
+    "nl": "Hij spaart voor een nieuwe fiets.",
+    "tr": "Yeni bir bisiklet için para biriktiriyor."
+   },
+   {
+    "nl": "Daarom neemt hij een krantenwijk.",
+    "tr": "Bu yüzden gazete dağıtıcılığı yapmaya başlıyor."
+   },
+   {
+    "nl": "Elke zaterdagochtend bezorgt hij folders en een wijkkrant.",
+    "tr": "Her cumartesi sabahı broşürler ve mahalle gazetesi dağıtıyor."
+   },
+   {
+    "nl": "Hij moet al om zeven uur opstaan, ook als het regent.",
+    "tr": "Yağmur yağsa bile saat yedide kalkması gerekiyor."
+   },
+   {
+    "nl": "De eerste keer duurt het drie uur.",
+    "tr": "İlk seferinde üç saat sürüyor."
+   },
+   {
+    "nl": "Hij weet de straten nog niet goed, en de tas is zwaar.",
+    "tr": "Sokakları henüz iyi bilmiyor ve çanta ağır."
+   },
+   {
+    "nl": "Bij sommige huizen staat er een sticker op de brievenbus: \"Nee, geen reclame.\"",
+    "tr": "Bazı evlerin posta kutusunda bir etiket var: \"Hayır, reklam yok.\""
+   },
+   {
+    "nl": "Daar mag hij niets in doen.",
+    "tr": "Oraya hiçbir şey atmaması gerekiyor."
+   },
+   {
+    "nl": "Bij één huis blaft een grote hond achter de deur.",
+    "tr": "Bir evde kapının arkasında büyük bir köpek havlıyor."
+   },
+   {
+    "nl": "Tim schrikt zo dat hij bijna van de stoep valt.",
+    "tr": "Tim o kadar korkuyor ki neredeyse kaldırımdan düşüyor."
+   },
+   {
+    "nl": "Na een paar weken gaat het steeds sneller.",
+    "tr": "Birkaç hafta sonra gittikçe hızlanıyor."
+   },
+   {
+    "nl": "Nu is hij in anderhalf uur klaar.",
+    "tr": "Artık bir buçuk saatte bitiriyor."
+   },
+   {
+    "nl": "Een oude meneer wacht hem elke week op en geeft hem een snoepje.",
+    "tr": "Yaşlı bir bey her hafta onu bekliyor ve ona bir şeker veriyor."
+   },
+   {
+    "nl": "Aan het eind van de maand krijgt Tim veertig euro.",
+    "tr": "Ay sonunda Tim kırk euro alıyor."
+   },
+   {
+    "nl": "Hij legt het geld in een blik onder zijn bed.",
+    "tr": "Parayı yatağının altındaki bir teneke kutuya koyuyor."
+   },
+   {
+    "nl": "Na een halfjaar heeft hij genoeg voor de fiets.",
+    "tr": "Altı ay sonra bisiklet için yeterince parası oluyor."
+   },
+   {
+    "nl": "\"Zelf verdiend,\" zegt hij trots als hij erop stapt.",
+    "tr": "Bisiklete binerken, \"Kendi paramla,\" diyor gururla."
+   }
+  ]
+ },
+ {
+  "no": 51,
+  "baslik": "Oefennieuws: code oranje voor storm",
+  "baslik_tr": "Haber alıştırması: fırtına için turuncu alarm",
+  "seviye": 4,
+  "bolumler": [
+   35,
+   69
+  ],
+  "kaynak": "Bu uygulama için yazıldı (haber dili alıştırması, gerçek bir haber değil).",
+  "cumleler": [
+   {
+    "nl": "Het KNMI heeft code oranje afgegeven voor een groot deel van het land.",
+    "tr": "KNMI ülkenin büyük bölümü için turuncu alarm verdi."
+   },
+   {
+    "nl": "Er wordt morgen een zware storm verwacht.",
+    "tr": "Yarın şiddetli bir fırtına bekleniyor."
+   },
+   {
+    "nl": "Langs de kust kunnen windstoten van meer dan honderd kilometer per uur voorkomen.",
+    "tr": "Kıyı boyunca saatte yüz kilometreyi aşan rüzgâr hamleleri olabilir."
+   },
+   {
+    "nl": "Het weerinstituut raadt mensen aan om binnen te blijven.",
+    "tr": "Meteoroloji enstitüsü insanlara evde kalmalarını tavsiye ediyor."
+   },
+   {
+    "nl": "Wie toch de weg op moet, moet extra voorzichtig zijn.",
+    "tr": "Yine de yola çıkması gerekenler ekstra dikkatli olmalı."
+   },
+   {
+    "nl": "Vooral vrachtwagens en auto's met een aanhanger lopen risico.",
+    "tr": "Özellikle kamyonlar ve römorklu arabalar risk altında."
+   },
+   {
+    "nl": "De NS verwacht dat er minder treinen zullen rijden.",
+    "tr": "NS daha az tren çalışacağını tahmin ediyor."
+   },
+   {
+    "nl": "Reizigers wordt gevraagd de reisplanner in de gaten te houden.",
+    "tr": "Yolculardan yolculuk planlayıcısını takip etmeleri isteniyor."
+   },
+   {
+    "nl": "Op Schiphol kunnen vluchten vertraging oplopen of worden geannuleerd.",
+    "tr": "Schiphol'de uçuşlar gecikebilir ya da iptal edilebilir."
+   },
+   {
+    "nl": "Gemeenten vragen bewoners om losse spullen in de tuin vast te zetten.",
+    "tr": "Belediyeler sakinlerden bahçedeki açıkta duran eşyaları sabitlemelerini istiyor."
+   },
+   {
+    "nl": "Denk aan tuinstoelen, trampolines en vuilnisbakken.",
+    "tr": "Bahçe sandalyelerini, trambolinleri ve çöp kutularını düşünün."
+   },
+   {
+    "nl": "Veel scholen in het noorden blijven morgen dicht.",
+    "tr": "Kuzeydeki birçok okul yarın kapalı kalacak."
+   },
+   {
+    "nl": "De storm trekt in de loop van de avond weer weg.",
+    "tr": "Fırtına akşam saatlerinde yeniden uzaklaşacak."
+   },
+   {
+    "nl": "Overmorgen wordt het rustiger, maar het blijft koud en nat.",
+    "tr": "Öbür gün daha sakin olacak ama hava soğuk ve yağışlı kalacak."
+   }
+  ]
+ },
+ {
+  "no": 52,
+  "baslik": "Oefennieuws: boodschappen worden duurder",
+  "baslik_tr": "Haber alıştırması: market alışverişi pahalanıyor",
+  "seviye": 4,
+  "bolumler": [
+   38,
+   41
+  ],
+  "kaynak": "Bu uygulama için yazıldı (haber dili alıştırması, gerçek bir haber değil).",
+  "cumleler": [
+   {
+    "nl": "Boodschappen zijn het afgelopen jaar flink duurder geworden.",
+    "tr": "Market alışverişi geçen yıl epey pahalandı."
+   },
+   {
+    "nl": "Dat blijkt uit nieuwe cijfers van het CBS.",
+    "tr": "Bu, CBS'nin yeni rakamlarından anlaşılıyor."
+   },
+   {
+    "nl": "Vooral brood, zuivel en groente kosten meer dan vorig jaar.",
+    "tr": "Özellikle ekmek, süt ürünleri ve sebze geçen yıldan daha pahalı."
+   },
+   {
+    "nl": "Volgens supermarkten komt dat door hogere kosten voor energie en transport.",
+    "tr": "Süpermarketlere göre bunun nedeni daha yüksek enerji ve nakliye maliyetleri."
+   },
+   {
+    "nl": "Ook de lonen in de sector zijn gestegen.",
+    "tr": "Sektördeki ücretler de arttı."
+   },
+   {
+    "nl": "Veel gezinnen merken het in hun portemonnee.",
+    "tr": "Birçok aile bunu cebinde hissediyor."
+   },
+   {
+    "nl": "Een moeder van drie kinderen zegt: \"Ik koop nu vaker de goedkope merken.\"",
+    "tr": "Üç çocuk annesi bir kadın, \"Artık daha sık ucuz markaları alıyorum,\" diyor."
+   },
+   {
+    "nl": "\"En ik let veel beter op aanbiedingen.\"",
+    "tr": "\"Ve indirimlere çok daha fazla dikkat ediyorum.\""
+   },
+   {
+    "nl": "Ook voedselbanken zien meer mensen die hulp nodig hebben.",
+    "tr": "Gıda bankaları da yardıma ihtiyacı olan daha çok insan görüyor."
+   },
+   {
+    "nl": "De regering wil gezinnen met een laag inkomen extra steunen.",
+    "tr": "Hükümet düşük gelirli ailelere ekstra destek vermek istiyor."
+   },
+   {
+    "nl": "Het kabinet praat volgende week over de plannen.",
+    "tr": "Kabine gelecek hafta planları görüşecek."
+   },
+   {
+    "nl": "Economen verwachten dat de prijzen volgend jaar minder hard zullen stijgen.",
+    "tr": "Ekonomistler fiyatların gelecek yıl daha az artmasını bekliyor."
+   }
+  ]
+ },
+ {
+  "no": 53,
+  "baslik": "Oefennieuws: staking bij de bus",
+  "baslik_tr": "Haber alıştırması: otobüs grevi",
+  "seviye": 4,
+  "bolumler": [
+   28,
+   36,
+   72
+  ],
+  "kaynak": "Bu uygulama için yazıldı (haber dili alıştırması, gerçek bir haber değil).",
+  "cumleler": [
+   {
+    "nl": "Buschauffeurs in de regio leggen morgen het werk neer.",
+    "tr": "Bölgedeki otobüs şoförleri yarın iş bırakıyor."
+   },
+   {
+    "nl": "Ze staken voor een hoger loon en minder werkdruk.",
+    "tr": "Daha yüksek ücret ve daha az iş yükü için grev yapıyorlar."
+   },
+   {
+    "nl": "De vakbond zegt dat de chauffeurs te lange diensten hebben.",
+    "tr": "Sendika şoförlerin vardiyalarının çok uzun olduğunu söylüyor."
+   },
+   {
+    "nl": "\"Ze hebben bijna geen tijd om te pauzeren of naar de wc te gaan,\" zegt een woordvoerder.",
+    "tr": "Bir sözcü, \"Mola vermeye ya da tuvalete gitmeye neredeyse hiç vakitleri yok,\" diyor."
+   },
+   {
+    "nl": "Het busbedrijf vindt de eisen te hoog.",
+    "tr": "Otobüs şirketi talepleri çok yüksek buluyor."
+   },
+   {
+    "nl": "De gesprekken tussen beide partijen zijn vorige week mislukt.",
+    "tr": "İki taraf arasındaki görüşmeler geçen hafta sonuçsuz kaldı."
+   },
+   {
+    "nl": "Door de staking rijden er de hele dag geen bussen.",
+    "tr": "Grev nedeniyle bütün gün otobüs çalışmayacak."
+   },
+   {
+    "nl": "Treinen en trams rijden wel gewoon volgens de dienstregeling.",
+    "tr": "Trenler ve tramvaylar ise normal tarifeye göre çalışacak."
+   },
+   {
+    "nl": "Scholieren en mensen zonder auto hebben er het meeste last van.",
+    "tr": "Bundan en çok öğrenciler ve arabası olmayanlar etkilenecek."
+   },
+   {
+    "nl": "Sommige scholen laten leerlingen thuis werken.",
+    "tr": "Bazı okullar öğrencilerin evden çalışmasına izin veriyor."
+   },
+   {
+    "nl": "Reizigers met een abonnement krijgen geen geld terug.",
+    "tr": "Abonmanlı yolcular parasını geri alamayacak."
+   },
+   {
+    "nl": "Als er geen akkoord komt, volgen er volgende maand misschien meer acties.",
+    "tr": "Anlaşma olmazsa gelecek ay belki başka eylemler de gelecek."
+   }
+  ]
+ },
+ {
+  "no": 54,
+  "baslik": "Oefennieuws: nieuwe regels voor de fiets",
+  "baslik_tr": "Haber alıştırması: bisiklet için yeni kurallar",
+  "seviye": 4,
+  "bolumler": [
+   30,
+   72,
+   97
+  ],
+  "kaynak": "Bu uygulama için yazıldı (haber dili alıştırması, gerçek bir haber değil).",
+  "cumleler": [
+   {
+    "nl": "Vanaf volgend jaar komen er nieuwe regels voor fietsers.",
+    "tr": "Gelecek yıldan itibaren bisikletliler için yeni kurallar geliyor."
+   },
+   {
+    "nl": "Dat heeft de minister van Infrastructuur bekendgemaakt.",
+    "tr": "Bunu Altyapı Bakanı açıkladı."
+   },
+   {
+    "nl": "Op een elektrische fiets moeten kinderen onder de zestien een helm dragen.",
+    "tr": "Elektrikli bisiklette on altı yaş altı çocukların kask takması gerekecek."
+   },
+   {
+    "nl": "Het aantal ongelukken met e-bikes is de laatste jaren sterk gestegen.",
+    "tr": "Son yıllarda elektrikli bisikletlerle olan kaza sayısı büyük ölçüde arttı."
+   },
+   {
+    "nl": "Vooral jongeren rijden vaak te hard.",
+    "tr": "Özellikle gençler sık sık çok hızlı sürüyor."
+   },
+   {
+    "nl": "Ook bellen met de telefoon in de hand blijft verboden.",
+    "tr": "Elde telefonla konuşmak da yasak olmaya devam ediyor."
+   },
+   {
+    "nl": "Wie wordt betrapt, krijgt een boete van meer dan honderd euro.",
+    "tr": "Yakalanan, yüz eurodan fazla para cezası alacak."
+   },
+   {
+    "nl": "Ouders zijn verdeeld over de plannen.",
+    "tr": "Ebeveynler planlar konusunda ikiye bölünmüş durumda."
+   },
+   {
+    "nl": "Een vader zegt: \"Goed plan, veiligheid gaat voor.\"",
+    "tr": "Bir baba, \"İyi plan, güvenlik önce gelir,\" diyor."
+   },
+   {
+    "nl": "Een moeder vindt het overdreven: \"Wij fietsen hier al eeuwen zonder helm.\"",
+    "tr": "Bir anne ise bunu abartılı buluyor: \"Biz burada yüzyıllardır kasksız bisiklete biniyoruz.\""
+   },
+   {
+    "nl": "De politie gaat de eerste maanden vooral waarschuwen.",
+    "tr": "Polis ilk aylarda daha çok uyarıda bulunacak."
+   },
+   {
+    "nl": "Daarna gaan agenten echt bekeuren.",
+    "tr": "Sonrasında polisler gerçekten ceza kesecek."
+   }
+  ]
+ },
+ {
+  "no": 55,
+  "baslik": "Oefennieuws: vrijwilligers zoeken vermiste hond",
+  "baslik_tr": "Haber alıştırması: gönüllüler kayıp köpeği arıyor",
+  "seviye": 3,
+  "bolumler": [
+   25,
+   58,
+   67
+  ],
+  "kaynak": "Bu uygulama için yazıldı (haber dili alıştırması, gerçek bir haber değil).",
+  "cumleler": [
+   {
+    "nl": "In een dorp in Brabant zoeken tientallen vrijwilligers naar een vermiste hond.",
+    "tr": "Brabant'taki bir köyde onlarca gönüllü kayıp bir köpeği arıyor."
+   },
+   {
+    "nl": "De hond heet Bruno en is al vier dagen weg.",
+    "tr": "Köpeğin adı Bruno ve dört gündür kayıp."
+   },
+   {
+    "nl": "Hij rende weg tijdens het vuurwerk van een feest in het dorp.",
+    "tr": "Köyde bir şenlikteki havai fişekler sırasında kaçtı."
+   },
+   {
+    "nl": "Zijn eigenaar, een oudere vrouw, is erg verdrietig.",
+    "tr": "Sahibi, yaşlı bir kadın, çok üzgün."
+   },
+   {
+    "nl": "\"Hij is mijn beste vriend sinds mijn man is overleden,\" zegt ze.",
+    "tr": "\"Kocam öldüğünden beri o benim en iyi dostum,\" diyor."
+   },
+   {
+    "nl": "Buurtbewoners hebben overal in het dorp posters opgehangen.",
+    "tr": "Mahalle sakinleri köyün her yerine afiş astı."
+   },
+   {
+    "nl": "Op sociale media is het bericht duizenden keren gedeeld.",
+    "tr": "Sosyal medyada mesaj binlerce kez paylaşıldı."
+   },
+   {
+    "nl": "Gisteren zag een boer een hond bij zijn schuur.",
+    "tr": "Dün bir çiftçi ambarının yanında bir köpek gördü."
+   },
+   {
+    "nl": "Daarom zoeken de vrijwilligers vandaag vooral in de weilanden.",
+    "tr": "Bu yüzden gönüllüler bugün özellikle çayırlarda arıyor."
+   },
+   {
+    "nl": "Ze gebruiken zelfs een drone met een camera.",
+    "tr": "Kameralı bir drone bile kullanıyorlar."
+   },
+   {
+    "nl": "Aan het eind van de middag klinkt er gejuich.",
+    "tr": "Öğleden sonranın sonunda sevinç çığlıkları duyuluyor."
+   },
+   {
+    "nl": "Bruno is gevonden, moe en vies, maar gezond.",
+    "tr": "Bruno bulundu; yorgun ve kirli ama sağlıklı."
+   },
+   {
+    "nl": "De eigenaar huilt van blijdschap en bedankt iedereen.",
+    "tr": "Sahibi sevinçten ağlıyor ve herkese teşekkür ediyor."
+   }
+  ]
+ },
+ {
+  "no": 56,
+  "baslik": "Het tienminutengesprek",
+  "baslik_tr": "On dakikalık veli görüşmesi",
+  "seviye": 3,
+  "bolumler": [
+   47,
+   65
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Elk jaar is er op school een tienminutengesprek.",
+    "tr": "Her yıl okulda on dakikalık bir veli görüşmesi yapılır."
+   },
+   {
+    "nl": "Papa en mama gaan samen naar de juf van Sara.",
+    "tr": "Annem ile babam birlikte Sara'nın öğretmenine gidiyor."
+   },
+   {
+    "nl": "Ze zitten op kleine stoeltjes in het klaslokaal.",
+    "tr": "Sınıfta küçük sandalyelere oturuyorlar."
+   },
+   {
+    "nl": "De juf laat het rapport en de schriften van Sara zien.",
+    "tr": "Öğretmen Sara'nın karnesini ve defterlerini gösteriyor."
+   },
+   {
+    "nl": "\"Sara leest heel goed,\" zegt ze, \"beter dan veel kinderen.\"",
+    "tr": "\"Sara çok iyi okuyor,\" diyor, \"birçok çocuktan daha iyi.\""
+   },
+   {
+    "nl": "\"Maar met rekenen heeft ze soms moeite.\"",
+    "tr": "\"Ama matematikte bazen zorlanıyor.\""
+   },
+   {
+    "nl": "Vooral de tafels vindt ze lastig.",
+    "tr": "Özellikle çarpım tablosunu zor buluyor."
+   },
+   {
+    "nl": "Papa vraagt: \"Hoe kunnen wij thuis helpen?\"",
+    "tr": "Babam soruyor: \"Biz evde nasıl yardım edebiliriz?\""
+   },
+   {
+    "nl": "De juf geeft een tip: elke dag vijf minuten oefenen met een spelletje.",
+    "tr": "Öğretmen bir ipucu veriyor: her gün beş dakika bir oyunla alıştırma yapmak."
+   },
+   {
+    "nl": "\"Ze is ook erg sociaal en helpt andere kinderen graag,\" zegt de juf.",
+    "tr": "\"Ayrıca çok sosyal ve diğer çocuklara yardım etmeyi seviyor,\" diyor öğretmen."
+   },
+   {
+    "nl": "Mama glimlacht trots.",
+    "tr": "Annem gururla gülümsüyor."
+   },
+   {
+    "nl": "Na tien minuten wacht het volgende gezin al voor de deur.",
+    "tr": "On dakika sonra bir sonraki aile kapının önünde bekliyor bile."
+   },
+   {
+    "nl": "Thuis maken ze kaartjes met de tafels.",
+    "tr": "Evde çarpım tablosuyla kartlar hazırlıyorlar."
+   },
+   {
+    "nl": "Na het eten oefent Sara met papa: \"Drie keer zeven?\" \"Eenentwintig!\"",
+    "tr": "Yemekten sonra Sara babasıyla çalışıyor: \"Üç kere yedi?\" \"Yirmi bir!\""
+   },
+   {
+    "nl": "Na een maand kent ze alle tafels uit haar hoofd.",
+    "tr": "Bir ay sonra bütün çarpım tablosunu ezbere biliyor."
+   }
+  ]
+ },
+ {
+  "no": 57,
+  "baslik": "De belastingbrief",
+  "baslik_tr": "Vergi mektubu",
+  "seviye": 4,
+  "bolumler": [
+   32,
+   41,
+   72
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Op een dag ligt er een blauwe envelop op de mat.",
+    "tr": "Bir gün paspasın üstünde mavi bir zarf duruyor."
+   },
+   {
+    "nl": "Papa schrikt een beetje: het is een brief van de Belastingdienst.",
+    "tr": "Babam biraz korkuyor: Vergi Dairesi'nden bir mektup."
+   },
+   {
+    "nl": "Hij moet zijn belastingaangifte doen vóór de eerste mei.",
+    "tr": "Vergi beyannamesini bir mayıstan önce yapması gerekiyor."
+   },
+   {
+    "nl": "Papa vindt dat moeilijk, want er staan veel lastige woorden in.",
+    "tr": "Babam bunu zor buluyor, çünkü içinde çok zor kelime var."
+   },
+   {
+    "nl": "Hij gaat naar een spreekuur in de bibliotheek.",
+    "tr": "Kütüphanedeki bir danışma saatine gidiyor."
+   },
+   {
+    "nl": "Daar helpen vrijwilligers mensen gratis met formulieren.",
+    "tr": "Orada gönüllüler insanlara formlar konusunda ücretsiz yardım ediyor."
+   },
+   {
+    "nl": "Een vriendelijke man gaat naast hem zitten.",
+    "tr": "Nazik bir adam yanına oturuyor."
+   },
+   {
+    "nl": "\"Heeft u uw DigiD bij u?\" vraagt hij.",
+    "tr": "\"DigiD'niz yanınızda mı?\" diye soruyor."
+   },
+   {
+    "nl": "Samen loggen ze in op de website.",
+    "tr": "Birlikte web sitesine giriş yapıyorlar."
+   },
+   {
+    "nl": "Veel gegevens zijn al ingevuld, zoals zijn loon.",
+    "tr": "Maaşı gibi birçok bilgi zaten doldurulmuş."
+   },
+   {
+    "nl": "Ze controleren alles en vullen de rest aan.",
+    "tr": "Her şeyi kontrol edip geri kalanını tamamlıyorlar."
+   },
+   {
+    "nl": "Aan het eind ziet papa een bedrag in het groen.",
+    "tr": "Sonunda babam yeşil renkte bir tutar görüyor."
+   },
+   {
+    "nl": "\"Dat betekent dat u geld terugkrijgt,\" zegt de man.",
+    "tr": "\"Bu, para iade alacağınız anlamına geliyor,\" diyor adam."
+   },
+   {
+    "nl": "Papa kan het bijna niet geloven.",
+    "tr": "Babam neredeyse inanamıyor."
+   },
+   {
+    "nl": "Hij drukt op 'verzenden' en krijgt een bevestiging.",
+    "tr": "'Gönder'e basıyor ve bir onay alıyor."
+   },
+   {
+    "nl": "Een paar weken later staat het geld op zijn rekening.",
+    "tr": "Birkaç hafta sonra para hesabında oluyor."
+   },
+   {
+    "nl": "\"Volgend jaar doe ik het zelf,\" zegt hij.",
+    "tr": "\"Gelecek yıl kendim yapacağım,\" diyor."
+   }
+  ]
+ },
+ {
+  "no": 58,
+  "baslik": "Oefennieuws: hittegolf",
+  "baslik_tr": "Haber alıştırması: sıcak hava dalgası",
+  "seviye": 4,
+  "bolumler": [
+   35,
+   69,
+   110
+  ],
+  "kaynak": "Bu uygulama için yazıldı (haber dili alıştırması, gerçek bir haber değil).",
+  "cumleler": [
+   {
+    "nl": "Nederland heeft te maken met een hittegolf.",
+    "tr": "Hollanda bir sıcak hava dalgasıyla karşı karşıya."
+   },
+   {
+    "nl": "Al vijf dagen op rij is het meer dan dertig graden.",
+    "tr": "Beş gündür üst üste sıcaklık otuz derecenin üzerinde."
+   },
+   {
+    "nl": "Het RIVM heeft het Nationaal Hitteplan in werking gezet.",
+    "tr": "RIVM Ulusal Sıcaklık Planı'nı devreye soktu."
+   },
+   {
+    "nl": "Ouderen, baby's en zieken lopen het meeste gevaar.",
+    "tr": "Yaşlılar, bebekler ve hastalar en büyük tehlike altında."
+   },
+   {
+    "nl": "Artsen raden aan om genoeg water te drinken, ook als je geen dorst hebt.",
+    "tr": "Doktorlar susamasanız bile yeterince su içmenizi tavsiye ediyor."
+   },
+   {
+    "nl": "Blijf tussen twaalf en vier uur zoveel mogelijk binnen.",
+    "tr": "Saat on iki ile dört arasında mümkün olduğunca içeride kalın."
+   },
+   {
+    "nl": "Houd overdag de gordijnen dicht en zet 's nachts de ramen open.",
+    "tr": "Gündüz perdeleri kapalı tutun, gece pencereleri açın."
+   },
+   {
+    "nl": "In veel steden zijn de zwembaden overvol.",
+    "tr": "Birçok şehirde yüzme havuzları tıklım tıklım."
+   },
+   {
+    "nl": "Op de stranden is het druk, en er staan files richting de kust.",
+    "tr": "Plajlar kalabalık ve kıyıya doğru trafik sıkışıklığı var."
+   },
+   {
+    "nl": "Boeren maken zich zorgen, want het heeft weken niet geregend.",
+    "tr": "Çiftçiler endişeli, çünkü haftalardır yağmur yağmadı."
+   },
+   {
+    "nl": "Op sommige plekken mag je geen water uit de sloot gebruiken.",
+    "tr": "Bazı yerlerde hendekten su kullanmak yasak."
+   },
+   {
+    "nl": "Ook de natuur heeft last van de droogte; het risico op brand is groot.",
+    "tr": "Doğa da kuraklıktan etkileniyor; yangın riski yüksek."
+   },
+   {
+    "nl": "Barbecueën in het bos is daarom verboden.",
+    "tr": "Bu yüzden ormanda mangal yapmak yasak."
+   },
+   {
+    "nl": "Volgens het KNMI komt er na het weekend verkoeling met onweer.",
+    "tr": "KNMI'ye göre hafta sonundan sonra fırtınayla birlikte serinleme gelecek."
+   }
+  ]
+ },
+ {
+  "no": 59,
+  "baslik": "Oefennieuws: gemeenteraadsverkiezingen",
+  "baslik_tr": "Haber alıştırması: belediye seçimleri",
+  "seviye": 4,
+  "bolumler": [
+   37,
+   72,
+   112
+  ],
+  "kaynak": "Bu uygulama için yazıldı (haber dili alıştırması, gerçek bir haber değil).",
+  "cumleler": [
+   {
+    "nl": "Woensdag zijn de gemeenteraadsverkiezingen.",
+    "tr": "Çarşamba günü belediye meclisi seçimleri var."
+   },
+   {
+    "nl": "Dan kiezen inwoners wie er de komende vier jaar in de gemeenteraad zit.",
+    "tr": "Sakinler o gün gelecek dört yıl boyunca belediye meclisinde kimin olacağını seçiyor."
+   },
+   {
+    "nl": "Ook buitenlanders die vijf jaar legaal in Nederland wonen, mogen stemmen.",
+    "tr": "Hollanda'da beş yıldır yasal olarak yaşayan yabancılar da oy kullanabiliyor."
+   },
+   {
+    "nl": "Veel mensen weten dat niet.",
+    "tr": "Birçok insan bunu bilmiyor."
+   },
+   {
+    "nl": "Iedereen die mag stemmen, krijgt thuis een stempas.",
+    "tr": "Oy kullanabilen herkes evine bir oy pusulası kartı alıyor."
+   },
+   {
+    "nl": "Met die stempas en een identiteitsbewijs ga je naar een stembureau.",
+    "tr": "Bu kartla ve kimlik belgesiyle bir oy verme merkezine gidiyorsun."
+   },
+   {
+    "nl": "Stembureaus zijn vaak in scholen, kerken of buurthuizen.",
+    "tr": "Oy verme merkezleri genellikle okullarda, kiliselerde ya da mahalle evlerinde."
+   },
+   {
+    "nl": "Ze zijn open van half acht 's ochtends tot negen uur 's avonds.",
+    "tr": "Sabah yedi buçuktan akşam dokuza kadar açıklar."
+   },
+   {
+    "nl": "In het hokje kleur je met een rood potlood het vakje van je kandidaat.",
+    "tr": "Kabinde kırmızı bir kalemle adayının kutucuğunu boyuyorsun."
+   },
+   {
+    "nl": "De belangrijkste onderwerpen zijn dit jaar woningen, veiligheid en het groen in de wijk.",
+    "tr": "Bu yılın en önemli konuları konut, güvenlik ve mahalledeki yeşil alanlar."
+   },
+   {
+    "nl": "Bij de vorige verkiezingen stemde maar de helft van de mensen.",
+    "tr": "Önceki seçimlerde insanların sadece yarısı oy kullandı."
+   },
+   {
+    "nl": "De gemeente hoopt dat er nu meer mensen gaan stemmen.",
+    "tr": "Belediye bu sefer daha çok insanın oy kullanmasını umuyor."
+   },
+   {
+    "nl": "De uitslag wordt woensdagnacht bekendgemaakt.",
+    "tr": "Sonuç çarşamba gecesi açıklanacak."
+   }
+  ]
+ },
+ {
+  "no": 60,
+  "baslik": "Oefennieuws: nieuwe woonwijk",
+  "baslik_tr": "Haber alıştırması: yeni konut mahallesi",
+  "seviye": 4,
+  "bolumler": [
+   43,
+   67,
+   112
+  ],
+  "kaynak": "Bu uygulama için yazıldı (haber dili alıştırması, gerçek bir haber değil).",
+  "cumleler": [
+   {
+    "nl": "Aan de rand van de stad komt een nieuwe woonwijk.",
+    "tr": "Şehrin kenarında yeni bir konut mahallesi yapılacak."
+   },
+   {
+    "nl": "Er worden ongeveer tweeduizend huizen gebouwd.",
+    "tr": "Yaklaşık iki bin ev inşa edilecek."
+   },
+   {
+    "nl": "Een derde daarvan wordt sociale huur.",
+    "tr": "Bunların üçte biri sosyal kiralık olacak."
+   },
+   {
+    "nl": "Er is in de stad een groot tekort aan betaalbare woningen.",
+    "tr": "Şehirde uygun fiyatlı konut açığı büyük."
+   },
+   {
+    "nl": "Jongeren en gezinnen staan soms tien jaar op de wachtlijst.",
+    "tr": "Gençler ve aileler bazen on yıl bekleme listesinde kalıyor."
+   },
+   {
+    "nl": "De wijk krijgt ook een school, een supermarkt en een groot park.",
+    "tr": "Mahallede bir okul, bir süpermarket ve büyük bir park da olacak."
+   },
+   {
+    "nl": "Auto's worden zoveel mogelijk aan de rand van de wijk geparkeerd.",
+    "tr": "Arabalar mümkün olduğunca mahallenin kenarına park edilecek."
+   },
+   {
+    "nl": "Zo is het in de straten rustig en veilig voor kinderen.",
+    "tr": "Böylece sokaklar çocuklar için sakin ve güvenli olacak."
+   },
+   {
+    "nl": "Niet iedereen is blij met het plan.",
+    "tr": "Herkes plandan memnun değil."
+   },
+   {
+    "nl": "Bewoners van het dorp ernaast vrezen voor meer verkeer.",
+    "tr": "Yandaki köyün sakinleri daha fazla trafikten endişe ediyor."
+   },
+   {
+    "nl": "Ook natuurorganisaties maken bezwaar, want er leven zeldzame vogels.",
+    "tr": "Doğa örgütleri de itiraz ediyor, çünkü orada nadir kuşlar yaşıyor."
+   },
+   {
+    "nl": "De gemeente belooft extra natuur aan te leggen.",
+    "tr": "Belediye ek doğal alan yapma sözü veriyor."
+   },
+   {
+    "nl": "De bouw begint naar verwachting over twee jaar.",
+    "tr": "İnşaatın iki yıl sonra başlaması bekleniyor."
+   },
+   {
+    "nl": "De eerste bewoners kunnen er over vijf jaar wonen.",
+    "tr": "İlk sakinler beş yıl sonra orada oturabilecek."
+   }
+  ]
+ },
+ {
+  "no": 61,
+  "baslik": "De auto moet naar de garage",
+  "baslik_tr": "Araba servise gitmeli",
+  "seviye": 3,
+  "bolumler": [
+   30,
+   74
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "De auto van papa moet elk jaar gekeurd worden.",
+    "tr": "Babamın arabasının her yıl muayeneden geçmesi gerekiyor."
+   },
+   {
+    "nl": "Dat heet de APK.",
+    "tr": "Buna APK deniyor."
+   },
+   {
+    "nl": "Papa maakt een afspraak bij de garage in de buurt.",
+    "tr": "Babam yakındaki serviste randevu alıyor."
+   },
+   {
+    "nl": "Om acht uur 's ochtends brengt hij de auto weg.",
+    "tr": "Sabah saat sekizde arabayı götürüyor."
+   },
+   {
+    "nl": "\"Wanneer is hij klaar?\" vraagt papa.",
+    "tr": "\"Ne zaman hazır olur?\" diye soruyor babam."
+   },
+   {
+    "nl": "\"Rond vier uur,\" zegt de monteur. \"Ik bel u als er iets is.\"",
+    "tr": "\"Saat dört gibi,\" diyor tamirci. \"Bir şey olursa sizi ararım.\""
+   },
+   {
+    "nl": "Om twaalf uur gaat de telefoon.",
+    "tr": "Saat on ikide telefon çalıyor."
+   },
+   {
+    "nl": "\"De remmen zijn versleten, en een band is te glad.\"",
+    "tr": "\"Frenler aşınmış ve bir lastik çok düz.\""
+   },
+   {
+    "nl": "\"Zonder nieuwe remmen kan de auto niet door de keuring.\"",
+    "tr": "\"Yeni frenler olmadan araba muayeneden geçemez.\""
+   },
+   {
+    "nl": "Papa vraagt wat het gaat kosten.",
+    "tr": "Babam bunun ne kadar tutacağını soruyor."
+   },
+   {
+    "nl": "\"Ongeveer driehonderd euro, met de band erbij.\"",
+    "tr": "\"Lastikle birlikte yaklaşık üç yüz euro.\""
+   },
+   {
+    "nl": "Papa zucht, maar veiligheid gaat voor.",
+    "tr": "Babam iç çekiyor ama güvenlik önce gelir."
+   },
+   {
+    "nl": "\"Doe het maar,\" zegt hij.",
+    "tr": "\"Yapın,\" diyor."
+   },
+   {
+    "nl": "Om half vijf haalt hij de auto op.",
+    "tr": "Dört buçukta arabayı alıyor."
+   },
+   {
+    "nl": "De auto is goedgekeurd, en hij rijdt weer als nieuw.",
+    "tr": "Araba muayeneden geçti ve yine yeni gibi gidiyor."
+   },
+   {
+    "nl": "Thuis zegt papa: \"Volgend jaar spaar ik vast voor de APK.\"",
+    "tr": "Evde babam diyor ki: \"Gelecek yıl APK için önceden para biriktireceğim.\""
+   }
+  ]
+ },
+ {
+  "no": 62,
+  "baslik": "Lekkage",
+  "baslik_tr": "Su sızıntısı",
+  "seviye": 4,
+  "bolumler": [
+   43,
+   44,
+   74
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Op een zondagochtend ziet mama een natte plek op het plafond.",
+    "tr": "Bir pazar sabahı annem tavanda ıslak bir leke görüyor."
+   },
+   {
+    "nl": "Er valt een druppel op de tafel. En nog een.",
+    "tr": "Masaya bir damla düşüyor. Bir tane daha."
+   },
+   {
+    "nl": "\"We hebben een lekkage!\" roept ze.",
+    "tr": "\"Su sızıntımız var!\" diye bağırıyor."
+   },
+   {
+    "nl": "Papa zet snel een emmer onder de druppels.",
+    "tr": "Babam hemen damlaların altına bir kova koyuyor."
+   },
+   {
+    "nl": "Daarna gaat hij naar boven, naar de buren.",
+    "tr": "Sonra yukarıya, komşulara çıkıyor."
+   },
+   {
+    "nl": "De buurvrouw doet open in haar badjas.",
+    "tr": "Komşu kadın bornozuyla kapıyı açıyor."
+   },
+   {
+    "nl": "\"Uw badkamer lekt, denk ik,\" zegt papa beleefd.",
+    "tr": "\"Sanırım banyonuz sızdırıyor,\" diyor babam kibarca."
+   },
+   {
+    "nl": "Ze schrikt en draait meteen de hoofdkraan dicht.",
+    "tr": "Korkuyor ve hemen ana vanayı kapatıyor."
+   },
+   {
+    "nl": "Papa belt het noodnummer van de woningcorporatie.",
+    "tr": "Babam konut şirketinin acil numarasını arıyor."
+   },
+   {
+    "nl": "\"Dit is een spoedgeval,\" zegt hij. \"Het water komt door ons plafond.\"",
+    "tr": "\"Bu acil bir durum,\" diyor. \"Su tavanımızdan geliyor.\""
+   },
+   {
+    "nl": "Binnen twee uur komt er een loodgieter.",
+    "tr": "İki saat içinde bir tesisatçı geliyor."
+   },
+   {
+    "nl": "Hij vindt een kapotte leiding onder het bad van de buren.",
+    "tr": "Komşuların küvetinin altında kırık bir boru buluyor."
+   },
+   {
+    "nl": "Hij repareert de leiding, en het druppelen stopt.",
+    "tr": "Boruyu tamir ediyor ve damlama duruyor."
+   },
+   {
+    "nl": "Het plafond moet eerst drogen voordat het geschilderd kan worden.",
+    "tr": "Tavanın boyanmadan önce kuruması gerekiyor."
+   },
+   {
+    "nl": "Papa maakt foto's van de schade voor de verzekering.",
+    "tr": "Babam sigorta için hasarın fotoğraflarını çekiyor."
+   },
+   {
+    "nl": "De buurvrouw komt die middag langs met een taart.",
+    "tr": "Komşu kadın o öğleden sonra bir pastayla uğruyor."
+   },
+   {
+    "nl": "\"Sorry voor de overlast,\" zegt ze.",
+    "tr": "\"Rahatsızlık için özür dilerim,\" diyor."
+   },
+   {
+    "nl": "\"Geen probleem,\" zegt mama. \"Het kan iedereen overkomen.\"",
+    "tr": "\"Sorun değil,\" diyor annem. \"Herkesin başına gelebilir.\""
+   }
+  ]
+ },
+ {
+  "no": 63,
+  "baslik": "Het buurtfeest",
+  "baslik_tr": "Mahalle şenliği",
+  "seviye": 3,
+  "bolumler": [
+   40,
+   96
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Elk jaar in juni is er een buurtfeest in onze straat.",
+    "tr": "Her yıl haziranda sokağımızda bir mahalle şenliği oluyor."
+   },
+   {
+    "nl": "De straat wordt afgesloten voor auto's.",
+    "tr": "Sokak arabalara kapatılıyor."
+   },
+   {
+    "nl": "Iedereen zet tafels en stoelen buiten.",
+    "tr": "Herkes masa ve sandalyeleri dışarı çıkarıyor."
+   },
+   {
+    "nl": "Elk gezin neemt iets te eten mee.",
+    "tr": "Her aile yiyecek bir şey getiriyor."
+   },
+   {
+    "nl": "Er is Nederlandse appeltaart, Marokkaanse koekjes, Surinaamse roti en Turkse börek.",
+    "tr": "Hollanda elmalı turtası, Fas kurabiyeleri, Surinam rotisi ve Türk böreği var."
+   },
+   {
+    "nl": "Mama heeft twee grote schalen sarma gemaakt.",
+    "tr": "Annem iki büyük tepsi sarma yapmış."
+   },
+   {
+    "nl": "Binnen een half uur zijn ze allebei leeg.",
+    "tr": "Yarım saat içinde ikisi de boşalıyor."
+   },
+   {
+    "nl": "De kinderen spelen spelletjes op straat.",
+    "tr": "Çocuklar sokakta oyun oynuyor."
+   },
+   {
+    "nl": "Er is een springkussen en een kraampje waar je je gezicht kunt laten schminken.",
+    "tr": "Bir şişme oyun alanı ve yüz boyama tezgâhı var."
+   },
+   {
+    "nl": "Sara laat een vlinder op haar wang schilderen.",
+    "tr": "Sara yanağına bir kelebek çizdiriyor."
+   },
+   {
+    "nl": "De volwassenen praten en lachen met elkaar.",
+    "tr": "Yetişkinler birbiriyle sohbet edip gülüyor."
+   },
+   {
+    "nl": "Papa praat voor het eerst lang met de buurman van nummer twaalf.",
+    "tr": "Babam ilk kez on iki numaradaki komşuyla uzun uzun konuşuyor."
+   },
+   {
+    "nl": "Ze ontdekken dat ze allebei van vissen houden.",
+    "tr": "İkisinin de balık tutmayı sevdiğini keşfediyorlar."
+   },
+   {
+    "nl": "\"Zullen we zaterdag samen gaan vissen?\" vraagt de buurman.",
+    "tr": "\"Cumartesi birlikte balığa gidelim mi?\" diye soruyor komşu."
+   },
+   {
+    "nl": "'s Avonds is er muziek, en sommige mensen dansen.",
+    "tr": "Akşam müzik var ve bazı insanlar dans ediyor."
+   },
+   {
+    "nl": "Om elf uur ruimt iedereen samen de straat op.",
+    "tr": "Saat on birde herkes birlikte sokağı topluyor."
+   },
+   {
+    "nl": "\"Wat een gezellige buurt hebben we,\" zegt mama moe maar blij.",
+    "tr": "\"Ne keyifli bir mahallemiz var,\" diyor annem, yorgun ama mutlu."
+   }
+  ]
+ },
+ {
+  "no": 64,
+  "baslik": "De nieuwe collega",
+  "baslik_tr": "Yeni iş arkadaşı",
+  "seviye": 3,
+  "bolumler": [
+   33,
+   76
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Op het werk van papa begint een nieuwe collega.",
+    "tr": "Babamın işyerinde yeni bir çalışan başlıyor."
+   },
+   {
+    "nl": "Hij heet Daan en hij is net klaar met zijn opleiding.",
+    "tr": "Adı Daan ve eğitimini yeni bitirmiş."
+   },
+   {
+    "nl": "De baas vraagt papa om Daan alles te laten zien.",
+    "tr": "Patron babamdan Daan'a her şeyi göstermesini istiyor."
+   },
+   {
+    "nl": "Papa laat hem de kantine, de kluisjes en de machines zien.",
+    "tr": "Babam ona kantini, dolapları ve makineleri gösteriyor."
+   },
+   {
+    "nl": "Daan stelt veel vragen, en papa legt alles rustig uit.",
+    "tr": "Daan çok soru soruyor, babam da her şeyi sakince açıklıyor."
+   },
+   {
+    "nl": "Soms zoekt papa naar het juiste Nederlandse woord.",
+    "tr": "Babam bazen doğru Hollandaca kelimeyi arıyor."
+   },
+   {
+    "nl": "Dan helpt Daan hem, en ze lachen erom.",
+    "tr": "O zaman Daan ona yardım ediyor ve buna gülüyorlar."
+   },
+   {
+    "nl": "In de pauze vraagt Daan waar papa vandaan komt.",
+    "tr": "Molada Daan babamın nereli olduğunu soruyor."
+   },
+   {
+    "nl": "Papa vertelt over Turkije en over zijn familie.",
+    "tr": "Babam Türkiye'yi ve ailesini anlatıyor."
+   },
+   {
+    "nl": "Daan vertelt dat hij vorig jaar op vakantie in Antalya was.",
+    "tr": "Daan geçen yıl Antalya'da tatilde olduğunu anlatıyor."
+   },
+   {
+    "nl": "\"Het eten was fantastisch,\" zegt hij.",
+    "tr": "\"Yemekler harikaydı,\" diyor."
+   },
+   {
+    "nl": "De volgende dag neemt papa voor iedereen baklava mee.",
+    "tr": "Ertesi gün babam herkese baklava getiriyor."
+   },
+   {
+    "nl": "De collega's zijn er heel blij mee.",
+    "tr": "İş arkadaşları buna çok seviniyor."
+   },
+   {
+    "nl": "Na een paar weken kan Daan het werk zelfstandig doen.",
+    "tr": "Birkaç hafta sonra Daan işi tek başına yapabiliyor."
+   },
+   {
+    "nl": "\"Dankzij jou heb ik het snel geleerd,\" zegt hij tegen papa.",
+    "tr": "\"Senin sayende çabuk öğrendim,\" diyor babama."
+   },
+   {
+    "nl": "Papa is trots, want hij helpt nu een Nederlander, in het Nederlands.",
+    "tr": "Babam gururlu, çünkü artık bir Hollandalıya Hollandaca yardım ediyor."
+   }
+  ]
+ },
+ {
+  "no": 65,
+  "baslik": "Oefennieuws: drukte op Schiphol",
+  "baslik_tr": "Haber alıştırması: Schiphol'de yoğunluk",
+  "seviye": 4,
+  "bolumler": [
+   63,
+   92
+  ],
+  "kaynak": "Bu uygulama için yazıldı (haber dili alıştırması, gerçek bir haber değil).",
+  "cumleler": [
+   {
+    "nl": "De zomervakantie is begonnen, en op Schiphol is het extreem druk.",
+    "tr": "Yaz tatili başladı ve Schiphol'de yoğunluk had safhada."
+   },
+   {
+    "nl": "Vandaag vertrekken er meer dan tweehonderdduizend reizigers.",
+    "tr": "Bugün iki yüz binden fazla yolcu yola çıkıyor."
+   },
+   {
+    "nl": "Bij de beveiliging staan lange rijen.",
+    "tr": "Güvenlik kontrolünde uzun kuyruklar var."
+   },
+   {
+    "nl": "Sommige reizigers wachten meer dan een uur.",
+    "tr": "Bazı yolcular bir saatten fazla bekliyor."
+   },
+   {
+    "nl": "Schiphol vraagt mensen om niet te vroeg te komen.",
+    "tr": "Schiphol insanlardan çok erken gelmemelerini istiyor."
+   },
+   {
+    "nl": "Voor een vlucht binnen Europa is twee uur van tevoren genoeg.",
+    "tr": "Avrupa içi bir uçuş için iki saat önceden gelmek yeterli."
+   },
+   {
+    "nl": "Neem geen flessen met vloeistof mee in je handbagage.",
+    "tr": "El bagajında sıvı dolu şişe taşımayın."
+   },
+   {
+    "nl": "Zo gaat de controle sneller.",
+    "tr": "Böylece kontrol daha hızlı ilerler."
+   },
+   {
+    "nl": "Op de snelwegen richting het zuiden staan ook files.",
+    "tr": "Güneye giden otoyollarda da trafik sıkışıklığı var."
+   },
+   {
+    "nl": "Veel Nederlanders rijden met de caravan naar Frankrijk of Spanje.",
+    "tr": "Birçok Hollandalı karavanla Fransa'ya ya da İspanya'ya gidiyor."
+   },
+   {
+    "nl": "De ANWB verwacht dat zaterdag de drukste dag wordt.",
+    "tr": "ANWB cumartesinin en yoğun gün olmasını bekliyor."
+   },
+   {
+    "nl": "Het advies: vertrek vroeg in de ochtend of laat in de avond.",
+    "tr": "Tavsiye: sabah erken ya da akşam geç saatte yola çıkın."
+   },
+   {
+    "nl": "En vergeet niet om genoeg pauzes te nemen.",
+    "tr": "Ve yeterince mola vermeyi unutmayın."
+   }
+  ]
+ },
+ {
+  "no": 66,
+  "baslik": "Opa vertelt over vroeger",
+  "baslik_tr": "Dede eskileri anlatıyor",
+  "seviye": 3,
+  "bolumler": [
+   90,
+   91,
+   102
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Op een regenachtige zondag vraagt Sara: \"Opa, hoe was het toen jij klein was?\"",
+    "tr": "Yağmurlu bir pazar günü Sara soruyor: \"Dede, sen küçükken nasıldı?\""
+   },
+   {
+    "nl": "Opa denkt even na en begint te vertellen.",
+    "tr": "Dede biraz düşünüp anlatmaya başlıyor."
+   },
+   {
+    "nl": "\"Ik groeide op in een klein dorp in de bergen.\"",
+    "tr": "\"Dağlarda küçük bir köyde büyüdüm.\""
+   },
+   {
+    "nl": "\"We hadden geen elektriciteit en geen televisie.\"",
+    "tr": "\"Elektriğimiz ve televizyonumuz yoktu.\""
+   },
+   {
+    "nl": "\"Elke ochtend liep ik een uur naar school.\"",
+    "tr": "\"Her sabah okula bir saat yürürdüm.\""
+   },
+   {
+    "nl": "\"In de winter lag er zoveel sneeuw dat we soms thuis moesten blijven.\"",
+    "tr": "\"Kışın o kadar çok kar olurdu ki bazen evde kalmak zorunda kalırdık.\""
+   },
+   {
+    "nl": "\"Na school hielp ik mijn vader met de schapen.\"",
+    "tr": "\"Okuldan sonra babama koyunlarda yardım ederdim.\""
+   },
+   {
+    "nl": "\"'s Avonds zaten we met de hele familie rond de kachel.\"",
+    "tr": "\"Akşamları bütün aile sobanın etrafında otururduk.\""
+   },
+   {
+    "nl": "\"Mijn oma vertelde dan verhalen, net zoals ik nu doe.\"",
+    "tr": "\"Babaannem de o zaman hikâyeler anlatırdı, tıpkı şimdi benim yaptığım gibi.\""
+   },
+   {
+    "nl": "\"Toen ik twintig was, ging ik naar de stad om te werken.\"",
+    "tr": "\"Yirmi yaşındayken çalışmak için şehre gittim.\""
+   },
+   {
+    "nl": "\"Daar ontmoette ik je oma.\"",
+    "tr": "\"Babaannenle orada tanıştım.\""
+   },
+   {
+    "nl": "\"Ze werkte in een bakkerij, en ik kocht er elke dag brood.\"",
+    "tr": "\"Bir fırında çalışıyordu, ben de her gün oradan ekmek alıyordum.\""
+   },
+   {
+    "nl": "\"Eigenlijk had ik niet zoveel brood nodig,\" lacht opa.",
+    "tr": "\"Aslında o kadar ekmeğe ihtiyacım yoktu,\" diye gülüyor dede."
+   },
+   {
+    "nl": "Sara lacht mee.",
+    "tr": "Sara da gülüyor."
+   },
+   {
+    "nl": "\"Was je toen gelukkig?\" vraagt ze.",
+    "tr": "\"O zaman mutlu muydun?\" diye soruyor."
+   },
+   {
+    "nl": "\"We hadden weinig, maar we waren gelukkig,\" zegt opa.",
+    "tr": "\"Azımız vardı ama mutluyduk,\" diyor dede."
+   },
+   {
+    "nl": "\"En nu ben ik nog gelukkiger, want ik heb jullie.\"",
+    "tr": "\"Ve şimdi daha da mutluyum, çünkü sizler varsınız.\""
+   }
+  ]
+ },
+ {
+  "no": 67,
+  "baslik": "Het rijexamen",
+  "baslik_tr": "Ehliyet sınavı",
+  "seviye": 3,
+  "bolumler": [
+   28,
+   30,
+   102
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Mama leert autorijden.",
+    "tr": "Annem araba kullanmayı öğreniyor."
+   },
+   {
+    "nl": "Ze heeft al dertig lessen gehad bij een rijschool.",
+    "tr": "Bir sürücü kursunda otuz ders almış bile."
+   },
+   {
+    "nl": "Haar instructeur heet Peter en hij is heel geduldig.",
+    "tr": "Hocasının adı Peter ve çok sabırlı."
+   },
+   {
+    "nl": "In het begin vond mama de rotondes moeilijk.",
+    "tr": "Başta annem göbekli kavşakları zor buluyordu."
+   },
+   {
+    "nl": "Ook inparkeren ging vaak mis.",
+    "tr": "Park etmek de sık sık kötü gidiyordu."
+   },
+   {
+    "nl": "Maar ze bleef oefenen, ook met papa op zondag.",
+    "tr": "Ama alıştırma yapmaya devam etti, pazar günleri babamla da."
+   },
+   {
+    "nl": "Vandaag is het examen bij het CBR.",
+    "tr": "Bugün CBR'de sınav günü."
+   },
+   {
+    "nl": "Mama heeft slecht geslapen van de zenuwen.",
+    "tr": "Annem heyecandan kötü uyudu."
+   },
+   {
+    "nl": "De examinator is een strenge vrouw met een bril.",
+    "tr": "Sınav görevlisi gözlüklü, sert bir kadın."
+   },
+   {
+    "nl": "\"Rijdt u maar naar links, richting het centrum,\" zegt ze.",
+    "tr": "\"Sola, merkeze doğru sürün,\" diyor."
+   },
+   {
+    "nl": "Mama let goed op de borden en kijkt steeds in de spiegels.",
+    "tr": "Annem tabelalara iyi dikkat ediyor ve sürekli aynalara bakıyor."
+   },
+   {
+    "nl": "Bij een school remt ze voor een overstekend kind.",
+    "tr": "Bir okulun yanında karşıya geçen bir çocuk için fren yapıyor."
+   },
+   {
+    "nl": "Daarna moet ze achteruit inparkeren tussen twee auto's.",
+    "tr": "Sonra iki araba arasına geri geri park etmesi gerekiyor."
+   },
+   {
+    "nl": "Het lukt in één keer!",
+    "tr": "İlk seferde başarıyor!"
+   },
+   {
+    "nl": "Terug bij het CBR zegt de examinator: \"Gefeliciteerd, u bent geslaagd.\"",
+    "tr": "CBR'ye dönünce görevli diyor ki: \"Tebrikler, geçtiniz.\""
+   },
+   {
+    "nl": "Mama belt meteen naar huis.",
+    "tr": "Annem hemen evi arıyor."
+   },
+   {
+    "nl": "Die avond rijdt ze de hele familie naar een restaurant.",
+    "tr": "O akşam bütün aileyi arabayla bir restorana götürüyor."
+   }
+  ]
+ },
+ {
+  "no": 68,
+  "baslik": "Bij de apotheek",
+  "baslik_tr": "Eczanede",
+  "seviye": 3,
+  "bolumler": [
+   31,
+   86,
+   110
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Papa heeft een recept van de huisarts.",
+    "tr": "Babamın aile hekiminden aldığı bir reçetesi var."
+   },
+   {
+    "nl": "Hij gaat ermee naar de apotheek in het gezondheidscentrum.",
+    "tr": "Onunla sağlık merkezindeki eczaneye gidiyor."
+   },
+   {
+    "nl": "Er staan vier mensen voor hem, dus hij trekt een nummertje.",
+    "tr": "Önünde dört kişi var, o yüzden sıra numarası alıyor."
+   },
+   {
+    "nl": "Na tien minuten is hij aan de beurt.",
+    "tr": "On dakika sonra sıra ona geliyor."
+   },
+   {
+    "nl": "\"Wat is uw geboortedatum?\" vraagt de apothekersassistente.",
+    "tr": "\"Doğum tarihiniz nedir?\" diye soruyor eczane asistanı."
+   },
+   {
+    "nl": "Ze zoekt zijn gegevens op in de computer.",
+    "tr": "Bilgilerini bilgisayarda arıyor."
+   },
+   {
+    "nl": "\"Dit zijn antibiotica,\" legt ze uit.",
+    "tr": "\"Bunlar antibiyotik,\" diye açıklıyor."
+   },
+   {
+    "nl": "\"U neemt drie keer per dag één tablet, met eten.\"",
+    "tr": "\"Günde üç kez yemekle birlikte bir tablet alacaksınız.\""
+   },
+   {
+    "nl": "\"Het is belangrijk dat u de kuur afmaakt, ook als u zich beter voelt.\"",
+    "tr": "\"Kendinizi daha iyi hissetseniz bile kürü bitirmeniz önemli.\""
+   },
+   {
+    "nl": "\"En drink geen alcohol zolang u dit gebruikt.\"",
+    "tr": "\"Bunu kullandığınız sürece alkol içmeyin.\""
+   },
+   {
+    "nl": "Papa vraagt: \"Mag ik er paracetamol bij nemen?\"",
+    "tr": "Babam soruyor: \"Yanında parasetamol alabilir miyim?\""
+   },
+   {
+    "nl": "\"Ja, dat mag,\" zegt ze.",
+    "tr": "\"Evet, alabilirsiniz,\" diyor."
+   },
+   {
+    "nl": "\"Heeft u nog vragen?\"",
+    "tr": "\"Başka sorunuz var mı?\""
+   },
+   {
+    "nl": "\"Nee, het is duidelijk, dank u wel.\"",
+    "tr": "\"Hayır, anlaşıldı, teşekkür ederim.\""
+   },
+   {
+    "nl": "Papa hoeft niets te betalen, want het valt onder zijn verzekering.",
+    "tr": "Babamın hiçbir şey ödemesi gerekmiyor, çünkü sigortası karşılıyor."
+   },
+   {
+    "nl": "Thuis zet hij een wekker op zijn telefoon, zodat hij de pillen niet vergeet.",
+    "tr": "Evde hapları unutmamak için telefonuna alarm kuruyor."
+   }
+  ]
+ },
+ {
+  "no": 69,
+  "baslik": "Een weekend in Brussel",
+  "baslik_tr": "Brüksel'de bir hafta sonu",
+  "seviye": 3,
+  "bolumler": [
+   63,
+   92
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Voor hun trouwdag gaan papa en mama een weekend naar Brussel.",
+    "tr": "Evlilik yıl dönümleri için annem ile babam bir hafta sonu Brüksel'e gidiyor."
+   },
+   {
+    "nl": "Tim en Sara logeren bij oma.",
+    "tr": "Tim ile Sara babaannede kalıyor."
+   },
+   {
+    "nl": "Met de trein duurt de reis maar twee uur.",
+    "tr": "Trenle yolculuk sadece iki saat sürüyor."
+   },
+   {
+    "nl": "In België spreken ze ook Nederlands, maar het klinkt een beetje anders.",
+    "tr": "Belçika'da da Hollandaca konuşuyorlar ama biraz farklı geliyor."
+   },
+   {
+    "nl": "In Brussel spreken veel mensen Frans.",
+    "tr": "Brüksel'de birçok insan Fransızca konuşuyor."
+   },
+   {
+    "nl": "Bij het hotel zegt de receptionist: \"Bonjour! Goeiedag!\"",
+    "tr": "Otelde resepsiyonist, \"Bonjour! İyi günler!\" diyor."
+   },
+   {
+    "nl": "Ze lopen naar de Grote Markt.",
+    "tr": "Grand Place'e yürüyorlar."
+   },
+   {
+    "nl": "De oude gebouwen met goud zijn prachtig.",
+    "tr": "Altın süslemeli eski binalar muhteşem."
+   },
+   {
+    "nl": "Mama maakt wel honderd foto's.",
+    "tr": "Annem yüzlerce fotoğraf çekiyor."
+   },
+   {
+    "nl": "Daarna eten ze echte Belgische wafels met slagroom.",
+    "tr": "Sonra kremalı gerçek Belçika waffle'ı yiyorlar."
+   },
+   {
+    "nl": "'s Avonds eten ze mosselen met friet.",
+    "tr": "Akşam patates kızartmalı midye yiyorlar."
+   },
+   {
+    "nl": "Papa vindt de mosselen niet zo lekker, maar de friet wel!",
+    "tr": "Babam midyeyi pek beğenmiyor ama patates kızartmasını çok seviyor!"
+   },
+   {
+    "nl": "Op zondag kopen ze chocolade voor de kinderen en voor oma.",
+    "tr": "Pazar günü çocuklar ve babaanne için çikolata alıyorlar."
+   },
+   {
+    "nl": "In de trein naar huis valt mama in slaap op papa's schouder.",
+    "tr": "Eve dönüş treninde annem babamın omzunda uyuyakalıyor."
+   },
+   {
+    "nl": "\"Volgend jaar gaan we naar Parijs,\" fluistert papa.",
+    "tr": "\"Gelecek yıl Paris'e gideceğiz,\" diye fısıldıyor babam."
+   }
+  ]
+ },
+ {
+  "no": 70,
+  "baslik": "Oefennieuws: lagere energierekening",
+  "baslik_tr": "Haber alıştırması: daha düşük enerji faturası",
+  "seviye": 4,
+  "bolumler": [
+   41,
+   69,
+   112
+  ],
+  "kaynak": "Bu uygulama için yazıldı (haber dili alıştırması, gerçek bir haber değil).",
+  "cumleler": [
+   {
+    "nl": "Huishoudens gaan volgend jaar waarschijnlijk minder betalen voor energie.",
+    "tr": "Haneler gelecek yıl muhtemelen enerji için daha az ödeyecek."
+   },
+   {
+    "nl": "De prijzen van gas en stroom zijn de afgelopen maanden gedaald.",
+    "tr": "Gaz ve elektrik fiyatları son aylarda düştü."
+   },
+   {
+    "nl": "Energiebedrijven verlagen daarom hun tarieven.",
+    "tr": "Enerji şirketleri bu yüzden tarifelerini düşürüyor."
+   },
+   {
+    "nl": "Een gemiddeld gezin bespaart zo'n tweehonderd euro per jaar.",
+    "tr": "Ortalama bir aile yılda yaklaşık iki yüz euro tasarruf ediyor."
+   },
+   {
+    "nl": "Toch blijven de kosten hoger dan een paar jaar geleden.",
+    "tr": "Yine de maliyetler birkaç yıl öncesinden daha yüksek kalıyor."
+   },
+   {
+    "nl": "Vooral mensen in oude, slecht geïsoleerde huizen betalen veel.",
+    "tr": "Özellikle eski ve kötü yalıtılmış evlerde oturanlar çok ödüyor."
+   },
+   {
+    "nl": "De overheid geeft subsidie voor isolatie en zonnepanelen.",
+    "tr": "Hükümet yalıtım ve güneş panelleri için sübvansiyon veriyor."
+   },
+   {
+    "nl": "Huurders kunnen hun verhuurder vragen om het huis te isoleren.",
+    "tr": "Kiracılar ev sahiplerinden evi yalıtmalarını isteyebilir."
+   },
+   {
+    "nl": "Er zijn ook eenvoudige tips om energie te besparen.",
+    "tr": "Enerji tasarrufu için basit ipuçları da var."
+   },
+   {
+    "nl": "Zet de verwarming een graad lager en douche korter.",
+    "tr": "Isıtmayı bir derece düşürün ve daha kısa duş alın."
+   },
+   {
+    "nl": "Doe het licht uit in kamers waar niemand is.",
+    "tr": "Kimsenin olmadığı odalarda ışığı kapatın."
+   },
+   {
+    "nl": "En was je kleren op dertig graden in plaats van zestig.",
+    "tr": "Ve kıyafetlerinizi altmış yerine otuz derecede yıkayın."
+   },
+   {
+    "nl": "Wie moeite heeft om de rekening te betalen, kan hulp vragen bij de gemeente.",
+    "tr": "Faturayı ödemekte zorlananlar belediyeden yardım isteyebilir."
+   }
+  ]
+ },
+ {
+  "no": 71,
+  "baslik": "Papa's eerste dag in Nederland",
+  "baslik_tr": "Babamın Hollanda'daki ilk günü",
+  "seviye": 3,
+  "bolumler": [
+   90,
+   91,
+   106
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Tim vraagt: \"Papa, hoe was jouw eerste dag in Nederland?\"",
+    "tr": "Tim soruyor: \"Baba, Hollanda'daki ilk günün nasıldı?\""
+   },
+   {
+    "nl": "Papa lacht. \"Dat vergeet ik nooit.\"",
+    "tr": "Babam gülüyor. \"Onu asla unutmam.\""
+   },
+   {
+    "nl": "\"Ik kwam in februari aan op Schiphol.\"",
+    "tr": "\"Şubatta Schiphol'e geldim.\""
+   },
+   {
+    "nl": "\"Het was koud, grijs en het regende.\"",
+    "tr": "\"Soğuk ve griydi, yağmur da yağıyordu.\""
+   },
+   {
+    "nl": "\"Ik had alleen een dunne jas bij me.\"",
+    "tr": "\"Yanımda sadece ince bir mont vardı.\""
+   },
+   {
+    "nl": "\"Mijn neef haalde me op met de auto.\"",
+    "tr": "\"Kuzenim beni arabayla aldı.\""
+   },
+   {
+    "nl": "\"Onderweg zag ik overal fietsen, zelfs in de regen.\"",
+    "tr": "\"Yolda her yerde bisiklet gördüm, yağmurda bile.\""
+   },
+   {
+    "nl": "\"Ik dacht: deze mensen zijn gek!\"",
+    "tr": "\"Bu insanlar deli, diye düşündüm!\""
+   },
+   {
+    "nl": "\"Bij mijn neef thuis aten we om zes uur.\"",
+    "tr": "\"Kuzenimin evinde saat altıda yemek yedik.\""
+   },
+   {
+    "nl": "\"Zo vroeg! In Turkije aten we pas om acht of negen uur.\"",
+    "tr": "\"O kadar erken! Türkiye'de ancak sekizde ya da dokuzda yerdik.\""
+   },
+   {
+    "nl": "\"'s Avonds liep ik even naar de supermarkt.\"",
+    "tr": "\"Akşam bir süpermarkete yürüdüm.\""
+   },
+   {
+    "nl": "\"Ik wilde brood kopen, maar ik verstond niets.\"",
+    "tr": "\"Ekmek almak istedim ama hiçbir şey anlamadım.\""
+   },
+   {
+    "nl": "\"De caissière vroeg iets, en ik zei alleen maar 'ja'.\"",
+    "tr": "\"Kasiyer bir şey sordu, ben de sadece 'evet' dedim.\""
+   },
+   {
+    "nl": "\"Later bleek dat ze vroeg of ik een tasje wilde.\"",
+    "tr": "\"Sonradan poşet isteyip istemediğimi sorduğu anlaşıldı.\""
+   },
+   {
+    "nl": "\"Ik betaalde tien cent voor een tasje dat ik niet nodig had!\"",
+    "tr": "\"İhtiyacım olmayan bir poşete on sent ödedim!\""
+   },
+   {
+    "nl": "Tim moet lachen.",
+    "tr": "Tim gülmeden edemiyor."
+   },
+   {
+    "nl": "\"Nu versta ik bijna alles,\" zegt papa, \"maar ik leer nog elke dag.\"",
+    "tr": "\"Şimdi neredeyse her şeyi anlıyorum,\" diyor babam, \"ama hâlâ her gün öğreniyorum.\""
+   }
+  ]
+ },
+ {
+  "no": 72,
+  "baslik": "Het schoolreisje",
+  "baslik_tr": "Okul gezisi",
+  "seviye": 2,
+  "bolumler": [
+   19,
+   23,
+   68
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Vandaag gaat de klas van Sara op schoolreisje naar een pretpark.",
+    "tr": "Bugün Sara'nın sınıfı bir lunaparka geziye gidiyor."
+   },
+   {
+    "nl": "Om acht uur staat de bus klaar bij school.",
+    "tr": "Saat sekizde otobüs okulun önünde hazır bekliyor."
+   },
+   {
+    "nl": "Iedereen heeft een rugzak met eten en drinken.",
+    "tr": "Herkesin yiyecek ve içecek dolu bir sırt çantası var."
+   },
+   {
+    "nl": "In de bus zingen de kinderen liedjes.",
+    "tr": "Otobüste çocuklar şarkı söylüyor."
+   },
+   {
+    "nl": "Na een uur zijn ze er.",
+    "tr": "Bir saat sonra varıyorlar."
+   },
+   {
+    "nl": "De juf maakt groepjes van vier kinderen met één ouder.",
+    "tr": "Öğretmen bir veliyle birlikte dörder kişilik gruplar yapıyor."
+   },
+   {
+    "nl": "Mama gaat ook mee als begeleider.",
+    "tr": "Annem de refakatçi olarak geliyor."
+   },
+   {
+    "nl": "Eerst gaan ze in de achtbaan.",
+    "tr": "Önce hız trenine biniyorlar."
+   },
+   {
+    "nl": "Sara gilt van angst en van plezier.",
+    "tr": "Sara hem korkudan hem eğlenceden çığlık atıyor."
+   },
+   {
+    "nl": "Daarna gaan ze in de botsauto's.",
+    "tr": "Sonra çarpışan arabalara biniyorlar."
+   },
+   {
+    "nl": "Om twaalf uur eten ze hun boterhammen op een bankje.",
+    "tr": "Saat on ikide bir bankta sandviçlerini yiyorlar."
+   },
+   {
+    "nl": "'s Middags is het warm, en ze krijgen allemaal een ijsje.",
+    "tr": "Öğleden sonra hava sıcak ve hepsi bir dondurma alıyor."
+   },
+   {
+    "nl": "Om drie uur moeten ze terug naar de bus.",
+    "tr": "Saat üçte otobüse dönmeleri gerekiyor."
+   },
+   {
+    "nl": "Eén jongen is er nog niet: Daan!",
+    "tr": "Bir çocuk henüz yok: Daan!"
+   },
+   {
+    "nl": "Na tien minuten komt hij aangerend met een grote knuffel.",
+    "tr": "On dakika sonra kocaman bir peluşla koşarak geliyor."
+   },
+   {
+    "nl": "\"Ik heb hem gewonnen!\" roept hij trots.",
+    "tr": "\"Bunu kazandım!\" diye gururla bağırıyor."
+   },
+   {
+    "nl": "In de bus terug vallen de meeste kinderen in slaap.",
+    "tr": "Dönüş otobüsünde çocukların çoğu uyuyakalıyor."
+   }
+  ]
+ },
+ {
+  "no": 73,
+  "baslik": "Kerst bij de buren",
+  "baslik_tr": "Komşularda Noel",
+  "seviye": 3,
+  "bolumler": [
+   49,
+   96
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "De buren, de familie De Vries, nodigen ons uit voor het kerstdiner.",
+    "tr": "Komşular, De Vries ailesi, bizi Noel yemeğine davet ediyor."
+   },
+   {
+    "nl": "Wij vieren geen kerst, maar we gaan graag.",
+    "tr": "Biz Noel kutlamıyoruz ama memnuniyetle gidiyoruz."
+   },
+   {
+    "nl": "Mama vraagt wat we mee moeten nemen.",
+    "tr": "Annem ne götürmemiz gerektiğini soruyor."
+   },
+   {
+    "nl": "\"Niets, jullie zijn onze gasten,\" zegt de buurvrouw.",
+    "tr": "\"Hiçbir şey, siz bizim misafirimizsiniz,\" diyor komşu kadın."
+   },
+   {
+    "nl": "Toch maakt mama een schaal met Turkse hapjes.",
+    "tr": "Yine de annem bir tabak Türk mezesi hazırlıyor."
+   },
+   {
+    "nl": "Bij de buren staat een grote kerstboom met lichtjes.",
+    "tr": "Komşularda ışıklarla süslü büyük bir Noel ağacı var."
+   },
+   {
+    "nl": "Onder de boom liggen cadeautjes.",
+    "tr": "Ağacın altında küçük hediyeler var."
+   },
+   {
+    "nl": "Er zijn ook cadeautjes voor Tim en Sara!",
+    "tr": "Tim ile Sara için de hediyeler var!"
+   },
+   {
+    "nl": "We eten gourmet: iedereen bakt zelf kleine stukjes vlees en groente.",
+    "tr": "Gourmet yiyoruz: herkes küçük et ve sebze parçalarını kendisi pişiriyor."
+   },
+   {
+    "nl": "Meneer De Vries zorgt ervoor dat er geen varkensvlees bij ons ligt.",
+    "tr": "Bay De Vries bizim tarafımızda domuz eti olmamasına dikkat ediyor."
+   },
+   {
+    "nl": "Dat vinden mama en papa heel attent.",
+    "tr": "Annem ile babam bunu çok düşünceli buluyor."
+   },
+   {
+    "nl": "De buren vinden de Turkse hapjes heerlijk.",
+    "tr": "Komşular Türk mezelerini çok beğeniyor."
+   },
+   {
+    "nl": "We praten over feesten in Turkije en in Nederland.",
+    "tr": "Türkiye'deki ve Hollanda'daki bayramlar hakkında konuşuyoruz."
+   },
+   {
+    "nl": "Ze willen graag een keer meevieren met het Suikerfeest.",
+    "tr": "Bir kez Şeker Bayramı'nı bizimle kutlamak istiyorlar."
+   },
+   {
+    "nl": "\"Dan nodigen wij jullie uit,\" zegt papa.",
+    "tr": "\"O zaman da biz sizi davet ederiz,\" diyor babam."
+   },
+   {
+    "nl": "Om elf uur lopen we moe en voldaan naar huis, maar het is maar tien meter.",
+    "tr": "Saat on birde yorgun ve memnun eve yürüyoruz; zaten sadece on metre."
+   }
+  ]
+ },
+ {
+  "no": 74,
+  "baslik": "Mama begint een eigen zaak",
+  "baslik_tr": "Annem kendi işini kuruyor",
+  "seviye": 4,
+  "bolumler": [
+   33,
+   89,
+   117
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Mama kan heel goed taarten bakken.",
+    "tr": "Annem çok iyi pasta yapıyor."
+   },
+   {
+    "nl": "Vrienden en buren vragen haar steeds vaker om een taart voor een feest.",
+    "tr": "Arkadaşlar ve komşular ondan parti için gittikçe daha sık pasta istiyor."
+   },
+   {
+    "nl": "Daarom wil ze een eigen bedrijfje beginnen.",
+    "tr": "Bu yüzden kendi küçük işini kurmak istiyor."
+   },
+   {
+    "nl": "Eerst schrijft ze zich in bij de Kamer van Koophandel.",
+    "tr": "Önce Ticaret Odası'na kaydoluyor."
+   },
+   {
+    "nl": "Ze krijgt een KvK-nummer en een btw-nummer.",
+    "tr": "Bir ticaret odası numarası ve bir KDV numarası alıyor."
+   },
+   {
+    "nl": "Bij de gemeente vraagt ze of ze thuis mag bakken voor klanten.",
+    "tr": "Belediyeye müşteriler için evde pasta yapıp yapamayacağını soruyor."
+   },
+   {
+    "nl": "Ze moet zich houden aan regels voor hygiëne.",
+    "tr": "Hijyen kurallarına uyması gerekiyor."
+   },
+   {
+    "nl": "Tim maakt een website met foto's van haar taarten.",
+    "tr": "Tim pastalarının fotoğraflarıyla bir web sitesi yapıyor."
+   },
+   {
+    "nl": "Sara bedenkt de naam: \"Mama's Zoete Zaak\".",
+    "tr": "Sara ismi buluyor: \"Annemin Tatlı Dükkânı\"."
+   },
+   {
+    "nl": "De eerste maand krijgt ze drie bestellingen.",
+    "tr": "İlk ay üç sipariş alıyor."
+   },
+   {
+    "nl": "De tweede maand zijn het er al twaalf.",
+    "tr": "İkinci ay sayı on ikiye çıkıyor."
+   },
+   {
+    "nl": "Soms bakt ze tot middernacht, en dan is ze uitgeput.",
+    "tr": "Bazen gece yarısına kadar pasta yapıyor, sonra da bitkin düşüyor."
+   },
+   {
+    "nl": "Papa helpt met de boekhouding en de belasting.",
+    "tr": "Babam muhasebe ve vergi işlerinde yardım ediyor."
+   },
+   {
+    "nl": "Na een jaar verdient mama genoeg om een kleine winkel te huren.",
+    "tr": "Bir yıl sonra annem küçük bir dükkân kiralayacak kadar kazanıyor."
+   },
+   {
+    "nl": "Op de opening komen alle buren en vrienden.",
+    "tr": "Açılışa bütün komşular ve arkadaşlar geliyor."
+   },
+   {
+    "nl": "\"Ik had nooit gedacht dat ik dit zou durven,\" zegt mama.",
+    "tr": "\"Buna cesaret edebileceğimi hiç düşünmezdim,\" diyor annem."
+   }
+  ]
+ },
+ {
+  "no": 75,
+  "baslik": "Oefennieuws: ov wordt duurder",
+  "baslik_tr": "Haber alıştırması: toplu taşıma pahalanıyor",
+  "seviye": 4,
+  "bolumler": [
+   28,
+   36,
+   112
+  ],
+  "kaynak": "Bu uygulama için yazıldı (haber dili alıştırması, gerçek bir haber değil).",
+  "cumleler": [
+   {
+    "nl": "Reizen met de trein, bus en tram wordt volgend jaar duurder.",
+    "tr": "Gelecek yıl trenle, otobüsle ve tramvayla yolculuk pahalanıyor."
+   },
+   {
+    "nl": "De prijzen stijgen gemiddeld met zes procent.",
+    "tr": "Fiyatlar ortalama yüzde altı artıyor."
+   },
+   {
+    "nl": "Dat hebben de vervoerders vandaag bekendgemaakt.",
+    "tr": "Bunu ulaşım şirketleri bugün açıkladı."
+   },
+   {
+    "nl": "Volgens de bedrijven komt dat door hogere kosten voor personeel en energie.",
+    "tr": "Şirketlere göre bunun nedeni personel ve enerji maliyetlerinin artması."
+   },
+   {
+    "nl": "Ook reizen er nog steeds minder mensen dan vroeger.",
+    "tr": "Ayrıca hâlâ eskisinden daha az insan yolculuk yapıyor."
+   },
+   {
+    "nl": "Reizigersorganisaties zijn boos.",
+    "tr": "Yolcu örgütleri kızgın."
+   },
+   {
+    "nl": "\"Het ov moet juist goedkoper worden, zodat mensen de auto laten staan,\" zeggen ze.",
+    "tr": "\"Toplu taşıma tam tersine ucuzlamalı ki insanlar arabayı bıraksın,\" diyorlar."
+   },
+   {
+    "nl": "Vooral studenten en mensen met een laag inkomen merken het.",
+    "tr": "Özellikle öğrenciler ve düşük gelirliler bunu hissedecek."
+   },
+   {
+    "nl": "Een retourtje Amsterdam-Utrecht kost straks bijna twintig euro.",
+    "tr": "Amsterdam-Utrecht gidiş dönüş yakında neredeyse yirmi euro olacak."
+   },
+   {
+    "nl": "Wie vaak reist, kan geld besparen met een abonnement.",
+    "tr": "Sık yolculuk yapanlar abonmanla para tasarruf edebilir."
+   },
+   {
+    "nl": "Ook reizen buiten de spits is goedkoper.",
+    "tr": "Yoğun saatler dışında yolculuk etmek de daha ucuz."
+   },
+   {
+    "nl": "De minister zegt dat ze met de vervoerders gaat praten.",
+    "tr": "Bakan ulaşım şirketleriyle görüşeceğini söylüyor."
+   },
+   {
+    "nl": "De nieuwe prijzen gaan in op één januari.",
+    "tr": "Yeni fiyatlar bir ocakta yürürlüğe giriyor."
+   }
+  ]
+ },
+ {
+  "no": 76,
+  "baslik": "Koorts in de nacht",
+  "baslik_tr": "Gece ateşi",
+  "seviye": 2,
+  "bolumler": [
+   31,
+   110,
+   143
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Het is twee uur 's nachts.",
+    "tr": "Saat gece ikiyi gösteriyor."
+   },
+   {
+    "nl": "Sara huilt in haar bed.",
+    "tr": "Sara yatağında ağlıyor."
+   },
+   {
+    "nl": "Papa staat op en voelt aan haar hoofd.",
+    "tr": "Babası kalkıyor ve alnına dokunuyor."
+   },
+   {
+    "nl": "\"Je bent heel warm,\" zegt hij.",
+    "tr": "\"Çok sıcaksın,\" diyor."
+   },
+   {
+    "nl": "Mama haalt de thermometer.",
+    "tr": "Annesi termometreyi getiriyor."
+   },
+   {
+    "nl": "Sara heeft bijna veertig graden koorts.",
+    "tr": "Sara'nın neredeyse kırk derece ateşi var."
+   },
+   {
+    "nl": "\"Moeten we naar het ziekenhuis?\" vraagt papa.",
+    "tr": "\"Hastaneye mi gitmeliyiz?\" diye soruyor babası."
+   },
+   {
+    "nl": "\"Nee, eerst bellen we de huisartsenpost,\" zegt mama.",
+    "tr": "\"Hayır, önce nöbetçi doktoru arayalım,\" diyor annesi."
+   },
+   {
+    "nl": "Een vriendelijke assistente neemt op.",
+    "tr": "Nazik bir asistan telefonu açıyor."
+   },
+   {
+    "nl": "Ze stelt veel vragen: drinkt Sara genoeg? Heeft ze pijn?",
+    "tr": "Çok soru soruyor: Sara yeterince içiyor mu? Ağrısı var mı?"
+   },
+   {
+    "nl": "\"Geef haar paracetamol en veel water,\" zegt de assistente.",
+    "tr": "\"Ona parasetamol ve bol su verin,\" diyor asistan."
+   },
+   {
+    "nl": "\"Als het morgen niet beter is, belt u de huisarts.\"",
+    "tr": "\"Yarın düzelmezse aile hekimini arayın.\""
+   },
+   {
+    "nl": "Mama geeft Sara een pilletje en een glas water.",
+    "tr": "Annesi Sara'ya bir hap ve bir bardak su veriyor."
+   },
+   {
+    "nl": "Papa leest een verhaaltje voor tot ze slaapt.",
+    "tr": "Babası o uyuyana kadar bir hikâye okuyor."
+   },
+   {
+    "nl": "'s Ochtends is de koorts gezakt.",
+    "tr": "Sabah ateş düşmüş."
+   },
+   {
+    "nl": "Sara blijft thuis en kijkt de hele dag tekenfilms.",
+    "tr": "Sara evde kalıyor ve bütün gün çizgi film izliyor."
+   },
+   {
+    "nl": "\"Ziek zijn is eigenlijk best leuk,\" zegt ze.",
+    "tr": "\"Hasta olmak aslında epey güzel,\" diyor."
+   }
+  ]
+ },
+ {
+  "no": 77,
+  "baslik": "Sneeuw!",
+  "baslik_tr": "Kar!",
+  "seviye": 1,
+  "bolumler": [
+   26,
+   124,
+   140
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Tim kijkt uit het raam.",
+    "tr": "Tim pencereden bakıyor."
+   },
+   {
+    "nl": "Alles is wit!",
+    "tr": "Her yer bembeyaz!"
+   },
+   {
+    "nl": "Het heeft de hele nacht gesneeuwd.",
+    "tr": "Bütün gece kar yağmış."
+   },
+   {
+    "nl": "Tim trekt snel zijn laarzen en handschoenen aan.",
+    "tr": "Tim hemen botlarını ve eldivenlerini giyiyor."
+   },
+   {
+    "nl": "Sara wil ook mee.",
+    "tr": "Sara da gelmek istiyor."
+   },
+   {
+    "nl": "Samen maken ze een grote sneeuwpop in de tuin.",
+    "tr": "Birlikte bahçede büyük bir kardan adam yapıyorlar."
+   },
+   {
+    "nl": "De sneeuwpop krijgt een wortel als neus.",
+    "tr": "Kardan adamın burnu havuç oluyor."
+   },
+   {
+    "nl": "Papa doet de oude sjaal van opa om zijn nek.",
+    "tr": "Babası dedenin eski atkısını onun boynuna doluyor."
+   },
+   {
+    "nl": "Dan gooit Tim een sneeuwbal naar papa.",
+    "tr": "Sonra Tim babasına bir kartopu atıyor."
+   },
+   {
+    "nl": "Raak! Papa lacht en gooit er een terug.",
+    "tr": "Tam isabet! Babası gülüyor ve bir tane geri atıyor."
+   },
+   {
+    "nl": "Na een uur zijn hun handen ijskoud.",
+    "tr": "Bir saat sonra elleri buz gibi oluyor."
+   },
+   {
+    "nl": "Binnen maakt mama warme chocolademelk.",
+    "tr": "İçeride annesi sıcak çikolata yapıyor."
+   },
+   {
+    "nl": "\"Gaan we morgen sleeën?\" vraagt Sara.",
+    "tr": "\"Yarın kızakla kayacak mıyız?\" diye soruyor Sara."
+   },
+   {
+    "nl": "\"Als de sneeuw blijft liggen,\" zegt papa.",
+    "tr": "\"Kar erimezse,\" diyor babası."
+   },
+   {
+    "nl": "Maar de volgende dag regent het.",
+    "tr": "Ama ertesi gün yağmur yağıyor."
+   },
+   {
+    "nl": "De sneeuwpop is een klein, nat hoopje geworden.",
+    "tr": "Kardan adam küçük, ıslak bir yığın olmuş."
+   },
+   {
+    "nl": "Alleen de wortel en de sjaal liggen nog in het gras.",
+    "tr": "Sadece havuç ve atkı hâlâ çimenlerde duruyor."
+   }
+  ]
+ },
+ {
+  "no": 78,
+  "baslik": "Iftar met collega's",
+  "baslik_tr": "İş arkadaşlarıyla iftar",
+  "seviye": 3,
+  "bolumler": [
+   33,
+   49,
+   117
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Het is ramadan, en papa vast al twee weken.",
+    "tr": "Ramazan ve babam iki haftadır oruç tutuyor."
+   },
+   {
+    "nl": "Zijn collega's vinden het knap.",
+    "tr": "İş arkadaşları bunu takdire değer buluyor."
+   },
+   {
+    "nl": "\"Hoe houd je dat vol, de hele dag zonder eten en drinken?\" vraagt Mark.",
+    "tr": "\"Bütün gün yemeden içmeden nasıl dayanıyorsun?\" diye soruyor Mark."
+   },
+   {
+    "nl": "\"Na een paar dagen went je lichaam eraan,\" zegt papa.",
+    "tr": "\"Birkaç gün sonra vücudun alışıyor,\" diyor babam."
+   },
+   {
+    "nl": "\"Alleen 's middags word ik soms een beetje moe.\"",
+    "tr": "\"Sadece öğleden sonra bazen biraz yoruluyorum.\""
+   },
+   {
+    "nl": "Dan heeft papa een idee.",
+    "tr": "Sonra babamın aklına bir fikir geliyor."
+   },
+   {
+    "nl": "\"Willen jullie vrijdag bij ons komen eten? Dan breken we samen het vasten.\"",
+    "tr": "\"Cuma bize yemeğe gelmek ister misiniz? Orucu birlikte açarız.\""
+   },
+   {
+    "nl": "Vrijdagavond komen er vijf collega's.",
+    "tr": "Cuma akşamı beş iş arkadaşı geliyor."
+   },
+   {
+    "nl": "Mama heeft de hele dag gekookt: linzensoep, börek en dolma.",
+    "tr": "Annem bütün gün yemek yapmış: mercimek çorbası, börek ve dolma."
+   },
+   {
+    "nl": "Iedereen wacht tot de zon ondergaat.",
+    "tr": "Herkes güneşin batmasını bekliyor."
+   },
+   {
+    "nl": "Papa eet eerst een dadel en drinkt een glas water.",
+    "tr": "Babam önce bir hurma yiyor ve bir bardak su içiyor."
+   },
+   {
+    "nl": "\"Eet smakelijk!\" zegt hij dan.",
+    "tr": "Sonra \"Afiyet olsun!\" diyor."
+   },
+   {
+    "nl": "De collega's proeven alles.",
+    "tr": "İş arkadaşları her şeyin tadına bakıyor."
+   },
+   {
+    "nl": "\"Deze soep is heerlijk,\" zegt Mark. \"Mag ik het recept?\"",
+    "tr": "\"Bu çorba harika,\" diyor Mark. \"Tarifini alabilir miyim?\""
+   },
+   {
+    "nl": "Na het eten drinken ze Turkse thee en praten ze tot laat.",
+    "tr": "Yemekten sonra Türk çayı içiyorlar ve geç saate kadar sohbet ediyorlar."
+   },
+   {
+    "nl": "Op maandag zegt Mark: \"Volgend jaar wil ik één dag meedoen met vasten.\"",
+    "tr": "Pazartesi Mark diyor ki: \"Gelecek yıl bir gün ben de oruç tutmak istiyorum.\""
+   }
+  ]
+ },
+ {
+  "no": 79,
+  "baslik": "Een Nederlandse verjaardag",
+  "baslik_tr": "Hollanda usulü doğum günü",
+  "seviye": 3,
+  "bolumler": [
+   49,
+   104,
+   141
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "De buurman wordt vijftig en papa en mama zijn uitgenodigd.",
+    "tr": "Komşu elli yaşına giriyor ve annemle babam davetli."
+   },
+   {
+    "nl": "Ze weten niet goed wat ze moeten verwachten.",
+    "tr": "Ne bekleyeceklerini tam bilmiyorlar."
+   },
+   {
+    "nl": "Als ze binnenkomen, zitten alle gasten in een grote kring.",
+    "tr": "İçeri girdiklerinde bütün misafirler büyük bir halka hâlinde oturuyor."
+   },
+   {
+    "nl": "Papa geeft iedereen een hand en zegt: \"Gefeliciteerd!\"",
+    "tr": "Babam herkesle tokalaşıp \"Tebrikler!\" diyor."
+   },
+   {
+    "nl": "\"Waarom feliciteer je mij? Ik ben niet jarig,\" zegt een oude man.",
+    "tr": "\"Beni neden tebrik ediyorsun? Doğum günü benim değil,\" diyor yaşlı bir adam."
+   },
+   {
+    "nl": "De buurvrouw legt uit dat je in Nederland ook de familie feliciteert.",
+    "tr": "Komşu kadın Hollanda'da aileyi de tebrik ettiğini açıklıyor."
+   },
+   {
+    "nl": "Ze krijgen koffie met één stukje taart.",
+    "tr": "Bir dilim pastayla kahve ikram ediliyor."
+   },
+   {
+    "nl": "Daarna komen er bitterballen en kaasblokjes.",
+    "tr": "Sonra bitterballen ve küp peynirler geliyor."
+   },
+   {
+    "nl": "De gasten praten over het weer, de file en de vakantie.",
+    "tr": "Misafirler havadan, trafikten ve tatilden konuşuyor."
+   },
+   {
+    "nl": "Mama vertelt over hun vakantie in Turkije.",
+    "tr": "Annem Türkiye'deki tatillerini anlatıyor."
+   },
+   {
+    "nl": "Iedereen luistert en stelt vragen.",
+    "tr": "Herkes dinliyor ve sorular soruyor."
+   },
+   {
+    "nl": "Om tien uur staan de eerste gasten op.",
+    "tr": "Saat onda ilk misafirler kalkıyor."
+   },
+   {
+    "nl": "\"Wat gaan ze vroeg naar huis,\" fluistert papa.",
+    "tr": "\"Ne kadar erken eve gidiyorlar,\" diye fısıldıyor babam."
+   },
+   {
+    "nl": "\"Morgen moeten ze werken,\" zegt mama.",
+    "tr": "\"Yarın çalışmaları gerekiyor,\" diyor annem."
+   },
+   {
+    "nl": "Thuis zegt papa: \"Het was anders dan bij ons, maar wel gezellig.\"",
+    "tr": "Evde babam diyor ki: \"Bizdekinden farklıydı ama yine de keyifliydi.\""
+   }
+  ]
+ },
+ {
+  "no": 80,
+  "baslik": "Oefennieuws: tekort aan woningen",
+  "baslik_tr": "Haber alıştırması: konut sıkıntısı",
+  "seviye": 4,
+  "bolumler": [
+   43,
+   112,
+   129
+  ],
+  "kaynak": "Bu uygulama için yazıldı (haber dili alıştırması, gerçek bir haber değil).",
+  "cumleler": [
+   {
+    "nl": "In Nederland zijn te weinig woningen.",
+    "tr": "Hollanda'da çok az konut var."
+   },
+   {
+    "nl": "Volgens het ministerie is er een tekort van ongeveer vierhonderdduizend huizen.",
+    "tr": "Bakanlığa göre yaklaşık dört yüz bin evlik bir açık var."
+   },
+   {
+    "nl": "Vooral jongeren en starters hebben het moeilijk.",
+    "tr": "Özellikle gençler ve ilk kez ev alacaklar zorlanıyor."
+   },
+   {
+    "nl": "Op een sociale huurwoning moet je in sommige steden meer dan tien jaar wachten.",
+    "tr": "Bazı şehirlerde sosyal kiralık konut için on yıldan fazla beklemek gerekiyor."
+   },
+   {
+    "nl": "Ook de prijzen van koophuizen zijn het afgelopen jaar weer gestegen.",
+    "tr": "Satılık evlerin fiyatları da geçen yıl yine arttı."
+   },
+   {
+    "nl": "Veel jongeren wonen daardoor langer bij hun ouders.",
+    "tr": "Bu yüzden birçok genç ailesinin yanında daha uzun kalıyor."
+   },
+   {
+    "nl": "Het kabinet wil elk jaar honderdduizend nieuwe woningen bouwen.",
+    "tr": "Hükümet her yıl yüz bin yeni konut inşa etmek istiyor."
+   },
+   {
+    "nl": "Maar dat lukt nog niet.",
+    "tr": "Ama bu henüz başarılamıyor."
+   },
+   {
+    "nl": "Bouwbedrijven zeggen dat er te weinig personeel en te weinig grond is.",
+    "tr": "İnşaat şirketleri çok az personel ve çok az arsa olduğunu söylüyor."
+   },
+   {
+    "nl": "Ook duren de procedures bij gemeenten lang.",
+    "tr": "Belediyelerdeki işlemler de uzun sürüyor."
+   },
+   {
+    "nl": "Sommige gemeenten bouwen nu tijdelijke woningen, zoals flexwoningen.",
+    "tr": "Bazı belediyeler şimdi esnek konutlar gibi geçici evler yapıyor."
+   },
+   {
+    "nl": "Die kunnen snel worden geplaatst en later weer worden verhuisd.",
+    "tr": "Bunlar hızla kurulabiliyor ve sonra başka yere taşınabiliyor."
+   },
+   {
+    "nl": "Een woordvoerder van de huurdersvereniging is kritisch.",
+    "tr": "Kiracılar derneğinin bir sözcüsü eleştirel."
+   },
+   {
+    "nl": "\"Er moeten vooral meer betaalbare huizen komen,\" zegt hij.",
+    "tr": "\"Özellikle daha fazla uygun fiyatlı ev yapılmalı,\" diyor."
+   },
+   {
+    "nl": "De minister presenteert volgende maand een nieuw plan.",
+    "tr": "Bakan gelecek ay yeni bir plan sunacak."
+   }
+  ]
+ },
+ {
+  "no": 81,
+  "baslik": "De wifi doet het niet",
+  "baslik_tr": "İnternet çalışmıyor",
+  "seviye": 2,
+  "bolumler": [
+   147
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Het is zondagavond en de wifi doet het niet.",
+    "tr": "Pazar akşamı ve internet çalışmıyor."
+   },
+   {
+    "nl": "Tim kan zijn spelletje niet spelen.",
+    "tr": "Tim oyununu oynayamıyor."
+   },
+   {
+    "nl": "Sara kan haar serie niet kijken.",
+    "tr": "Sara dizisini izleyemiyor."
+   },
+   {
+    "nl": "\"Papa, doe er iets aan!\" roepen ze.",
+    "tr": "\"Baba, bir şey yap!\" diye bağırıyorlar."
+   },
+   {
+    "nl": "Papa zet de router uit en weer aan.",
+    "tr": "Babası modemi kapatıp yeniden açıyor."
+   },
+   {
+    "nl": "Er gebeurt niks; alle lampjes blijven rood.",
+    "tr": "Hiçbir şey olmuyor; bütün ışıklar kırmızı kalıyor."
+   },
+   {
+    "nl": "Hij belt de klantenservice.",
+    "tr": "Müşteri hizmetlerini arıyor."
+   },
+   {
+    "nl": "Een stem zegt: \"Er is een storing in uw regio.\"",
+    "tr": "Bir ses diyor ki: \"Bölgenizde bir arıza var.\""
+   },
+   {
+    "nl": "\"Morgen is het waarschijnlijk opgelost.\"",
+    "tr": "\"Muhtemelen yarın çözülmüş olacak.\""
+   },
+   {
+    "nl": "De kinderen zuchten diep.",
+    "tr": "Çocuklar derin bir iç çekiyor."
+   },
+   {
+    "nl": "Dan haalt mama een oud bordspel uit de kast.",
+    "tr": "Sonra annesi dolaptan eski bir kutu oyunu çıkarıyor."
+   },
+   {
+    "nl": "Eerst willen de kinderen niet meedoen.",
+    "tr": "Önce çocuklar katılmak istemiyor."
+   },
+   {
+    "nl": "Maar na tien minuten lachen ze hard.",
+    "tr": "Ama on dakika sonra kahkahalarla gülüyorlar."
+   },
+   {
+    "nl": "Papa verliest drie keer achter elkaar.",
+    "tr": "Babası üç kez üst üste kaybediyor."
+   },
+   {
+    "nl": "Om tien uur gaan de lampjes van de router weer groen branden.",
+    "tr": "Saat onda modemin ışıkları yeniden yeşil yanıyor."
+   },
+   {
+    "nl": "\"Nog één spelletje!\" roept Tim.",
+    "tr": "\"Bir oyun daha!\" diye bağırıyor Tim."
+   },
+   {
+    "nl": "Niemand kijkt meer naar zijn telefoon.",
+    "tr": "Artık kimse telefonuna bakmıyor."
+   }
+  ]
+ },
+ {
+  "no": 82,
+  "baslik": "Opa vertelt over het dorp",
+  "baslik_tr": "Dede köyü anlatıyor",
+  "seviye": 3,
+  "bolumler": [
+   145
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Opa is op bezoek uit Turkije.",
+    "tr": "Dede Türkiye'den ziyarete gelmiş."
+   },
+   {
+    "nl": "Na het eten vraagt Sara: \"Opa, hoe was het vroeger in het dorp?\"",
+    "tr": "Yemekten sonra Sara soruyor: \"Dede, eskiden köyde nasıldı?\""
+   },
+   {
+    "nl": "Opa denkt even na en begint te vertellen.",
+    "tr": "Dede biraz düşünüyor ve anlatmaya başlıyor."
+   },
+   {
+    "nl": "\"We hadden geen elektriciteit en geen stromend water.\"",
+    "tr": "\"Elektriğimiz ve musluk suyumuz yoktu.\""
+   },
+   {
+    "nl": "\"Elke ochtend haalde ik water bij de bron.\"",
+    "tr": "\"Her sabah çeşmeden su taşırdım.\""
+   },
+   {
+    "nl": "\"Daarna bracht ik de koeien naar het veld.\"",
+    "tr": "\"Sonra inekleri tarlaya götürürdüm.\""
+   },
+   {
+    "nl": "\"School was ver weg; we liepen een uur, ook in de sneeuw.\"",
+    "tr": "\"Okul uzaktı; karda bile bir saat yürürdük.\""
+   },
+   {
+    "nl": "\"Schoenen had ik niet altijd.\"",
+    "tr": "\"Her zaman ayakkabım olmazdı.\""
+   },
+   {
+    "nl": "\"Hadden jullie dan geen speelgoed?\" vraagt Tim.",
+    "tr": "\"O zaman oyuncağınız yok muydu?\" diye soruyor Tim."
+   },
+   {
+    "nl": "\"We maakten zelf een bal van oude kleren,\" lacht opa.",
+    "tr": "\"Eski kıyafetlerden kendimiz top yapardık,\" diye gülüyor dede."
+   },
+   {
+    "nl": "\"En 's avonds zaten alle buren samen bij het vuur.\"",
+    "tr": "\"Akşamları da bütün komşular ateşin başında otururdu.\""
+   },
+   {
+    "nl": "\"De ouderen vertelden verhalen tot laat in de nacht.\"",
+    "tr": "\"Yaşlılar gecenin geç saatlerine kadar hikâye anlatırdı.\""
+   },
+   {
+    "nl": "\"Was het moeilijk?\" vraagt Sara.",
+    "tr": "\"Zor muydu?\" diye soruyor Sara."
+   },
+   {
+    "nl": "\"Het was zwaar, maar we waren nooit eenzaam,\" zegt opa.",
+    "tr": "\"Ağırdı ama hiç yalnız değildik,\" diyor dede."
+   },
+   {
+    "nl": "Tim legt zijn telefoon weg.",
+    "tr": "Tim telefonunu bir kenara koyuyor."
+   },
+   {
+    "nl": "\"Vertel nog een verhaal, opa!\"",
+    "tr": "\"Bir hikâye daha anlat, dede!\""
+   }
+  ]
+ },
+ {
+  "no": 83,
+  "baslik": "De opruimdag",
+  "baslik_tr": "Temizlik günü",
+  "seviye": 2,
+  "bolumler": [
+   148
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Op zaterdag is er een opruimdag in de buurt.",
+    "tr": "Cumartesi mahallede bir temizlik günü var."
+   },
+   {
+    "nl": "Tim en Sara doen mee met papa.",
+    "tr": "Tim ve Sara babalarıyla katılıyor."
+   },
+   {
+    "nl": "Ze krijgen handschoenen, een grijper en een vuilniszak.",
+    "tr": "Eldiven, bir tutucu ve bir çöp torbası alıyorlar."
+   },
+   {
+    "nl": "In het park ligt veel afval.",
+    "tr": "Parkta çok çöp var."
+   },
+   {
+    "nl": "Sara vindt blikjes, flesjes en chipszakjes.",
+    "tr": "Sara kutular, şişeler ve cips paketleri buluyor."
+   },
+   {
+    "nl": "Tim vindt zelfs een oude fietsband in de sloot.",
+    "tr": "Tim hendekte eski bir bisiklet lastiği bile buluyor."
+   },
+   {
+    "nl": "\"Waarom gooien mensen dit zomaar weg?\" vraagt Sara.",
+    "tr": "\"İnsanlar bunu neden öylece atıyor?\" diye soruyor Sara."
+   },
+   {
+    "nl": "\"Sommige mensen denken niet na,\" zegt papa.",
+    "tr": "\"Bazı insanlar düşünmüyor,\" diyor babası."
+   },
+   {
+    "nl": "Een eend zwemt langs met plastic om zijn poot.",
+    "tr": "Ayağına plastik dolanmış bir ördek yüzerek geçiyor."
+   },
+   {
+    "nl": "Papa haalt het plastic voorzichtig weg.",
+    "tr": "Babası plastiği dikkatlice çıkarıyor."
+   },
+   {
+    "nl": "De eend kwaakt en zwemt snel verder.",
+    "tr": "Ördek vaklıyor ve hızla yüzmeye devam ediyor."
+   },
+   {
+    "nl": "Na twee uur hebben ze vijf volle zakken.",
+    "tr": "İki saat sonra beş dolu torbaları var."
+   },
+   {
+    "nl": "Een vrouw van de gemeente bedankt alle kinderen.",
+    "tr": "Belediyeden bir kadın bütün çocuklara teşekkür ediyor."
+   },
+   {
+    "nl": "Iedereen krijgt een ijsje.",
+    "tr": "Herkes bir dondurma alıyor."
+   },
+   {
+    "nl": "Thuis zegt Tim: \"Ik gooi nooit meer iets op straat.\"",
+    "tr": "Evde Tim diyor ki: \"Artık asla sokağa bir şey atmayacağım.\""
+   }
+  ]
+ },
+ {
+  "no": 84,
+  "baslik": "Mama en de taalcursus",
+  "baslik_tr": "Annem ve dil kursu",
+  "seviye": 3,
+  "bolumler": [
+   48,
+   149
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Mama zit al een jaar op een taalcursus.",
+    "tr": "Annem bir yıldır dil kursuna gidiyor."
+   },
+   {
+    "nl": "In het begin vond ze het heel moeilijk.",
+    "tr": "Başta çok zor buluyordu."
+   },
+   {
+    "nl": "Ze durfde in de winkel niets te zeggen.",
+    "tr": "Dükkânda bir şey söylemeye cesaret edemiyordu."
+   },
+   {
+    "nl": "Als iemand iets vroeg, keek ze naar papa.",
+    "tr": "Biri bir şey sorunca babama bakardı."
+   },
+   {
+    "nl": "Maar ze bleef elke dag oefenen.",
+    "tr": "Ama her gün çalışmaya devam etti."
+   },
+   {
+    "nl": "Ze luisterde naar de radio terwijl ze kookte.",
+    "tr": "Yemek yaparken radyo dinledi."
+   },
+   {
+    "nl": "Ze praatte met de buurvrouw, ook al maakte ze fouten.",
+    "tr": "Hata yapsa da komşu kadınla konuştu."
+   },
+   {
+    "nl": "Soms schaamde ze zich, maar ze gaf niet op.",
+    "tr": "Bazen utandı ama pes etmedi."
+   },
+   {
+    "nl": "Vorige week deed ze examen.",
+    "tr": "Geçen hafta sınava girdi."
+   },
+   {
+    "nl": "Ze was zo zenuwachtig dat ze niet kon slapen.",
+    "tr": "O kadar heyecanlıydı ki uyuyamadı."
+   },
+   {
+    "nl": "Vandaag komt er een brief.",
+    "tr": "Bugün bir mektup geliyor."
+   },
+   {
+    "nl": "Mama maakt hem langzaam open.",
+    "tr": "Annem onu yavaşça açıyor."
+   },
+   {
+    "nl": "Dan begint ze te huilen.",
+    "tr": "Sonra ağlamaya başlıyor."
+   },
+   {
+    "nl": "\"Wat is er, mama?\" vraagt Sara geschrokken.",
+    "tr": "\"Ne oldu anne?\" diye soruyor Sara korkuyla."
+   },
+   {
+    "nl": "\"Ik ben geslaagd!\" roept mama. \"Het zijn tranen van geluk!\"",
+    "tr": "\"Geçtim!\" diye bağırıyor annem. \"Bunlar mutluluk gözyaşları!\""
+   },
+   {
+    "nl": "Papa is zo trots dat hij taart gaat halen.",
+    "tr": "Babam o kadar gururlu ki pasta almaya gidiyor."
+   },
+   {
+    "nl": "'s Avonds belt mama haar zus in Turkije, maar ze vertelt het eerst in het Nederlands.",
+    "tr": "Akşam annem Türkiye'deki kız kardeşini arıyor ama önce Hollandaca anlatıyor."
+   }
+  ]
+ },
+ {
+  "no": 85,
+  "baslik": "Oefennieuws: meer mensen werken thuis",
+  "baslik_tr": "Haber alıştırması: daha çok insan evden çalışıyor",
+  "seviye": 4,
+  "bolumler": [
+   117,
+   147
+  ],
+  "kaynak": "Bu uygulama için yazıldı (haber dili alıştırması, gerçek bir haber değil).",
+  "cumleler": [
+   {
+    "nl": "Steeds meer Nederlanders werken een deel van de week thuis.",
+    "tr": "Giderek daha fazla Hollandalı haftanın bir kısmında evden çalışıyor."
+   },
+   {
+    "nl": "Dat blijkt uit nieuw onderzoek van het Centraal Bureau voor de Statistiek.",
+    "tr": "Bu, Merkezi İstatistik Bürosu'nun yeni bir araştırmasından anlaşılıyor."
+   },
+   {
+    "nl": "Bijna de helft van de werknemers werkt minstens één dag per week thuis.",
+    "tr": "Çalışanların neredeyse yarısı haftada en az bir gün evden çalışıyor."
+   },
+   {
+    "nl": "Vooral mensen met een kantoorbaan doen dat.",
+    "tr": "Bunu özellikle ofis işi olanlar yapıyor."
+   },
+   {
+    "nl": "Ze zeggen dat ze minder tijd in de file staan.",
+    "tr": "Trafikte daha az zaman geçirdiklerini söylüyorlar."
+   },
+   {
+    "nl": "Ook kunnen ze werk en gezin makkelijker combineren.",
+    "tr": "Ayrıca iş ve aileyi daha kolay birleştirebiliyorlar."
+   },
+   {
+    "nl": "Toch zijn er ook nadelen.",
+    "tr": "Yine de dezavantajlar da var."
+   },
+   {
+    "nl": "Sommige werknemers voelen zich eenzaam.",
+    "tr": "Bazı çalışanlar kendini yalnız hissediyor."
+   },
+   {
+    "nl": "Ze missen het contact met hun collega's.",
+    "tr": "İş arkadaşlarıyla teması özlüyorlar."
+   },
+   {
+    "nl": "Ook vinden sommige bazen het lastig om hun team te leiden.",
+    "tr": "Bazı patronlar da ekiplerini yönetmeyi zor buluyor."
+   },
+   {
+    "nl": "Een aantal bedrijven wil daarom dat mensen weer vaker naar kantoor komen.",
+    "tr": "Bu yüzden bazı şirketler insanların yeniden daha sık ofise gelmesini istiyor."
+   },
+   {
+    "nl": "Vakbonden zeggen dat werknemers zelf moeten kunnen kiezen.",
+    "tr": "Sendikalar çalışanların kendilerinin seçebilmesi gerektiğini söylüyor."
+   },
+   {
+    "nl": "De onderzoekers verwachten dat thuiswerken blijft.",
+    "tr": "Araştırmacılar evden çalışmanın kalıcı olacağını bekliyor."
+   },
+   {
+    "nl": "\"Een mix van thuis en kantoor wordt normaal,\" zegt een van hen.",
+    "tr": "\"Ev ve ofis karışımı normal hâle gelecek,\" diyor içlerinden biri."
+   }
+  ]
+ },
+ {
+  "no": 86,
+  "baslik": "Opa in het ziekenhuis",
+  "baslik_tr": "Dede hastanede",
+  "seviye": 2,
+  "bolumler": [
+   150
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Opa ligt sinds zondag in het ziekenhuis.",
+    "tr": "Dede pazardan beri hastanede yatıyor."
+   },
+   {
+    "nl": "Hij is gevallen en heeft zijn heup gebroken.",
+    "tr": "Düşmüş ve kalçasını kırmış."
+   },
+   {
+    "nl": "Op woensdag gaan Tim en Sara met mama op bezoek.",
+    "tr": "Çarşamba Tim ve Sara anneleriyle ziyarete gidiyor."
+   },
+   {
+    "nl": "Sara heeft een tekening gemaakt.",
+    "tr": "Sara bir resim yapmış."
+   },
+   {
+    "nl": "Tim neemt een zak druiven mee.",
+    "tr": "Tim bir torba üzüm götürüyor."
+   },
+   {
+    "nl": "In de lift is het heel stil.",
+    "tr": "Asansörde her yer çok sessiz."
+   },
+   {
+    "nl": "Opa ligt op kamer twaalf, bij het raam.",
+    "tr": "Dede on iki numaralı odada, pencerenin yanında yatıyor."
+   },
+   {
+    "nl": "Hij ziet er moe uit, maar hij lacht.",
+    "tr": "Yorgun görünüyor ama gülüyor."
+   },
+   {
+    "nl": "\"Daar zijn mijn kleinkinderen!\" zegt hij.",
+    "tr": "\"İşte torunlarım!\" diyor."
+   },
+   {
+    "nl": "Sara geeft hem de tekening: opa op een fiets.",
+    "tr": "Sara ona resmi veriyor: bisiklet süren dede."
+   },
+   {
+    "nl": "\"Over een paar maanden fiets ik weer,\" belooft opa.",
+    "tr": "\"Birkaç ay sonra yine bisiklete bineceğim,\" diye söz veriyor dede."
+   },
+   {
+    "nl": "Een verpleegkundige komt binnen met medicijnen.",
+    "tr": "Bir hemşire ilaçlarla içeri giriyor."
+   },
+   {
+    "nl": "\"Uw opa is een sterke man,\" zegt ze tegen Tim.",
+    "tr": "\"Dedeniz güçlü bir adam,\" diyor Tim'e."
+   },
+   {
+    "nl": "Na een uur is opa moe en gaan ze naar huis.",
+    "tr": "Bir saat sonra dede yoruluyor ve onlar eve gidiyor."
+   },
+   {
+    "nl": "De tekening hangt nu boven zijn bed.",
+    "tr": "Resim şimdi yatağının üstünde asılı."
+   }
+  ]
+ },
+ {
+  "no": 87,
+  "baslik": "Het verkeerde pakket",
+  "baslik_tr": "Yanlış paket",
+  "seviye": 2,
+  "bolumler": [
+   151
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Er wordt aangebeld.",
+    "tr": "Zil çalıyor."
+   },
+   {
+    "nl": "Papa doet open; het is de bezorger met een groot pakket.",
+    "tr": "Babam açıyor; büyük bir paketle kurye gelmiş."
+   },
+   {
+    "nl": "\"Ik heb niets besteld,\" zegt papa.",
+    "tr": "\"Ben bir şey sipariş etmedim,\" diyor babam."
+   },
+   {
+    "nl": "Maar zijn naam staat erop, dus hij neemt het aan.",
+    "tr": "Ama üzerinde onun adı yazıyor, o yüzden teslim alıyor."
+   },
+   {
+    "nl": "De kinderen zijn heel nieuwsgierig.",
+    "tr": "Çocuklar çok meraklı."
+   },
+   {
+    "nl": "Tim maakt het pakket open.",
+    "tr": "Tim paketi açıyor."
+   },
+   {
+    "nl": "Er zit een enorme roze eenhoorn in!",
+    "tr": "İçinde kocaman pembe bir tek boynuzlu at var!"
+   },
+   {
+    "nl": "Sara gilt van blijdschap.",
+    "tr": "Sara sevinçten çığlık atıyor."
+   },
+   {
+    "nl": "Papa kijkt nog eens naar het adres.",
+    "tr": "Babam adrese bir kez daha bakıyor."
+   },
+   {
+    "nl": "Het is nummer veertien, niet nummer vier.",
+    "tr": "Numara on dört, dört değil."
+   },
+   {
+    "nl": "Het pakket is voor de buurvrouw verderop in de straat.",
+    "tr": "Paket sokağın ilerisindeki komşu kadın için."
+   },
+   {
+    "nl": "Sara is teleurgesteld, maar ze helpt toch met terugbrengen.",
+    "tr": "Sara hayal kırıklığına uğruyor ama geri götürmeye yine de yardım ediyor."
+   },
+   {
+    "nl": "De buurvrouw is erg blij: het is een cadeau voor haar dochter.",
+    "tr": "Komşu kadın çok seviniyor: kızına bir hediyeymiş."
+   },
+   {
+    "nl": "Als dank krijgt Sara een zakje snoep.",
+    "tr": "Teşekkür olarak Sara bir paket şeker alıyor."
+   },
+   {
+    "nl": "\"Een eenhoorn is toch niks voor mij,\" zegt ze op weg naar huis.",
+    "tr": "\"Tek boynuzlu at zaten bana göre değil,\" diyor eve dönerken."
+   }
+  ]
+ },
+ {
+  "no": 88,
+  "baslik": "Mama leert autorijden",
+  "baslik_tr": "Annem araba kullanmayı öğreniyor",
+  "seviye": 3,
+  "bolumler": [
+   152
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Mama wil haar rijbewijs halen.",
+    "tr": "Annem ehliyet almak istiyor."
+   },
+   {
+    "nl": "In Turkije heeft ze nooit gereden.",
+    "tr": "Türkiye'de hiç araba kullanmamış."
+   },
+   {
+    "nl": "Elke dinsdag heeft ze les van een instructeur.",
+    "tr": "Her salı bir eğitmenden ders alıyor."
+   },
+   {
+    "nl": "De eerste les was spannend.",
+    "tr": "İlk ders heyecanlıydı."
+   },
+   {
+    "nl": "Ze vergat de handrem en de auto sprong naar voren.",
+    "tr": "El frenini unuttu ve araba öne zıpladı."
+   },
+   {
+    "nl": "De instructeur bleef rustig.",
+    "tr": "Eğitmen sakin kaldı."
+   },
+   {
+    "nl": "\"Iedereen begint zo,\" zei hij.",
+    "tr": "\"Herkes böyle başlar,\" dedi."
+   },
+   {
+    "nl": "Rotondes vond ze het moeilijkst.",
+    "tr": "En zor bulduğu şey göbekli kavşaklardı."
+   },
+   {
+    "nl": "Wie heeft er voorrang? Waar moet je kijken?",
+    "tr": "Kimin önceliği var? Nereye bakmalısın?"
+   },
+   {
+    "nl": "Thuis oefende ze met speelgoedauto's op tafel.",
+    "tr": "Evde masanın üzerinde oyuncak arabalarla çalıştı."
+   },
+   {
+    "nl": "Tim speelde de fietser die van rechts kwam.",
+    "tr": "Tim sağdan gelen bisikletliyi oynadı."
+   },
+   {
+    "nl": "Na dertig lessen mag ze examen doen.",
+    "tr": "Otuz dersten sonra sınava girebiliyor."
+   },
+   {
+    "nl": "Ze is zenuwachtig, maar ze rijdt rustig en voorzichtig.",
+    "tr": "Heyecanlı ama sakin ve dikkatli sürüyor."
+   },
+   {
+    "nl": "Bij het inparkeren raakt ze bijna een paaltje.",
+    "tr": "Park ederken neredeyse bir direğe çarpıyor."
+   },
+   {
+    "nl": "Toch zegt de examinator aan het eind: \"Gefeliciteerd, u bent geslaagd.\"",
+    "tr": "Yine de sonunda sınav görevlisi diyor ki: \"Tebrikler, geçtiniz.\""
+   },
+   {
+    "nl": "Die avond rijdt mama de hele familie naar het restaurant.",
+    "tr": "O akşam annem bütün aileyi restorana arabayla götürüyor."
+   }
+  ]
+ },
+ {
+  "no": 89,
+  "baslik": "Samen koken met oma",
+  "baslik_tr": "Babaanneyle birlikte yemek",
+  "seviye": 2,
+  "bolumler": [
+   153
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Oma komt logeren en wil dolma maken.",
+    "tr": "Babaanne kalmaya geliyor ve dolma yapmak istiyor."
+   },
+   {
+    "nl": "Sara mag helpen.",
+    "tr": "Sara yardım edebiliyor."
+   },
+   {
+    "nl": "Eerst snijden ze de uien heel fijn.",
+    "tr": "Önce soğanları çok ince doğruyorlar."
+   },
+   {
+    "nl": "Sara moet huilen van de uien.",
+    "tr": "Sara soğanlardan dolayı ağlıyor."
+   },
+   {
+    "nl": "Oma lacht: \"Dat hoort erbij.\"",
+    "tr": "Babaanne gülüyor: \"Bu da işin parçası.\""
+   },
+   {
+    "nl": "Dan bakken ze de uien met rijst en kruiden.",
+    "tr": "Sonra soğanları pirinç ve baharatla kavuruyorlar."
+   },
+   {
+    "nl": "\"Hoeveel zout moet erin?\" vraagt Sara.",
+    "tr": "\"Ne kadar tuz koymalı?\" diye soruyor Sara."
+   },
+   {
+    "nl": "\"Een beetje. Proef maar,\" zegt oma.",
+    "tr": "\"Biraz. Tadına bak,\" diyor babaanne."
+   },
+   {
+    "nl": "Oma heeft geen recept; ze doet alles op gevoel.",
+    "tr": "Babaannenin tarifi yok; her şeyi göz kararı yapıyor."
+   },
+   {
+    "nl": "Sara schrijft alles op in een schriftje.",
+    "tr": "Sara her şeyi bir deftere yazıyor."
+   },
+   {
+    "nl": "Samen vullen ze de paprika's en de druivenbladeren.",
+    "tr": "Birlikte biberleri ve asma yapraklarını dolduruyorlar."
+   },
+   {
+    "nl": "Sara's dolma's zijn een beetje dik en rommelig.",
+    "tr": "Sara'nın dolmaları biraz kalın ve dağınık."
+   },
+   {
+    "nl": "\"Die van mij waren vroeger ook zo,\" zegt oma.",
+    "tr": "\"Benimkiler de eskiden böyleydi,\" diyor babaanne."
+   },
+   {
+    "nl": "Na een uur koken ruikt het hele huis heerlijk.",
+    "tr": "Bir saat piştikten sonra bütün ev mis gibi kokuyor."
+   },
+   {
+    "nl": "Papa eet er tien en zegt: \"Deze dikke zijn de lekkerste.\"",
+    "tr": "Babası on tane yiyor ve diyor ki: \"En lezzetlileri bu kalın olanlar.\""
+   }
+  ]
+ },
+ {
+  "no": 90,
+  "baslik": "Oefennieuws: winterweer zorgt voor gladheid",
+  "baslik_tr": "Haber alıştırması: kış havası buzlanmaya yol açıyor",
+  "seviye": 4,
+  "bolumler": [
+   124,
+   152
+  ],
+  "kaynak": "Bu uygulama için yazıldı (haber dili alıştırması, gerçek bir haber değil).",
+  "cumleler": [
+   {
+    "nl": "Het KNMI heeft voor morgenochtend code oranje afgegeven.",
+    "tr": "KNMI yarın sabah için turuncu kod yayınladı."
+   },
+   {
+    "nl": "Na een nacht met regen gaat het vriezen.",
+    "tr": "Yağmurlu bir gecenin ardından don olacak."
+   },
+   {
+    "nl": "Daardoor kunnen wegen en fietspaden spiegelglad worden.",
+    "tr": "Bu yüzden yollar ve bisiklet yolları buz pisti gibi kaygan olabilir."
+   },
+   {
+    "nl": "Strooiwagens zijn vanavond al de weg op gegaan.",
+    "tr": "Tuzlama araçları bu akşam yola çıktı bile."
+   },
+   {
+    "nl": "Toch raadt Rijkswaterstaat aan om alleen te rijden als het echt nodig is.",
+    "tr": "Yine de Rijkswaterstaat sadece gerçekten gerekliyse araba kullanılmasını tavsiye ediyor."
+   },
+   {
+    "nl": "Ook fietsers moeten extra voorzichtig zijn.",
+    "tr": "Bisikletlilerin de ekstra dikkatli olması gerekiyor."
+   },
+   {
+    "nl": "Vorige winter kwamen honderden mensen met een gebroken pols bij de spoedeisende hulp.",
+    "tr": "Geçen kış yüzlerce kişi kırık bilekle acile geldi."
+   },
+   {
+    "nl": "Scholen in het noorden beginnen morgen later.",
+    "tr": "Kuzeydeki okullar yarın daha geç başlıyor."
+   },
+   {
+    "nl": "De NS verwacht minder treinen in de ochtendspits.",
+    "tr": "NS sabah yoğun saatlerinde daha az tren bekliyor."
+   },
+   {
+    "nl": "Reizigers wordt gevraagd de reisplanner te controleren.",
+    "tr": "Yolculardan yolculuk planlayıcısını kontrol etmeleri isteniyor."
+   },
+   {
+    "nl": "In de loop van de middag stijgt de temperatuur weer boven nul.",
+    "tr": "Öğleden sonra sıcaklık yeniden sıfırın üstüne çıkacak."
+   },
+   {
+    "nl": "Dan verdwijnt de gladheid langzaam.",
+    "tr": "O zaman kayganlık yavaş yavaş kaybolacak."
+   },
+   {
+    "nl": "Voor het weekend verwacht het KNMI droog en koud weer.",
+    "tr": "KNMI hafta sonu için kuru ve soğuk hava bekliyor."
+   }
+  ]
+ },
+ {
+  "no": 91,
+  "baslik": "De man die altijd zwaaide",
+  "baslik_tr": "Hep el sallayan adam",
+  "seviye": 2,
+  "bolumler": [
+   155
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Elke ochtend fietst Tim langs een klein huis.",
+    "tr": "Tim her sabah küçük bir evin önünden bisikletle geçiyor."
+   },
+   {
+    "nl": "Voor het raam zit een oude man die altijd zwaait.",
+    "tr": "Pencerenin önünde hep el sallayan yaşlı bir adam oturuyor."
+   },
+   {
+    "nl": "Tim zwaait altijd terug.",
+    "tr": "Tim de hep karşılık veriyor."
+   },
+   {
+    "nl": "Op een dag is het raam leeg.",
+    "tr": "Bir gün pencere boş."
+   },
+   {
+    "nl": "De volgende dag ook.",
+    "tr": "Ertesi gün de."
+   },
+   {
+    "nl": "Tim maakt zich zorgen.",
+    "tr": "Tim endişeleniyor."
+   },
+   {
+    "nl": "Na school belt hij met mama aan bij het huis.",
+    "tr": "Okuldan sonra annesiyle o evin zilini çalıyor."
+   },
+   {
+    "nl": "Een vrouw doet open; ze is de dochter van de man.",
+    "tr": "Bir kadın açıyor; adamın kızı."
+   },
+   {
+    "nl": "\"Mijn vader ligt in het ziekenhuis,\" zegt ze.",
+    "tr": "\"Babam hastanede yatıyor,\" diyor."
+   },
+   {
+    "nl": "\"Hij vroeg gisteren naar de jongen die altijd zwaait.\"",
+    "tr": "\"Dün hep el sallayan çocuğu sordu.\""
+   },
+   {
+    "nl": "Tim maakt thuis een kaart met een grote zwaaiende hand.",
+    "tr": "Tim evde kocaman el sallayan bir el çizili kart yapıyor."
+   },
+   {
+    "nl": "De dochter neemt de kaart mee naar het ziekenhuis.",
+    "tr": "Kızı kartı hastaneye götürüyor."
+   },
+   {
+    "nl": "Twee weken later zit de man weer voor het raam.",
+    "tr": "İki hafta sonra adam yine pencerenin önünde oturuyor."
+   },
+   {
+    "nl": "Naast hem staat de kaart.",
+    "tr": "Yanında kart duruyor."
+   },
+   {
+    "nl": "Hij zwaait met twee handen.",
+    "tr": "İki eliyle el sallıyor."
+   }
+  ]
+ },
+ {
+  "no": 92,
+  "baslik": "Wie heeft de taart opgegeten?",
+  "baslik_tr": "Pastayı kim yedi?",
+  "seviye": 1,
+  "bolumler": [
+   156,
+   157
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Mama heeft een taart gebakken voor het verjaardagsfeest.",
+    "tr": "Annem doğum günü partisi için pasta yapmış."
+   },
+   {
+    "nl": "De taart staat op de keukentafel.",
+    "tr": "Pasta mutfak masasının üstünde duruyor."
+   },
+   {
+    "nl": "\"Niet aankomen!\" zegt mama.",
+    "tr": "\"Dokunmayın!\" diyor annem."
+   },
+   {
+    "nl": "Een uur later is er een groot stuk weg.",
+    "tr": "Bir saat sonra büyük bir parça yok olmuş."
+   },
+   {
+    "nl": "\"Wie heeft dat gedaan?\" vraagt mama.",
+    "tr": "\"Bunu kim yaptı?\" diye soruyor annem."
+   },
+   {
+    "nl": "\"Ik niet!\" zegt Tim.",
+    "tr": "\"Ben değil!\" diyor Tim."
+   },
+   {
+    "nl": "\"Ik ook niet!\" zegt Sara.",
+    "tr": "\"Ben de değil!\" diyor Sara."
+   },
+   {
+    "nl": "Papa zit achter zijn krant en zegt niets.",
+    "tr": "Babam gazetesinin arkasında oturuyor ve bir şey demiyor."
+   },
+   {
+    "nl": "Mama kijkt goed rond.",
+    "tr": "Annem etrafa iyice bakıyor."
+   },
+   {
+    "nl": "Er liggen kruimels op de bank.",
+    "tr": "Kanepenin üstünde kırıntılar var."
+   },
+   {
+    "nl": "En er zit slagroom op de neus van de hond!",
+    "tr": "Ve köpeğin burnunda krema var!"
+   },
+   {
+    "nl": "Iedereen moet lachen.",
+    "tr": "Herkes gülüyor."
+   },
+   {
+    "nl": "\"Maar wie heeft de taart op de grond gezet?\" vraagt mama.",
+    "tr": "\"Ama pastayı yere kim koydu?\" diye soruyor annem."
+   },
+   {
+    "nl": "Papa laat langzaam zijn krant zakken.",
+    "tr": "Babam yavaşça gazetesini indiriyor."
+   },
+   {
+    "nl": "Er zit ook slagroom op zijn snor.",
+    "tr": "Onun bıyığında da krema var."
+   },
+   {
+    "nl": "\"Ik wilde alleen een klein stukje proeven,\" zegt hij.",
+    "tr": "\"Sadece küçük bir parçanın tadına bakmak istedim,\" diyor."
+   },
+   {
+    "nl": "\"En toen kwam de hond.\"",
+    "tr": "\"Sonra köpek geldi.\""
+   }
+  ]
+ },
+ {
+  "no": 93,
+  "baslik": "Een brief van de gemeente",
+  "baslik_tr": "Belediyeden bir mektup",
+  "seviye": 3,
+  "bolumler": [
+   158
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Papa vindt een brief van de gemeente in de bus.",
+    "tr": "Babam posta kutusunda belediyeden bir mektup buluyor."
+   },
+   {
+    "nl": "Hij leest hem drie keer, maar hij begrijpt hem niet helemaal.",
+    "tr": "Üç kez okuyor ama tam anlamıyor."
+   },
+   {
+    "nl": "Er staan moeilijke woorden in, zoals 'beschikking' en 'termijn'.",
+    "tr": "İçinde 'karar' ve 'süre' gibi zor kelimeler var."
+   },
+   {
+    "nl": "Hij denkt dat hij een boete moet betalen.",
+    "tr": "Ceza ödemesi gerektiğini düşünüyor."
+   },
+   {
+    "nl": "Die avond slaapt hij slecht.",
+    "tr": "O gece kötü uyuyor."
+   },
+   {
+    "nl": "De volgende ochtend neemt hij de brief mee naar zijn werk.",
+    "tr": "Ertesi sabah mektubu işe götürüyor."
+   },
+   {
+    "nl": "Zijn collega Mark leest hem en begint te lachen.",
+    "tr": "İş arkadaşı Mark onu okuyor ve gülmeye başlıyor."
+   },
+   {
+    "nl": "\"Dit is goed nieuws!\" zegt Mark.",
+    "tr": "\"Bu iyi bir haber!\" diyor Mark."
+   },
+   {
+    "nl": "\"Je krijgt geld terug van de gemeentebelasting.\"",
+    "tr": "\"Belediye vergisinden para geri alıyorsun.\""
+   },
+   {
+    "nl": "\"Je hebt vorig jaar te veel betaald.\"",
+    "tr": "\"Geçen yıl çok fazla ödemişsin.\""
+   },
+   {
+    "nl": "Papa kan het bijna niet geloven.",
+    "tr": "Babam neredeyse inanamıyor."
+   },
+   {
+    "nl": "\"En waarom staat er dan 'bezwaar' in de brief?\"",
+    "tr": "\"Peki mektupta neden 'itiraz' yazıyor?\""
+   },
+   {
+    "nl": "\"Dat staat in elke brief,\" legt Mark uit.",
+    "tr": "\"O her mektupta yazar,\" diye açıklıyor Mark."
+   },
+   {
+    "nl": "\"Als je het er niet mee eens bent, mag je bezwaar maken.\"",
+    "tr": "\"Eğer katılmıyorsan itiraz edebilirsin.\""
+   },
+   {
+    "nl": "\"Ik ben het er helemaal mee eens!\" zegt papa blij.",
+    "tr": "\"Tamamen katılıyorum!\" diyor babam sevinçle."
+   },
+   {
+    "nl": "Die middag trakteert hij Mark op koffie en een stroopwafel.",
+    "tr": "O öğleden sonra Mark'a kahve ve stroopwafel ısmarlıyor."
+   }
+  ]
+ },
+ {
+  "no": 94,
+  "baslik": "De dag dat alles op rolletjes liep",
+  "baslik_tr": "Her şeyin tıkırında gittiği gün",
+  "seviye": 3,
+  "bolumler": [
+   159
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Normaal gaat er bij papa altijd iets mis.",
+    "tr": "Normalde babamın başına hep bir şey gelir."
+   },
+   {
+    "nl": "Hij vergeet zijn sleutels, mist de trein of morst koffie.",
+    "tr": "Anahtarlarını unutur, treni kaçırır ya da kahve döker."
+   },
+   {
+    "nl": "Maar vandaag is anders.",
+    "tr": "Ama bugün farklı."
+   },
+   {
+    "nl": "Hij staat op tijd op en vindt meteen zijn sleutels.",
+    "tr": "Zamanında kalkıyor ve anahtarlarını hemen buluyor."
+   },
+   {
+    "nl": "De trein is precies op tijd.",
+    "tr": "Tren tam zamanında."
+   },
+   {
+    "nl": "Op zijn werk loopt de presentatie op rolletjes.",
+    "tr": "İşte sunum tıkırında gidiyor."
+   },
+   {
+    "nl": "Zijn baas zegt: \"Jij hebt het echt onder de knie.\"",
+    "tr": "Patronu diyor ki: \"Bu işi gerçekten iyice öğrenmişsin.\""
+   },
+   {
+    "nl": "In de lunchpauze wint hij een taart bij een loterij.",
+    "tr": "Öğle arasında bir çekilişte pasta kazanıyor."
+   },
+   {
+    "nl": "Hij belt mama: \"Ik denk dat iemand me in de maling neemt.\"",
+    "tr": "Anneme telefon ediyor: \"Galiba biri beni işletiyor.\""
+   },
+   {
+    "nl": "Mama lacht: \"Geniet er gewoon van.\"",
+    "tr": "Annem gülüyor: \"Sadece tadını çıkar.\""
+   },
+   {
+    "nl": "Op weg naar huis begint het te regenen.",
+    "tr": "Eve dönerken yağmur başlıyor."
+   },
+   {
+    "nl": "Papa heeft voor één keer een paraplu bij zich.",
+    "tr": "Babamın bu sefer yanında şemsiye var."
+   },
+   {
+    "nl": "Thuis staat het eten al klaar.",
+    "tr": "Evde yemek hazır bekliyor."
+   },
+   {
+    "nl": "Dan valt de taart van tafel, precies op zijn schoen.",
+    "tr": "Sonra pasta masadan düşüyor, tam ayakkabısının üstüne."
+   },
+   {
+    "nl": "Iedereen schrikt, maar papa lacht het hardst.",
+    "tr": "Herkes irkiliyor ama en çok babam gülüyor."
+   },
+   {
+    "nl": "\"Gelukkig,\" zegt hij, \"nu voel ik me weer mezelf.\"",
+    "tr": "\"Neyse ki,\" diyor, \"şimdi yine kendim gibi hissediyorum.\""
+   }
+  ]
+ },
+ {
+  "no": 95,
+  "baslik": "Oefennieuws: nieuwe brug na drie jaar geopend",
+  "baslik_tr": "Haber alıştırması: yeni köprü üç yıl sonra açıldı",
+  "seviye": 4,
+  "bolumler": [
+   156
+  ],
+  "kaynak": "Bu uygulama için yazıldı (haber dili alıştırması, gerçek bir haber değil).",
+  "cumleler": [
+   {
+    "nl": "In Zwolle is vandaag de nieuwe brug over de IJssel geopend.",
+    "tr": "Zwolle'de bugün IJssel üzerindeki yeni köprü açıldı."
+   },
+   {
+    "nl": "De brug werd door de burgemeester officieel geopend.",
+    "tr": "Köprü belediye başkanı tarafından resmen açıldı."
+   },
+   {
+    "nl": "Aan de bouw werd drie jaar gewerkt.",
+    "tr": "İnşaatı üç yıl sürdü."
+   },
+   {
+    "nl": "Het project was een jaar later klaar dan gepland.",
+    "tr": "Proje planlanandan bir yıl sonra tamamlandı."
+   },
+   {
+    "nl": "Dat kwam door problemen met de grond en een tekort aan materiaal.",
+    "tr": "Bunun nedeni zeminle ilgili sorunlar ve malzeme eksikliğiydi."
+   },
+   {
+    "nl": "Ook werd het project ongeveer twintig miljoen euro duurder.",
+    "tr": "Proje ayrıca yaklaşık yirmi milyon euro daha pahalıya mal oldu."
+   },
+   {
+    "nl": "De oude brug was meer dan zeventig jaar oud.",
+    "tr": "Eski köprü yetmiş yaşından fazlaydı."
+   },
+   {
+    "nl": "Hij werd vaak gesloten voor reparaties.",
+    "tr": "Sık sık tamir için kapatılıyordu."
+   },
+   {
+    "nl": "De nieuwe brug heeft brede fietspaden aan beide kanten.",
+    "tr": "Yeni köprünün iki yanında geniş bisiklet yolları var."
+   },
+   {
+    "nl": "Er wordt verwacht dat er elke dag dertigduizend auto's overheen rijden.",
+    "tr": "Her gün üzerinden otuz bin araba geçmesi bekleniyor."
+   },
+   {
+    "nl": "Bewoners zijn blij dat de files rond de stad minder worden.",
+    "tr": "Sakinler şehrin çevresindeki trafik sıkışıklığının azalacağına seviniyor."
+   },
+   {
+    "nl": "Eén bewoner zegt: \"Eindelijk hoef ik niet meer om te rijden.\"",
+    "tr": "Bir sakin diyor ki: \"Sonunda artık dolaşmak zorunda değilim.\""
+   },
+   {
+    "nl": "De oude brug wordt volgend jaar afgebroken.",
+    "tr": "Eski köprü gelecek yıl yıkılacak."
+   }
+  ]
+ },
+ {
+  "no": 96,
+  "baslik": "Als ik de loterij win",
+  "baslik_tr": "Piyangoyu kazanırsam",
+  "seviye": 2,
+  "bolumler": [
+   160
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Bij het ontbijt vraagt Sara: \"Wat zou jij doen als je de loterij won?\"",
+    "tr": "Kahvaltıda Sara soruyor: \"Piyangoyu kazansan ne yapardın?\""
+   },
+   {
+    "nl": "Tim weet het meteen: \"Ik zou een zwembad in de tuin bouwen.\"",
+    "tr": "Tim hemen biliyor: \"Bahçeye havuz yaptırırdım.\""
+   },
+   {
+    "nl": "\"En een glijbaan van het dak!\"",
+    "tr": "\"Bir de çatıdan kaydırak!\""
+   },
+   {
+    "nl": "Mama zou een groot huis in Turkije kopen, met uitzicht op zee.",
+    "tr": "Annem deniz manzaralı büyük bir ev alırdı Türkiye'de."
+   },
+   {
+    "nl": "\"Dan kan de hele familie in de zomer logeren.\"",
+    "tr": "\"O zaman bütün aile yazın kalabilir.\""
+   },
+   {
+    "nl": "Sara zou een paard willen.",
+    "tr": "Sara bir at isterdi."
+   },
+   {
+    "nl": "\"Waar zou dat paard dan moeten wonen?\" vraagt papa.",
+    "tr": "\"O at nerede yaşayacaktı peki?\" diye soruyor babası."
+   },
+   {
+    "nl": "\"In het zwembad van Tim,\" zegt Sara.",
+    "tr": "\"Tim'in havuzunda,\" diyor Sara."
+   },
+   {
+    "nl": "Iedereen lacht.",
+    "tr": "Herkes gülüyor."
+   },
+   {
+    "nl": "\"En jij, papa?\" vraagt Tim.",
+    "tr": "\"Ya sen baba?\" diye soruyor Tim."
+   },
+   {
+    "nl": "Papa denkt lang na.",
+    "tr": "Babası uzun uzun düşünüyor."
+   },
+   {
+    "nl": "\"Ik zou minder werken en meer tijd met jullie hebben.\"",
+    "tr": "\"Daha az çalışır, sizinle daha çok vakit geçirirdim.\""
+   },
+   {
+    "nl": "\"Dat is saai!\" roept Tim.",
+    "tr": "\"Bu çok sıkıcı!\" diye bağırıyor Tim."
+   },
+   {
+    "nl": "\"Misschien,\" zegt papa, \"maar dat kun je niet kopen.\"",
+    "tr": "\"Belki,\" diyor babası, \"ama bunu satın alamazsın.\""
+   },
+   {
+    "nl": "Die zaterdag gaan ze met z'n allen naar het zwembad.",
+    "tr": "O cumartesi hep birlikte yüzme havuzuna gidiyorlar."
+   },
+   {
+    "nl": "Het kost geen miljoen, maar het is toch heel leuk.",
+    "tr": "Bir milyona mal olmuyor ama yine de çok eğlenceli."
+   }
+  ]
+ },
+ {
+  "no": 97,
+  "baslik": "Papa gaat sporten",
+  "baslik_tr": "Babam spora başlıyor",
+  "seviye": 2,
+  "bolumler": [
+   161
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Na de feestdagen past papa's broek niet meer.",
+    "tr": "Yılbaşı tatilinden sonra babamın pantolonu artık olmuyor."
+   },
+   {
+    "nl": "\"Ik ga sporten,\" zegt hij vastberaden.",
+    "tr": "\"Spora başlıyorum,\" diyor kararlı bir şekilde."
+   },
+   {
+    "nl": "Hij neemt een abonnement op de sportschool.",
+    "tr": "Spor salonuna abone oluyor."
+   },
+   {
+    "nl": "De eerste dag traint hij twee uur.",
+    "tr": "İlk gün iki saat antrenman yapıyor."
+   },
+   {
+    "nl": "De volgende ochtend kan hij bijna niet uit bed komen.",
+    "tr": "Ertesi sabah neredeyse yataktan kalkamıyor."
+   },
+   {
+    "nl": "Hij heeft overal spierpijn, zelfs in zijn oren.",
+    "tr": "Her yeri ağrıyor, kulakları bile."
+   },
+   {
+    "nl": "Mama lacht: \"Rustig beginnen is beter.\"",
+    "tr": "Annem gülüyor: \"Yavaş başlamak daha iyi.\""
+   },
+   {
+    "nl": "Daarna gaat papa twee keer per week, een uur.",
+    "tr": "Sonra babam haftada iki kez, birer saat gidiyor."
+   },
+   {
+    "nl": "Tim gaat soms mee en tilt kleine gewichtjes.",
+    "tr": "Tim bazen onunla gidiyor ve küçük ağırlıklar kaldırıyor."
+   },
+   {
+    "nl": "Op zondag lopen ze samen een rondje door het park.",
+    "tr": "Pazarları birlikte parkta bir tur koşuyorlar."
+   },
+   {
+    "nl": "Na een maand is papa drie kilo afgevallen.",
+    "tr": "Bir ay sonra babam üç kilo vermiş."
+   },
+   {
+    "nl": "Hij voelt zich fitter en slaapt beter.",
+    "tr": "Kendini daha zinde hissediyor ve daha iyi uyuyor."
+   },
+   {
+    "nl": "Zijn broek past weer.",
+    "tr": "Pantolonu yine oluyor."
+   },
+   {
+    "nl": "Om dat te vieren, bakt mama een appeltaart.",
+    "tr": "Bunu kutlamak için annem elmalı turta yapıyor."
+   },
+   {
+    "nl": "Papa neemt twee stukken.",
+    "tr": "Babam iki dilim alıyor."
+   },
+   {
+    "nl": "\"Morgen loop ik gewoon een rondje extra,\" zegt hij.",
+    "tr": "\"Yarın bir tur fazla koşarım, olur biter,\" diyor."
+   }
+  ]
+ },
+ {
+  "no": 98,
+  "baslik": "De te kleine jas",
+  "baslik_tr": "Çok küçük mont",
+  "seviye": 2,
+  "bolumler": [
+   162
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Sara heeft een nieuwe winterjas nodig.",
+    "tr": "Sara'nın yeni bir kış montuna ihtiyacı var."
+   },
+   {
+    "nl": "Op zaterdag gaan ze met mama naar de stad.",
+    "tr": "Cumartesi anneleriyle şehre gidiyorlar."
+   },
+   {
+    "nl": "Het is uitverkoop en het is erg druk.",
+    "tr": "İndirim var ve çok kalabalık."
+   },
+   {
+    "nl": "Sara ziet een paarse jas met glitters.",
+    "tr": "Sara simli mor bir mont görüyor."
+   },
+   {
+    "nl": "Ze past hem in het pashokje.",
+    "tr": "Onu deneme kabininde deniyor."
+   },
+   {
+    "nl": "De mouwen zijn een beetje kort.",
+    "tr": "Kolları biraz kısa."
+   },
+   {
+    "nl": "\"Hij past precies!\" zegt Sara snel.",
+    "tr": "\"Tam oluyor!\" diyor Sara hemen."
+   },
+   {
+    "nl": "Mama twijfelt, maar de jas heeft vijftig procent korting.",
+    "tr": "Annesi kararsız ama montta yüzde elli indirim var."
+   },
+   {
+    "nl": "Ze kopen hem.",
+    "tr": "Onu alıyorlar."
+   },
+   {
+    "nl": "Thuis doet Sara de jas aan om hem aan papa te laten zien.",
+    "tr": "Evde Sara babasına göstermek için montu giyiyor."
+   },
+   {
+    "nl": "Ze steekt haar armen omhoog, en ritsss... de naad scheurt.",
+    "tr": "Kollarını yukarı kaldırıyor ve cırrt... dikiş yırtılıyor."
+   },
+   {
+    "nl": "Sara schaamt zich.",
+    "tr": "Sara utanıyor."
+   },
+   {
+    "nl": "\"Hij was toch een beetje te klein,\" geeft ze toe.",
+    "tr": "\"Galiba biraz küçüktü,\" diye itiraf ediyor."
+   },
+   {
+    "nl": "Gelukkig heeft mama het bonnetje nog.",
+    "tr": "Neyse ki annesinde fiş hâlâ duruyor."
+   },
+   {
+    "nl": "De volgende dag ruilen ze hem voor een maat groter.",
+    "tr": "Ertesi gün onu bir beden büyüğüyle değiştiriyorlar."
+   },
+   {
+    "nl": "Die is niet paars, maar wel warm.",
+    "tr": "O mor değil ama sıcak."
+   }
+  ]
+ },
+ {
+  "no": 99,
+  "baslik": "De vergadering die maar niet eindigde",
+  "baslik_tr": "Bir türlü bitmeyen toplantı",
+  "seviye": 3,
+  "bolumler": [
+   163
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Om negen uur begint de vergadering op papa's werk.",
+    "tr": "Saat dokuzda babamın işindeki toplantı başlıyor."
+   },
+   {
+    "nl": "Op de agenda staan drie punten.",
+    "tr": "Gündemde üç madde var."
+   },
+   {
+    "nl": "\"Het duurt maximaal een uur,\" belooft de baas.",
+    "tr": "\"En fazla bir saat sürer,\" diye söz veriyor patron."
+   },
+   {
+    "nl": "Het eerste punt gaat over de nieuwe koffiemachine.",
+    "tr": "İlk madde yeni kahve makinesiyle ilgili."
+   },
+   {
+    "nl": "Iedereen heeft er een mening over.",
+    "tr": "Herkesin bu konuda bir fikri var."
+   },
+   {
+    "nl": "Na een uur zijn ze nog steeds niet klaar.",
+    "tr": "Bir saat sonra hâlâ bitirmemişler."
+   },
+   {
+    "nl": "Papa kijkt op zijn horloge.",
+    "tr": "Babam saatine bakıyor."
+   },
+   {
+    "nl": "Om half twaalf stelt een collega voor om te stemmen.",
+    "tr": "On bir buçukta bir iş arkadaşı oylama yapmayı öneriyor."
+   },
+   {
+    "nl": "Ze kiezen voor een machine die ook cappuccino maakt.",
+    "tr": "Kapuçino da yapan bir makineyi seçiyorlar."
+   },
+   {
+    "nl": "Het tweede punt is de planning voor volgend jaar.",
+    "tr": "İkinci madde gelecek yılın planlaması."
+   },
+   {
+    "nl": "Daarover zijn ze het in vijf minuten eens.",
+    "tr": "Onda beş dakikada anlaşıyorlar."
+   },
+   {
+    "nl": "Het derde punt wordt uitgesteld, want het is al lunchtijd.",
+    "tr": "Üçüncü madde erteleniyor, çünkü öğle yemeği vakti gelmiş."
+   },
+   {
+    "nl": "'s Avonds vraagt mama: \"Hoe was je dag?\"",
+    "tr": "Akşam annem soruyor: \"Günün nasıldı?\""
+   },
+   {
+    "nl": "\"We hebben drie uur over koffie gepraat,\" zucht papa.",
+    "tr": "\"Üç saat kahve hakkında konuştuk,\" diye iç çekiyor babam."
+   },
+   {
+    "nl": "\"En de belangrijke dingen?\"",
+    "tr": "\"Peki önemli şeyler?\""
+   },
+   {
+    "nl": "\"Die doen we volgende week. Als de nieuwe machine er is.\"",
+    "tr": "\"Onları gelecek hafta yaparız. Yeni makine gelince.\""
+   }
+  ]
+ },
+ {
+  "no": 100,
+  "baslik": "Oefennieuws: drukte op Schiphol voor de kerstvakantie",
+  "baslik_tr": "Haber alıştırması: Noel tatili öncesi Schiphol'de yoğunluk",
+  "seviye": 4,
+  "bolumler": [
+   164
+  ],
+  "kaynak": "Bu uygulama için yazıldı (haber dili alıştırması, gerçek bir haber değil).",
+  "cumleler": [
+   {
+    "nl": "Op Schiphol wordt het dit weekend extreem druk.",
+    "tr": "Schiphol'de bu hafta sonu aşırı yoğunluk olacak."
+   },
+   {
+    "nl": "Veel gezinnen beginnen aan de kerstvakantie.",
+    "tr": "Birçok aile Noel tatiline başlıyor."
+   },
+   {
+    "nl": "De luchthaven verwacht meer dan tweehonderdduizend reizigers per dag.",
+    "tr": "Havalimanı günde iki yüz binden fazla yolcu bekliyor."
+   },
+   {
+    "nl": "Reizigers wordt aangeraden om drie uur voor vertrek aanwezig te zijn.",
+    "tr": "Yolculara kalkıştan üç saat önce orada olmaları tavsiye ediliyor."
+   },
+   {
+    "nl": "Ook moeten ze hun paspoort en tickets van tevoren controleren.",
+    "tr": "Pasaportlarını ve biletlerini de önceden kontrol etmeleri gerekiyor."
+   },
+   {
+    "nl": "Vorig jaar ontstonden er lange rijen bij de beveiliging.",
+    "tr": "Geçen yıl güvenlik kontrolünde uzun kuyruklar oluştu."
+   },
+   {
+    "nl": "Sommige mensen misten daardoor hun vlucht.",
+    "tr": "Bazı insanlar bu yüzden uçuşlarını kaçırdı."
+   },
+   {
+    "nl": "Dit jaar zijn er extra medewerkers aangenomen.",
+    "tr": "Bu yıl ek çalışanlar işe alındı."
+   },
+   {
+    "nl": "Daarnaast worden er nieuwe scanners gebruikt.",
+    "tr": "Ayrıca yeni tarayıcılar kullanılıyor."
+   },
+   {
+    "nl": "Daarmee hoeven laptops niet meer uit de koffer.",
+    "tr": "Bunlarla dizüstü bilgisayarların artık bavuldan çıkarılması gerekmiyor."
+   },
+   {
+    "nl": "Toch kan er vertraging ontstaan als het gaat sneeuwen.",
+    "tr": "Yine de kar yağarsa rötarlar olabilir."
+   },
+   {
+    "nl": "Het KNMI verwacht zaterdag mogelijk lichte sneeuw.",
+    "tr": "KNMI cumartesi için olası hafif kar yağışı bekliyor."
+   },
+   {
+    "nl": "Reizigers kunnen de actuele informatie volgen via de app van Schiphol.",
+    "tr": "Yolcular güncel bilgileri Schiphol uygulamasından takip edebilir."
+   }
+  ]
  }
 ]
