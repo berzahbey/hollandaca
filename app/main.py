@@ -296,11 +296,14 @@ def explanation_items(les: dict, short: bool = False) -> list[dict]:
     out, skip = [], False
     for i, p in enumerate(les.get("aciklama") or []):
         if p.get("tr"):
-            skip = short and bool(LONG_WORDS & {x.strip(".,'").lower() for x in p["tr"].split()[:2]})
+            skip = short and bool(LONG_WORDS & {x.strip("{}.,'").lower() for x in p["tr"].split()[:2]})
         if skip:
             continue
         if p.get("tr"):
-            out.append({"id": f"aciklama-{i}", "parts": [tr(p["tr"]), pause(900)]})
+            parts = [tr(p["tr"]), pause(900)]
+            if p.get("nl_uitleg"):  # aynı açıklama basit Hollandaca
+                parts += [nl(p["nl_uitleg"]), pause(1200)]
+            out.append({"id": f"aciklama-{i}", "parts": parts})
         elif p.get("nl"):
             out.append({"id": f"aciklama-{i}", "parts": [nl(p["nl"]), pause(700), nl(p["nl"], True), pause(1500)]})
     return out
@@ -471,7 +474,7 @@ def news_job():
 def lesson_texts(lesson_no: int):
     seen = set()
     for rnd in (0, 1, 2, 3):
-        for it in playlist(lesson_no, rnd):
+        for it in expand_items(playlist(lesson_no, rnd)):
             for p in it["parts"]:
                 if "text" in p:
                     key = (p["lang"], p["text"], p.get("slow", False), p.get("rol"))
@@ -530,6 +533,38 @@ TTS_WORKERS = int(os.environ.get("TTS_WORKERS", "6"))
 _tts_pool = ThreadPoolExecutor(max_workers=TTS_WORKERS, thread_name_prefix="tts")
 
 
+_NL_MARK = re.compile(r"\{([^{}]+)\}")
+
+
+def strip_marks(text: str) -> str:
+    """Ekranda ve tek sesli yerlerde: {..} işaretlerini kaldır."""
+    return _NL_MARK.sub(r"\1", text or "")
+
+
+def expand_items(items: list[dict]) -> list[dict]:
+    """Türkçe metindeki {Hollandaca} parçalar Türkçe sesle bozuk okunuyor: onları ayrı Hollandaca
+    konuşmaya böl (ör. "{Want}, çünkü demek." -> nl "Want" + tr "çünkü demek.")."""
+    out = []
+    for it in items:
+        parts = []
+        for p in it["parts"]:
+            if p.get("lang") != "tr" or "{" not in p.get("text", ""):
+                parts.append(p)
+                continue
+            pos = 0
+            for m in _NL_MARK.finditer(p["text"]):
+                seg = re.sub(r"[()]", " ", p["text"][pos:m.start()]).strip(" ,;:/+=-")
+                if re.search(r"\w", seg):
+                    parts.append(tr(seg))
+                parts.append(nl(m.group(1).replace("...", "").strip()))
+                pos = m.end()
+            seg = re.sub(r"[()]", " ", p["text"][pos:]).strip(" ,;:/+=-")
+            if re.search(r"\w", seg):
+                parts.append(tr(seg))
+        out.append({**it, "parts": parts})
+    return out
+
+
 def _round_paths(items: list[dict], name: str, gap: float, s: dict) -> tuple[Path, Path]:
     key = hashlib.sha1(json.dumps(["r2", gap, s["nl_voice"], s["tr_voice"], items]).encode()).hexdigest()[:16]
     out = ROUND_DIR / f"{name}-{key}.mp3"
@@ -551,6 +586,7 @@ def _speech_parts(items: list[dict], s: dict) -> list[tuple[str, str, bool]]:
 def render(items: list[dict], name: str, gap: float, progress: dict | None = None) -> tuple[Path, list[float]]:
     """Turu tek MP3 yap. Konuşmalar paralel üretilir ve çözülür (TTS_WORKERS iş parçacığı);
     birleştirme kilit altında ama hızlı. progress verilirse {"hazir", "toplam"} güncellenir."""
+    items = expand_items(items)
     s = settings()
     out, meta = _round_paths(items, name, gap, s)
     if out.exists() and meta.exists():
@@ -612,6 +648,7 @@ _jobs_lock = threading.Lock()
 
 
 def render_api(items: list[dict], name: str, gap: float, wait: float = 8.0) -> dict:
+    items = expand_items(items)
     s = settings()
     out, meta = _round_paths(items, name, gap, s)
     if out.exists() and meta.exists():
@@ -660,7 +697,7 @@ def state_info(st: dict) -> dict:
     stage = STAGES[si] if si is not None else {"ad": "", "bolumler": []}
     in_stage = [no for no in stage["bolumler"] if no in POS]
     nxt = next_lesson(st["lesson"])
-    return {**st, "baslik": les["baslik"], "toplam_bolum": len(LESSONS), "aciklama": bool(les.get("aciklama")),
+    return {**st, "baslik": strip_marks(les["baslik"]), "toplam_bolum": len(LESSONS), "aciklama": bool(les.get("aciklama")),
             "kelime": len(les["kelimeler"]), "cumle": len(les["cumleler"]) * 3,
             "sira": POS.get(st["lesson"], 0) + 1, "asama": stage["ad"],
             "asama_sira": in_stage.index(st["lesson"]) + 1 if st["lesson"] in in_stage else 0,
@@ -902,7 +939,7 @@ def speak_item(item_id: str) -> dict:
             "ipucu": " ".join(w["nl"] for w in les["kelimeler"])[:400]}
     if kind == "k":
         w = les["kelimeler"][int(ci)]
-        return {**base, "tr": w["tr"], "nl": w["nl"], "seviye": 1}
+        return {**base, "tr": strip_marks(w["tr"]), "nl": w["nl"], "seviye": 1}
     c = les["cumleler"][int(ci)][tense]
     if kind in ("a", "b"):
         nlA, trA, nlB, trB = speech.split_conj(c["nl"], c["tr"])
@@ -1085,7 +1122,7 @@ def api_progress():
     cur = get_state()["lesson"]
     for l in lessons.values():
         l["dakika"] = round(l["dakika"])
-        l["baslik"] = LESSONS[l["bolum"] - 1]["baslik"] if l["bolum"] <= len(LESSONS) else ""
+        l["baslik"] = strip_marks(LESSONS[l["bolum"] - 1]["baslik"]) if l["bolum"] <= len(LESSONS) else ""
     return {"bugun_dakika": round(by_day.get(today.isoformat(), 0) / 60),
             "toplam_dakika": round(sum(by_day.values()) / 60), "seri_gun": streak, "hafta": week,
             "tur_dakika": {k: round(v / 60) for k, v in kinds.items()},

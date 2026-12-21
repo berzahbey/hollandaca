@@ -482,28 +482,33 @@
   ],
   "aciklama": [
    {
-    "tr": "Kısa bir açıklama. Hollandacada her cümleyi üç zamanda duyacaksın."
+    "tr": "Kısa bir açıklama. Hollandacada her cümleyi üç zamanda duyacaksın.",
+    "nl_uitleg": "Een korte uitleg. Je hoort elke zin in drie tijden."
    },
    {
-    "tr": "Şimdiki zamanda fiil hemen özneden sonra gelir."
+    "tr": "Şimdiki zamanda fiil hemen özneden sonra gelir.",
+    "nl_uitleg": "Nu: het werkwoord komt direct na het onderwerp."
    },
    {
     "nl": "Ik eet brood."
    },
    {
-    "tr": "Geçmişte en çok heb kelimesi ve ge ile başlayan fiil kullanılır. Ge ile başlayan fiil cümlenin sonuna gider."
+    "tr": "Geçmişte en çok {heb} kelimesi ve {ge} ile başlayan fiil kullanılır. {Ge} ile başlayan fiil cümlenin sonuna gider.",
+    "nl_uitleg": "Vroeger: meestal heb, en een werkwoord met ge. Dat werkwoord staat aan het eind."
    },
    {
     "nl": "Ik heb brood gegeten."
    },
    {
-    "tr": "Gelecekte ga kelimesi ve fiilin yalın hâli kullanılır. Fiil yine sona gider."
+    "tr": "Gelecekte {ga} kelimesi ve fiilin yalın hâli kullanılır. Fiil yine sona gider.",
+    "nl_uitleg": "Later: ga, en het hele werkwoord. Het werkwoord staat weer aan het eind."
    },
    {
     "nl": "Ik ga brood eten."
    },
    {
-    "tr": "Want, çünkü demek. Want'tan sonra kelime sırası değişmez."
+    "tr": "{Want}, çünkü demek. {Want} kelimesinden sonra kelime sırası değişmez.",
+    "nl_uitleg": "Want betekent: de reden. Na want verandert de volgorde niet."
    },
    {
     "nl": "Ik eet brood, want ik heb honger."
@@ -997,7 +1002,8 @@
   ],
   "aciklama": [
    {
-    "tr": "Bazı fiiller geçmişte heb değil, ben ile kurulur. Bunlar çoğunlukla gitmek, gelmek, kalmak gibi hareket ya da durum değişikliği bildiren fiillerdir."
+    "tr": "Bazı fiiller geçmişte {heb} değil, {ben} ile kurulur. Bunlar çoğunlukla gitmek, gelmek, kalmak gibi hareket ya da durum değişikliği bildiren fiillerdir.",
+    "nl_uitleg": "Sommige werkwoorden krijgen in het verleden niet heb, maar ben. Dat zijn vaak werkwoorden van beweging, zoals gaan, komen en blijven."
    },
    {
     "nl": "Ik ben thuis gebleven."
@@ -1006,7 +1012,8 @@
     "nl": "Ik ben naar huis gegaan."
    },
    {
-    "tr": "Omdat da çünkü demek, ama omdat'tan sonra fiil cümlenin en sonuna gider."
+    "tr": "{Omdat} da çünkü demek, ama {omdat} kelimesinden sonra fiil cümlenin en sonuna gider.",
+    "nl_uitleg": "Omdat betekent ook: de reden. Maar na omdat staat het werkwoord aan het eind."
    },
    {
     "nl": "Ik blijf thuis, omdat het regent."
@@ -2006,13 +2013,15 @@
   ],
   "aciklama": [
    {
-    "tr": "Als, eğer ya da -ınca demek. Als'tan sonra da fiil sona gider."
+    "tr": "{Als}, eğer ya da -ınca demek. {Als} kelimesinden sonra da fiil sona gider.",
+    "nl_uitleg": "Als betekent: wanneer, of misschien. Na als staat het werkwoord aan het eind."
    },
    {
     "nl": "Ik koop een tas, als hij goedkoper is."
    },
    {
-    "tr": "Als ile başlarsan, ikinci cümlede fiil öne gelir."
+    "tr": "{Als} ile başlarsan, ikinci cümlede fiil öne gelir.",
+    "nl_uitleg": "Begin je met als? Dan komt in de tweede zin het werkwoord eerst."
    },
    {
     "nl": "Als het regent, neem ik de bus."
@@ -2536,7 +2545,8 @@
   ],
   "aciklama": [
    {
-    "tr": "Toen, geçmişte bir kez olan bir an için kullanılır: -dığında. Gelecekte ve her zaman olanlar için als kullanılır."
+    "tr": "{Toen}, geçmişte bir kez olan bir an için kullanılır: -dığında. Gelecekte ve her zaman olanlar için {als} kullanılır.",
+    "nl_uitleg": "Toen gebruik je voor één moment in het verleden. Voor later en voor altijd gebruik je als."
    },
    {
     "nl": "Toen ik klein was, woonde ik in Turkije."
@@ -3009,13 +3019,15 @@
   ],
   "aciklama": [
    {
-    "tr": "Dat, ki ya da -dığını demek. Dat'tan sonra fiil sona gider."
+    "tr": "{Dat}, ki ya da -dığını demek. {Dat} kelimesinden sonra fiil sona gider.",
+    "nl_uitleg": "Dat verbindt twee zinnen. Na dat staat het werkwoord aan het eind."
    },
    {
     "nl": "Ik denk dat mijn vriend thuis is."
    },
    {
-    "tr": "Wordt, olacak ya da oluyor demek. Gelecek için sık kullanılır."
+    "tr": "{Wordt}, olacak ya da oluyor demek. Gelecek için sık kullanılır.",
+    "nl_uitleg": "Wordt betekent: het wordt zo, straks of nu."
    },
    {
     "nl": "Het wordt morgen gezellig."
@@ -3483,19 +3495,22 @@
   ],
   "aciklama": [
    {
-    "tr": "Opstaan gibi bazı fiiller ikiye ayrılır. Şimdiki zamanda op kısmı cümlenin sonuna gider."
+    "tr": "{Opstaan} gibi bazı fiiller ikiye ayrılır. Şimdiki zamanda {op} kısmı cümlenin sonuna gider.",
+    "nl_uitleg": "Sommige werkwoorden gaan in twee stukken, zoals opstaan. Nu staat op aan het eind van de zin."
    },
    {
     "nl": "Ik sta vroeg op."
    },
    {
-    "tr": "Geçmişte ge kelimenin ortasına girer."
+    "tr": "Geçmişte {ge} kelimenin ortasına girer.",
+    "nl_uitleg": "In het verleden staat ge in het midden: opgestaan."
    },
    {
     "nl": "Ik ben vroeg opgestaan."
    },
    {
-    "tr": "Gelecekte fiil bütün hâliyle sona gider."
+    "tr": "Gelecekte fiil bütün hâliyle sona gider.",
+    "nl_uitleg": "Later staat het hele werkwoord aan het eind."
    },
    {
     "nl": "Ik ga vroeg opstaan."
@@ -5885,10 +5900,12 @@
   ],
   "aciklama": [
    {
-    "tr": "Geçmiş zamanın ikinci şekli de var. Özellikle zijn ve hebben fiillerinde kısa şekil çok kullanılır."
+    "tr": "Geçmiş zamanın ikinci şekli de var. Özellikle {zijn} ve {hebben} fiillerinde kısa şekil çok kullanılır.",
+    "nl_uitleg": "Het verleden heeft nog een vorm. Vooral bij zijn en hebben hoor je die vaak."
    },
    {
-    "tr": "Ben yerine was, hebben yerine had denir. Tekilde was ve had, çoğulda waren ve hadden."
+    "tr": "{Ben} yerine {was}, {hebben} yerine {had} denir. Tekilde {was} ve {had}, çoğulda {waren} ve {hadden}.",
+    "nl_uitleg": "In plaats van ben zeg je was, in plaats van heb zeg je had. Eén persoon: was en had. Meer personen: waren en hadden."
    },
    {
     "nl": "Ik was moe."
@@ -5903,7 +5920,8 @@
     "nl": "Wij hadden geen tijd."
    },
    {
-    "tr": "Bir hikâye ya da durum anlatırken was ve had, olmuş bitmiş bir iş için heb gegeten kullanılır."
+    "tr": "Bir hikâye ya da durum anlatırken {was} ve {had}, olmuş bitmiş bir iş için {heb gegeten} kullanılır.",
+    "nl_uitleg": "Bij een verhaal of een situatie zeg je was en had. Voor iets wat klaar is zeg je: ik heb gegeten."
    }
   ]
  },
@@ -9737,7 +9755,7 @@
    },
    {
     "nl": "half",
-    "tr": "yarım (half drie: iki buçuk)"
+    "tr": "yarım ({half drie}: iki buçuk)"
    },
    {
     "nl": "kwart",
@@ -12490,7 +12508,8 @@
   ],
   "aciklama": [
    {
-    "tr": "Om ... te, -mek için ya da -meye demek. Fiil en sona, te'den sonra gelir."
+    "tr": "{Om te}, -mek için ya da -meye demek. Fiil en sona, {te} kelimesinden sonra gelir.",
+    "nl_uitleg": "Om te betekent: met een doel. Het werkwoord staat aan het eind, na te."
    },
    {
     "nl": "Ik spaar om een fiets te kopen."
@@ -15403,13 +15422,15 @@
   ],
   "aciklama": [
    {
-    "tr": "Gelecek zamanın iki yolu var. Günlük konuşmada en çok gaan kullanılır: plan ve yakın gelecek için."
+    "tr": "Gelecek zamanın iki yolu var. Günlük konuşmada en çok {gaan} kullanılır: plan ve yakın gelecek için.",
+    "nl_uitleg": "Over de toekomst praat je op twee manieren. Meestal met gaan: voor een plan."
    },
    {
     "nl": "Ik ga morgen werken."
    },
    {
-    "tr": "Zal ise söz verirken, tahmin ederken ya da resmî konuşurken kullanılır."
+    "tr": "{Zal} ise söz verirken, tahmin ederken ya da resmî konuşurken kullanılır.",
+    "nl_uitleg": "Zal gebruik je voor een belofte, een gok, of als je formeel praat."
    },
    {
     "nl": "Ik zal je helpen."
@@ -15418,19 +15439,22 @@
     "nl": "Het zal wel goed komen."
    },
    {
-    "tr": "Zullen we ile teklif yapılır: -elim mi."
+    "tr": "{Zullen we} ile teklif yapılır: -elim mi.",
+    "nl_uitleg": "Met zullen we doe je een voorstel."
    },
    {
     "nl": "Zullen we koffie drinken?"
    },
    {
-    "tr": "Şimdiki zaman ve morgen gibi bir kelime de gelecek bildirir. Bu da çok yaygın."
+    "tr": "Şimdiki zaman ve {morgen} gibi bir kelime de gelecek bildirir. Bu da çok yaygın.",
+    "nl_uitleg": "Ook de gewone tijd met morgen gaat over de toekomst. Dat hoor je heel vaak."
    },
    {
     "nl": "Morgen werk ik thuis."
    },
    {
-    "tr": "Zou, zal'ın geçmişidir: -ecekti ya da kibar istek."
+    "tr": "{Zou}, {zal} kelimesinin geçmişidir: -ecekti ya da kibar istek.",
+    "nl_uitleg": "Zou is het verleden van zal. Het is ook beleefd."
    },
    {
     "nl": "Ik dacht dat het zou regenen."
@@ -20081,7 +20105,7 @@
  },
  {
   "bolum": 48,
-  "baslik": "Inburgering ve dil kursu",
+  "baslik": "{Inburgering} ve dil kursu",
   "kelimeler": [
    {
     "nl": "de inburgering",
@@ -23281,7 +23305,7 @@
    },
    {
     "nl": "smakelijk",
-    "tr": "iştah açıcı; Eet smakelijk! = Afiyet olsun!"
+    "tr": "iştah açıcı; {Eet smakelijk}! = Afiyet olsun!"
    },
    {
     "nl": "de groenteboer",
@@ -31675,7 +31699,7 @@
    },
    {
     "nl": "lukken",
-    "tr": "başarmak (het lukt)"
+    "tr": "başarmak ({het lukt})"
    },
    {
     "nl": "schelen",
@@ -32405,7 +32429,7 @@
    },
    {
     "nl": "het geval",
-    "tr": "durum; in geval van = ... durumunda"
+    "tr": "durum; {in geval van} = ... durumunda"
    },
    {
     "nl": "het geluk",
@@ -32869,7 +32893,7 @@
    },
    {
     "nl": "hoeven",
-    "tr": "gerekmek (niet hoeven = gerekmemek)"
+    "tr": "gerekmek ({niet hoeven} = gerekmemek)"
    },
    {
     "nl": "voelen",
@@ -32877,7 +32901,7 @@
    },
    {
     "nl": "houden",
-    "tr": "tutmak; houden van = sevmek"
+    "tr": "tutmak; {houden van} = sevmek"
    },
    {
     "nl": "gebruiken",
@@ -34435,7 +34459,7 @@
   "kelimeler": [
    {
     "nl": "heen",
-    "tr": "gidiş (heen en terug = gidiş-dönüş)"
+    "tr": "gidiş ({heen en terug} = gidiş-dönüş)"
    },
    {
     "nl": "daarmee / hiermee",
@@ -43895,7 +43919,7 @@
    },
    {
     "nl": "rekenen – reken uit",
-    "tr": "hesaplamak; rekenen op = güvenmek"
+    "tr": "hesaplamak; {rekenen op} = güvenmek"
    },
    {
     "nl": "rennen – ren!",
@@ -44995,7 +45019,7 @@
   "kelimeler": [
    {
     "nl": "oud – mijn ouwe fiets",
-    "tr": "eski (gündelik: ouwe)"
+    "tr": "eski (gündelik: {ouwe})"
    },
    {
     "nl": "waar – een waar verhaal",
@@ -56244,7 +56268,8 @@
   ],
   "aciklama": [
    {
-    "tr": "Hollandacada fiil cümlenin ikinci yerindedir. Cümle gisteren ya da morgen gibi bir kelimeyle başlarsa, fiil hemen ondan sonra gelir, özne fiilden sonraya geçer."
+    "tr": "Hollandacada fiil cümlenin ikinci yerindedir. Cümle {gisteren} ya da {morgen} gibi bir kelimeyle başlarsa, fiil hemen ondan sonra gelir, özne fiilden sonraya geçer.",
+    "nl_uitleg": "In het Nederlands staat het werkwoord op plek twee. Begint de zin met gisteren of morgen? Dan komt eerst het werkwoord, en dan pas de persoon."
    },
    {
     "nl": "Ik werk vandaag thuis."
@@ -56259,7 +56284,7 @@
  },
  {
   "bolum": 141,
-  "baslik": "Kelime sırası 2: fiil sonda (omdat, dat, als)",
+  "baslik": "Kelime sırası 2: fiil sonda ({omdat}, {dat}, {als})",
   "kelimeler": [
    {
     "nl": "omdat",
@@ -56480,7 +56505,8 @@
   ],
   "aciklama": [
    {
-    "tr": "Omdat, dat, als, of, waarom gibi kelimelerden sonraki cümlede fiil en sona gider."
+    "tr": "{Omdat}, {dat}, {als}, {of}, {waarom} gibi kelimelerden sonraki cümlede fiil en sona gider.",
+    "nl_uitleg": "Na omdat, dat, als, of en waarom staat het werkwoord aan het eind."
    },
    {
     "nl": "Ik blijf thuis, omdat ik ziek ben."
@@ -56492,7 +56518,7 @@
  },
  {
   "bolum": 142,
-  "baslik": "Kelime sırası 3: iki fiil (kunnen, willen, moeten + fiil)",
+  "baslik": "Kelime sırası 3: iki fiil ({kunnen}, {willen}, {moeten} + fiil)",
   "kelimeler": [
    {
     "nl": "kunnen – ik kan – ik kon",
@@ -56721,7 +56747,8 @@
   ],
   "aciklama": [
    {
-    "tr": "Kunnen, willen, moeten, mogen gibi bir yardımcı fiil varsa, asıl fiil yalın hâlde cümlenin sonuna gider."
+    "tr": "{Kunnen}, {willen}, {moeten}, {mogen} gibi bir yardımcı fiil varsa, asıl fiil yalın hâlde cümlenin sonuna gider.",
+    "nl_uitleg": "Heb je kunnen, willen, moeten of mogen? Dan staat het tweede werkwoord heel aan het eind."
    },
    {
     "nl": "Ik kan vandaag niet komen."
@@ -56733,7 +56760,7 @@
  },
  {
   "bolum": 143,
-  "baslik": "Geçmişi anlatmak 1: hebben mi, zijn mi?",
+  "baslik": "Geçmişi anlatmak 1: {hebben} mi, {zijn} mi?",
   "kelimeler": [
    {
     "nl": "ik ben gegaan",
@@ -56970,7 +56997,8 @@
   ],
   "aciklama": [
    {
-    "tr": "Geçmişte heb mi ben mi? Çoğu fiil heb alır. Gitmek, gelmek, kalmak, olmak, düşmek, taşınmak gibi yer ya da durum değiştiren fiiller ben alır."
+    "tr": "Geçmişte {heb} mi, {ben} mi? Çoğu fiil {heb} alır. Gitmek, gelmek, kalmak, olmak, düşmek, taşınmak gibi yer ya da durum değiştiren fiiller {ben} alır.",
+    "nl_uitleg": "Heb of ben? De meeste werkwoorden krijgen heb. Gaan, komen, blijven, worden, vallen en verhuizen krijgen ben."
    },
    {
     "nl": "Ik heb gewerkt."
@@ -57215,7 +57243,7 @@
  },
  {
   "bolum": 145,
-  "baslik": "Geçmişi anlatmak 3: eskiden (vroeger)",
+  "baslik": "Geçmişi anlatmak 3: eskiden ({vroeger})",
   "kelimeler": [
    {
     "nl": "vroeger",
@@ -57423,7 +57451,7 @@
  },
  {
   "bolum": 146,
-  "baslik": "Kelime sırası 4: terwijl, voordat, nadat, zodra",
+  "baslik": "Kelime sırası 4: {terwijl}, {voordat}, {nadat}, {zodra}",
   "kelimeler": [
    {
     "nl": "terwijl",
@@ -57618,7 +57646,8 @@
   ],
   "aciklama": [
    {
-    "tr": "Terwijl, voordat, nadat, zodra, totdat ve sinds'ten sonra da fiil sona gider."
+    "tr": "{Terwijl}, {voordat}, {nadat}, {zodra}, {totdat} ve {sinds} kelimesinden sonra da fiil sona gider.",
+    "nl_uitleg": "Na terwijl, voordat, nadat, zodra, totdat en sinds staat het werkwoord ook aan het eind."
    },
    {
     "nl": "Ik luister naar de radio terwijl ik kook."
@@ -58499,7 +58528,7 @@
  },
  {
   "bolum": 151,
-  "baslik": "Online alışveriş ve paketler",
+  "baslik": "{Online} alışveriş ve paketler",
   "kelimeler": [
    {
     "nl": "bestellen",
@@ -59151,7 +59180,7 @@
  },
  {
   "bolum": 154,
-  "baslik": "Zaman zarfları: al, nog, pas, net, ooit",
+  "baslik": "Zaman zarfları: {al}, {nog}, {pas}, {net}, {ooit}",
   "kelimeler": [
    {
     "nl": "al",
@@ -59367,15 +59396,15 @@
  },
  {
   "bolum": 155,
-  "baslik": "Kelime sırası 5: die / dat (ilgi cümlesi)",
+  "baslik": "Kelime sırası 5: {die} / {dat} (ilgi cümlesi)",
   "kelimeler": [
    {
     "nl": "die",
-    "tr": "ki o (de-kelimeleri, çoğul)"
+    "tr": "ki o ({de}-kelimeleri, çoğul)"
    },
    {
     "nl": "dat",
-    "tr": "ki o (het-kelimeleri)"
+    "tr": "ki o ({het}-kelimeleri)"
    },
    {
     "nl": "waar",
@@ -59566,7 +59595,8 @@
   ],
   "aciklama": [
    {
-    "tr": "Die ve dat, ki o anlamında cümleleri bağlar. De kelimeleri ve çoğullar için die, het kelimeleri için dat. Fiil yine sona gider."
+    "tr": "{Die} ve {dat}, ki o anlamında cümleleri bağlar. {De} kelimeleri ve çoğullar için {die}, {het} kelimeleri için {dat}. Fiil yine sona gider.",
+    "nl_uitleg": "Die en dat verbinden twee zinnen. Bij de-woorden en meer dingen: die. Bij het-woorden: dat. Het werkwoord staat aan het eind."
    },
    {
     "nl": "De man die daar staat, is mijn buurman."
@@ -59578,7 +59608,7 @@
  },
  {
   "bolum": 156,
-  "baslik": "Edilgen: worden (yapılıyor, yapıldı)",
+  "baslik": "Edilgen: {worden} (yapılıyor, yapıldı)",
   "kelimeler": [
    {
     "nl": "worden – wordt – werd – is geworden",
@@ -59781,7 +59811,8 @@
   ],
   "aciklama": [
    {
-    "tr": "Yapılıyor, yapıldı demek için worden ve ge ile başlayan fiil kullanılır. Geçmişte werd."
+    "tr": "Yapılıyor, yapıldı demek için {worden} ve {ge} ile başlayan fiil kullanılır. Geçmişte {werd}.",
+    "nl_uitleg": "Wordt het gedaan? Dan zeg je worden, en een werkwoord met ge. In het verleden: werd."
    },
    {
     "nl": "Het vuilnis wordt opgehaald."
@@ -59793,7 +59824,7 @@
  },
  {
   "bolum": 157,
-  "baslik": "'Er' kelimesi",
+  "baslik": "{Er} kelimesi",
   "kelimeler": [
    {
     "nl": "er is / er zijn",
@@ -60433,7 +60464,7 @@
  },
  {
   "bolum": 160,
-  "baslik": "Kibar istekler ve hayaller: zou, zouden",
+  "baslik": "Kibar istekler ve hayaller: {zou}, {zouden}",
   "kelimeler": [
    {
     "nl": "zou – zouden",
@@ -60648,7 +60679,8 @@
   ],
   "aciklama": [
    {
-    "tr": "Zou ile kibar istek ve hayal kurulur: -erdi."
+    "tr": "{Zou} ile kibar istek ve hayal kurulur: -erdi.",
+    "nl_uitleg": "Met zou vraag je beleefd iets, of je droomt."
    },
    {
     "nl": "Zou je het raam dicht willen doen?"
@@ -61516,7 +61548,7 @@
  },
  {
   "bolum": 165,
-  "baslik": "Kelime sırası 6: 'niet' nereye gelir?",
+  "baslik": "Kelime sırası 6: {niet} nereye gelir?",
   "kelimeler": [
    {
     "nl": "niet",
@@ -61711,7 +61743,8 @@
   ],
   "aciklama": [
    {
-    "tr": "Niet genellikle fiilden sonra, cümlenin sonuna yakın gelir. İsimle hiç ya da yok derken geen kullanılır."
+    "tr": "{Niet} genellikle fiilden sonra, cümlenin sonuna yakın gelir. İsimle hiç ya da yok derken {geen} kullanılır.",
+    "nl_uitleg": "Niet staat meestal na het werkwoord, dicht bij het eind. Bij een ding zeg je geen."
    },
    {
     "nl": "Ik begrijp het niet."
@@ -61723,7 +61756,7 @@
  },
  {
   "bolum": 166,
-  "baslik": "Geçmişi anlatmak 4: 'had' + -miş (önceden olan)",
+  "baslik": "Geçmişi anlatmak 4: {had} + -miş (önceden olan)",
   "kelimeler": [
    {
     "nl": "ik had al gegeten",
@@ -61926,7 +61959,8 @@
   ],
   "aciklama": [
    {
-    "tr": "Geçmişte daha önce olmuş bir şey için had ya da was ve ge ile başlayan fiil kullanılır: -mişti."
+    "tr": "Geçmişte daha önce olmuş bir şey için {had} ya da {was} ve {ge} ile başlayan fiil kullanılır: -mişti.",
+    "nl_uitleg": "Gebeurde iets nog eerder in het verleden? Dan zeg je had of was, en een werkwoord met ge."
    },
    {
     "nl": "Toen ik kwam, was de trein al vertrokken."
@@ -62586,7 +62620,7 @@
  },
  {
   "bolum": 170,
-  "baslik": "Amaç: om ... te",
+  "baslik": "Amaç: {om te}",
   "kelimeler": [
    {
     "nl": "om ... te",
@@ -62782,7 +62816,7 @@
  },
  {
   "bolum": 171,
-  "baslik": "Karşılaştırma: groter, het grootst",
+  "baslik": "Karşılaştırma: {groter}, {het grootst}",
   "kelimeler": [
    {
     "nl": "groter dan",
@@ -62986,7 +63020,7 @@
  },
  {
   "bolum": 172,
-  "baslik": "Edatlar: op, in, aan, bij",
+  "baslik": "Edatlar: {op}, {in}, {aan}, {bij}",
   "kelimeler": [
    {
     "nl": "op",
@@ -63194,7 +63228,7 @@
  },
  {
   "bolum": 173,
-  "baslik": "Dönüşlü fiiller: zich",
+  "baslik": "Dönüşlü fiiller: {zich}",
   "kelimeler": [
    {
     "nl": "zich vervelen",
@@ -63618,7 +63652,7 @@
  },
  {
   "bolum": 175,
-  "baslik": "Düzensiz fiiller 1: gaan, zien, doen, eten",
+  "baslik": "Düzensiz fiiller 1: {gaan}, {zien}, {doen}, {eten}",
   "kelimeler": [
    {
     "nl": "gaan – ging – gegaan",
@@ -63817,7 +63851,8 @@
   ],
   "aciklama": [
    {
-    "tr": "Bazı sık fiillerin geçmişi düzensizdir. Bunları dinleyerek ezberlemek en iyisi."
+    "tr": "Bazı sık fiillerin geçmişi düzensizdir. Bunları dinleyerek ezberlemek en iyisi.",
+    "nl_uitleg": "Sommige werkwoorden hebben een vreemd verleden. Die leer je het best door te luisteren."
    },
    {
     "nl": "gaan, ging, gegaan"
@@ -63832,7 +63867,7 @@
  },
  {
   "bolum": 176,
-  "baslik": "Düzensiz fiiller 2: zeggen, vinden, schrijven, lezen",
+  "baslik": "Düzensiz fiiller 2: {zeggen}, {vinden}, {schrijven}, {lezen}",
   "kelimeler": [
    {
     "nl": "zeggen – zei – gezegd",
@@ -64036,7 +64071,7 @@
  },
  {
   "bolum": 177,
-  "baslik": "Soru sormak: wie, wat, waar, wanneer, hoe, waarom",
+  "baslik": "Soru sormak: {wie}, {wat}, {waar}, {wanneer}, {hoe}, {waarom}",
   "kelimeler": [
    {
     "nl": "wie",
@@ -64664,11 +64699,11 @@
  },
  {
   "bolum": 180,
-  "baslik": "Geçmiş zaman: was / waren 1 (ben ...ydım)",
+  "baslik": "Geçmiş zaman: {was} / {waren} 1 (ben ...ydım)",
   "kelimeler": [
    {
     "nl": "zijn",
-    "tr": "olmak (ben, is, zijn)"
+    "tr": "olmak ({ben}, {is}, {zijn})"
    },
    {
     "nl": "ik ben, ik was",
@@ -64696,11 +64731,11 @@
    },
    {
     "nl": "was",
-    "tr": "tekil: ik, jij, hij, zij, het"
+    "tr": "tekil: {ik}, {jij}, {hij}, {zij}, {het}"
    },
    {
     "nl": "waren",
-    "tr": "çoğul: wij, jullie, zij (onlar)"
+    "tr": "çoğul: {wij}, {jullie}, {zij} (onlar)"
    },
    {
     "nl": "moe",
@@ -64913,7 +64948,8 @@
   ],
   "aciklama": [
    {
-    "tr": "Zijn fiilinin geçmişi: tekil kişilerle was, çoğul kişilerle waren."
+    "tr": "{Zijn} fiilinin geçmişi: tekil kişilerle {was}, çoğul kişilerle {waren}.",
+    "nl_uitleg": "Het verleden van zijn: één persoon was, meer personen waren."
    },
    {
     "nl": "Ik was moe."
@@ -64931,7 +64967,7 @@
  },
  {
   "bolum": 181,
-  "baslik": "Geçmiş zaman: was / waren 2 (het was, er was)",
+  "baslik": "Geçmiş zaman: {was} / {waren} 2 ({het was}, {er was})",
   "kelimeler": [
    {
     "nl": "het is, het was",
@@ -65160,7 +65196,8 @@
   ],
   "aciklama": [
    {
-    "tr": "Hava, saat ve gün için het was denir. Bir şeyin var olduğunu söylerken er was ya da er waren."
+    "tr": "Hava, saat ve gün için {het was} denir. Bir şeyin var olduğunu söylerken {er was} ya da {er waren}.",
+    "nl_uitleg": "Bij het weer, de tijd en de dag zeg je: het was. Iets bestond? Dan zeg je: er was, of er waren."
    },
    {
     "nl": "Het was koud."
@@ -65175,11 +65212,11 @@
  },
  {
   "bolum": 182,
-  "baslik": "Geçmiş zaman: had / hadden (vardı, sahiptim)",
+  "baslik": "Geçmiş zaman: {had} / {hadden} (vardı, sahiptim)",
   "kelimeler": [
    {
     "nl": "hebben",
-    "tr": "sahip olmak (heb, hebt, heeft)"
+    "tr": "sahip olmak ({heb}, {hebt}, {heeft})"
    },
    {
     "nl": "ik heb, ik had",
@@ -65203,7 +65240,7 @@
    },
    {
     "nl": "had",
-    "tr": "tekil; hadden = çoğul"
+    "tr": "tekil; {hadden} = çoğul"
    },
    {
     "nl": "ik had honger",
@@ -65412,7 +65449,8 @@
   ],
   "aciklama": [
    {
-    "tr": "Hebben fiilinin geçmişi: tekilde had, çoğulda hadden. Türkçedeki vardı ya da -dım anlamını verir."
+    "tr": "{Hebben} fiilinin geçmişi: tekilde {had}, çoğulda {hadden}. Türkçedeki vardı ya da -dım anlamını verir.",
+    "nl_uitleg": "Het verleden van hebben: één persoon had, meer personen hadden."
    },
    {
     "nl": "Ik had een fiets."
@@ -65427,7 +65465,7 @@
  },
  {
   "bolum": 183,
-  "baslik": "'was' mı, 'is geweest' mi? (iki geçmiş)",
+  "baslik": "{was} mı, {is geweest} mi? (iki geçmiş)",
   "kelimeler": [
    {
     "nl": "ik was ziek",
@@ -65455,11 +65493,11 @@
    },
    {
     "nl": "geweest",
-    "tr": "zijn'in -miş hali (ben/is ... geweest)"
+    "tr": "{zijn} kelimesinin -miş hali ({ben geweest}, {is geweest})"
    },
    {
     "nl": "gehad",
-    "tr": "hebben'in -miş hali (heb/heeft ... gehad)"
+    "tr": "{hebben} kelimesinin -miş hali ({heb gehad}, {heeft gehad})"
    },
    {
     "nl": "want",
@@ -65656,7 +65694,8 @@
   ],
   "aciklama": [
    {
-    "tr": "Was, geçmişteki durumu anlatır. Is geweest ise olmuş bitmiş bir deneyimi anlatır: bulundum, oldum."
+    "tr": "{Was}, geçmişteki durumu anlatır. {Is geweest} ise olmuş bitmiş bir deneyimi anlatır: bulundum, oldum.",
+    "nl_uitleg": "Was gaat over hoe het toen was. Is geweest gaat over iets wat je ooit hebt meegemaakt."
    },
    {
     "nl": "Gisteren was ik ziek."
@@ -65668,7 +65707,7 @@
  },
  {
   "bolum": 184,
-  "baslik": "Geçmişte devam eden: was aan het ..., had al ...",
+  "baslik": "Geçmişte devam eden: {was aan het}, {had al}",
   "kelimeler": [
    {
     "nl": "ik ben aan het koken",
@@ -65901,7 +65940,8 @@
   ],
   "aciklama": [
    {
-    "tr": "Geçmişte bir şey yapıyorken başka bir şey olduysa: was aan het ve fiil."
+    "tr": "Geçmişte bir şey yapıyorken başka bir şey olduysa: {was aan het} ve fiil.",
+    "nl_uitleg": "Was je iets aan het doen, en gebeurde er toen iets anders? Dan zeg je: ik was aan het werken."
    },
    {
     "nl": "Ik was aan het koken toen je belde."
@@ -65910,7 +65950,7 @@
  },
  {
   "bolum": 185,
-  "baslik": "'op' 1: üstünde (yer)",
+  "baslik": "{op} 1: üstünde (yer)",
   "kelimeler": [
    {
     "nl": "op",
@@ -66117,7 +66157,8 @@
   ],
   "aciklama": [
    {
-    "tr": "Op, bir şeyin üstünde, ona değerek demek. In ise içinde demek."
+    "tr": "{Op}, bir şeyin üstünde, ona değerek demek. {In} ise içinde demek.",
+    "nl_uitleg": "Op betekent: bovenop, het raakt elkaar. In betekent: binnenin."
    },
    {
     "nl": "Het boek ligt op tafel."
@@ -66129,15 +66170,15 @@
  },
  {
   "bolum": 186,
-  "baslik": "'op' 2: zaman (op maandag, op tijd)",
+  "baslik": "{op} 2: zaman ({op maandag}, {op tijd})",
   "kelimeler": [
    {
     "nl": "op maandag",
-    "tr": "pazartesi günü (günlerle op)"
+    "tr": "pazartesi günü (günlerle {op})"
    },
    {
     "nl": "op vijf mei",
-    "tr": "beş mayısta (tarihle op)"
+    "tr": "beş mayısta (tarihle {op})"
    },
    {
     "nl": "op mijn verjaardag",
@@ -66157,11 +66198,11 @@
    },
    {
     "nl": "in mei",
-    "tr": "mayısta (aylarla in)"
+    "tr": "mayısta (aylarla {in})"
    },
    {
     "nl": "om acht uur",
-    "tr": "saat sekizde (saatle om)"
+    "tr": "saat sekizde (saatle {om})"
    },
    {
     "nl": "maar",
@@ -66332,7 +66373,8 @@
   ],
   "aciklama": [
    {
-    "tr": "Zamanda günler ve tarihlerle op, aylar ve yıllarla in, saatlerle om kullanılır."
+    "tr": "Zamanda günler ve tarihlerle {op}, aylar ve yıllarla {in}, saatlerle {om} kullanılır.",
+    "nl_uitleg": "Bij dagen en datums zeg je op. Bij maanden en jaren in. Bij de klok om."
    },
    {
     "nl": "op maandag"
@@ -66347,7 +66389,7 @@
  },
  {
   "bolum": 187,
-  "baslik": "'op' 3: yerler (op school, op het werk)",
+  "baslik": "{op} 3: yerler ({op school}, {op het werk})",
   "kelimeler": [
    {
     "nl": "op school",
@@ -66383,7 +66425,7 @@
    },
    {
     "nl": "in de winkel",
-    "tr": "dükkânda (kapalı yer: in)"
+    "tr": "dükkânda (kapalı yer: {in})"
    },
    {
     "nl": "in de stad",
@@ -66554,7 +66596,8 @@
   ],
   "aciklama": [
    {
-    "tr": "Bazı yerlerle op kullanılır: okul, iş, istasyon, sokak, pazar. Bunları kalıp olarak öğren."
+    "tr": "Bazı yerlerle {op} kullanılır: okul, iş, istasyon, sokak, pazar. Bunları kalıp olarak öğren.",
+    "nl_uitleg": "Bij sommige plekken zeg je op: op school, op het werk, op het station, op straat, op de markt. Leer ze als vaste woorden."
    },
    {
     "nl": "op school"
@@ -66569,7 +66612,7 @@
  },
  {
   "bolum": 188,
-  "baslik": "'op' 4: fiillerle (wachten op, letten op)",
+  "baslik": "{op} 4: fiillerle ({wachten op}, {letten op})",
   "kelimeler": [
    {
     "nl": "wachten op",
@@ -66780,7 +66823,8 @@
   ],
   "aciklama": [
    {
-    "tr": "Bazı fiiller hep op ile birlikte kullanılır. Türkçede bunlar -i ya da -e ekine karşılık gelir."
+    "tr": "Bazı fiiller hep {op} ile birlikte kullanılır. Türkçede bunlar -i ya da -e ekine karşılık gelir.",
+    "nl_uitleg": "Sommige werkwoorden hebben altijd op erbij: wachten op, letten op."
    },
    {
     "nl": "Ik wacht op de bus."
@@ -66795,39 +66839,39 @@
  },
  {
   "bolum": 189,
-  "baslik": "'op' 5: op- ile başlayan fiiller (kelime sırası)",
+  "baslik": "{op} 5: {op}- ile başlayan fiiller (kelime sırası)",
   "kelimeler": [
    {
     "nl": "opstaan",
-    "tr": "kalkmak (ik sta op, ik ben opgestaan)"
+    "tr": "kalkmak ({ik sta op}, {ik ben opgestaan})"
    },
    {
     "nl": "opbellen",
-    "tr": "telefonla aramak (ik bel op, ik heb opgebeld)"
+    "tr": "telefonla aramak ({ik bel op}, {ik heb opgebeld})"
    },
    {
     "nl": "opruimen",
-    "tr": "toplamak (ik ruim op, ik heb opgeruimd)"
+    "tr": "toplamak ({ik ruim op}, {ik heb opgeruimd})"
    },
    {
     "nl": "ophalen",
-    "tr": "gidip almak (ik haal op, ik heb opgehaald)"
+    "tr": "gidip almak ({ik haal op}, {ik heb opgehaald})"
    },
    {
     "nl": "opeten",
-    "tr": "yiyip bitirmek (ik eet op, ik heb opgegeten)"
+    "tr": "yiyip bitirmek ({ik eet op}, {ik heb opgegeten})"
    },
    {
     "nl": "opletten",
-    "tr": "dikkat etmek (ik let op)"
+    "tr": "dikkat etmek ({ik let op})"
    },
    {
     "nl": "opschrijven",
-    "tr": "not etmek (ik schrijf op)"
+    "tr": "not etmek ({ik schrijf op})"
    },
    {
     "nl": "opgeven",
-    "tr": "vazgeçmek (ik geef op)"
+    "tr": "vazgeçmek ({ik geef op})"
    },
    {
     "nl": "op",
@@ -67010,7 +67054,8 @@
   ],
   "aciklama": [
    {
-    "tr": "Op ile başlayan fiillerde op cümlenin en sonuna gider."
+    "tr": "{Op} ile başlayan fiillerde {op} cümlenin en sonuna gider.",
+    "nl_uitleg": "Bij werkwoorden met op staat op aan het eind van de zin."
    },
    {
     "nl": "Ik sta om zeven uur op."
@@ -67022,7 +67067,7 @@
  },
  {
   "bolum": 190,
-  "baslik": "'er' 1: var (er is, er zijn, er staat, er ligt)",
+  "baslik": "{er} 1: var ({er is}, {er zijn}, {er staat}, {er ligt})",
   "kelimeler": [
    {
     "nl": "er is",
@@ -67058,7 +67103,7 @@
    },
    {
     "nl": "het is",
-    "tr": "o ... (belli bir şey); er is = var (yeni bir şey)"
+    "tr": "o ... (belli bir şey); {er is} = var (yeni bir şey)"
    },
    {
     "nl": "maar",
@@ -67267,7 +67312,8 @@
   ],
   "aciklama": [
    {
-    "tr": "Er is ve er zijn, var demek. Tekilde er is, çoğulda er zijn."
+    "tr": "{Er is} ve {er zijn}, var demek. Tekilde {er is}, çoğulda {er zijn}.",
+    "nl_uitleg": "Er is en er zijn betekenen: het bestaat. Eén ding: er is. Meer dingen: er zijn."
    },
    {
     "nl": "Er is een supermarkt."
@@ -67279,11 +67325,11 @@
  },
  {
   "bolum": 191,
-  "baslik": "'er' 2: orada (yer)",
+  "baslik": "{er} 2: orada (yer)",
   "kelimeler": [
    {
     "nl": "er",
-    "tr": "orada, oraya (daar'ın kısa, vurgusuz hali)"
+    "tr": "orada, oraya ({daar} kelimesinin kısa, vurgusuz hali)"
    },
    {
     "nl": "ik ben er",
@@ -67474,7 +67520,8 @@
   ],
   "aciklama": [
    {
-    "tr": "Er bazen orada anlamına gelir. Daar kelimesinin vurgusuz hâlidir."
+    "tr": "{Er} bazen orada anlamına gelir. {Daar} kelimesinin vurgusuz hâlidir.",
+    "nl_uitleg": "Er betekent soms: daar. Het is een korte, zachte vorm van daar."
    },
    {
     "nl": "Mijn broer woont er."
@@ -67483,11 +67530,11 @@
  },
  {
   "bolum": 192,
-  "baslik": "'er' 3: sayıyla (ik heb er twee)",
+  "baslik": "{er} 3: sayıyla ({ik heb er twee})",
   "kelimeler": [
    {
     "nl": "ik heb er twee",
-    "tr": "ondan iki tane var (ondan = er)"
+    "tr": "ondan iki tane var (ondan = {er})"
    },
    {
     "nl": "hoeveel wil je er?",
@@ -67686,7 +67733,8 @@
   ],
   "aciklama": [
    {
-    "tr": "Sayı söylerken er, ondan anlamını verir. Türkçede söylenmez ama Hollandacada gerekir."
+    "tr": "Sayı söylerken {er}, ondan anlamını verir. Türkçede söylenmez ama Hollandacada gerekir.",
+    "nl_uitleg": "Met een getal zeg je er: ik heb er twee. In het Turks zeg je dat niet, in het Nederlands wel."
    },
    {
     "nl": "Ik heb er twee."
@@ -67695,39 +67743,39 @@
  },
  {
   "bolum": 193,
-  "baslik": "'er' 4: er + edat (erop, ermee, ervoor...)",
+  "baslik": "{er} 4: {er} + edat ({erop}, {ermee}, {ervoor}...)",
   "kelimeler": [
    {
     "nl": "erop",
-    "tr": "onun üstüne, üstünde (eşya için 'op het' değil 'erop' denir)"
+    "tr": "onun üstüne, üstünde (eşya için {op het} değil {erop} denir)"
    },
    {
     "nl": "erin",
-    "tr": "onun içine/içinde (in + het)"
+    "tr": "onun içine, içinde ({in het})"
    },
    {
     "nl": "ermee",
-    "tr": "onunla (met + het)"
+    "tr": "onunla ({met het})"
    },
    {
     "nl": "ervoor",
-    "tr": "onun için; önünde (voor + het)"
+    "tr": "onun için, önünde ({voor het})"
    },
    {
     "nl": "erover",
-    "tr": "onun hakkında (over + het)"
+    "tr": "onun hakkında ({over het})"
    },
    {
     "nl": "eraan",
-    "tr": "ona (aan + het)"
+    "tr": "ona ({aan het})"
    },
    {
     "nl": "ernaar",
-    "tr": "ona (doğru) (naar + het)"
+    "tr": "ona doğru ({naar het})"
    },
    {
     "nl": "erbij",
-    "tr": "yanında, ona ek olarak (bij + het)"
+    "tr": "yanında, ona ek olarak ({bij het})"
    },
    {
     "nl": "waarop / waarmee",
@@ -67902,7 +67950,8 @@
   ],
   "aciklama": [
    {
-    "tr": "Bir eşyadan bahsederken op het yerine erop, met het yerine ermee denir."
+    "tr": "Bir eşyadan bahsederken {op het} yerine {erop}, {met het} yerine {ermee} denir.",
+    "nl_uitleg": "Bij een ding zeg je niet op het, maar erop. Niet met het, maar ermee."
    },
    {
     "nl": "Je zit erop."
@@ -67914,7 +67963,7 @@
  },
  {
   "bolum": 194,
-  "baslik": "'er' 5: özne olmadan (er wordt gebeld, wat is er?)",
+  "baslik": "{er} 5: özne olmadan ({er wordt gebeld}, {wat is er}?)",
   "kelimeler": [
    {
     "nl": "wat is er?",
@@ -68117,7 +68166,8 @@
   ],
   "aciklama": [
    {
-    "tr": "Kimin yaptığı önemli değilse er ve wordt kullanılır."
+    "tr": "Kimin yaptığı önemli değilse {er} ve {wordt} kullanılır.",
+    "nl_uitleg": "Is het niet belangrijk wie het doet? Dan zeg je er en wordt: er wordt gebeld."
    },
    {
     "nl": "Er wordt gebeld."
@@ -68129,7 +68179,7 @@
  },
  {
   "bolum": 195,
-  "baslik": "Ja, nee, niet, geen (evet, hayır, değil, yok)",
+  "baslik": "{Ja}, {nee}, {niet}, {geen} (evet, hayır, değil, yok)",
   "kelimeler": [
    {
     "nl": "ja",
@@ -68458,13 +68508,15 @@
   ],
   "aciklama": [
    {
-    "tr": "Hayır demenin iki yolu var. Fiille niet kullanılır."
+    "tr": "Hayır demenin iki yolu var. Fiille {niet} kullanılır.",
+    "nl_uitleg": "Nee zeggen kan op twee manieren. Bij een werkwoord zeg je niet."
    },
    {
     "nl": "Ik wil niet."
    },
    {
-    "tr": "İsimle, yani bir şeyin olmadığını söylerken geen kullanılır."
+    "tr": "İsimle, yani bir şeyin olmadığını söylerken {geen} kullanılır.",
+    "nl_uitleg": "Bij een ding zeg je geen."
    },
    {
     "nl": "Ik heb geen honger."
@@ -68605,7 +68657,7 @@
  },
  {
   "bolum": 196,
-  "baslik": "Kijk! dit, dat, hier, daar",
+  "baslik": "{Kijk}! {dit}, {dat}, {hier}, {daar}",
   "kelimeler": [
    {
     "nl": "kijk",
@@ -68614,19 +68666,19 @@
    },
    {
     "nl": "dit",
-    "tr": "bu (yakında, het kelimeleri)"
+    "tr": "bu (yakında, {het} kelimeleri)"
    },
    {
     "nl": "dat",
-    "tr": "şu, o (uzakta, het kelimeleri)"
+    "tr": "şu, o (uzakta, {het} kelimeleri)"
    },
    {
     "nl": "deze",
-    "tr": "bu (de kelimeleri)"
+    "tr": "bu ({de} kelimeleri)"
    },
    {
     "nl": "die",
-    "tr": "şu, o (de kelimeleri)"
+    "tr": "şu, o ({de} kelimeleri)"
    },
    {
     "nl": "hier",
@@ -68939,7 +68991,8 @@
   ],
   "aciklama": [
    {
-    "tr": "Bu ve şu için iki çift kelime var. Het kelimeleri için dit ve dat, de kelimeleri için deze ve die."
+    "tr": "Bu ve şu için iki çift kelime var. {Het} kelimeleri için {dit} ve {dat}, {de} kelimeleri için {deze} ve {die}.",
+    "nl_uitleg": "Er zijn twee paren. Bij het-woorden: dit en dat. Bij de-woorden: deze en die."
    },
    {
     "nl": "Dit boek."
@@ -68948,7 +69001,8 @@
     "nl": "Deze hond."
    },
    {
-    "tr": "Dit ve deze yakındaki şey, dat ve die uzaktaki şey için. Hier burada, daar orada demek."
+    "tr": "{Dit} ve {deze} yakındaki şey, {dat} ve {die} uzaktaki şey için. {Hier} burada, {daar} orada demek.",
+    "nl_uitleg": "Dit en deze zijn dichtbij, dat en die zijn ver weg. Hier is dichtbij, daar is ver weg."
    }
   ],
   "kaliplar": [
@@ -69078,32 +69132,32 @@
  },
  {
   "bolum": 197,
-  "baslik": "ik, jij, hij, zij, wij: mijn, jouw",
+  "baslik": "{ik}, {jij}, {hij}, {zij}, {wij}: {mijn}, {jouw}",
   "kelimeler": [
    {
     "nl": "ik",
     "tr": "ben",
-    "hayal": "Parmağınla kendi göğsünü göster: ik, ben."
+    "hayal": "Parmağınla kendi göğsünü göster: {ik}, ben."
    },
    {
     "nl": "jij, je",
     "tr": "sen",
-    "hayal": "Karşındaki kişiyi parmağınla göster: jij, sen."
+    "hayal": "Karşındaki kişiyi parmağınla göster: {jij}, sen."
    },
    {
     "nl": "hij",
     "tr": "o (erkek)",
-    "hayal": "Yanında duran bir adamı göster: hij, o."
+    "hayal": "Yanında duran bir adamı göster: {hij}, o."
    },
    {
     "nl": "zij, ze",
     "tr": "o (kadın)",
-    "hayal": "Yanında duran bir kadını göster: zij, o."
+    "hayal": "Yanında duran bir kadını göster: {zij}, o."
    },
    {
     "nl": "wij, we",
     "tr": "biz",
-    "hayal": "Kolunu ailenin etrafına sar: wij, biz."
+    "hayal": "Kolunu ailenin etrafına sar: {wij}, biz."
    },
    {
     "nl": "jullie",
@@ -69112,17 +69166,17 @@
    {
     "nl": "zij, ze",
     "tr": "onlar",
-    "hayal": "Yanında duran bir kadını göster: zij, o."
+    "hayal": "Yanında duran bir kadını göster: {zij}, o."
    },
    {
     "nl": "mijn",
     "tr": "benim",
-    "hayal": "Telefonunu elinde sıkıca tut: mijn telefoon, benim telefonum."
+    "hayal": "Telefonunu elinde sıkıca tut: {mijn} telefoon, benim telefonum."
    },
    {
     "nl": "jouw, je",
     "tr": "senin",
-    "hayal": "Telefonu karşındakine uzat: jouw telefoon, senin telefonun."
+    "hayal": "Telefonu karşındakine uzat: {jouw} telefoon, senin telefonun."
    },
    {
     "nl": "zijn",
@@ -69409,13 +69463,15 @@
   ],
   "aciklama": [
    {
-    "tr": "Konuşurken kısa şekiller çok duyulur: jij yerine je, zij yerine ze, wij yerine we."
+    "tr": "Konuşurken kısa şekiller çok duyulur: {jij} yerine {je}, {zij} yerine {ze}, {wij} yerine {we}.",
+    "nl_uitleg": "Als we praten zeggen we vaak kort: je in plaats van jij, ze in plaats van zij, we in plaats van wij."
    },
    {
     "nl": "Help je mij?"
    },
    {
-    "tr": "Hij erkek, zij kadın için. Zij çoğulda onlar da demek."
+    "tr": "{Hij} erkek, {zij} kadın için. {Zij} çoğulda onlar da demek.",
+    "nl_uitleg": "Hij is voor een man, zij voor een vrouw. Zij betekent ook: meer mensen."
    },
    {
     "nl": "Zij spelen buiten."
@@ -69543,7 +69599,7 @@
  },
  {
   "bolum": 198,
-  "baslik": "Waar is ...? in, op, onder, naast",
+  "baslik": "{Waar is} ...? {in}, {op}, {onder}, {naast}",
   "kelimeler": [
    {
     "nl": "waar",
@@ -69870,7 +69926,8 @@
   ],
   "aciklama": [
    {
-    "tr": "Eşyalar için Hollandacada üç fiil duyacaksın. Dik duran için staan, yatan için liggen, içinde ya da oturan için zitten."
+    "tr": "Eşyalar için Hollandacada üç fiil duyacaksın. Dik duran için {staan}, yatan için {liggen}, içinde ya da oturan için {zitten}.",
+    "nl_uitleg": "Bij dingen hoor je drie werkwoorden. Rechtop: staan. Plat: liggen. Binnenin: zitten."
    },
    {
     "nl": "De schoen staat naast de deur."
@@ -69885,7 +69942,7 @@
  },
  {
   "bolum": 199,
-  "baslik": "İlk sözler: meer, op, kapot, klaar, weg, nog een keer",
+  "baslik": "İlk sözler: {meer}, {op}, {kapot}, {klaar}, {weg}, {nog een keer}",
   "kelimeler": [
    {
     "nl": "meer",
@@ -69901,7 +69958,7 @@
    },
    {
     "nl": "op",
-    "tr": "bitti (yemek için: het is op)"
+    "tr": "bitti (yemek için: {het is op})"
    },
    {
     "nl": "kapot",
@@ -70208,13 +70265,2120 @@
   ],
   "aciklama": [
    {
-    "tr": "Yemek ya da içecek bittiyse op denir. Bir iş bittiyse klaar denir."
+    "tr": "Yemek ya da içecek bittiyse {op} denir. Bir iş bittiyse {klaar} denir.",
+    "nl_uitleg": "Is het eten of drinken weg? Dan zeg je: het is op. Is je werk af? Dan zeg je: ik ben klaar."
    },
    {
     "nl": "De koekjes zijn op."
    },
    {
     "nl": "Ik ben klaar."
+   }
+  ]
+ },
+ {
+  "bolum": 200,
+  "baslik": "İlk sözler: renkler ve sayılar",
+  "kelimeler": [
+   {
+    "nl": "rood",
+    "tr": "kırmızı"
+   },
+   {
+    "nl": "blauw",
+    "tr": "mavi"
+   },
+   {
+    "nl": "geel",
+    "tr": "sarı"
+   },
+   {
+    "nl": "groen",
+    "tr": "yeşil"
+   },
+   {
+    "nl": "een, twee, drie",
+    "tr": "bir, iki, üç"
+   },
+   {
+    "nl": "vier, vijf",
+    "tr": "dört, beş"
+   },
+   {
+    "nl": "zes, zeven, acht",
+    "tr": "altı, yedi, sekiz"
+   },
+   {
+    "nl": "negen, tien",
+    "tr": "dokuz, on"
+   },
+   {
+    "nl": "hoeveel",
+    "tr": "kaç tane"
+   },
+   {
+    "nl": "welke kleur",
+    "tr": "hangi renk"
+   },
+   {
+    "nl": "maar",
+    "tr": "ama"
+   }
+  ],
+  "cumleler": [
+   {
+    "simdi": {
+     "nl": "Mijn bal is rood.",
+     "tr": "Topum kırmızı.",
+     "soru": {
+      "nl": "Welke kleur is je bal?",
+      "tr": "Topun ne renk?"
+     }
+    },
+    "gecmis": {
+     "nl": "Mijn oude bal was blauw.",
+     "tr": "Eski topum maviydi.",
+     "soru": {
+      "nl": "Welke kleur was je oude bal?",
+      "tr": "Eski topun ne renkti?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik krijg een gele bal.",
+     "tr": "Sarı bir top alacağım.",
+     "soru": {
+      "nl": "Welke bal krijg jij?",
+      "tr": "Hangi topu alacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik heb twee handen.",
+     "tr": "İki elim var.",
+     "soru": {
+      "nl": "Hoeveel handen heb jij?",
+      "tr": "Kaç elin var?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik had tien snoepjes.",
+     "tr": "On şekerim vardı.",
+     "soru": {
+      "nl": "Hoeveel snoepjes had jij?",
+      "tr": "Kaç şekerin vardı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik eet er morgen maar één.",
+     "tr": "Yarın sadece bir tane yiyeceğim.",
+     "soru": {
+      "nl": "Hoeveel eet jij morgen?",
+      "tr": "Yarın kaç tane yiyeceksin?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik ben vier jaar.",
+     "tr": "Dört yaşındayım.",
+     "soru": {
+      "nl": "Hoe oud ben jij?",
+      "tr": "Kaç yaşındasın?"
+     }
+    },
+    "gecmis": {
+     "nl": "Vorig jaar was ik drie.",
+     "tr": "Geçen yıl üç yaşındaydım.",
+     "soru": {
+      "nl": "Hoe oud was jij vorig jaar?",
+      "tr": "Geçen yıl kaç yaşındaydın?"
+     }
+    },
+    "gelecek": {
+     "nl": "Straks word ik vijf!",
+     "tr": "Yakında beş yaşına gireceğim!",
+     "soru": {
+      "nl": "Hoe oud word jij straks?",
+      "tr": "Yakında kaç yaşına gireceksin?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Het gras is groen.",
+     "tr": "Çimen yeşil.",
+     "soru": {
+      "nl": "Welke kleur is het gras?",
+      "tr": "Çimen ne renk?"
+     }
+    },
+    "gecmis": {
+     "nl": "In de zomer was het gras geel.",
+     "tr": "Yazın çimen sarıydı.",
+     "soru": {
+      "nl": "Welke kleur was het gras in de zomer?",
+      "tr": "Yazın çimen ne renkti?"
+     }
+    },
+    "gelecek": {
+     "nl": "Na de regen wordt het weer groen.",
+     "tr": "Yağmurdan sonra yine yeşil olacak.",
+     "soru": {
+      "nl": "Wat gebeurt er na de regen?",
+      "tr": "Yağmurdan sonra ne olacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik tel tot tien.",
+     "tr": "Ona kadar sayıyorum.",
+     "soru": {
+      "nl": "Tot hoeveel tel jij?",
+      "tr": "Kaça kadar sayıyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Gisteren telde ik tot vijf.",
+     "tr": "Dün beşe kadar saydım.",
+     "soru": {
+      "nl": "Tot hoeveel telde jij gisteren?",
+      "tr": "Dün kaça kadar saydın?"
+     }
+    },
+    "gelecek": {
+     "nl": "Morgen tel ik tot twintig!",
+     "tr": "Yarın yirmiye kadar sayacağım!",
+     "soru": {
+      "nl": "Tot hoeveel tel jij morgen?",
+      "tr": "Yarın kaça kadar sayacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik zie drie eenden.",
+     "tr": "Üç ördek görüyorum.",
+     "soru": {
+      "nl": "Hoeveel eenden zie jij?",
+      "tr": "Kaç ördek görüyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik zag acht eenden.",
+     "tr": "Sekiz ördek gördüm.",
+     "soru": {
+      "nl": "Hoeveel eenden zag jij?",
+      "tr": "Kaç ördek gördün?"
+     }
+    },
+    "gelecek": {
+     "nl": "We gaan de eenden voeren.",
+     "tr": "Ördekleri besleyeceğiz.",
+     "soru": {
+      "nl": "Wat gaan jullie doen?",
+      "tr": "Ne yapacaksınız?"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "bolum": 201,
+  "baslik": "İzin istemek: {mag ik} ...?",
+  "kelimeler": [
+   {
+    "nl": "mag ik",
+    "tr": "-ebilir miyim? (izin)"
+   },
+   {
+    "nl": "ja, dat mag",
+    "tr": "evet, olur"
+   },
+   {
+    "nl": "nee, dat mag niet",
+    "tr": "hayır, olmaz"
+   },
+   {
+    "nl": "mocht ik",
+    "tr": "-ebildim mi, izin var mıydı"
+   },
+   {
+    "nl": "straks",
+    "tr": "birazdan"
+   },
+   {
+    "nl": "eerst",
+    "tr": "önce"
+   },
+   {
+    "nl": "een koekje",
+    "tr": "bir bisküvi"
+   },
+   {
+    "nl": "buiten spelen",
+    "tr": "dışarıda oynamak"
+   },
+   {
+    "nl": "dat",
+    "tr": "ki, -dığını"
+   }
+  ],
+  "cumleler": [
+   {
+    "simdi": {
+     "nl": "Mag ik een koekje?",
+     "tr": "Bir bisküvi alabilir miyim?",
+     "soru": {
+      "nl": "Wat vraagt hij?",
+      "tr": "Ne istiyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik mocht gisteren twee koekjes.",
+     "tr": "Dün iki bisküvi almama izin vardı.",
+     "soru": {
+      "nl": "Hoeveel koekjes mocht hij?",
+      "tr": "Kaç bisküviye izin vardı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Na het eten mag je er een.",
+     "tr": "Yemekten sonra bir tane alabilirsin.",
+     "soru": {
+      "nl": "Wanneer mag hij er een?",
+      "tr": "Ne zaman bir tane alabilir?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Mag ik buiten spelen?",
+     "tr": "Dışarıda oynayabilir miyim?",
+     "soru": {
+      "nl": "Wat wil hij doen?",
+      "tr": "Ne yapmak istiyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Nee, dat mocht niet; het regende.",
+     "tr": "Hayır, izin yoktu; yağmur yağıyordu.",
+     "soru": {
+      "nl": "Waarom mocht het niet?",
+      "tr": "Neden izin yoktu?"
+     }
+    },
+    "gelecek": {
+     "nl": "Straks mag het wel.",
+     "tr": "Birazdan olur.",
+     "soru": {
+      "nl": "Wanneer mag het?",
+      "tr": "Ne zaman olur?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Mag ik tv kijken?",
+     "tr": "Televizyon izleyebilir miyim?",
+     "soru": {
+      "nl": "Wat vraagt ze?",
+      "tr": "Ne istiyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik mocht een half uurtje kijken.",
+     "tr": "Yarım saat izlememe izin verildi.",
+     "soru": {
+      "nl": "Hoe lang mocht ze kijken?",
+      "tr": "Ne kadar izleyebildi?"
+     }
+    },
+    "gelecek": {
+     "nl": "Eerst opruimen, dan mag het.",
+     "tr": "Önce topla, sonra olur.",
+     "soru": {
+      "nl": "Wat moet ze eerst doen?",
+      "tr": "Önce ne yapmalı?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Mag ik bij jou slapen?",
+     "tr": "Senin yanında uyuyabilir miyim?",
+     "soru": {
+      "nl": "Waar wil ze slapen?",
+      "tr": "Nerede uyumak istiyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Vannacht mocht ik bij mama slapen.",
+     "tr": "Dün gece annemin yanında uyuyabildim.",
+     "soru": {
+      "nl": "Waar sliep ze vannacht?",
+      "tr": "Dün gece nerede uyudu?"
+     }
+    },
+    "gelecek": {
+     "nl": "Vanavond slaap ik in mijn eigen bed.",
+     "tr": "Bu akşam kendi yatağımda uyuyacağım.",
+     "soru": {
+      "nl": "Waar slaapt ze vanavond?",
+      "tr": "Bu akşam nerede uyuyacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Mag ik helpen?",
+     "tr": "Yardım edebilir miyim?",
+     "soru": {
+      "nl": "Wat wil hij doen?",
+      "tr": "Ne yapmak istiyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik mocht papa helpen met koken.",
+     "tr": "Babama yemekte yardım edebildim.",
+     "soru": {
+      "nl": "Wie mocht hij helpen?",
+      "tr": "Kime yardım edebildi?"
+     }
+    },
+    "gelecek": {
+     "nl": "Morgen mag ik de taart versieren.",
+     "tr": "Yarın pastayı süsleyebileceğim.",
+     "soru": {
+      "nl": "Wat mag hij morgen doen?",
+      "tr": "Yarın ne yapabilecek?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Mag ik even jouw pen?",
+     "tr": "Kalemini bir dakika alabilir miyim?",
+     "soru": {
+      "nl": "Wat wil ze lenen?",
+      "tr": "Ne ödünç almak istiyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ja, dat mag. Alsjeblieft.",
+     "tr": "Evet, olur. Buyur.",
+     "soru": {
+      "nl": "Mag het?",
+      "tr": "Olur mu?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik geef hem straks terug.",
+     "tr": "Birazdan geri veririm.",
+     "soru": {
+      "nl": "Wanneer geeft ze hem terug?",
+      "tr": "Ne zaman geri verecek?"
+     }
+    }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "İzin isterken {mag ik} ile başlarız. Fiil en sona gider.",
+    "nl_uitleg": "Iets vragen? Begin met mag ik. Het werkwoord staat aan het eind."
+   },
+   {
+    "nl": "Mag ik een koekje?"
+   },
+   {
+    "tr": "Cevap: evet olur, ya da hayır olmaz.",
+    "nl_uitleg": "Het antwoord: ja, dat mag. Of: nee, dat mag niet."
+   },
+   {
+    "nl": "Ja, dat mag."
+   },
+   {
+    "nl": "Nee, dat mag niet."
+   }
+  ]
+ },
+ {
+  "bolum": 202,
+  "baslik": "Övgü ve tepkiler: {goed zo}, {knap}, {jammer}",
+  "kelimeler": [
+   {
+    "nl": "goed zo",
+    "tr": "aferin"
+   },
+   {
+    "nl": "knap",
+    "tr": "aferin, maharetli"
+   },
+   {
+    "nl": "wat knap!",
+    "tr": "ne güzel yapmışsın!"
+   },
+   {
+    "nl": "jammer",
+    "tr": "yazık, ne yazık"
+   },
+   {
+    "nl": "oeps",
+    "tr": "hay aksi"
+   },
+   {
+    "nl": "au",
+    "tr": "ay, acıdı"
+   },
+   {
+    "nl": "hoera",
+    "tr": "yaşasın"
+   },
+   {
+    "nl": "dank je wel",
+    "tr": "çok teşekkürler"
+   },
+   {
+    "nl": "alsjeblieft",
+    "tr": "buyur; lütfen"
+   },
+   {
+    "nl": "sorry",
+    "tr": "özür dilerim"
+   }
+  ],
+  "cumleler": [
+   {
+    "simdi": {
+     "nl": "Kijk, ik kan fietsen! Goed zo!",
+     "tr": "Bak, bisiklete binebiliyorum! Aferin!",
+     "soru": {
+      "nl": "Wat kan hij?",
+      "tr": "Ne yapabiliyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Gisteren viel ik nog. Au!",
+     "tr": "Dün daha düşüyordum. Ay!",
+     "soru": {
+      "nl": "Wat gebeurde er gisteren?",
+      "tr": "Dün ne oldu?"
+     }
+    },
+    "gelecek": {
+     "nl": "Morgen fiets ik naar oma!",
+     "tr": "Yarın babaanneme bisikletle gideceğim!",
+     "soru": {
+      "nl": "Waar fietst hij morgen naartoe?",
+      "tr": "Yarın nereye gidecek?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Wat een mooie tekening! Knap, hoor!",
+     "tr": "Ne güzel bir resim! Aferin sana!",
+     "soru": {
+      "nl": "Wat zegt mama over de tekening?",
+      "tr": "Annesi resim hakkında ne diyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik heb hem helemaal zelf gemaakt.",
+     "tr": "Hepsini kendim yaptım.",
+     "soru": {
+      "nl": "Wie heeft hem gemaakt?",
+      "tr": "Onu kim yaptı?"
+     }
+    },
+    "gelecek": {
+     "nl": "We hangen hem op de koelkast.",
+     "tr": "Onu buzdolabına asacağız.",
+     "soru": {
+      "nl": "Waar hangen ze hem?",
+      "tr": "Onu nereye asacaklar?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Oeps, mijn melk valt om!",
+     "tr": "Hay aksi, sütüm devriliyor!",
+     "soru": {
+      "nl": "Wat gebeurt er?",
+      "tr": "Ne oluyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "De melk lag op de grond. Sorry!",
+     "tr": "Süt yerdeydi. Özür dilerim!",
+     "soru": {
+      "nl": "Wat zei hij?",
+      "tr": "Ne dedi?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik pak een doek.",
+     "tr": "Bir bez alacağım.",
+     "soru": {
+      "nl": "Wat pakt hij?",
+      "tr": "Ne alacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Het regent. Jammer!",
+     "tr": "Yağmur yağıyor. Yazık!",
+     "soru": {
+      "nl": "Hoe is het weer?",
+      "tr": "Hava nasıl?"
+     }
+    },
+    "gecmis": {
+     "nl": "We konden niet naar het park.",
+     "tr": "Parka gidemedik.",
+     "soru": {
+      "nl": "Waar konden ze niet naartoe?",
+      "tr": "Nereye gidemediler?"
+     }
+    },
+    "gelecek": {
+     "nl": "Morgen schijnt de zon. Hoera!",
+     "tr": "Yarın güneş açacak. Yaşasın!",
+     "soru": {
+      "nl": "Hoe is het weer morgen?",
+      "tr": "Yarın hava nasıl olacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Alsjeblieft, een cadeautje voor jou.",
+     "tr": "Buyur, senin için küçük bir hediye.",
+     "soru": {
+      "nl": "Wat krijgt ze?",
+      "tr": "Ne alıyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Dank je wel! Het was een pop.",
+     "tr": "Çok teşekkürler! Bir bebekti.",
+     "soru": {
+      "nl": "Wat was het cadeau?",
+      "tr": "Hediye neydi?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik ga met haar spelen.",
+     "tr": "Onunla oynayacağım.",
+     "soru": {
+      "nl": "Wat gaat ze doen?",
+      "tr": "Ne yapacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Au, mijn knie!",
+     "tr": "Ay, dizim!",
+     "soru": {
+      "nl": "Wat doet pijn?",
+      "tr": "Neresi acıyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik viel van de schommel.",
+     "tr": "Salıncaktan düştüm.",
+     "soru": {
+      "nl": "Waarvan viel ze?",
+      "tr": "Nereden düştü?"
+     }
+    },
+    "gelecek": {
+     "nl": "Mama doet er een pleister op.",
+     "tr": "Annem üstüne yara bandı yapıştıracak.",
+     "soru": {
+      "nl": "Wat doet mama?",
+      "tr": "Annesi ne yapacak?"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "bolum": 203,
+  "baslik": "Duygular: {blij}, {boos}, {bang}, {verdrietig}",
+  "kelimeler": [
+   {
+    "nl": "blij",
+    "tr": "mutlu, sevinçli"
+   },
+   {
+    "nl": "boos",
+    "tr": "kızgın"
+   },
+   {
+    "nl": "bang",
+    "tr": "korkmuş"
+   },
+   {
+    "nl": "verdrietig",
+    "tr": "üzgün"
+   },
+   {
+    "nl": "moe",
+    "tr": "yorgun"
+   },
+   {
+    "nl": "ik ben blij",
+    "tr": "mutluyum"
+   },
+   {
+    "nl": "ik heb honger",
+    "tr": "açım ({hebben} ile)"
+   },
+   {
+    "nl": "ik heb dorst",
+    "tr": "susadım"
+   },
+   {
+    "nl": "ik heb pijn",
+    "tr": "ağrım var"
+   }
+  ],
+  "cumleler": [
+   {
+    "simdi": {
+     "nl": "Ik ben blij.",
+     "tr": "Mutluyum.",
+     "soru": {
+      "nl": "Hoe voel jij je?",
+      "tr": "Nasıl hissediyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik was blij met mijn cadeau.",
+     "tr": "Hediyeme sevindim.",
+     "soru": {
+      "nl": "Waarmee was jij blij?",
+      "tr": "Neye sevindin?"
+     }
+    },
+    "gelecek": {
+     "nl": "Morgen ben ik weer blij.",
+     "tr": "Yarın yine mutlu olacağım.",
+     "soru": {
+      "nl": "Hoe ben jij morgen?",
+      "tr": "Yarın nasıl olacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Tim is boos.",
+     "tr": "Tim kızgın.",
+     "soru": {
+      "nl": "Hoe is Tim?",
+      "tr": "Tim nasıl?"
+     }
+    },
+    "gecmis": {
+     "nl": "Hij was boos op zijn zus.",
+     "tr": "Kız kardeşine kızgındı.",
+     "soru": {
+      "nl": "Op wie was hij boos?",
+      "tr": "Kime kızgındı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Straks is het weer goed.",
+     "tr": "Birazdan yine iyi olacak.",
+     "soru": {
+      "nl": "Wanneer is het weer goed?",
+      "tr": "Ne zaman yine iyi olacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik ben bang in het donker.",
+     "tr": "Karanlıkta korkuyorum.",
+     "soru": {
+      "nl": "Wanneer ben jij bang?",
+      "tr": "Ne zaman korkuyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Vannacht was ik heel bang.",
+     "tr": "Dün gece çok korktum.",
+     "soru": {
+      "nl": "Wanneer was jij bang?",
+      "tr": "Ne zaman korktun?"
+     }
+    },
+    "gelecek": {
+     "nl": "Vanavond laat ik het lampje aan.",
+     "tr": "Bu akşam küçük lambayı açık bırakacağım.",
+     "soru": {
+      "nl": "Wat doe jij vanavond?",
+      "tr": "Bu akşam ne yapacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Sara is verdrietig.",
+     "tr": "Sara üzgün.",
+     "soru": {
+      "nl": "Hoe is Sara?",
+      "tr": "Sara nasıl?"
+     }
+    },
+    "gecmis": {
+     "nl": "Haar vis was dood.",
+     "tr": "Balığı ölmüştü.",
+     "soru": {
+      "nl": "Wat was er met haar vis?",
+      "tr": "Balığına ne olmuştu?"
+     }
+    },
+    "gelecek": {
+     "nl": "Zaterdag krijgt ze een nieuwe vis.",
+     "tr": "Cumartesi yeni bir balık alacak.",
+     "soru": {
+      "nl": "Wat krijgt ze zaterdag?",
+      "tr": "Cumartesi ne alacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik heb honger.",
+     "tr": "Açım.",
+     "soru": {
+      "nl": "Heb jij honger?",
+      "tr": "Aç mısın?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik had zo'n dorst!",
+     "tr": "O kadar susamıştım ki!",
+     "soru": {
+      "nl": "Wat had jij?",
+      "tr": "Neyin vardı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Straks eten we.",
+     "tr": "Birazdan yemek yiyeceğiz.",
+     "soru": {
+      "nl": "Wanneer eten jullie?",
+      "tr": "Ne zaman yiyeceksiniz?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik ben moe.",
+     "tr": "Yorgunum.",
+     "soru": {
+      "nl": "Hoe voel jij je?",
+      "tr": "Nasıl hissediyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik was moe na het zwemmen.",
+     "tr": "Yüzmeden sonra yorgundum.",
+     "soru": {
+      "nl": "Wanneer was jij moe?",
+      "tr": "Ne zaman yorgundun?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik ga vroeg naar bed.",
+     "tr": "Erken yatacağım.",
+     "soru": {
+      "nl": "Wat ga jij doen?",
+      "tr": "Ne yapacaksın?"
+     }
+    }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Duygular için {ik ben} kullanılır: mutluyum, korkuyorum. Açlık, susuzluk ve ağrı için ise {ik heb} denir.",
+    "nl_uitleg": "Bij gevoelens zeg je ik ben: ik ben blij, ik ben bang. Bij honger, dorst en pijn zeg je ik heb."
+   },
+   {
+    "nl": "Ik ben blij."
+   },
+   {
+    "nl": "Ik ben bang."
+   },
+   {
+    "nl": "Ik heb honger."
+   }
+  ]
+ },
+ {
+  "bolum": 204,
+  "baslik": "Sıra ve sebep: {eerst ... dan}, {want}",
+  "kelimeler": [
+   {
+    "nl": "eerst",
+    "tr": "önce"
+   },
+   {
+    "nl": "dan",
+    "tr": "sonra, o zaman"
+   },
+   {
+    "nl": "daarna",
+    "tr": "ondan sonra"
+   },
+   {
+    "nl": "want",
+    "tr": "çünkü"
+   },
+   {
+    "nl": "handen wassen",
+    "tr": "el yıkamak"
+   },
+   {
+    "nl": "tanden poetsen",
+    "tr": "diş fırçalamak"
+   },
+   {
+    "nl": "jas aan",
+    "tr": "montu giy"
+   },
+   {
+    "nl": "toen",
+    "tr": "-dığında (geçmiş)"
+   }
+  ],
+  "cumleler": [
+   {
+    "simdi": {
+     "nl": "Eerst handen wassen, dan eten.",
+     "tr": "Önce eller yıkanır, sonra yemek.",
+     "soru": {
+      "nl": "Wat doe je eerst?",
+      "tr": "Önce ne yapılır?"
+     }
+    },
+    "gecmis": {
+     "nl": "Eerst waste ik mijn handen, toen at ik.",
+     "tr": "Önce ellerimi yıkadım, sonra yedim.",
+     "soru": {
+      "nl": "Wat deed hij eerst?",
+      "tr": "Önce ne yaptı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Eerst ga ik mijn handen wassen.",
+     "tr": "Önce ellerimi yıkayacağım.",
+     "soru": {
+      "nl": "Wat gaat hij eerst doen?",
+      "tr": "Önce ne yapacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Eerst tanden poetsen, dan een boekje.",
+     "tr": "Önce diş fırçalama, sonra kitap.",
+     "soru": {
+      "nl": "Wat komt er na het tandenpoetsen?",
+      "tr": "Diş fırçalamadan sonra ne geliyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Daarna las papa een boekje voor.",
+     "tr": "Ondan sonra babam bir kitap okudu.",
+     "soru": {
+      "nl": "Wat deed papa daarna?",
+      "tr": "Babası ondan sonra ne yaptı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Vanavond kies ik het boekje.",
+     "tr": "Bu akşam kitabı ben seçeceğim.",
+     "soru": {
+      "nl": "Wie kiest vanavond het boekje?",
+      "tr": "Bu akşam kitabı kim seçecek?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Doe je jas aan, want het is koud.",
+     "tr": "Montunu giy, çünkü hava soğuk.",
+     "soru": {
+      "nl": "Waarom moet ze haar jas aan?",
+      "tr": "Neden montunu giymeli?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik had geen jas aan, want het was warm.",
+     "tr": "Montum yoktu, çünkü hava sıcaktı.",
+     "soru": {
+      "nl": "Waarom had ze geen jas aan?",
+      "tr": "Neden montu yoktu?"
+     }
+    },
+    "gelecek": {
+     "nl": "Morgen neem ik mijn jas mee.",
+     "tr": "Yarın montumu yanıma alacağım.",
+     "soru": {
+      "nl": "Wat neemt ze morgen mee?",
+      "tr": "Yarın yanına ne alacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik huil, want ik ben gevallen.",
+     "tr": "Ağlıyorum, çünkü düştüm.",
+     "soru": {
+      "nl": "Waarom huil jij?",
+      "tr": "Neden ağlıyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Hij huilde, want zijn ijsje viel.",
+     "tr": "Ağladı, çünkü dondurması düştü.",
+     "soru": {
+      "nl": "Waarom huilde hij?",
+      "tr": "Neden ağladı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Hij krijgt een nieuw ijsje.",
+     "tr": "Yeni bir dondurma alacak.",
+     "soru": {
+      "nl": "Wat krijgt hij?",
+      "tr": "Ne alacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik ga slapen, want ik ben moe.",
+     "tr": "Uyumaya gidiyorum, çünkü yorgunum.",
+     "soru": {
+      "nl": "Waarom gaat hij slapen?",
+      "tr": "Neden uyumaya gidiyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik sliep lang, want het was zaterdag.",
+     "tr": "Uzun uyudum, çünkü cumartesiydi.",
+     "soru": {
+      "nl": "Waarom sliep hij lang?",
+      "tr": "Neden uzun uyudu?"
+     }
+    },
+    "gelecek": {
+     "nl": "Morgen sta ik vroeg op, want ik ga naar school.",
+     "tr": "Yarın erken kalkacağım, çünkü okula gidiyorum.",
+     "soru": {
+      "nl": "Waarom staat hij morgen vroeg op?",
+      "tr": "Yarın neden erken kalkacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Eerst spelen, daarna opruimen.",
+     "tr": "Önce oyun, ondan sonra toplama.",
+     "soru": {
+      "nl": "Wat komt er na het spelen?",
+      "tr": "Oyundan sonra ne geliyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Eerst speelden we, daarna ruimden we op.",
+     "tr": "Önce oynadık, ondan sonra topladık.",
+     "soru": {
+      "nl": "Wat deden ze daarna?",
+      "tr": "Ondan sonra ne yaptılar?"
+     }
+    },
+    "gelecek": {
+     "nl": "Dan gaan we samen eten.",
+     "tr": "Sonra birlikte yemek yiyeceğiz.",
+     "soru": {
+      "nl": "Wat gaan ze dan doen?",
+      "tr": "Sonra ne yapacaklar?"
+     }
+    }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "{Eerst} önce, {dan} ya da {daarna} sonra demek. {Dan} ile başlayan cümlede fiil hemen arkasından gelir.",
+    "nl_uitleg": "Eerst, en dan of daarna. Na dan komt direct het werkwoord."
+   },
+   {
+    "nl": "Eerst eten, dan spelen."
+   },
+   {
+    "tr": "{Want}, çünkü demek. {Want} kelimesinden sonra kelime sırası değişmez.",
+    "nl_uitleg": "Want betekent: de reden. Na want verandert de volgorde niet."
+   },
+   {
+    "nl": "Ik ga slapen, want ik ben moe."
+   }
+  ]
+ },
+ {
+  "bolum": 205,
+  "baslik": "{Ik wil} / {ik wil niet}",
+  "kelimeler": [
+   {
+    "nl": "ik wil",
+    "tr": "istiyorum"
+   },
+   {
+    "nl": "ik wil niet",
+    "tr": "istemiyorum"
+   },
+   {
+    "nl": "ik wilde",
+    "tr": "istedim, istiyordum"
+   },
+   {
+    "nl": "wil jij?",
+    "tr": "ister misin?"
+   },
+   {
+    "nl": "nog een keer",
+    "tr": "bir kez daha"
+   },
+   {
+    "nl": "naar huis",
+    "tr": "eve"
+   },
+   {
+    "nl": "schommelen",
+    "tr": "salıncakta sallanmak"
+   }
+  ],
+  "cumleler": [
+   {
+    "simdi": {
+     "nl": "Ik wil schommelen.",
+     "tr": "Salıncakta sallanmak istiyorum.",
+     "soru": {
+      "nl": "Wat wil jij?",
+      "tr": "Ne istiyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik wilde ook glijden.",
+     "tr": "Kaymak da istedim.",
+     "soru": {
+      "nl": "Wat wilde jij ook?",
+      "tr": "Başka ne istedin?"
+     }
+    },
+    "gelecek": {
+     "nl": "Morgen wil ik weer naar de speeltuin.",
+     "tr": "Yarın yine oyun parkına gitmek isteyeceğim.",
+     "soru": {
+      "nl": "Waar wil jij morgen naartoe?",
+      "tr": "Yarın nereye gitmek isteyeceksin?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik wil niet naar huis.",
+     "tr": "Eve gitmek istemiyorum.",
+     "soru": {
+      "nl": "Wil jij naar huis?",
+      "tr": "Eve gitmek istiyor musun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik wilde niet slapen.",
+     "tr": "Uyumak istemedim.",
+     "soru": {
+      "nl": "Wat wilde jij niet?",
+      "tr": "Neyi istemedin?"
+     }
+    },
+    "gelecek": {
+     "nl": "Straks wil ik wel slapen.",
+     "tr": "Birazdan uyumak isteyeceğim.",
+     "soru": {
+      "nl": "Wat wil jij straks?",
+      "tr": "Birazdan ne isteyeceksin?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Wil jij een appel?",
+     "tr": "Elma ister misin?",
+     "soru": {
+      "nl": "Wat vraagt mama?",
+      "tr": "Annesi ne soruyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik wilde een peer.",
+     "tr": "Armut istedim.",
+     "soru": {
+      "nl": "Wat wilde jij?",
+      "tr": "Ne istedin?"
+     }
+    },
+    "gelecek": {
+     "nl": "Morgen wil ik een banaan.",
+     "tr": "Yarın muz isteyeceğim.",
+     "soru": {
+      "nl": "Wat wil jij morgen?",
+      "tr": "Yarın ne isteyeceksin?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Nog een keer!",
+     "tr": "Bir kez daha!",
+     "soru": {
+      "nl": "Wat roept Sara?",
+      "tr": "Sara ne diye bağırıyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Papa las het boek drie keer voor.",
+     "tr": "Babam kitabı üç kez okudu.",
+     "soru": {
+      "nl": "Hoe vaak las papa het boek?",
+      "tr": "Babası kitabı kaç kez okudu?"
+     }
+    },
+    "gelecek": {
+     "nl": "Morgen leest hij het weer.",
+     "tr": "Yarın yine okuyacak.",
+     "soru": {
+      "nl": "Wanneer leest hij het weer?",
+      "tr": "Ne zaman yine okuyacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Wil je met mij spelen?",
+     "tr": "Benimle oynamak ister misin?",
+     "soru": {
+      "nl": "Wat vraagt Tim?",
+      "tr": "Tim ne soruyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Mijn vriend wilde niet spelen.",
+     "tr": "Arkadaşım oynamak istemedi.",
+     "soru": {
+      "nl": "Wat wilde je vriend niet?",
+      "tr": "Arkadaşın neyi istemedi?"
+     }
+    },
+    "gelecek": {
+     "nl": "Morgen wil hij wel.",
+     "tr": "Yarın isteyecek.",
+     "soru": {
+      "nl": "Wanneer wil hij wel?",
+      "tr": "Ne zaman isteyecek?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik wil zelf!",
+     "tr": "Kendim yapmak istiyorum!",
+     "soru": {
+      "nl": "Wat wil hij?",
+      "tr": "Ne istiyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik deed mijn schoenen zelf aan.",
+     "tr": "Ayakkabılarımı kendim giydim.",
+     "soru": {
+      "nl": "Wat deed hij zelf?",
+      "tr": "Neyi kendisi yaptı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Morgen doe ik mijn jas zelf aan.",
+     "tr": "Yarın montumu kendim giyeceğim.",
+     "soru": {
+      "nl": "Wat doet hij morgen zelf?",
+      "tr": "Yarın neyi kendisi yapacak?"
+     }
+    }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "{Ik wil}, istiyorum demek. İkinci bir fiil varsa o en sona gider.",
+    "nl_uitleg": "Ik wil. Is er nog een werkwoord? Dat staat aan het eind."
+   },
+   {
+    "nl": "Ik wil schommelen."
+   },
+   {
+    "tr": "Geçmişi {wilde}.",
+    "nl_uitleg": "Het verleden is wilde."
+   },
+   {
+    "nl": "Ik wilde slapen."
+   }
+  ]
+ },
+ {
+  "bolum": 206,
+  "baslik": "Zıtlar: {groot}/{klein}, {warm}/{koud}",
+  "kelimeler": [
+   {
+    "nl": "groot",
+    "tr": "büyük"
+   },
+   {
+    "nl": "klein",
+    "tr": "küçük"
+   },
+   {
+    "nl": "warm",
+    "tr": "sıcak"
+   },
+   {
+    "nl": "koud",
+    "tr": "soğuk"
+   },
+   {
+    "nl": "nat",
+    "tr": "ıslak"
+   },
+   {
+    "nl": "droog",
+    "tr": "kuru"
+   },
+   {
+    "nl": "vol",
+    "tr": "dolu"
+   },
+   {
+    "nl": "leeg",
+    "tr": "boş"
+   },
+   {
+    "nl": "snel",
+    "tr": "hızlı"
+   },
+   {
+    "nl": "langzaam",
+    "tr": "yavaş"
+   }
+  ],
+  "cumleler": [
+   {
+    "simdi": {
+     "nl": "De olifant is groot. De muis is klein.",
+     "tr": "Fil büyük. Fare küçük.",
+     "soru": {
+      "nl": "Wie is klein?",
+      "tr": "Kim küçük?"
+     }
+    },
+    "gecmis": {
+     "nl": "Mijn oude fiets was te klein.",
+     "tr": "Eski bisikletim çok küçüktü.",
+     "soru": {
+      "nl": "Hoe was je oude fiets?",
+      "tr": "Eski bisikletin nasıldı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Mijn nieuwe fiets wordt groter.",
+     "tr": "Yeni bisikletim daha büyük olacak.",
+     "soru": {
+      "nl": "Hoe wordt je nieuwe fiets?",
+      "tr": "Yeni bisikletin nasıl olacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "De soep is warm.",
+     "tr": "Çorba sıcak.",
+     "soru": {
+      "nl": "Hoe is de soep?",
+      "tr": "Çorba nasıl?"
+     }
+    },
+    "gecmis": {
+     "nl": "Het ijsje was heel koud.",
+     "tr": "Dondurma çok soğuktu.",
+     "soru": {
+      "nl": "Hoe was het ijsje?",
+      "tr": "Dondurma nasıldı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Straks is de soep koud.",
+     "tr": "Birazdan çorba soğuyacak.",
+     "soru": {
+      "nl": "Hoe is de soep straks?",
+      "tr": "Çorba birazdan nasıl olacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Mijn sokken zijn nat.",
+     "tr": "Çoraplarım ıslak.",
+     "soru": {
+      "nl": "Hoe zijn je sokken?",
+      "tr": "Çorapların nasıl?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik sprong in een plas.",
+     "tr": "Bir su birikintisine atladım.",
+     "soru": {
+      "nl": "Waar sprong jij in?",
+      "tr": "Neye atladın?"
+     }
+    },
+    "gelecek": {
+     "nl": "Straks zijn ze weer droog.",
+     "tr": "Birazdan yine kuru olacaklar.",
+     "soru": {
+      "nl": "Hoe zijn ze straks?",
+      "tr": "Birazdan nasıl olacaklar?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Mijn glas is leeg.",
+     "tr": "Bardağım boş.",
+     "soru": {
+      "nl": "Hoe is je glas?",
+      "tr": "Bardağın nasıl?"
+     }
+    },
+    "gecmis": {
+     "nl": "Het was vol met melk.",
+     "tr": "Süt doluydu.",
+     "soru": {
+      "nl": "Waarmee was het vol?",
+      "tr": "Neyle doluydu?"
+     }
+    },
+    "gelecek": {
+     "nl": "Mama doet er nog wat in.",
+     "tr": "Annem biraz daha koyacak.",
+     "soru": {
+      "nl": "Wat doet mama?",
+      "tr": "Annesi ne yapacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "De slak is langzaam.",
+     "tr": "Salyangoz yavaş.",
+     "soru": {
+      "nl": "Hoe is de slak?",
+      "tr": "Salyangoz nasıl?"
+     }
+    },
+    "gecmis": {
+     "nl": "Het konijn rende heel snel weg.",
+     "tr": "Tavşan çok hızlı kaçtı.",
+     "soru": {
+      "nl": "Hoe rende het konijn?",
+      "tr": "Tavşan nasıl koştu?"
+     }
+    },
+    "gelecek": {
+     "nl": "Morgen zoeken we het konijn.",
+     "tr": "Yarın tavşanı arayacağız.",
+     "soru": {
+      "nl": "Wat doen jullie morgen?",
+      "tr": "Yarın ne yapacaksınız?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "De trein is snel.",
+     "tr": "Tren hızlı.",
+     "soru": {
+      "nl": "Hoe is de trein?",
+      "tr": "Tren nasıl?"
+     }
+    },
+    "gecmis": {
+     "nl": "De bus was vandaag langzaam.",
+     "tr": "Otobüs bugün yavaştı.",
+     "soru": {
+      "nl": "Hoe was de bus vandaag?",
+      "tr": "Otobüs bugün nasıldı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Morgen nemen we de trein.",
+     "tr": "Yarın trene bineceğiz.",
+     "soru": {
+      "nl": "Wat nemen jullie morgen?",
+      "tr": "Yarın neye bineceksiniz?"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "bolum": 207,
+  "baslik": "Oyun parkında",
+  "kelimeler": [
+   {
+    "nl": "de speeltuin",
+    "tr": "oyun parkı"
+   },
+   {
+    "nl": "de schommel",
+    "tr": "salıncak"
+   },
+   {
+    "nl": "de glijbaan",
+    "tr": "kaydırak"
+   },
+   {
+    "nl": "de zandbak",
+    "tr": "kum havuzu"
+   },
+   {
+    "nl": "de wip",
+    "tr": "tahterevalli"
+   },
+   {
+    "nl": "klimmen",
+    "tr": "tırmanmak"
+   },
+   {
+    "nl": "glijden",
+    "tr": "kaymak"
+   },
+   {
+    "nl": "duwen",
+    "tr": "itmek"
+   },
+   {
+    "nl": "om de beurt",
+    "tr": "sırayla"
+   },
+   {
+    "nl": "en",
+    "tr": "ve"
+   }
+  ],
+  "cumleler": [
+   {
+    "simdi": {
+     "nl": "Ik klim op de glijbaan.",
+     "tr": "Kaydırağa tırmanıyorum.",
+     "soru": {
+      "nl": "Waar klim jij op?",
+      "tr": "Nereye tırmanıyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik gleed heel snel naar beneden.",
+     "tr": "Çok hızlı aşağı kaydım.",
+     "soru": {
+      "nl": "Hoe gleed jij?",
+      "tr": "Nasıl kaydın?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik ga nog een keer glijden.",
+     "tr": "Bir kez daha kayacağım.",
+     "soru": {
+      "nl": "Wat ga jij doen?",
+      "tr": "Ne yapacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Papa, duw je mij?",
+     "tr": "Baba, beni iter misin?",
+     "soru": {
+      "nl": "Wat vraagt Sara?",
+      "tr": "Sara ne istiyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Papa duwde me heel hoog.",
+     "tr": "Babam beni çok yükseğe itti.",
+     "soru": {
+      "nl": "Hoe hoog duwde papa?",
+      "tr": "Babası ne kadar yükseğe itti?"
+     }
+    },
+    "gelecek": {
+     "nl": "Straks duw ik Tim.",
+     "tr": "Birazdan ben Tim'i iteceğim.",
+     "soru": {
+      "nl": "Wie duw jij straks?",
+      "tr": "Birazdan kimi iteceksin?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "We spelen in de zandbak.",
+     "tr": "Kum havuzunda oynuyoruz.",
+     "soru": {
+      "nl": "Waar spelen jullie?",
+      "tr": "Nerede oynuyorsunuz?"
+     }
+    },
+    "gecmis": {
+     "nl": "We maakten een groot kasteel.",
+     "tr": "Büyük bir kale yaptık.",
+     "soru": {
+      "nl": "Wat maakten jullie?",
+      "tr": "Ne yaptınız?"
+     }
+    },
+    "gelecek": {
+     "nl": "Morgen maken we een nog groter kasteel.",
+     "tr": "Yarın daha da büyük bir kale yapacağız.",
+     "soru": {
+      "nl": "Wat maken jullie morgen?",
+      "tr": "Yarın ne yapacaksınız?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Om de beurt op de schommel!",
+     "tr": "Salıncağa sırayla!",
+     "soru": {
+      "nl": "Hoe gaan ze op de schommel?",
+      "tr": "Salıncağa nasıl biniyorlar?"
+     }
+    },
+    "gecmis": {
+     "nl": "Tim wilde niet wachten.",
+     "tr": "Tim beklemek istemedi.",
+     "soru": {
+      "nl": "Wat wilde Tim niet?",
+      "tr": "Tim neyi istemedi?"
+     }
+    },
+    "gelecek": {
+     "nl": "Nu is Sara aan de beurt.",
+     "tr": "Şimdi sıra Sara'da.",
+     "soru": {
+      "nl": "Wie is aan de beurt?",
+      "tr": "Sıra kimde?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Wij zitten op de wip.",
+     "tr": "Tahterevallide oturuyoruz.",
+     "soru": {
+      "nl": "Waar zitten jullie?",
+      "tr": "Nerede oturuyorsunuz?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik ging omhoog en Tim ging omlaag.",
+     "tr": "Ben yukarı çıktım, Tim aşağı indi.",
+     "soru": {
+      "nl": "Wie ging omlaag?",
+      "tr": "Kim aşağı indi?"
+     }
+    },
+    "gelecek": {
+     "nl": "Straks ruilen we.",
+     "tr": "Birazdan yer değiştireceğiz.",
+     "soru": {
+      "nl": "Wat doen jullie straks?",
+      "tr": "Birazdan ne yapacaksınız?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Er zit zand in mijn schoen.",
+     "tr": "Ayakkabımda kum var.",
+     "soru": {
+      "nl": "Wat zit er in je schoen?",
+      "tr": "Ayakkabında ne var?"
+     }
+    },
+    "gecmis": {
+     "nl": "Mama schudde het zand eruit.",
+     "tr": "Annem kumu silkeleyip çıkardı.",
+     "soru": {
+      "nl": "Wat deed mama?",
+      "tr": "Annesi ne yaptı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Thuis gaan we in bad.",
+     "tr": "Evde banyo yapacağız.",
+     "soru": {
+      "nl": "Wat doen jullie thuis?",
+      "tr": "Evde ne yapacaksınız?"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "bolum": 208,
+  "baslik": "{Kunnen}: yapabiliyorum",
+  "kelimeler": [
+   {
+    "nl": "ik kan",
+    "tr": "yapabiliyorum"
+   },
+   {
+    "nl": "ik kan niet",
+    "tr": "yapamıyorum"
+   },
+   {
+    "nl": "ik kon",
+    "tr": "yapabildim, yapabiliyordum"
+   },
+   {
+    "nl": "kun jij?",
+    "tr": "yapabilir misin?"
+   },
+   {
+    "nl": "springen",
+    "tr": "zıplamak"
+   },
+   {
+    "nl": "zwemmen",
+    "tr": "yüzmek"
+   },
+   {
+    "nl": "fluiten",
+    "tr": "ıslık çalmak"
+   },
+   {
+    "nl": "veters strikken",
+    "tr": "ayakkabı bağcığı bağlamak"
+   },
+   {
+    "nl": "eerst",
+    "tr": "önce"
+   },
+   {
+    "nl": "dat",
+    "tr": "ki, -dığını"
+   }
+  ],
+  "cumleler": [
+   {
+    "simdi": {
+     "nl": "Ik kan op één been staan.",
+     "tr": "Tek ayak üstünde durabiliyorum.",
+     "soru": {
+      "nl": "Wat kan jij?",
+      "tr": "Ne yapabiliyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Vorig jaar kon ik dat nog niet.",
+     "tr": "Geçen yıl bunu daha yapamıyordum.",
+     "soru": {
+      "nl": "Kon jij dat vorig jaar?",
+      "tr": "Geçen yıl bunu yapabiliyor muydun?"
+     }
+    },
+    "gelecek": {
+     "nl": "Straks kan ik ook hinkelen.",
+     "tr": "Yakında seksek de oynayabileceğim.",
+     "soru": {
+      "nl": "Wat kan jij straks ook?",
+      "tr": "Yakında başka ne yapabileceksin?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Kun jij zwemmen?",
+     "tr": "Yüzebiliyor musun?",
+     "soru": {
+      "nl": "Wat vraagt hij?",
+      "tr": "Ne soruyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik kon het eerst niet.",
+     "tr": "Önce yapamıyordum.",
+     "soru": {
+      "nl": "Kon jij het eerst?",
+      "tr": "Önce yapabiliyor muydun?"
+     }
+    },
+    "gelecek": {
+     "nl": "Na de zomer kan ik het wel.",
+     "tr": "Yazdan sonra yapabileceğim.",
+     "soru": {
+      "nl": "Wanneer kan jij het?",
+      "tr": "Ne zaman yapabileceksin?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik kan mijn veters niet strikken.",
+     "tr": "Ayakkabı bağcıklarımı bağlayamıyorum.",
+     "soru": {
+      "nl": "Wat kan jij niet?",
+      "tr": "Neyi yapamıyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Papa hielp me.",
+     "tr": "Babam bana yardım etti.",
+     "soru": {
+      "nl": "Wie hielp jou?",
+      "tr": "Sana kim yardım etti?"
+     }
+    },
+    "gelecek": {
+     "nl": "Morgen oefenen we samen.",
+     "tr": "Yarın birlikte çalışacağız.",
+     "soru": {
+      "nl": "Wat doen jullie morgen?",
+      "tr": "Yarın ne yapacaksınız?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Mijn broer kan heel hoog springen.",
+     "tr": "Abim çok yükseğe zıplayabiliyor.",
+     "soru": {
+      "nl": "Wat kan je broer?",
+      "tr": "Abin ne yapabiliyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Hij sprong over het hek.",
+     "tr": "Çitin üzerinden atladı.",
+     "soru": {
+      "nl": "Waarover sprong hij?",
+      "tr": "Neyin üzerinden atladı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik kan dat later ook.",
+     "tr": "Ben de ileride yapabileceğim.",
+     "soru": {
+      "nl": "Wat kan jij later ook?",
+      "tr": "İleride sen de ne yapabileceksin?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Kun je fluiten?",
+     "tr": "Islık çalabiliyor musun?",
+     "soru": {
+      "nl": "Wat vraagt Sara?",
+      "tr": "Sara ne soruyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Opa kon heel mooi fluiten.",
+     "tr": "Dede çok güzel ıslık çalabiliyordu.",
+     "soru": {
+      "nl": "Wie kon mooi fluiten?",
+      "tr": "Kim güzel ıslık çalabiliyordu?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik ga het proberen.",
+     "tr": "Deneyeceğim.",
+     "soru": {
+      "nl": "Wat ga jij doen?",
+      "tr": "Ne yapacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik kan de deur niet open krijgen.",
+     "tr": "Kapıyı açamıyorum.",
+     "soru": {
+      "nl": "Wat lukt niet?",
+      "tr": "Ne olmuyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Hij zat vast.",
+     "tr": "Sıkışmıştı.",
+     "soru": {
+      "nl": "Wat was er met de deur?",
+      "tr": "Kapının nesi vardı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Papa maakt hem morgen.",
+     "tr": "Babam yarın tamir edecek.",
+     "soru": {
+      "nl": "Wie maakt de deur?",
+      "tr": "Kapıyı kim tamir edecek?"
+     }
+    }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "{Ik kan}, yapabiliyorum demek. Asıl fiil en sona gider. Geçmişi {kon}.",
+    "nl_uitleg": "Ik kan. Het andere werkwoord staat aan het eind. Het verleden is kon."
+   },
+   {
+    "nl": "Ik kan zwemmen."
+   },
+   {
+    "nl": "Vorig jaar kon ik het niet."
+   }
+  ]
+ },
+ {
+  "bolum": 209,
+  "baslik": "Hayvanlar ve sesleri",
+  "kelimeler": [
+   {
+    "nl": "de koe",
+    "tr": "inek"
+   },
+   {
+    "nl": "het schaap",
+    "tr": "koyun"
+   },
+   {
+    "nl": "de hond",
+    "tr": "köpek"
+   },
+   {
+    "nl": "de kat",
+    "tr": "kedi"
+   },
+   {
+    "nl": "de eend",
+    "tr": "ördek"
+   },
+   {
+    "nl": "de haan",
+    "tr": "horoz"
+   },
+   {
+    "nl": "het varken",
+    "tr": "domuz"
+   },
+   {
+    "nl": "het paard",
+    "tr": "at"
+   },
+   {
+    "nl": "wat zegt de koe?",
+    "tr": "inek ne der?"
+   },
+   {
+    "nl": "boe",
+    "tr": "mö"
+   },
+   {
+    "nl": "blaffen",
+    "tr": "havlamak"
+   },
+   {
+    "nl": "en",
+    "tr": "ve"
+   },
+   {
+    "nl": "dat",
+    "tr": "ki, -dığını"
+   }
+  ],
+  "cumleler": [
+   {
+    "simdi": {
+     "nl": "De koe zegt boe.",
+     "tr": "İnek mö der.",
+     "soru": {
+      "nl": "Wat zegt de koe?",
+      "tr": "İnek ne der?"
+     }
+    },
+    "gecmis": {
+     "nl": "Op de boerderij zagen we tien koeien.",
+     "tr": "Çiftlikte on inek gördük.",
+     "soru": {
+      "nl": "Hoeveel koeien zagen jullie?",
+      "tr": "Kaç inek gördünüz?"
+     }
+    },
+    "gelecek": {
+     "nl": "Morgen gaan we weer naar de boerderij.",
+     "tr": "Yarın yine çiftliğe gideceğiz.",
+     "soru": {
+      "nl": "Waar gaan jullie morgen naartoe?",
+      "tr": "Yarın nereye gideceksiniz?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "De hond blaft.",
+     "tr": "Köpek havlıyor.",
+     "soru": {
+      "nl": "Wat doet de hond?",
+      "tr": "Köpek ne yapıyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Hij blafte de hele nacht.",
+     "tr": "Bütün gece havladı.",
+     "soru": {
+      "nl": "Hoe lang blafte hij?",
+      "tr": "Ne kadar havladı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Vannacht slaapt hij binnen.",
+     "tr": "Bu gece içeride uyuyacak.",
+     "soru": {
+      "nl": "Waar slaapt hij vannacht?",
+      "tr": "Bu gece nerede uyuyacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Het schaap is wit en zacht.",
+     "tr": "Koyun beyaz ve yumuşak.",
+     "soru": {
+      "nl": "Hoe is het schaap?",
+      "tr": "Koyun nasıl?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik mocht het lammetje aaien.",
+     "tr": "Kuzuyu sevmeme izin verildi.",
+     "soru": {
+      "nl": "Wat mocht jij aaien?",
+      "tr": "Neyi sevebildin?"
+     }
+    },
+    "gelecek": {
+     "nl": "Volgende keer geef ik het melk.",
+     "tr": "Bir dahaki sefere ona süt vereceğim.",
+     "soru": {
+      "nl": "Wat geef jij het volgende keer?",
+      "tr": "Bir dahaki sefere ona ne vereceksin?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "De haan kraait in de ochtend.",
+     "tr": "Horoz sabahleyin öter.",
+     "soru": {
+      "nl": "Wanneer kraait de haan?",
+      "tr": "Horoz ne zaman öter?"
+     }
+    },
+    "gecmis": {
+     "nl": "Hij maakte me om vijf uur wakker.",
+     "tr": "Beni saat beşte uyandırdı.",
+     "soru": {
+      "nl": "Hoe laat maakte hij je wakker?",
+      "tr": "Seni saat kaçta uyandırdı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Vannacht doe ik oordopjes in.",
+     "tr": "Bu gece kulak tıkacı takacağım.",
+     "soru": {
+      "nl": "Wat doe jij vannacht in?",
+      "tr": "Bu gece ne takacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik zit op een paard.",
+     "tr": "Bir atın üstünde oturuyorum.",
+     "soru": {
+      "nl": "Waar zit jij op?",
+      "tr": "Neyin üstünde oturuyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Het paard liep heel langzaam.",
+     "tr": "At çok yavaş yürüdü.",
+     "soru": {
+      "nl": "Hoe liep het paard?",
+      "tr": "At nasıl yürüdü?"
+     }
+    },
+    "gelecek": {
+     "nl": "Later wil ik een eigen paard.",
+     "tr": "İleride kendi atımı istiyorum.",
+     "soru": {
+      "nl": "Wat wil jij later?",
+      "tr": "İleride ne istiyorsun?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "De eendjes zwemmen achter hun moeder.",
+     "tr": "Ördek yavruları annelerinin arkasından yüzüyor.",
+     "soru": {
+      "nl": "Waar zwemmen de eendjes?",
+      "tr": "Ördek yavruları nerede yüzüyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "We gaven ze brood.",
+     "tr": "Onlara ekmek verdik.",
+     "soru": {
+      "nl": "Wat gaven jullie ze?",
+      "tr": "Onlara ne verdiniz?"
+     }
+    },
+    "gelecek": {
+     "nl": "Morgen nemen we sla mee, dat is beter.",
+     "tr": "Yarın marul götüreceğiz, o daha iyi.",
+     "soru": {
+      "nl": "Wat nemen jullie morgen mee?",
+      "tr": "Yarın ne götüreceksiniz?"
+     }
+    }
    }
   ]
  }
