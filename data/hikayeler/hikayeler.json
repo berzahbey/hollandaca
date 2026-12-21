@@ -7793,5 +7793,1758 @@
     "tr": "Ebeveynler de çocuklarıyla para hakkında konuşarak yardımcı olabilir."
    }
   ]
+ },
+ {
+  "no": 111,
+  "baslik": "Toen papa klein was",
+  "baslik_tr": "Babam küçükken",
+  "seviye": 1,
+  "bolumler": [
+   180,
+   182
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Sara vraagt: \"Papa, hoe was jij toen je klein was?\"",
+    "tr": "Sara soruyor: \"Baba, sen küçükken nasıldın?\""
+   },
+   {
+    "nl": "\"Ik was klein en heel mager,\" zegt papa.",
+    "tr": "\"Küçük ve çok zayıftım,\" diyor babası."
+   },
+   {
+    "nl": "\"Ik had zwart haar en grote oren.\"",
+    "tr": "\"Siyah saçlarım ve büyük kulaklarım vardı.\""
+   },
+   {
+    "nl": "\"Was je lief?\" vraagt Sara.",
+    "tr": "\"Uslu muydun?\" diye soruyor Sara."
+   },
+   {
+    "nl": "\"Niet altijd,\" lacht papa.",
+    "tr": "\"Her zaman değil,\" diye gülüyor babası."
+   },
+   {
+    "nl": "\"Ik had een broer en twee zussen.\"",
+    "tr": "\"Bir erkek kardeşim ve iki kız kardeşim vardı.\""
+   },
+   {
+    "nl": "\"We waren vaak buiten.\"",
+    "tr": "\"Sık sık dışarıdaydık.\""
+   },
+   {
+    "nl": "\"We hadden geen tv en geen telefoon.\"",
+    "tr": "\"Televizyonumuz ve telefonumuz yoktu.\""
+   },
+   {
+    "nl": "\"Was dat niet saai?\" vraagt Sara.",
+    "tr": "\"Sıkıcı değil miydi?\" diye soruyor Sara."
+   },
+   {
+    "nl": "\"Nee, het was nooit saai. We hadden een bal en veel vrienden.\"",
+    "tr": "\"Hayır, hiç sıkıcı değildi. Bir topumuz ve çok arkadaşımız vardı.\""
+   },
+   {
+    "nl": "\"En je juf? Was zij streng?\"",
+    "tr": "\"Ya öğretmenin? Sert miydi?\""
+   },
+   {
+    "nl": "\"Ja, ze was heel streng, maar ook heel lief.\"",
+    "tr": "\"Evet, çok sertti ama aynı zamanda çok tatlıydı.\""
+   },
+   {
+    "nl": "Sara denkt even na.",
+    "tr": "Sara biraz düşünüyor."
+   },
+   {
+    "nl": "\"Papa, had jij ook een knuffel?\"",
+    "tr": "\"Baba, senin de oyuncak ayın var mıydı?\""
+   },
+   {
+    "nl": "\"Ja, een oude beer. Hij was bruin en had maar één oog.\"",
+    "tr": "\"Evet, eski bir ayı. Kahverengiydi ve sadece bir gözü vardı.\""
+   },
+   {
+    "nl": "Sara knuffelt haar eigen beer.",
+    "tr": "Sara kendi ayısına sarılıyor."
+   },
+   {
+    "nl": "\"Mijn beer heeft twee ogen,\" zegt ze tevreden.",
+    "tr": "\"Benim ayımın iki gözü var,\" diyor memnun."
+   }
+  ]
+ },
+ {
+  "no": 112,
+  "baslik": "Waar is de kat?",
+  "baslik_tr": "Kedi nerede?",
+  "seviye": 1,
+  "bolumler": [
+   185,
+   190
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Er is een kat in ons huis.",
+    "tr": "Evimizde bir kedi var."
+   },
+   {
+    "nl": "Ze heet Pluis.",
+    "tr": "Adı Pluis."
+   },
+   {
+    "nl": "Waar is Pluis nu?",
+    "tr": "Pluis şimdi nerede?"
+   },
+   {
+    "nl": "Ze ligt niet op de bank.",
+    "tr": "Kanepenin üstünde değil."
+   },
+   {
+    "nl": "Ze zit niet op de tafel.",
+    "tr": "Masanın üstünde değil."
+   },
+   {
+    "nl": "Ze ligt niet in haar mandje.",
+    "tr": "Sepetinde değil."
+   },
+   {
+    "nl": "Tim kijkt op de kast.",
+    "tr": "Tim dolabın üstüne bakıyor."
+   },
+   {
+    "nl": "Er staat alleen een plant op de kast.",
+    "tr": "Dolabın üstünde sadece bir bitki var."
+   },
+   {
+    "nl": "Sara kijkt onder het bed.",
+    "tr": "Sara yatağın altına bakıyor."
+   },
+   {
+    "nl": "Er liggen alleen sokken onder het bed.",
+    "tr": "Yatağın altında sadece çoraplar var."
+   },
+   {
+    "nl": "Mama kijkt in de wasmand.",
+    "tr": "Annesi çamaşır sepetine bakıyor."
+   },
+   {
+    "nl": "Daar is ze!",
+    "tr": "İşte orada!"
+   },
+   {
+    "nl": "Pluis ligt op de schone handdoeken.",
+    "tr": "Pluis temiz havluların üstünde yatıyor."
+   },
+   {
+    "nl": "Ze slaapt lekker.",
+    "tr": "Mışıl mışıl uyuyor."
+   },
+   {
+    "nl": "\"Die handdoeken waren schoon,\" zucht mama.",
+    "tr": "\"O havlular temizdi,\" diye iç çekiyor annesi."
+   },
+   {
+    "nl": "Maar ze laat Pluis lekker liggen.",
+    "tr": "Ama Pluis'i rahat rahat yatmaya bırakıyor."
+   }
+  ]
+ },
+ {
+  "no": 113,
+  "baslik": "Er was eens een kleine vis",
+  "baslik_tr": "Bir varmış bir yokmuş küçük bir balık",
+  "seviye": 1,
+  "bolumler": [
+   181,
+   190
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Er was eens een kleine vis.",
+    "tr": "Bir varmış bir yokmuş, küçük bir balık varmış."
+   },
+   {
+    "nl": "Hij woonde in een grote zee.",
+    "tr": "Büyük bir denizde yaşıyormuş."
+   },
+   {
+    "nl": "Er waren veel vissen in de zee.",
+    "tr": "Denizde çok balık varmış."
+   },
+   {
+    "nl": "Ze waren allemaal groot en snel.",
+    "tr": "Hepsi büyük ve hızlıymış."
+   },
+   {
+    "nl": "De kleine vis was klein en langzaam.",
+    "tr": "Küçük balık küçük ve yavaşmış."
+   },
+   {
+    "nl": "Hij had geen vrienden.",
+    "tr": "Hiç arkadaşı yokmuş."
+   },
+   {
+    "nl": "Op een dag kwam er een grote haai.",
+    "tr": "Bir gün büyük bir köpekbalığı gelmiş."
+   },
+   {
+    "nl": "Alle vissen waren bang.",
+    "tr": "Bütün balıklar korkmuş."
+   },
+   {
+    "nl": "Ze zwommen snel weg, maar de haai was sneller.",
+    "tr": "Hızla yüzüp kaçmışlar ama köpekbalığı daha hızlıymış."
+   },
+   {
+    "nl": "Er was maar één plek waar ze veilig waren: een klein gat in een rots.",
+    "tr": "Güvende olacakları tek bir yer varmış: bir kayadaki küçük bir delik."
+   },
+   {
+    "nl": "De kleine vis kende dat gat.",
+    "tr": "Küçük balık o deliği biliyormuş."
+   },
+   {
+    "nl": "\"Volg mij!\" riep hij.",
+    "tr": "\"Beni takip edin!\" diye bağırmış."
+   },
+   {
+    "nl": "Alle vissen zwommen achter hem aan.",
+    "tr": "Bütün balıklar onun peşinden yüzmüş."
+   },
+   {
+    "nl": "Ze maakten zich zo klein als ze konden.",
+    "tr": "Olabildikleri kadar küçülmüşler."
+   },
+   {
+    "nl": "De haai was te groot en zwom boos weg.",
+    "tr": "Köpekbalığı çok büyükmüş ve kızgın kızgın uzaklaşmış."
+   },
+   {
+    "nl": "Vanaf die dag had de kleine vis heel veel vrienden.",
+    "tr": "O günden sonra küçük balığın çok çok arkadaşı olmuş."
+   }
+  ]
+ },
+ {
+  "no": 114,
+  "baslik": "Wachten op opa",
+  "baslik_tr": "Dedeyi beklemek",
+  "seviye": 2,
+  "bolumler": [
+   188,
+   189
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Vandaag komt opa uit Turkije.",
+    "tr": "Bugün dede Türkiye'den geliyor."
+   },
+   {
+    "nl": "Tim en Sara staan vroeg op.",
+    "tr": "Tim ve Sara erkenden kalkıyor."
+   },
+   {
+    "nl": "Ze ruimen hun kamer op.",
+    "tr": "Odalarını topluyorlar."
+   },
+   {
+    "nl": "Sara maakt een tekening voor opa.",
+    "tr": "Sara dede için bir resim yapıyor."
+   },
+   {
+    "nl": "Om twee uur gaan ze naar Schiphol om opa op te halen.",
+    "tr": "Saat ikide dedeyi almak için Schiphol'e gidiyorlar."
+   },
+   {
+    "nl": "Ze wachten op opa bij de uitgang.",
+    "tr": "Çıkışta dedeyi bekliyorlar."
+   },
+   {
+    "nl": "Er komen veel mensen naar buiten.",
+    "tr": "Dışarıya çok insan çıkıyor."
+   },
+   {
+    "nl": "Maar opa is er nog niet.",
+    "tr": "Ama dede henüz yok."
+   },
+   {
+    "nl": "Ze wachten een half uur.",
+    "tr": "Yarım saat bekliyorlar."
+   },
+   {
+    "nl": "\"Let goed op,\" zegt papa. \"Hij heeft een grijze jas.\"",
+    "tr": "\"İyi bakın,\" diyor babası. \"Gri bir montu var.\""
+   },
+   {
+    "nl": "Tim ziet een man met een grijze jas. Maar het is opa niet.",
+    "tr": "Tim gri montlu bir adam görüyor. Ama dede değil."
+   },
+   {
+    "nl": "Sara wordt ongeduldig.",
+    "tr": "Sara sabırsızlanıyor."
+   },
+   {
+    "nl": "Dan roept Tim: \"Daar is hij!\"",
+    "tr": "Sonra Tim bağırıyor: \"İşte orada!\""
+   },
+   {
+    "nl": "Opa lijkt een beetje op papa, maar dan met wit haar.",
+    "tr": "Dede biraz babaya benziyor, ama beyaz saçlı."
+   },
+   {
+    "nl": "Sara rent naar hem toe en geeft hem de tekening.",
+    "tr": "Sara ona koşuyor ve resmi veriyor."
+   },
+   {
+    "nl": "Opa is er heel blij mee.",
+    "tr": "Dede buna çok seviniyor."
+   },
+   {
+    "nl": "\"Het wachten was lang,\" zegt Tim, \"maar het was het waard.\"",
+    "tr": "\"Bekleyiş uzundu,\" diyor Tim, \"ama buna değdi.\""
+   }
+  ]
+ },
+ {
+  "no": 115,
+  "baslik": "Wat is er gebeurd?",
+  "baslik_tr": "Ne oldu?",
+  "seviye": 2,
+  "bolumler": [
+   194,
+   184
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Mama komt thuis van haar werk.",
+    "tr": "Annem işten eve geliyor."
+   },
+   {
+    "nl": "Er ligt water op de keukenvloer.",
+    "tr": "Mutfak zemininde su var."
+   },
+   {
+    "nl": "Er staat een emmer midden in de kamer.",
+    "tr": "Odanın ortasında bir kova duruyor."
+   },
+   {
+    "nl": "En de hond is helemaal nat.",
+    "tr": "Köpek de sırılsıklam."
+   },
+   {
+    "nl": "\"Wat is er gebeurd?\" vraagt mama.",
+    "tr": "\"Ne oldu?\" diye soruyor annem."
+   },
+   {
+    "nl": "Tim en Sara kijken naar elkaar.",
+    "tr": "Tim ve Sara birbirlerine bakıyor."
+   },
+   {
+    "nl": "\"We waren de hond aan het wassen,\" zegt Tim.",
+    "tr": "\"Köpeği yıkıyorduk,\" diyor Tim."
+   },
+   {
+    "nl": "\"Hij was heel vies, want hij had in de modder gespeeld.\"",
+    "tr": "\"Çok kirliydi, çünkü çamurda oynamıştı.\""
+   },
+   {
+    "nl": "\"Toen we hem aan het wassen waren, sprong hij uit de emmer.\"",
+    "tr": "\"Onu yıkarken kovadan atladı.\""
+   },
+   {
+    "nl": "\"Hij rende door het hele huis,\" zegt Sara.",
+    "tr": "\"Bütün evde koştu,\" diyor Sara."
+   },
+   {
+    "nl": "\"En toen schudde hij zich uit.\"",
+    "tr": "\"Sonra da silkelendi.\""
+   },
+   {
+    "nl": "Mama kijkt rond.",
+    "tr": "Annem etrafa bakıyor."
+   },
+   {
+    "nl": "Er zitten natte pootjes op de bank.",
+    "tr": "Kanepede ıslak pati izleri var."
+   },
+   {
+    "nl": "Ze zucht diep, maar dan moet ze lachen.",
+    "tr": "Derin bir iç çekiyor ama sonra gülüyor."
+   },
+   {
+    "nl": "\"Goed, dan ruimen we het samen op.\"",
+    "tr": "\"Peki, o zaman birlikte toparlarız.\""
+   },
+   {
+    "nl": "\"En de volgende keer wassen we de hond buiten.\"",
+    "tr": "\"Bir dahaki sefere de köpeği dışarıda yıkarız.\""
+   }
+  ]
+ },
+ {
+  "no": 116,
+  "baslik": "Mijn bal is kapot",
+  "baslik_tr": "Topum patladı",
+  "seviye": 1,
+  "bolumler": [
+   195,
+   199
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Tim heeft een rode bal.",
+    "tr": "Tim'in kırmızı bir topu var."
+   },
+   {
+    "nl": "Hij schopt de bal heel hard.",
+    "tr": "Topa çok sert vuruyor."
+   },
+   {
+    "nl": "De bal vliegt over het hek.",
+    "tr": "Top çitin üzerinden uçuyor."
+   },
+   {
+    "nl": "Pang!",
+    "tr": "Bam!"
+   },
+   {
+    "nl": "De bal is kapot.",
+    "tr": "Top patladı."
+   },
+   {
+    "nl": "Tim huilt.",
+    "tr": "Tim ağlıyor."
+   },
+   {
+    "nl": "\"Mijn bal is kapot!\"",
+    "tr": "\"Topum patladı!\""
+   },
+   {
+    "nl": "Papa komt kijken.",
+    "tr": "Babası bakmaya geliyor."
+   },
+   {
+    "nl": "\"Oei, daar zat een tak met doornen,\" zegt papa.",
+    "tr": "\"Eyvah, orada dikenli bir dal varmış,\" diyor babası."
+   },
+   {
+    "nl": "\"Kun je hem maken?\" vraagt Tim.",
+    "tr": "\"Tamir edebilir misin?\" diye soruyor Tim."
+   },
+   {
+    "nl": "\"Nee, deze bal kan niet meer.\"",
+    "tr": "\"Hayır, bu top artık olmaz.\""
+   },
+   {
+    "nl": "Tim is verdrietig.",
+    "tr": "Tim üzgün."
+   },
+   {
+    "nl": "De volgende dag gaan ze naar de winkel.",
+    "tr": "Ertesi gün dükkâna gidiyorlar."
+   },
+   {
+    "nl": "Tim kiest een nieuwe bal.",
+    "tr": "Tim yeni bir top seçiyor."
+   },
+   {
+    "nl": "Hij is blauw met witte sterren.",
+    "tr": "Mavi, üstünde beyaz yıldızlar var."
+   },
+   {
+    "nl": "\"Niet meer over het hek schoppen,\" zegt papa.",
+    "tr": "\"Bir daha çitin üzerinden vurmak yok,\" diyor babası."
+   },
+   {
+    "nl": "\"Nee, papa,\" zegt Tim, en hij lacht weer.",
+    "tr": "\"Tamam baba,\" diyor Tim ve yine gülüyor."
+   }
+  ]
+ },
+ {
+  "no": 117,
+  "baslik": "Wie is dat?",
+  "baslik_tr": "Bu kim?",
+  "seviye": 1,
+  "bolumler": [
+   196,
+   197
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Sara kijkt naar een foto.",
+    "tr": "Sara bir fotoğrafa bakıyor."
+   },
+   {
+    "nl": "\"Mama, wie is dat?\"",
+    "tr": "\"Anne, bu kim?\""
+   },
+   {
+    "nl": "\"Dat is opa,\" zegt mama.",
+    "tr": "\"Bu dede,\" diyor annesi."
+   },
+   {
+    "nl": "\"En wie is dat?\"",
+    "tr": "\"Peki bu kim?\""
+   },
+   {
+    "nl": "\"Dat is oma.\"",
+    "tr": "\"Bu babaanne.\""
+   },
+   {
+    "nl": "\"En dat kleine meisje?\"",
+    "tr": "\"Ya şu küçük kız?\""
+   },
+   {
+    "nl": "\"Dat ben ik,\" zegt mama.",
+    "tr": "\"Bu benim,\" diyor annesi."
+   },
+   {
+    "nl": "Sara kijkt heel goed.",
+    "tr": "Sara çok dikkatli bakıyor."
+   },
+   {
+    "nl": "\"Jij was klein!\"",
+    "tr": "\"Sen küçükmüşsün!\""
+   },
+   {
+    "nl": "\"Ja, ik was net zo groot als jij nu.\"",
+    "tr": "\"Evet, tam şimdiki senin kadardım.\""
+   },
+   {
+    "nl": "\"En wie is die baby?\"",
+    "tr": "\"Ya şu bebek kim?\""
+   },
+   {
+    "nl": "\"Dat is je oom Ali.\"",
+    "tr": "\"Bu Ali dayın.\""
+   },
+   {
+    "nl": "Sara lacht hard.",
+    "tr": "Sara kahkahayla gülüyor."
+   },
+   {
+    "nl": "\"Oom Ali is nu zo groot! En hij heeft een baard!\"",
+    "tr": "\"Ali dayı şimdi o kadar büyük ki! Bir de sakalı var!\""
+   },
+   {
+    "nl": "\"Iedereen is ooit klein geweest,\" zegt mama.",
+    "tr": "\"Herkes bir zamanlar küçüktü,\" diyor annesi."
+   }
+  ]
+ },
+ {
+  "no": 118,
+  "baslik": "Onder, op, in",
+  "baslik_tr": "Altında, üstünde, içinde",
+  "seviye": 1,
+  "bolumler": [
+   198,
+   185
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Het is opruimtijd.",
+    "tr": "Toplama zamanı."
+   },
+   {
+    "nl": "Mama zegt: \"De auto gaat in de doos.\"",
+    "tr": "Annesi diyor ki: \"Araba kutunun içine gidiyor.\""
+   },
+   {
+    "nl": "Sara legt de auto in de doos.",
+    "tr": "Sara arabayı kutuya koyuyor."
+   },
+   {
+    "nl": "\"Het boek gaat op de plank.\"",
+    "tr": "\"Kitap rafın üstüne gidiyor.\""
+   },
+   {
+    "nl": "Sara legt het boek op de plank.",
+    "tr": "Sara kitabı rafa koyuyor."
+   },
+   {
+    "nl": "\"De schoenen gaan onder het bed.\"",
+    "tr": "\"Ayakkabılar yatağın altına gidiyor.\""
+   },
+   {
+    "nl": "Sara zet de schoenen onder het bed.",
+    "tr": "Sara ayakkabıları yatağın altına koyuyor."
+   },
+   {
+    "nl": "\"En de beer?\"",
+    "tr": "\"Ya ayı?\""
+   },
+   {
+    "nl": "Sara denkt na.",
+    "tr": "Sara düşünüyor."
+   },
+   {
+    "nl": "\"De beer gaat in mijn bed!\"",
+    "tr": "\"Ayı benim yatağıma gidiyor!\""
+   },
+   {
+    "nl": "Mama lacht. \"Goed zo.\"",
+    "tr": "Annesi gülüyor. \"Aferin.\""
+   },
+   {
+    "nl": "Dan kijkt Sara onder de tafel.",
+    "tr": "Sonra Sara masanın altına bakıyor."
+   },
+   {
+    "nl": "Daar ligt nog een sok.",
+    "tr": "Orada bir çorap daha var."
+   },
+   {
+    "nl": "\"Waar gaat de sok?\" vraagt ze.",
+    "tr": "\"Çorap nereye gidiyor?\" diye soruyor."
+   },
+   {
+    "nl": "\"In de wasmand,\" zegt mama.",
+    "tr": "\"Çamaşır sepetine,\" diyor annesi."
+   },
+   {
+    "nl": "Nu is de kamer schoon.",
+    "tr": "Şimdi oda temiz."
+   }
+  ]
+ },
+ {
+  "no": 119,
+  "baslik": "Meer, meer, meer!",
+  "baslik_tr": "Daha, daha, daha!",
+  "seviye": 1,
+  "bolumler": [
+   199
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "De baby zit in de kinderstoel.",
+    "tr": "Bebek mama sandalyesinde oturuyor."
+   },
+   {
+    "nl": "Mama geeft hem een hapje banaan.",
+    "tr": "Annesi ona bir lokma muz veriyor."
+   },
+   {
+    "nl": "\"Meer!\" zegt de baby.",
+    "tr": "\"Daha!\" diyor bebek."
+   },
+   {
+    "nl": "Mama geeft hem nog een hapje.",
+    "tr": "Annesi ona bir lokma daha veriyor."
+   },
+   {
+    "nl": "\"Meer, meer!\"",
+    "tr": "\"Daha, daha!\""
+   },
+   {
+    "nl": "Tim lacht. \"Hij kan maar één woord zeggen.\"",
+    "tr": "Tim gülüyor. \"Sadece bir kelime söyleyebiliyor.\""
+   },
+   {
+    "nl": "Dan valt de lepel op de grond.",
+    "tr": "Sonra kaşık yere düşüyor."
+   },
+   {
+    "nl": "\"Op!\" zegt de baby, en hij wijst naar de grond.",
+    "tr": "\"Kaldır!\" diyor bebek ve yeri gösteriyor."
+   },
+   {
+    "nl": "Tim pakt de lepel op.",
+    "tr": "Tim kaşığı yerden alıyor."
+   },
+   {
+    "nl": "De baby gooit hem weer op de grond.",
+    "tr": "Bebek onu yine yere atıyor."
+   },
+   {
+    "nl": "\"Op!\"",
+    "tr": "\"Kaldır!\""
+   },
+   {
+    "nl": "Tim pakt hem weer op.",
+    "tr": "Tim yine yerden alıyor."
+   },
+   {
+    "nl": "Na vijf keer zegt Tim: \"Nee! Klaar!\"",
+    "tr": "Beş kez sonra Tim diyor ki: \"Hayır! Bitti!\""
+   },
+   {
+    "nl": "De baby kijkt verbaasd.",
+    "tr": "Bebek şaşkın şaşkın bakıyor."
+   },
+   {
+    "nl": "\"Klaar,\" zegt de baby.",
+    "tr": "\"Bitti,\" diyor bebek."
+   },
+   {
+    "nl": "Nu kent hij twee woorden: meer en klaar!",
+    "tr": "Artık iki kelime biliyor: daha ve bitti!"
+   }
+  ]
+ },
+ {
+  "no": 120,
+  "baslik": "Ja of nee?",
+  "baslik_tr": "Evet mi hayır mı?",
+  "seviye": 1,
+  "bolumler": [
+   195,
+   182
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Papa speelt een spelletje met Sara.",
+    "tr": "Babası Sara'yla bir oyun oynuyor."
+   },
+   {
+    "nl": "\"Is de lucht groen?\"",
+    "tr": "\"Gökyüzü yeşil mi?\""
+   },
+   {
+    "nl": "\"Nee!\" roept Sara. \"De lucht is blauw.\"",
+    "tr": "\"Hayır!\" diye bağırıyor Sara. \"Gökyüzü mavi.\""
+   },
+   {
+    "nl": "\"Heeft een kat vier poten?\"",
+    "tr": "\"Kedinin dört ayağı var mı?\""
+   },
+   {
+    "nl": "\"Ja!\"",
+    "tr": "\"Evet!\""
+   },
+   {
+    "nl": "\"Heeft een vis een fiets?\"",
+    "tr": "\"Balığın bisikleti var mı?\""
+   },
+   {
+    "nl": "Sara lacht. \"Nee, een vis heeft geen fiets!\"",
+    "tr": "Sara gülüyor. \"Hayır, balığın bisikleti yok!\""
+   },
+   {
+    "nl": "\"Was jij gisteren op school?\"",
+    "tr": "\"Dün okulda mıydın?\""
+   },
+   {
+    "nl": "\"Ja, ik was op school.\"",
+    "tr": "\"Evet, okuldaydım.\""
+   },
+   {
+    "nl": "\"Had je een boterham met pindakaas?\"",
+    "tr": "\"Fıstık ezmeli sandviçin var mıydı?\""
+   },
+   {
+    "nl": "\"Nee, ik had een boterham met kaas.\"",
+    "tr": "\"Hayır, peynirli sandviçim vardı.\""
+   },
+   {
+    "nl": "Nu mag Sara vragen stellen.",
+    "tr": "Şimdi soru sorma sırası Sara'da."
+   },
+   {
+    "nl": "\"Papa, ben jij een olifant?\"",
+    "tr": "\"Baba, sen fil misin?\""
+   },
+   {
+    "nl": "\"Nee!\"",
+    "tr": "\"Hayır!\""
+   },
+   {
+    "nl": "\"Ben jij de liefste papa van de wereld?\"",
+    "tr": "\"Sen dünyanın en tatlı babası mısın?\""
+   },
+   {
+    "nl": "Papa denkt even na. \"Ja, natuurlijk!\"",
+    "tr": "Babası biraz düşünüyor. \"Evet, tabii ki!\""
+   }
+  ]
+ },
+ {
+  "no": 121,
+  "baslik": "Ik wil zelf!",
+  "baslik_tr": "Kendim yapacağım!",
+  "seviye": 1,
+  "bolumler": [
+   205
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Sara is drie jaar.",
+    "tr": "Sara üç yaşında."
+   },
+   {
+    "nl": "Ze wil alles zelf doen.",
+    "tr": "Her şeyi kendisi yapmak istiyor."
+   },
+   {
+    "nl": "Mama wil haar jas aandoen.",
+    "tr": "Annesi montunu giydirmek istiyor."
+   },
+   {
+    "nl": "\"Nee! Ik wil zelf!\" roept Sara.",
+    "tr": "\"Hayır! Kendim yapacağım!\" diye bağırıyor Sara."
+   },
+   {
+    "nl": "Ze doet haar jas aan.",
+    "tr": "Montunu giyiyor."
+   },
+   {
+    "nl": "Hij zit binnenstebuiten.",
+    "tr": "Ters giymiş."
+   },
+   {
+    "nl": "Mama lacht, maar ze zegt niets.",
+    "tr": "Annesi gülüyor ama bir şey demiyor."
+   },
+   {
+    "nl": "Dan wil Sara haar schoenen aandoen.",
+    "tr": "Sonra Sara ayakkabılarını giymek istiyor."
+   },
+   {
+    "nl": "De linkerschoen zit aan haar rechtervoet.",
+    "tr": "Sol ayakkabı sağ ayağında."
+   },
+   {
+    "nl": "\"Klaar!\" zegt Sara trots.",
+    "tr": "\"Bitti!\" diyor Sara gururla."
+   },
+   {
+    "nl": "Ze lopen naar buiten.",
+    "tr": "Dışarı çıkıyorlar."
+   },
+   {
+    "nl": "Sara loopt een beetje raar.",
+    "tr": "Sara biraz tuhaf yürüyor."
+   },
+   {
+    "nl": "\"Mijn voeten doen gek,\" zegt ze.",
+    "tr": "\"Ayaklarım garip oluyor,\" diyor."
+   },
+   {
+    "nl": "Mama helpt haar met de schoenen.",
+    "tr": "Annesi ayakkabılarında ona yardım ediyor."
+   },
+   {
+    "nl": "\"Morgen kan ik het helemaal zelf,\" zegt Sara.",
+    "tr": "\"Yarın tamamen kendim yapabileceğim,\" diyor Sara."
+   }
+  ]
+ },
+ {
+  "no": 122,
+  "baslik": "Groot en klein",
+  "baslik_tr": "Büyük ve küçük",
+  "seviye": 1,
+  "bolumler": [
+   206
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Tim is groot. Sara is klein.",
+    "tr": "Tim büyük. Sara küçük."
+   },
+   {
+    "nl": "Tim kan bij de koekjes op de kast.",
+    "tr": "Tim dolabın üstündeki bisküvilere uzanabiliyor."
+   },
+   {
+    "nl": "Sara kan er niet bij.",
+    "tr": "Sara uzanamıyor."
+   },
+   {
+    "nl": "Maar Sara kan onder het bed kruipen.",
+    "tr": "Ama Sara yatağın altına girebiliyor."
+   },
+   {
+    "nl": "Tim past daar niet onder.",
+    "tr": "Tim oraya sığmıyor."
+   },
+   {
+    "nl": "Op een dag rolt de bal onder het bed.",
+    "tr": "Bir gün top yatağın altına yuvarlanıyor."
+   },
+   {
+    "nl": "Tim kan er niet bij.",
+    "tr": "Tim uzanamıyor."
+   },
+   {
+    "nl": "Sara kruipt onder het bed en pakt de bal.",
+    "tr": "Sara yatağın altına giriyor ve topu alıyor."
+   },
+   {
+    "nl": "\"Dank je wel!\" zegt Tim.",
+    "tr": "\"Çok teşekkürler!\" diyor Tim."
+   },
+   {
+    "nl": "Dan wil Sara een koekje.",
+    "tr": "Sonra Sara bisküvi istiyor."
+   },
+   {
+    "nl": "Tim pakt de koektrommel van de kast.",
+    "tr": "Tim bisküvi kutusunu dolaptan alıyor."
+   },
+   {
+    "nl": "Ze krijgen allebei een koekje.",
+    "tr": "İkisi de bir bisküvi alıyor."
+   },
+   {
+    "nl": "\"Groot is handig,\" zegt Sara.",
+    "tr": "\"Büyük olmak kullanışlı,\" diyor Sara."
+   },
+   {
+    "nl": "\"Klein ook,\" zegt Tim.",
+    "tr": "\"Küçük olmak da,\" diyor Tim."
+   }
+  ]
+ },
+ {
+  "no": 123,
+  "baslik": "Op de boerderij",
+  "baslik_tr": "Çiftlikte",
+  "seviye": 1,
+  "bolumler": [
+   209
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Vandaag gaan we naar de boerderij.",
+    "tr": "Bugün çiftliğe gidiyoruz."
+   },
+   {
+    "nl": "We zien een koe. De koe zegt boe.",
+    "tr": "Bir inek görüyoruz. İnek mö diyor."
+   },
+   {
+    "nl": "We zien een schaap. Het schaap zegt bè.",
+    "tr": "Bir koyun görüyoruz. Koyun mee diyor."
+   },
+   {
+    "nl": "We zien een varken. Het varken is heel vies.",
+    "tr": "Bir domuz görüyoruz. Domuz çok kirli."
+   },
+   {
+    "nl": "Het ligt in de modder.",
+    "tr": "Çamurda yatıyor."
+   },
+   {
+    "nl": "Sara mag een lammetje vasthouden.",
+    "tr": "Sara bir kuzuyu kucağına alabiliyor."
+   },
+   {
+    "nl": "Het is zacht en warm.",
+    "tr": "Yumuşak ve sıcak."
+   },
+   {
+    "nl": "Tim mag de kippen eten geven.",
+    "tr": "Tim tavuklara yem verebiliyor."
+   },
+   {
+    "nl": "De kippen rennen allemaal naar hem toe.",
+    "tr": "Bütün tavuklar ona doğru koşuyor."
+   },
+   {
+    "nl": "Tim schrikt en laat het eten vallen.",
+    "tr": "Tim irkiliyor ve yemi düşürüyor."
+   },
+   {
+    "nl": "De kippen eten alles op.",
+    "tr": "Tavuklar hepsini yiyor."
+   },
+   {
+    "nl": "Dan horen ze: \"Kukeleku!\"",
+    "tr": "Sonra şunu duyuyorlar: \"Ü-ürü-üüü!\""
+   },
+   {
+    "nl": "Het is de haan op het hek.",
+    "tr": "Çitin üstündeki horoz."
+   },
+   {
+    "nl": "In de auto zegt Sara: \"Boe, bè, kukeleku!\"",
+    "tr": "Arabada Sara diyor ki: \"Mö, mee, ü-ürü-üüü!\""
+   },
+   {
+    "nl": "Ze is heel moe, en ze valt in slaap.",
+    "tr": "Çok yorgun ve uyuyakalıyor."
+   }
+  ]
+ },
+ {
+  "no": 124,
+  "baslik": "Ik kan het!",
+  "baslik_tr": "Yapabiliyorum!",
+  "seviye": 2,
+  "bolumler": [
+   208
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Tim wil leren fietsen zonder zijwieltjes.",
+    "tr": "Tim yardımcı tekerlek olmadan bisiklet sürmeyi öğrenmek istiyor."
+   },
+   {
+    "nl": "Papa haalt de zijwieltjes eraf.",
+    "tr": "Babası yardımcı tekerlekleri çıkarıyor."
+   },
+   {
+    "nl": "Tim stapt op de fiets.",
+    "tr": "Tim bisiklete biniyor."
+   },
+   {
+    "nl": "Papa houdt de fiets vast.",
+    "tr": "Babası bisikleti tutuyor."
+   },
+   {
+    "nl": "Tim trapt en trapt.",
+    "tr": "Tim pedal çeviriyor da çeviriyor."
+   },
+   {
+    "nl": "\"Niet loslaten, papa!\"",
+    "tr": "\"Bırakma baba!\""
+   },
+   {
+    "nl": "\"Ik hou je vast,\" zegt papa.",
+    "tr": "\"Seni tutuyorum,\" diyor babası."
+   },
+   {
+    "nl": "Maar papa laat heel zachtjes los.",
+    "tr": "Ama babası çok usulca bırakıyor."
+   },
+   {
+    "nl": "Tim fietst alleen!",
+    "tr": "Tim tek başına sürüyor!"
+   },
+   {
+    "nl": "Hij kijkt om. Papa staat ver weg.",
+    "tr": "Arkasına bakıyor. Babası çok uzakta duruyor."
+   },
+   {
+    "nl": "Tim schrikt en valt in het gras.",
+    "tr": "Tim irkiliyor ve çimenlere düşüyor."
+   },
+   {
+    "nl": "Maar hij huilt niet.",
+    "tr": "Ama ağlamıyor."
+   },
+   {
+    "nl": "Hij springt op en roept: \"Ik kan het! Ik kan fietsen!\"",
+    "tr": "Ayağa fırlıyor ve bağırıyor: \"Yapabiliyorum! Bisiklete binebiliyorum!\""
+   },
+   {
+    "nl": "Hij stapt meteen weer op.",
+    "tr": "Hemen yine biniyor."
+   },
+   {
+    "nl": "Die avond fietst hij tien rondjes door de straat.",
+    "tr": "O akşam sokakta on tur atıyor."
+   }
+  ]
+ },
+ {
+  "no": 125,
+  "baslik": "Bang in het donker",
+  "baslik_tr": "Karanlıkta korku",
+  "seviye": 2,
+  "bolumler": [
+   203
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Het is avond. Het licht is uit.",
+    "tr": "Akşam. Işık kapalı."
+   },
+   {
+    "nl": "Sara ligt in bed.",
+    "tr": "Sara yatakta yatıyor."
+   },
+   {
+    "nl": "Ze hoort iets. Tik, tik, tik.",
+    "tr": "Bir şey duyuyor. Tık, tık, tık."
+   },
+   {
+    "nl": "Sara is bang.",
+    "tr": "Sara korkuyor."
+   },
+   {
+    "nl": "\"Papa!\" roept ze.",
+    "tr": "\"Baba!\" diye sesleniyor."
+   },
+   {
+    "nl": "Papa komt binnen.",
+    "tr": "Babası içeri geliyor."
+   },
+   {
+    "nl": "\"Wat is er?\"",
+    "tr": "\"Ne oldu?\""
+   },
+   {
+    "nl": "\"Er is een monster,\" fluistert Sara.",
+    "tr": "\"Bir canavar var,\" diye fısıldıyor Sara."
+   },
+   {
+    "nl": "Papa luistert. Tik, tik, tik.",
+    "tr": "Babası dinliyor. Tık, tık, tık."
+   },
+   {
+    "nl": "Hij doet het gordijn open.",
+    "tr": "Perdeyi açıyor."
+   },
+   {
+    "nl": "Het is een tak tegen het raam.",
+    "tr": "Pencereye vuran bir dal."
+   },
+   {
+    "nl": "\"Kijk, het is de boom,\" zegt papa.",
+    "tr": "\"Bak, bu ağaç,\" diyor babası."
+   },
+   {
+    "nl": "Sara lacht een beetje.",
+    "tr": "Sara biraz gülüyor."
+   },
+   {
+    "nl": "Papa doet een klein lampje aan.",
+    "tr": "Babası küçük bir lamba yakıyor."
+   },
+   {
+    "nl": "\"Nu ben ik niet meer bang,\" zegt Sara.",
+    "tr": "\"Artık korkmuyorum,\" diyor Sara."
+   },
+   {
+    "nl": "Ze knuffelt haar beer en slaapt in.",
+    "tr": "Ayısına sarılıyor ve uykuya dalıyor."
+   }
+  ]
+ },
+ {
+  "no": 126,
+  "baslik": "Waar is de kat?",
+  "baslik_tr": "Kedi nerede?",
+  "seviye": 1,
+  "bolumler": [
+   210
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Tim zoekt de kat.",
+    "tr": "Tim kediyi arıyor."
+   },
+   {
+    "nl": "Is ze onder de tafel? Nee.",
+    "tr": "Masanın altında mı? Hayır."
+   },
+   {
+    "nl": "Is ze achter de bank? Nee.",
+    "tr": "Kanepenin arkasında mı? Hayır."
+   },
+   {
+    "nl": "Is ze naast de kast? Nee.",
+    "tr": "Dolabın yanında mı? Hayır."
+   },
+   {
+    "nl": "\"Mama, waar is de kat?\"",
+    "tr": "\"Anne, kedi nerede?\""
+   },
+   {
+    "nl": "Mama weet het niet.",
+    "tr": "Annesi bilmiyor."
+   },
+   {
+    "nl": "Sara kijkt boven op de kast.",
+    "tr": "Sara dolabın üstüne bakıyor."
+   },
+   {
+    "nl": "Daar is ze niet.",
+    "tr": "Orada değil."
+   },
+   {
+    "nl": "Dan hoort Tim iets. Miauw!",
+    "tr": "Sonra Tim bir şey duyuyor. Miyav!"
+   },
+   {
+    "nl": "Het komt uit de wasmand.",
+    "tr": "Kirli sepetinden geliyor."
+   },
+   {
+    "nl": "De kat zit tussen de sokken.",
+    "tr": "Kedi çorapların arasında."
+   },
+   {
+    "nl": "Ze slaapt lekker.",
+    "tr": "Mışıl mışıl uyuyor."
+   },
+   {
+    "nl": "Tim lacht. \"Gevonden!\"",
+    "tr": "Tim gülüyor. \"Buldum!\""
+   }
+  ]
+ },
+ {
+  "no": 127,
+  "baslik": "Ik lust het niet",
+  "baslik_tr": "Onu sevmem",
+  "seviye": 1,
+  "bolumler": [
+   211
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Het is etenstijd.",
+    "tr": "Yemek vakti."
+   },
+   {
+    "nl": "Er zijn spruitjes.",
+    "tr": "Brüksel lahanası var."
+   },
+   {
+    "nl": "Sara kijkt naar haar bord.",
+    "tr": "Sara tabağına bakıyor."
+   },
+   {
+    "nl": "\"Ik lust geen spruitjes,\" zegt ze.",
+    "tr": "\"Brüksel lahanası sevmem,\" diyor."
+   },
+   {
+    "nl": "\"Proef maar één hapje,\" zegt papa.",
+    "tr": "\"Bir lokma tat bakalım,\" diyor babası."
+   },
+   {
+    "nl": "Sara proeft een klein stukje.",
+    "tr": "Sara küçük bir parça tadıyor."
+   },
+   {
+    "nl": "\"Bah, vies!\"",
+    "tr": "\"Iyy, iğrenç!\""
+   },
+   {
+    "nl": "Tim eet zijn spruitjes op.",
+    "tr": "Tim lahanalarını bitiriyor."
+   },
+   {
+    "nl": "\"Ik vind ze lekker,\" zegt hij.",
+    "tr": "\"Ben onları seviyorum,\" diyor."
+   },
+   {
+    "nl": "Dan komt het toetje.",
+    "tr": "Sonra tatlı geliyor."
+   },
+   {
+    "nl": "Het is zoete pudding.",
+    "tr": "Tatlı bir puding."
+   },
+   {
+    "nl": "Sara eet alles op.",
+    "tr": "Sara hepsini bitiriyor."
+   },
+   {
+    "nl": "\"Mmm, dit lust ik wel!\"",
+    "tr": "\"Mmm, bunu severim işte!\""
+   }
+  ]
+ },
+ {
+  "no": 128,
+  "baslik": "Van wie is die sok?",
+  "baslik_tr": "O çorap kimin?",
+  "seviye": 1,
+  "bolumler": [
+   212
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Er ligt een sok op de grond.",
+    "tr": "Yerde bir çorap var."
+   },
+   {
+    "nl": "\"Van wie is die sok?\" vraagt mama.",
+    "tr": "\"Bu çorap kimin?\" diye soruyor annesi."
+   },
+   {
+    "nl": "\"Niet van mij,\" zegt Tim.",
+    "tr": "\"Benim değil,\" diyor Tim."
+   },
+   {
+    "nl": "\"Niet van mij,\" zegt Sara.",
+    "tr": "\"Benim değil,\" diyor Sara."
+   },
+   {
+    "nl": "De sok is groot en blauw.",
+    "tr": "Çorap büyük ve mavi."
+   },
+   {
+    "nl": "\"Is hij van papa?\"",
+    "tr": "\"Babanın mı?\""
+   },
+   {
+    "nl": "Papa kijkt naar zijn voeten.",
+    "tr": "Babası ayaklarına bakıyor."
+   },
+   {
+    "nl": "Hij heeft maar één blauwe sok aan!",
+    "tr": "Ayağında sadece bir mavi çorap var!"
+   },
+   {
+    "nl": "\"Oeps, die is van mij,\" zegt papa.",
+    "tr": "\"Hoppala, o benim,\" diyor babası."
+   },
+   {
+    "nl": "Iedereen lacht.",
+    "tr": "Herkes gülüyor."
+   },
+   {
+    "nl": "\"Jouw sok, papa!\" roept Sara.",
+    "tr": "\"Senin çorabın, baba!\" diye bağırıyor Sara."
+   }
+  ]
+ },
+ {
+  "no": 129,
+  "baslik": "Waarom?",
+  "baslik_tr": "Neden?",
+  "seviye": 2,
+  "bolumler": [
+   213
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Sara vraagt alles.",
+    "tr": "Sara her şeyi soruyor."
+   },
+   {
+    "nl": "\"Waarom is de lucht blauw?\"",
+    "tr": "\"Gökyüzü neden mavi?\""
+   },
+   {
+    "nl": "\"Waarom slaapt de hond zo veel?\"",
+    "tr": "\"Köpek neden bu kadar çok uyuyor?\""
+   },
+   {
+    "nl": "\"Waarom moet ik tandenpoetsen?\"",
+    "tr": "\"Neden dişlerimi fırçalamam lazım?\""
+   },
+   {
+    "nl": "Mama zegt: \"Omdat je tanden anders pijn doen.\"",
+    "tr": "Annesi diyor ki: \"Çünkü yoksa dişlerin ağrır.\""
+   },
+   {
+    "nl": "\"Waarom doen ze dan pijn?\"",
+    "tr": "\"Peki neden ağrırlar?\""
+   },
+   {
+    "nl": "\"Omdat er dan gaatjes in komen.\"",
+    "tr": "\"Çünkü o zaman çürük olur.\""
+   },
+   {
+    "nl": "\"Waarom?\"",
+    "tr": "\"Neden?\""
+   },
+   {
+    "nl": "Mama lacht. \"Daarom poetsen we nu.\"",
+    "tr": "Annesi gülüyor. \"Bu yüzden şimdi fırçalıyoruz.\""
+   },
+   {
+    "nl": "Sara poetst haar tanden.",
+    "tr": "Sara dişlerini fırçalıyor."
+   },
+   {
+    "nl": "Dan vraagt ze: \"Waarom is de tandpasta wit?\"",
+    "tr": "Sonra soruyor: \"Diş macunu neden beyaz?\""
+   },
+   {
+    "nl": "Mama zucht en lacht.",
+    "tr": "Annesi iç çekiyor ve gülüyor."
+   }
+  ]
+ },
+ {
+  "no": 130,
+  "baslik": "Sara is jarig",
+  "baslik_tr": "Sara'nın doğum günü",
+  "seviye": 2,
+  "bolumler": [
+   214
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Vandaag is Sara jarig.",
+    "tr": "Bugün Sara'nın doğum günü."
+   },
+   {
+    "nl": "Ze wordt vier jaar.",
+    "tr": "Dört yaşına giriyor."
+   },
+   {
+    "nl": "Papa en mama zingen voor haar.",
+    "tr": "Babası ve annesi ona şarkı söylüyor."
+   },
+   {
+    "nl": "Er komen vriendjes op visite.",
+    "tr": "Arkadaşları ziyarete geliyor."
+   },
+   {
+    "nl": "Ze geven Sara cadeautjes.",
+    "tr": "Sara'ya hediyeler veriyorlar."
+   },
+   {
+    "nl": "Sara pakt alles uit.",
+    "tr": "Sara hepsini açıyor."
+   },
+   {
+    "nl": "Een boek, een bal en een pop.",
+    "tr": "Bir kitap, bir top ve bir bebek."
+   },
+   {
+    "nl": "Dan komt de taart.",
+    "tr": "Sonra pasta geliyor."
+   },
+   {
+    "nl": "Er staan vier kaarsjes op.",
+    "tr": "Üstünde dört mum var."
+   },
+   {
+    "nl": "Sara blaast ze uit.",
+    "tr": "Sara onları üflüyor."
+   },
+   {
+    "nl": "Iedereen klapt. \"Gefeliciteerd!\"",
+    "tr": "Herkes alkışlıyor. \"Tebrikler!\""
+   },
+   {
+    "nl": "Oma feliciteert ook papa en mama.",
+    "tr": "Anneannesi babasını ve annesini de tebrik ediyor."
+   },
+   {
+    "nl": "Sara zegt: \"Ik ben nu groot!\"",
+    "tr": "Sara diyor ki: \"Artık büyüğüm!\""
+   }
+  ]
+ },
+ {
+  "no": 131,
+  "baslik": "Zullen we bouwen?",
+  "baslik_tr": "İnşa edelim mi?",
+  "seviye": 1,
+  "bolumler": [
+   215
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Can verveelt zich.",
+    "tr": "Can sıkılıyor."
+   },
+   {
+    "nl": "\"Zullen we samen spelen?\" vraagt Deniz.",
+    "tr": "\"Birlikte oynayalım mı?\" diye soruyor Deniz."
+   },
+   {
+    "nl": "\"Ja! Wat gaan we doen?\"",
+    "tr": "\"Evet! Ne yapacağız?\""
+   },
+   {
+    "nl": "\"Laten we een hut bouwen.\"",
+    "tr": "\"Hadi bir çadır kuralım.\""
+   },
+   {
+    "nl": "\"Goed idee!\" zegt Can.",
+    "tr": "\"İyi fikir!\" diyor Can."
+   },
+   {
+    "nl": "Ze pakken dekens en kussens.",
+    "tr": "Battaniye ve yastık alıyorlar."
+   },
+   {
+    "nl": "Ze leggen een deken over twee stoelen.",
+    "tr": "İki sandalyenin üstüne bir battaniye seriyorlar."
+   },
+   {
+    "nl": "De hut is klaar.",
+    "tr": "Çadır hazır."
+   },
+   {
+    "nl": "Ze kruipen erin met een lampje.",
+    "tr": "Bir lambayla içine giriyorlar."
+   },
+   {
+    "nl": "\"Zullen we hier eten?\" vraagt Can.",
+    "tr": "\"Burada yemek yiyelim mi?\" diye soruyor Can."
+   },
+   {
+    "nl": "Mama brengt twee boterhammen.",
+    "tr": "Annesi iki dilim ekmek getiriyor."
+   },
+   {
+    "nl": "\"Dit is ons huis,\" zegt Deniz.",
+    "tr": "\"Burası bizim evimiz,\" diyor Deniz."
+   }
+  ]
+ },
+ {
+  "no": 132,
+  "baslik": "Can is ziek",
+  "baslik_tr": "Can hasta",
+  "seviye": 1,
+  "bolumler": [
+   216
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Can wordt wakker.",
+    "tr": "Can uyanıyor."
+   },
+   {
+    "nl": "\"Mama, mijn hoofd doet pijn.\"",
+    "tr": "\"Anne, başım ağrıyor.\""
+   },
+   {
+    "nl": "Mama voelt aan zijn hoofd.",
+    "tr": "Annesi alnına dokunuyor."
+   },
+   {
+    "nl": "\"Je bent warm. Je hebt koorts.\"",
+    "tr": "\"Sıcaksın. Ateşin var.\""
+   },
+   {
+    "nl": "Can blijft thuis.",
+    "tr": "Can evde kalıyor."
+   },
+   {
+    "nl": "Hij ligt op de bank met zijn beer.",
+    "tr": "Ayısıyla kanepede yatıyor."
+   },
+   {
+    "nl": "Hij drinkt thee met honing.",
+    "tr": "Ballı çay içiyor."
+   },
+   {
+    "nl": "Hij slaapt de hele middag.",
+    "tr": "Bütün öğleden sonra uyuyor."
+   },
+   {
+    "nl": "'s Avonds belt oma.",
+    "tr": "Akşam anneannesi arıyor."
+   },
+   {
+    "nl": "\"Hoe gaat het met je, Can?\"",
+    "tr": "\"Nasılsın Can?\""
+   },
+   {
+    "nl": "\"Een beetje beter,\" zegt Can.",
+    "tr": "\"Biraz daha iyiyim,\" diyor Can."
+   },
+   {
+    "nl": "De volgende dag is hij weer beter.",
+    "tr": "Ertesi gün yine iyileşmiş."
+   },
+   {
+    "nl": "\"Ik wil naar school!\" roept hij.",
+    "tr": "\"Okula gitmek istiyorum!\" diye bağırıyor."
+   }
+  ]
+ },
+ {
+  "no": 133,
+  "baslik": "Plassen",
+  "baslik_tr": "Su birikintileri",
+  "seviye": 1,
+  "bolumler": [
+   217
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Het regent.",
+    "tr": "Yağmur yağıyor."
+   },
+   {
+    "nl": "Sara kijkt uit het raam.",
+    "tr": "Sara pencereden bakıyor."
+   },
+   {
+    "nl": "\"Mag ik naar buiten?\"",
+    "tr": "\"Dışarı çıkabilir miyim?\""
+   },
+   {
+    "nl": "\"Ja, doe je laarzen aan,\" zegt papa.",
+    "tr": "\"Evet, çizmelerini giy,\" diyor babası."
+   },
+   {
+    "nl": "Sara doet haar laarzen en haar regenjas aan.",
+    "tr": "Sara çizmelerini ve yağmurluğunu giyiyor."
+   },
+   {
+    "nl": "Buiten is een grote plas.",
+    "tr": "Dışarıda büyük bir su birikintisi var."
+   },
+   {
+    "nl": "Sara springt erin. Plons!",
+    "tr": "Sara içine atlıyor. Şap!"
+   },
+   {
+    "nl": "Het water spat overal.",
+    "tr": "Su her yere sıçrıyor."
+   },
+   {
+    "nl": "Papa wordt ook nat.",
+    "tr": "Babası da ıslanıyor."
+   },
+   {
+    "nl": "Papa lacht en springt ook.",
+    "tr": "Babası gülüyor ve o da atlıyor."
+   },
+   {
+    "nl": "Dan komt de zon.",
+    "tr": "Sonra güneş çıkıyor."
+   },
+   {
+    "nl": "\"Kijk, een regenboog!\"",
+    "tr": "\"Bak, gökkuşağı!\""
+   }
+  ]
+ },
+ {
+  "no": 134,
+  "baslik": "Wat ga je doen?",
+  "baslik_tr": "Ne yapacaksın?",
+  "seviye": 2,
+  "bolumler": [
+   218
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Het is zaterdag.",
+    "tr": "Cumartesi."
+   },
+   {
+    "nl": "Papa vraagt: \"Wat ga je vandaag doen, Deniz?\"",
+    "tr": "Babası soruyor: \"Bugün ne yapacaksın Deniz?\""
+   },
+   {
+    "nl": "\"Eerst ga ik ontbijten.\"",
+    "tr": "\"Önce kahvaltı yapacağım.\""
+   },
+   {
+    "nl": "\"Dan ga ik met Sanne spelen.\"",
+    "tr": "\"Sonra Sanne ile oynayacağım.\""
+   },
+   {
+    "nl": "\"En dan ga ik zwemmen!\"",
+    "tr": "\"Sonra da yüzmeye gideceğim!\""
+   },
+   {
+    "nl": "\"En jij, Can?\"",
+    "tr": "\"Ya sen, Can?\""
+   },
+   {
+    "nl": "\"Ik ga niks doen,\" zegt Can.",
+    "tr": "\"Hiçbir şey yapmayacağım,\" diyor Can."
+   },
+   {
+    "nl": "\"Niks?\"",
+    "tr": "\"Hiçbir şey mi?\""
+   },
+   {
+    "nl": "\"Ik ga op de bank liggen.\"",
+    "tr": "\"Kanepede yatacağım.\""
+   },
+   {
+    "nl": "Papa lacht.",
+    "tr": "Babası gülüyor."
+   },
+   {
+    "nl": "\"Ik ga de auto wassen. Help je mee?\"",
+    "tr": "\"Ben arabayı yıkayacağım. Yardım eder misin?\""
+   },
+   {
+    "nl": "\"Met water? Ja!\" roept Can.",
+    "tr": "\"Suyla mı? Evet!\" diye bağırıyor Can."
+   }
+  ]
+ },
+ {
+  "no": 135,
+  "baslik": "Wat heb je gedaan?",
+  "baslik_tr": "Ne yaptın?",
+  "seviye": 2,
+  "bolumler": [
+   219
+  ],
+  "kaynak": "Bu uygulama için yazıldı.",
+  "cumleler": [
+   {
+    "nl": "Deniz komt thuis van school.",
+    "tr": "Deniz okuldan eve geliyor."
+   },
+   {
+    "nl": "\"Wat heb je vandaag gedaan?\" vraagt mama.",
+    "tr": "\"Bugün ne yaptın?\" diye soruyor annesi."
+   },
+   {
+    "nl": "\"Ik heb gelezen en gerekend.\"",
+    "tr": "\"Okudum ve matematik yaptım.\""
+   },
+   {
+    "nl": "\"Ik heb met Sanne gespeeld.\"",
+    "tr": "\"Sanne ile oynadım.\""
+   },
+   {
+    "nl": "\"We hebben een liedje gezongen.\"",
+    "tr": "\"Bir şarkı söyledik.\""
+   },
+   {
+    "nl": "\"En ik ben gevallen.\"",
+    "tr": "\"Bir de düştüm.\""
+   },
+   {
+    "nl": "\"Gevallen? Waar?\"",
+    "tr": "\"Düştün mü? Nerede?\""
+   },
+   {
+    "nl": "\"Op het plein. Maar het doet geen pijn meer.\"",
+    "tr": "\"Bahçede. Ama artık acımıyor.\""
+   },
+   {
+    "nl": "\"Heb je ook gegeten?\"",
+    "tr": "\"Yemek de yedin mi?\""
+   },
+   {
+    "nl": "\"Ja, ik heb mijn brood helemaal opgegeten.\"",
+    "tr": "\"Evet, ekmeğimi tamamen bitirdim.\""
+   },
+   {
+    "nl": "\"Knap, hoor!\" zegt mama.",
+    "tr": "\"Aferin!\" diyor annesi."
+   },
+   {
+    "nl": "\"En wat heb jij gedaan, mama?\"",
+    "tr": "\"Peki sen ne yaptın anne?\""
+   },
+   {
+    "nl": "\"Ik heb heel hard gewerkt.\"",
+    "tr": "\"Çok sıkı çalıştım.\""
+   }
+  ]
  }
 ]

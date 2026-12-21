@@ -1,0 +1,143 @@
+# Sahne, hayal ve kalıplar: 86, 89, 97, 110, 112, 116 (aşama 4, grup 8).
+import json, sys
+H = {
+86: {"de rug": "Eğilip bir koli kaldırıyorsun. Belinde bir şimşek çakıyor. Öyle donup kalıyorsun.", "de adem / ademen": "Derin bir nefes alıyorsun. Göğsün genişliyor. Yavaşça veriyorsun.", "het gewicht / dik / vet": "Tartıya çıkıyorsun. Rakam yükseliyor, yükseliyor. Gözlerini kapatıyorsun."},
+89: {"de deal / de overeenkomst": "İki el masanın üstünde sıkışıyor. Herkes gülümsüyor. Bir kalem imzaya hazır.", "de klant": "Kapıdan takım elbiseli, ciddi yüzlü bir adam giriyor. Herkes doğruluyor.", "de machine": "Kocaman bir makine vınlıyor, ışıkları yanıp sönüyor. Sonra birden susuyor."},
+97: {"het alibi / het motief": "Bir çocuk kollarını kavuşturuyor: ben o sırada tuvaletteydim!", "de vingerafdrukken": "Kurabiye kutusunun kapağında çikolatalı küçük parmak izleri.", "veroordeeld": "Bir tokmak masaya iniyor. Tak. Karar verildi."},
+110: {"bloeden": "Dizinden kırmızı bir damla süzülüyor. Sonra bir tane daha.", "het litteken": "Kolunda ince beyaz bir çizgi. Her baktığında o günü hatırlıyorsun.", "overstuur": "Bir anne elleri titreyerek telefonu tutuyor. Sesi çatallaşıyor."},
+112: {"de ambassade": "Yüksek bir kapı, bir bayrak, bir güvenlik görevlisi. İçeride uzun bir sıra.", "de termijn": "Bir mektupta kalın harflerle bir tarih. Ondan sonrası çok geç.", "de procedure": "Bir masa, bir form, sonra başka bir masa, başka bir form."},
+116: {"verloofd": "Bir parmakta yeni bir yüzük parlıyor. Herkes eli görmek için eğiliyor.", "gênant": "Herkes sana bakıyor. Yüzün kızarıyor. Yerin dibine girmek istiyorsun.", "het compliment": "Biri sana gülümsüyor: bunu çok güzel yaptın. İçin ısınıyor."},
+}
+K = {
+86: [("Waar doet het pijn?", "Neresi ağrıyor?"), ("Adem diep in!", "Derin nefes al!"), ("Zal ik een afspraak bij de arts maken?", "Doktordan randevu alayım mı?"), ("Ik hoop dat het snel geneest.", "Umarım çabuk iyileşir."), ("Niet roken in huis!", "Evde sigara içme!"), ("Nee, het is geen virus. Het is je rug.", "Hayır, virüs değil. Belin."), ("Ik had te zwaar getild.", "Çok ağır kaldırmıştım."), ("Ik ben vijf kilo afgevallen!", "Beş kilo verdim!")],
+89: [("Wat is uw aanbod?", "Teklifiniz nedir?"), ("Test de machine eerst!", "Önce makineyi test et!"), ("Zullen we een deal maken?", "Anlaşalım mı?"), ("Ik verwacht dat de klant morgen belt.", "Müşterinin yarın aramasını bekliyorum."), ("Niet te snel ja zeggen!", "Hemen evet deme!"), ("Nee, dat is niet de echte waarde.", "Hayır, gerçek değeri bu değil."), ("Ik had de data niet opgeslagen.", "Verileri kaydetmemiştim."), ("Deal! Gefeliciteerd!", "Anlaştık! Tebrikler!")],
+97: [("Waar was je om drie uur?", "Saat üçte neredeydin?"), ("Zeg de waarheid!", "Doğruyu söyle!"), ("Zullen we de verdachte horen?", "Şüpheliyi dinleyelim mi?"), ("Ik denk dat hij een alibi heeft.", "Bence onun bir mazereti var."), ("Niet onderbreken tijdens de zitting!", "Duruşma sırasında sözü kesme!"), ("Nee, hij is onschuldig. Het bewijs klopt niet.", "Hayır, o masum. Delil tutmuyor."), ("Hij was ten onrechte opgesloten.", "Haksız yere hapsedilmişti."), ("Vrijgesproken!", "Beraat etti!")],
+110: [("Wat mankeert je?", "Neyin var?"), ("Druk op de wond!", "Yaraya bastır!"), ("Zal ik de huisartsenpost bellen?", "Nöbetçi doktoru arayayım mı?"), ("Ik denk dat het een infectie is.", "Bence bu bir enfeksiyon."), ("Niet aan de wond krabben!", "Yarayı kaşıma!"), ("Nee, het is niet gebroken. Alleen gekneusd.", "Hayır, kırık değil. Sadece ezik."), ("Ik was flauwgevallen.", "Bayılmıştım."), ("Hij is stabiel. Het gaat goed.", "Durumu stabil. İyi gidiyor.")],
+112: [("Welke papieren heb ik nodig?", "Hangi belgelere ihtiyacım var?"), ("Lees eerst de voorwaarden!", "Önce şartları oku!"), ("Zal ik een afspraak bij het consulaat maken?", "Konsoloslukta randevu alayım mı?"), ("Ik verwacht dat de procedure lang duurt.", "İşlemin uzun sürmesini bekliyorum."), ("Hier is fotograferen niet toegestaan!", "Burada fotoğraf çekmek yasak!"), ("Nee, dat is niet het juiste bedrag.", "Hayır, doğru tutar bu değil."), ("Ik had de termijn gemist.", "Süreyi kaçırmıştım."), ("Alles is goedgekeurd!", "Her şey onaylandı!")],
+116: [("Zijn jullie echt verloofd?", "Gerçekten nişanlı mısınız?"), ("Respecteer haar keuze!", "Onun seçimine saygı göster!"), ("Zullen we een toespraak houden?", "Bir konuşma yapalım mı?"), ("Ik hoop dat je me niet teleurstelt.", "Umarım beni hayal kırıklığına uğratmazsın."), ("Niet zo overdreven doen!", "Bu kadar abartma!"), ("Nee, ik ben niet beledigd. Ik ben geschokt.", "Hayır, alınmadım. Şaşkınım."), ("Dat was heel gênant.", "Bu çok utanç vericiydi."), ("Wat een mooi compliment!", "Ne güzel bir iltifat!")],
+}
+S = {
+86: {"giris": "Murat sigarayı bıraktı. Altı ay oldu. Şimdi beli ağrıyor ve pantolonları daralıyor. Doktora gidiyor.",
+      "satirlar": [
+ ("papa", "Dokter, mijn rug doet pijn. Al twee weken.", "Doktor, belim ağrıyor. İki haftadır."),
+ ("meneer", "Wat heeft u gedaan?", "Ne yaptınız?"),
+ ("papa", "Ik heb een kast getild. Voor mijn schoonmoeder.", "Bir dolap kaldırdım. Kayınvalidem için."),
+ ("meneer", "Alleen?", "Tek başınıza mı?"),
+ ("papa", "Henk hielp. Hij hield de deur open.", "Henk yardım etti. Kapıyı açık tuttu."),
+ ("anlatici", "", "Doktor sırtını muayene ediyor. Sonra tartıyı gösteriyor."),
+ ("meneer", "Gaat u even op de weegschaal staan?", "Tartıya bir çıkar mısınız?"),
+ ("anlatici", "", "Murat çıkıyor. Doktor rakama bakıyor. Kaşlarını kaldırıyor."),
+ ("meneer", "U bent acht kilo aangekomen sinds de vorige keer.", "Geçen seferden beri sekiz kilo almışsınız."),
+ ("papa", "Ik ben gestopt met roken. Nu eet ik drop. Veel drop.", "Sigarayı bıraktım. Şimdi meyankökü şekeri yiyorum. Çok."),
+ ("meneer", "Goed nieuws en slecht nieuws. Uw longen zijn heel blij.", "İyi haber ve kötü haber. Ciğerleriniz çok mutlu."),
+ ("papa", "En het slechte nieuws?", "Ya kötü haber?"),
+ ("meneer", "Uw rug draagt nu acht kilo drop. Bewegen, meneer. Elke dag dertig minuten.", "Beliniz şimdi sekiz kilo şeker taşıyor. Hareket, beyefendi. Her gün otuz dakika."),
+ ("anlatici", "", "Akşam. Murat eve geliyor. Henk kapıda, spor ayakkabılarıyla."),
+ ("henk", "Elif heeft me gebeld. Morgen om zeven uur. Wandelen.", "Elif beni aradı. Yarın saat yedide. Yürüyüş."),
+ ("papa", "Om zeven uur? Dan begin ik toch weer met roken.", "Saat yedide mi? O zaman yine sigaraya başlarım."),
+ ("mama", "Murat!", "Murat!"),
+ ("papa", "Grapje. Zeven uur. Ik ben er.", "Şaka. Saat yedi. Oradayım.")]},
+89: {"giris": "Önemli bir müşteri geliyor. Büyük bir sipariş. Willem pazarlığı Murat'a bırakıyor. Bram makinenin gösterimini yapacak.",
+      "satirlar": [
+ ("baas", "Murat, dit is de grootste klant van het jaar. Maak een goede deal.", "Murat, bu yılın en büyük müşterisi. İyi bir anlaşma yap."),
+ ("meneer", "En ik doe de demonstratie. De machine is getest.", "Gösterimi de ben yapıyorum. Makine test edildi."),
+ ("anlatici", "", "Müşteri giriyor. Bram düğmeye basıyor. Makine vınlıyor. Sonra susuyor. Bütün ışıklar sönüyor."),
+ ("meneer", "Eh. Een momentje.", "Eh. Bir dakika."),
+ ("anlatici", "", "Sessizlik. Müşteri saatine bakıyor. Murat gülümsüyor."),
+ ("papa", "U ziet het: onze machine is heel zuinig. Hij gebruikt helemaal geen stroom.", "Gördüğünüz gibi: makinemiz çok tasarruflu. Hiç elektrik kullanmıyor."),
+ ("anlatici", "", "Müşteri gülüyor. Buz kırılıyor."),
+ ("meneer", "Uw aanbod is te hoog. Ik wil twintig procent korting.", "Teklifiniz çok yüksek. Yüzde yirmi indirim istiyorum."),
+ ("papa", "Twintig? Dan wil ik dat u drie jaar klant blijft.", "Yirmi mi? O zaman üç yıl müşterimiz kalmanızı istiyorum."),
+ ("meneer", "Eén jaar.", "Bir yıl."),
+ ("papa", "Twee jaar. En tien procent. En ik geef u een gratis training.", "İki yıl. Ve yüzde on. Ve size ücretsiz bir eğitim veriyorum."),
+ ("anlatici", "", "Müşteri düşünüyor. Sonra elini uzatıyor."),
+ ("meneer", "Deal. Waar heeft u zo leren onderhandelen?", "Anlaştık. Böyle pazarlık yapmayı nerede öğrendiniz?"),
+ ("papa", "Op de markt in Istanbul. Met mijn moeder. Voor tomaten.", "İstanbul'da pazarda. Annemle. Domates için."),
+ ("anlatici", "", "Müşteri gidiyor. Bram makinenin fişine bakıyor. Fiş takılı değil."),
+ ("meneer", "De stekker. Ik had de stekker eruit getrokken. Voor mijn telefoon.", "Fiş. Fişi çekmiştim. Telefonum için."),
+ ("baas", "Bram. Volgende keer laad je je telefoon thuis op.", "Bram. Bir dahaki sefere telefonunu evde şarj et.")]},
+97: {"giris": "Deniz'in sınıfında bir canlandırma mahkemesi var. Konu: öğretmenler odasından bir kutu kurabiye kayboldu. Şüpheli, okuldaki en sessiz çocuk Tom. Deniz savcı, Lotte avukat.",
+      "satirlar": [
+ ("juf", "De rechtszaak begint. De aanklager heeft het woord.", "Dava başlıyor. Söz savcıda."),
+ ("deniz", "Tom was om drie uur bij de lerarenkamer. Twee kinderen hebben hem gezien.", "Tom saat üçte öğretmenler odasının yanındaydı. İki çocuk onu gördü."),
+ ("sanne", "Bezwaar! Hij was op weg naar de wc. Dat is zijn alibi.", "İtiraz! Tuvalete gidiyordu. Mazereti bu."),
+ ("deniz", "En er zitten chocoladevlekken op zijn trui.", "Ve kazağında çikolata lekeleri var."),
+ ("sanne", "Hij heeft elke dag chocola bij zich. Dat is geen bewijs.", "Her gün yanında çikolata taşıyor. Bu delil değil."),
+ ("anlatici", "", "Sınıf fısıldaşıyor. Deniz son delilini çıkarıyor: kurabiye kutusu."),
+ ("deniz", "Op deze doos staan vingerafdrukken. Kleine vingers. Met chocola.", "Bu kutunun üstünde parmak izleri var. Küçük parmaklar. Çikolatalı."),
+ ("sanne", "Tom, laat je handen zien.", "Tom, ellerini göster."),
+ ("anlatici", "", "Tom ellerini gösteriyor. Elleri tertemiz. Sonra müdür içeri giriyor, ağzında kurabiye kırıntıları."),
+ ("meneer", "Zijn jullie die doos koekjes aan het zoeken? Die heb ik geleend. Ik had honger.", "O kurabiye kutusunu mu arıyorsunuz? Ben ödünç aldım. Acıkmıştım."),
+ ("anlatici", "", "Sınıf susuyor. Sonra herkes gülüyor."),
+ ("juf", "Tom is vrijgesproken. En de directeur... die is veroordeeld.", "Tom beraat etti. Ve müdür... mahkûm edildi."),
+ ("meneer", "Wat is mijn straf?", "Cezam ne?"),
+ ("deniz", "Morgen koekjes voor de hele klas.", "Yarın bütün sınıfa kurabiye.")]},
+110: {"giris": "Can Henk'in bahçesindeki ağaca tırmanıyor. Murat işte. Elif ses duyup dışarı koşuyor.",
+      "satirlar": [
+ ("can", "Mama! Mijn knie! Hij bloedt!", "Anne! Dizim! Kanıyor!"),
+ ("mama", "Rustig, rustig. Laat zien.", "Sakin, sakin. Göster."),
+ ("anlatici", "", "Dizinde derin bir kesik. Kan durmuyor. Elif'in elleri titriyor. Henk bir havluyla koşuyor."),
+ ("henk", "Druk hierop. Stevig. Ik bel de huisartsenpost.", "Buna bastır. Sıkıca. Ben nöbetçi doktoru arıyorum."),
+ ("mama", "Henk, ik ben zo overstuur. Ik kan niet rijden.", "Henk, o kadar sarsıldım ki. Araba kullanamam."),
+ ("henk", "Ik rij. Max, jij past op het huis.", "Ben sürerim. Max, sen eve bak."),
+ ("anlatici", "", "Nöbetçi doktor. Bir hemşire yarayı temizliyor. Can bağırmıyor, sadece Elif'in elini sıkıyor."),
+ ("mevrouw", "Drie hechtingen. Je bent heel dapper.", "Üç dikiş. Çok cesursun."),
+ ("can", "Krijg ik een litteken?", "İz kalacak mı?"),
+ ("mevrouw", "Een klein litteken. Misschien.", "Küçük bir iz. Belki."),
+ ("can", "Yes!", "Yaşasın!"),
+ ("anlatici", "", "Akşam. Murat eve koşarak geliyor. Can kanepede, dizi sargılı."),
+ ("papa", "Wat is er gebeurd? Gaat het?", "Ne oldu? İyi misin?"),
+ ("can", "Drie hechtingen, papa. Ik krijg een litteken. Net als jij.", "Üç dikiş, baba. İzim kalacak. Senin gibi."),
+ ("anlatici", "", "Murat kolunu sıvıyor. Dirseğinde eski, beyaz bir çizgi."),
+ ("papa", "Deze heb ik ook van een boom. In Turkije. Ik was zeven.", "Bunu ben de bir ağaçtan aldım. Türkiye'de. Yedi yaşındaydım."),
+ ("mama", "En daarom klimt niemand meer in bomen. Afgesproken?", "Ve bu yüzden artık kimse ağaca tırmanmıyor. Anlaştık mı?"),
+ ("can", "... Bijna afgesproken.", "... Neredeyse anlaştık.")]},
+112: {"giris": "Murat'ın Türk pasaportunun süresi bitiyor. Konsoloslukta randevu almak zorunda. Elif hazırlık listesini yazdı.",
+      "satirlar": [
+ ("mama", "Paspoort. Verblijfsvergunning. Twee pasfoto's. Het formulier. En het bedrag, gepast.", "Pasaport. Oturma izni. İki vesikalık. Form. Ve tutar, bozuk para olarak tam."),
+ ("papa", "Ik weet het. Ik heb alles.", "Biliyorum. Her şey bende."),
+ ("anlatici", "", "Konsolosluk. Uzun bir sıra. Bir saat sonra Murat'ın sırası geliyor."),
+ ("mevrouw", "Uw papieren, alstublieft.", "Belgeleriniz, lütfen."),
+ ("papa", "Paspoort, vergunning, formulier... en de foto's.", "Pasaport, izin, form... ve fotoğraflar."),
+ ("anlatici", "", "Murat cebine bakıyor. Öbür cebine. Çantaya. Fotoğraf yok."),
+ ("mevrouw", "Zonder foto's kan het niet. Dat staat in de voorwaarden.", "Fotoğrafsız olmaz. Şartlarda yazıyor."),
+ ("papa", "Is er hier een fotograaf?", "Burada fotoğrafçı var mı?"),
+ ("mevrouw", "Hiernaast. Maar u moet voor twaalf uur terug zijn.", "Hemen yanda. Ama saat on ikiden önce dönmeniz lazım."),
+ ("anlatici", "", "Saat on bir elli. Murat koşuyor. Fotoğrafçı. Flaş. Yine koşuyor. On bir elli dokuz."),
+ ("papa", "Hier. De foto's.", "İşte. Fotoğraflar."),
+ ("mevrouw", "U ziet er gestrest uit op de foto.", "Fotoğrafta stresli görünüyorsunuz."),
+ ("papa", "Ik bén gestrest.", "Stresliyim ki."),
+ ("anlatici", "", "Akşam. Murat montunu asıyor. İç cebinden iki fotoğraf düşüyor. Elif'in sabah koyduğu fotoğraflar."),
+ ("mama", "Binnenzak. Ik had het je gezegd.", "İç cep. Sana söylemiştim."),
+ ("papa", "Dan heb ik nu vier foto's. Voor de volgende keer.", "O zaman şimdi dört fotoğrafım var. Bir dahaki sefere.")]},
+116: {"giris": "Pazar yemeği. Teyze ve Kees bir haber vermek istiyor. Kees çok gergin. Murat'tan bir konuşma yapması istenecek, ama o henüz bilmiyor.",
+      "satirlar": [
+ ("oom", "We hebben nieuws. We zijn... verloofd.", "Bir haberimiz var. Biz... nişanlandık."),
+ ("anlatici", "", "Teyze elini kaldırıyor. Parmağında bir yüzük. Anneanne ağlamaya başlıyor."),
+ ("oma", "Eindelijk! Ik dacht al dat het nooit zou gebeuren.", "Sonunda! Hiç olmayacak sanıyordum."),
+ ("tante", "Mam! Dat is gemeen.", "Anne! Bu çok kaba."),
+ ("oma", "Het is eerlijk. Eerlijkheid is belangrijk.", "Dürüstçe. Dürüstlük önemli."),
+ ("opa", "Murat, jij bent de oudste schoonzoon. Een speech.", "Murat, sen en büyük damatsın. Bir konuşma."),
+ ("papa", "Ik? Nu?", "Ben mi? Şimdi mi?"),
+ ("anlatici", "", "Herkes Murat'a bakıyor. Murat kalkıyor. Bardağını tutuyor. Kafası bomboş."),
+ ("papa", "Kees. Toen ik je voor het eerst zag, was je heel stil.", "Kees. Seni ilk gördüğümde çok sessizdin."),
+ ("papa", "Ik dacht: die man zegt nooit iets. Maar hij luistert. Dat is zeldzaam in deze familie.", "Şöyle düşündüm: bu adam hiçbir şey söylemiyor. Ama dinliyor. Bu ailede bu nadirdir."),
+ ("anlatici", "", "Herkes gülüyor. Anneanne bile."),
+ ("papa", "Welkom in de familie. Je zult nooit meer rust hebben.", "Aileye hoş geldin. Bir daha asla huzurun olmayacak."),
+ ("oom", "Dank je, Murat. Dat is het mooiste compliment dat ik ooit heb gekregen.", "Teşekkürler, Murat. Bu aldığım en güzel iltifat."),
+ ("deniz", "Papa, dat was helemaal niet gênant. Ik ben trots.", "Baba, hiç de utanç verici değildi. Gurur duyuyorum."),
+ ("papa", "Dank je, Deniz. Mag ik nu weer gaan zitten? Mijn benen trillen.", "Teşekkürler, Deniz. Artık oturabilir miyim? Bacaklarım titriyor.")]},
+}
+src, dst = sys.argv[1], sys.argv[2]
+L = json.load(open(src, encoding="utf-8"))
+for no in H:
+    les = L[no - 1]; assert les["bolum"] == no
+    for key, img in H[no].items():
+        hits = [w for w in les["kelimeler"] if w["nl"] == key] or \
+               [w for w in les["kelimeler"] if key in [p.strip() for p in w["nl"].replace("–", "/").split("/")]]
+        assert len(hits) == 1, (no, key)
+        hits[0]["hayal"] = img
+    les["kaliplar"] = [{"nl": a, "tr": b} for a, b in K[no]]
+    les["sahne"] = {"giris": S[no]["giris"], "satirlar": [{"rol": r, "nl": n, "tr": t} for r, n, t in S[no]["satirlar"]]}
+json.dump(L, open(dst, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+print("ok", len(L))

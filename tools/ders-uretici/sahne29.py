@@ -1,0 +1,141 @@
+# Sahne, hayal ve kalıplar: 47, 48, 147, 148, 149, 150 (aşama 4, grup 3).
+import json, sys
+H = {
+47: {"het oudergesprek": "Küçük sandalyeler, küçük bir masa. Karşında öğretmen ve bir dosya.", "vooruitgaan": "Bir grafik. Çizgi her ay biraz daha yukarı.", "zich concentreren": "Kalem ağzında, gözler kitapta. Etrafındaki her şey kayboluyor."},
+48: {"de uitspraak": "Aynı kelimeyi on kere söylüyorsun. Dilin bir türlü dönmüyor.", "fouten maken": "Bir kelime yanlış çıkıyor. Herkes gülümsüyor. Sen de.", "de moed": "Kalbin hızlı çarpıyor ama elini kaldırıyorsun."},
+147: {"het wachtwoord": "Küçük bir kâğıt, buzdolabının üstünde: wifi şifresi.", "vastlopen – loopt vast": "Ekran donuyor. Hiçbir tuş çalışmıyor.", "de oplader": "Kablo, priz, telefonda yanan küçük bir şimşek işareti."},
+148: {"scheiden": "Üç kova: plastik, kâğıt, cam. Elindekine bakıp düşünüyorsun.", "de zonnepanelen": "Çatıda güneşte parlayan siyah paneller.", "vervuild": "Kanalda yüzen plastik şişeler ve gri bir su."},
+149: {"de ruzie": "Yükselen sesler, kapanan bir kapı, sonra sessizlik.", "het goedmaken": "Bir fincan çay uzatıyorsun. Barış işareti.", "missen": "Telefonda annenin sesi. Bir anda boğazın düğümleniyor."},
+150: {"de operatie": "Beyaz ışıklar, maskeli doktorlar, bir sedye.", "de uitslag": "Doktor bir kâğıda bakıyor. Sen nefesini tutuyorsun.", "herstellen": "Her gün biraz daha uzun yürüyorsun. Koridorun sonuna kadar."},
+}
+K = {
+47: [("Hoe gaat het met haar?", "Nasıl gidiyor?"), ("Vertel eens over haar gedrag.", "Biraz davranışlarından bahsedin."), ("Zullen we bijles overwegen?", "Özel ders düşünelim mi?"), ("Ik maak me zorgen over rekenen.", "Matematik konusunda endişeleniyorum."), ("Niet te veel praten in de klas!", "Sınıfta çok konuşma!"), ("Nee, ze loopt niet achter. Ze gaat vooruit.", "Hayır, geride kalmıyor. İlerliyor."), ("Ze had zich niet goed geconcentreerd.", "İyi konsantre olamamıştı."), ("We zijn heel trots op je!", "Seninle çok gurur duyuyoruz!")],
+48: [("Welk niveau heb je?", "Hangi seviyedesin?"), ("Durf te spreken!", "Konuşmaya cesaret et!"), ("Zullen we samen oefenen?", "Birlikte pratik yapalım mı?"), ("Ik hoop dat ik slaag.", "Umarım geçerim."), ("Wees niet bang om fouten te maken.", "Hata yapmaktan korkma."), ("Nee, dat is geen fout. Dat is een accent.", "Hayır, bu hata değil. Bu aksan."), ("Ik ben twee keer gezakt.", "İki kere kaldım."), ("Ik ben geslaagd! Eindelijk!", "Geçtim! Sonunda!")],
+147: [("Wat is het wachtwoord?", "Şifre ne?"), ("Laad je telefoon op!", "Telefonunu şarj et!"), ("Zal ik de app voor je downloaden?", "Uygulamayı senin için indireyim mi?"), ("Ik denk dat hij vastloopt.", "Bence donuyor."), ("Niet op alles klikken!", "Her şeye tıklama!"), ("Nee, dat is geen virus. Dat is een update.", "Hayır, bu virüs değil. Bu bir güncelleme."), ("Ik ben mijn wachtwoord vergeten.", "Şifremi unuttum."), ("Gelukt! Ik ben ingelogd!", "Oldu! Giriş yaptım!")],
+148: [("Waar moet het plastic?", "Plastik nereye atılır?"), ("Scheid je afval!", "Çöpünü ayır!"), ("Zullen we zonnepanelen nemen?", "Güneş paneli alalım mı?"), ("Ik hoop dat we energie besparen.", "Umarım enerji tasarrufu yaparız."), ("Niet in de verkeerde container!", "Yanlış konteynere atma!"), ("Nee, glas is geen plastic.", "Hayır, cam plastik değildir."), ("Ik had het in de verkeerde bak gegooid.", "Yanlış kutuya atmıştım."), ("Onze energierekening is gehalveerd!", "Enerji faturamız yarıya indi!")],
+149: [("Ben je nog boos?", "Hâlâ kızgın mısın?"), ("Laten we het goedmaken.", "Barışalım."), ("Zullen we er rustig over praten?", "Bunu sakince konuşalım mı?"), ("Ik hoop dat je me begrijpt.", "Umarım beni anlıyorsundur."), ("Niet schreeuwen!", "Bağırma!"), ("Nee, ik ben niet jaloers. Ik ben moe.", "Hayır, kıskanmıyorum. Yorgunum."), ("Ik schaam me voor wat ik zei.", "Söylediğim şeyden utanıyorum."), ("Ik ben opgelucht. We zijn het eens.", "Rahatladım. Anlaştık.")],
+150: [("Hoe lang duurt de operatie?", "Ameliyat ne kadar sürüyor?"), ("Rust goed uit!", "İyi dinlen!"), ("Zullen we in de wachtkamer wachten?", "Bekleme salonunda bekleyelim mi?"), ("Ik hoop dat de uitslag goed is.", "Umarım sonuç iyidir."), ("Niet te snel opstaan!", "Çok çabuk kalkma!"), ("Nee, hij hoeft niet opgenomen te worden.", "Hayır, yatırılması gerekmiyor."), ("De operatie was zwaarder dan we dachten.", "Ameliyat düşündüğümüzden zordu."), ("De uitslag is goed! Hij herstelt snel.", "Sonuç iyi! Hızla iyileşiyor.")],
+}
+S = {
+47: {"giris": "Deniz'in okulunda veli görüşmesi. On dakika. Murat ve Elif küçük sandalyelere sıkışmış oturuyor. Karşılarında öğretmen.",
+     "satirlar": [
+ ("juf", "Fijn dat jullie er zijn. Deniz doet het goed. Ze gaat vooruit met lezen.", "Geldiğiniz için teşekkürler. Deniz iyi gidiyor. Okumada ilerliyor."),
+ ("papa", "En rekenen?", "Ya matematik?"),
+ ("juf", "Rekenen is soms lastig. Ze kan zich niet altijd concentreren.", "Matematik bazen zor. Her zaman konsantre olamıyor."),
+ ("mama", "Moeten we ons zorgen maken?", "Endişelenmeli miyiz?"),
+ ("juf", "Nee. Maar een beetje bijles kan helpen.", "Hayır. Ama biraz özel ders yardımcı olabilir."),
+ ("papa", "Ik kan haar helpen. Ik ben ingenieur.", "Ben ona yardım edebilirim. Mühendisim."),
+ ("mama", "Je hebt de boekenkast omgekeerd gebouwd.", "Kitaplığı ters kurdun."),
+ ("papa", "Dat was geen rekenen.", "O matematik değildi."),
+ ("juf", "Er is nog iets. Over haar gedrag.", "Bir şey daha var. Davranışlarıyla ilgili."),
+ ("anlatici", "", "Murat ve Elif birbirine bakıyor. Gerginlik."),
+ ("juf", "Ze praat veel in de klas. En ze wint elke discussie. Ook met mij.", "Sınıfta çok konuşuyor. Ve her tartışmayı kazanıyor. Benimle bile."),
+ ("papa", "Ze wil advocaat worden.", "Avukat olmak istiyor."),
+ ("juf", "Dat merk ik. Gisteren overtuigde ze de hele klas dat huiswerk slecht is voor kinderen.", "Fark ediyorum. Dün bütün sınıfı ödevin çocuklar için kötü olduğuna ikna etti."),
+ ("mama", "En?", "Eee?"),
+ ("juf", "Ik geef deze week geen huiswerk. Ze had goede argumenten.", "Bu hafta ödev vermiyorum. İyi argümanları vardı.")]},
+48: {"giris": "Bayan Jansen'in daveti üzerine Murat, Hollandaca kursuna gidip yeni öğrencilere kendi hikâyesini anlatıyor. Sınıfta yirmi yetişkin, yirmi farklı ülke.",
+     "satirlar": [
+ ("juf", "Dit is Murat. Tien jaar geleden zat hij hier. Op die stoel.", "Bu Murat. On yıl önce burada oturuyordu. O sandalyede."),
+ ("papa", "Goedemorgen. Mijn eerste les was een ramp. Ik begreep niks.", "Günaydın. İlk dersim felaketti. Hiçbir şey anlamadım."),
+ ("anlatici", "", "Öğrenciler gülümsüyor. Bazıları başını sallıyor."),
+ ("papa", "Ik ben twee keer gezakt voor het examen. Spreken was het moeilijkst.", "Sınavdan iki kere kaldım. En zoru konuşmaktı."),
+ ("mevrouw", "Hoe heeft u het gehaald?", "Nasıl geçtiniz?"),
+ ("papa", "Ik stopte met bang zijn voor fouten. Ik praatte met iedereen. De bakker, de buurman, de hond van de buurman.", "Hata yapmaktan korkmayı bıraktım. Herkesle konuştum. Fırıncıyla, komşuyla, komşunun köpeğiyle."),
+ ("anlatici", "", "Herkes gülüyor."),
+ ("papa", "Mijn uitspraak is nog steeds niet perfect. Mijn kinderen lachen erom.", "Telaffuzum hâlâ mükemmel değil. Çocuklarım buna gülüyor."),
+ ("meneer", "Maar u spreekt nu goed Nederlands.", "Ama şimdi iyi Hollandaca konuşuyorsunuz."),
+ ("papa", "Ik spreek Nederlands. Met fouten. Met accent. Maar ik spreek.", "Hollandaca konuşuyorum. Hatalarla. Aksanla. Ama konuşuyorum."),
+ ("juf", "Wat is je beste tip?", "En iyi tavsiyen ne?"),
+ ("papa", "Luister veel. Elke dag. In de auto, in de keuken. En heb moed.", "Çok dinleyin. Her gün. Arabada, mutfakta. Ve cesur olun."),
+ ("anlatici", "", "Ders bitiyor. Öğrenciler alkışlıyor. Bayan Jansen'in gözleri dolmuş."),
+ ("juf", "Je was tien minuten te laat. Zoals altijd.", "On dakika geç kaldın. Her zamanki gibi."),
+ ("papa", "Sommige dingen leer je nooit.", "Bazı şeyleri insan asla öğrenmez.")]},
+147: {"giris": "Dede ilk kez akıllı telefon aldı. Torunu Deniz ona yardım ediyor. Dede kendinden çok emin.",
+      "satirlar": [
+ ("opa", "Deniz, hij doet niks. Hij is kapot.", "Deniz, hiçbir şey yapmıyor. Bozuk."),
+ ("deniz", "Hij is leeg, opa. Je moet hem opladen.", "Şarjı bitmiş dede. Şarj etmen lazım."),
+ ("opa", "Opladen? Hij is nieuw.", "Şarj mı? Yeni ama."),
+ ("anlatici", "", "Deniz şarj aletini takıyor. Telefon açılıyor."),
+ ("deniz", "Nu moet je inloggen op de wifi. Wat is het wachtwoord?", "Şimdi wifi'ye girmen lazım. Şifre ne?"),
+ ("opa", "Oma weet het. Het staat op een papiertje. Ergens.", "Anneannen biliyor. Bir kâğıtta yazıyor. Bir yerlerde."),
+ ("oma", "Op de koelkast. Het is: omaiseenkip.", "Buzdolabının üstünde. Şöyle: {omaiseenkip}."),
+ ("deniz", "Waarom?", "Neden?"),
+ ("oma", "Een grapje van opa. Van dertig jaar geleden.", "Dedenin bir şakası. Otuz yıl öncesinden."),
+ ("anlatici", "", "Telefon bağlanıyor. Bildirimler. Güncelleme. Bir sürü güncelleme. Ekran donuyor."),
+ ("opa", "Hij loopt vast. Ik zei het toch. Kapot.", "Dondu. Ben söylemiştim. Bozuk."),
+ ("deniz", "Dat is een update. Even wachten.", "Bu bir güncelleme. Biraz bekle."),
+ ("anlatici", "", "On dakika sonra. Deniz dedeye bir mesajlaşma uygulaması indiriyor. Dede ilk mesajını yazıyor. Tek parmakla. Çok yavaş."),
+ ("opa", "Klaar. Ik heb een bericht gestuurd. Aan Murat.", "Tamam. Bir mesaj gönderdim. Murat'a."),
+ ("deniz", "Wat schreef je?", "Ne yazdın?"),
+ ("opa", "Hallo Murat. Dit is opa. Waar zijn je sleutels?", "Merhaba Murat. Ben deden. Anahtarların nerede?")]},
+148: {"giris": "Sokakta yeni çöp konteynerleri var: plastik, kâğıt, cam, organik. Henk gönüllü olarak mahallenin çöp ayırma görevlisi olmuş.",
+      "satirlar": [
+ ("henk", "Murat! Stop! Wat gooi je daar weg?", "Murat! Dur! Oraya ne atıyorsun?"),
+ ("papa", "Een fles.", "Bir şişe."),
+ ("henk", "Een glazen fles. In de plasticcontainer.", "Cam bir şişe. Plastik konteynerine."),
+ ("papa", "Is dat erg?", "Kötü mü?"),
+ ("henk", "Dat is heel erg. Glas is geen plastic. Het moet gescheiden worden.", "Çok kötü. Cam plastik değildir. Ayrılması gerekiyor."),
+ ("papa", "En een pizzadoos? Papier?", "Ya pizza kutusu? Kâğıt mı?"),
+ ("henk", "Met vet? Restafval.", "Yağlıysa mı? Genel çöp."),
+ ("anlatici", "", "Murat elindeki poşete bakıyor. Bir şişe, bir kutu, muz kabukları, bir pil."),
+ ("henk", "En de batterij gaat naar de supermarkt. Niet in de container.", "Pil de süpermarkete gider. Konteynere değil."),
+ ("papa", "Henk, wanneer ben jij zo milieubewust geworden?", "Henk, sen ne zaman bu kadar çevreci oldun?"),
+ ("henk", "Sinds mijn kleindochter zegt dat de natuur vervuild is.", "Torunum doğanın kirlendiğini söylediğinden beri."),
+ ("anlatici", "", "Bir hafta sonra. Murat'ın çatısında yeni güneş panelleri. Henk çitin başından bakıyor."),
+ ("henk", "Zonnepanelen! Goed voor het klimaat.", "Güneş panelleri! İklim için iyi."),
+ ("papa", "En goed voor mijn energierekening. Die is gehalveerd.", "Ve enerji faturam için de iyi. Yarıya indi."),
+ ("henk", "Dat zeg ik tegen mijn kleindochter: voor het klimaat.", "Ben torunuma öyle söylerim: iklim için."),
+ ("papa", "En eigenlijk?", "Aslında?"),
+ ("henk", "Voor de rekening natuurlijk.", "Fatura için tabii ki.")]},
+149: {"giris": "Murat'ın annesi Türkiye'den üç aylığına gelmek istiyor. Murat çok sevinçli. Elif ise biraz endişeli. Akşam mutfakta sesler yükseliyor.",
+      "satirlar": [
+ ("papa", "Mijn moeder wil drie maanden komen. Is dat niet geweldig?", "Annem üç aylığına gelmek istiyor. Harika değil mi?"),
+ ("mama", "Drie maanden? Waar slaapt ze?", "Üç ay mı? Nerede uyuyacak?"),
+ ("papa", "In de kamer van Deniz. Deniz slaapt bij Can.", "Deniz'in odasında. Deniz, Can'la uyur."),
+ ("mama", "Heb je dat aan Deniz gevraagd?", "Bunu Deniz'e sordun mu?"),
+ ("papa", "Nog niet.", "Daha değil."),
+ ("mama", "Murat, je beslist altijd alles alleen.", "Murat, her şeye hep tek başına karar veriyorsun."),
+ ("papa", "Dat is niet waar! En het is mijn moeder!", "Bu doğru değil! Ve o benim annem!"),
+ ("anlatici", "", "Sessizlik. Elif mutfaktan çıkıyor. Kapı kapanıyor."),
+ ("anlatici", "", "Bir saat sonra. Murat elinde iki fincan çayla salona geliyor. Elif kanepede."),
+ ("papa", "Sorry. Ik schaam me. Ik schreeuwde.", "Özür dilerim. Utanıyorum. Bağırdım."),
+ ("mama", "Ik ook. Sorry. Ik weet dat je haar mist.", "Ben de. Özür dilerim. Onu özlediğini biliyorum."),
+ ("papa", "Heel erg. Ik heb haar twee jaar niet gezien.", "Çok. İki yıldır görmedim."),
+ ("mama", "Laten we het samen beslissen. Met de kinderen. Wat vind je van een maand?", "Birlikte karar verelim. Çocuklarla. Bir aya ne dersin?"),
+ ("papa", "Een maand is goed. En daarna komt ze in de zomer weer.", "Bir ay iyi. Sonra yazın yine gelir."),
+ ("mama", "Afgesproken. Ik ben opgelucht.", "Anlaştık. Rahatladım."),
+ ("anlatici", "", "Deniz kapının arkasından başını uzatıyor."),
+ ("deniz", "Ik slaap wel bij Can. Als ik de kamer van Can mag verven. Paars.", "Ben Can'ın yanında uyurum. Can'ın odasını boyayabilirsem. Mora.")]},
+150: {"giris": "Dede bugün diz ameliyatı oluyor. Anneanne, Elif ve Murat hastanenin bekleme salonunda. Saatler geçmek bilmiyor.",
+      "satirlar": [
+ ("oma", "Hoe lang duurt een knieoperatie?", "Diz ameliyatı ne kadar sürer?"),
+ ("mama", "De specialist zei: twee uur.", "Uzman iki saat dedi."),
+ ("oma", "Het is al drie uur.", "Üç saat oldu bile."),
+ ("anlatici", "", "Murat makineden kahve getiriyor. Kimse içmiyor."),
+ ("papa", "Hij is sterk. Het komt goed.", "O güçlü. Her şey iyi olacak."),
+ ("anlatici", "", "Bir hemşire geliyor. Herkes ayağa kalkıyor."),
+ ("mevrouw", "De operatie is goed gegaan. Hij is wakker. U mag even naar hem toe.", "Ameliyat iyi geçti. Uyandı. Yanına gidebilirsiniz."),
+ ("anlatici", "", "Odada. Dede yatakta, solgun ama gülümsüyor."),
+ ("opa", "Daar zijn jullie. Is er koffie?", "İşte geldiniz. Kahve var mı?"),
+ ("oma", "Je hebt net een operatie gehad!", "Daha yeni ameliyat oldun!"),
+ ("opa", "Juist daarom. De verpleegkundige is heel lief, maar haar koffie is vreselijk.", "İşte tam da o yüzden. Hemşire çok tatlı, ama kahvesi berbat."),
+ ("anlatici", "", "Ertesi gün. Uzman doktor kan testinin ve röntgenin sonuçlarıyla geliyor."),
+ ("meneer", "De uitslag is goed. U herstelt snel. Over drie dagen mag u naar huis.", "Sonuçlar iyi. Hızla iyileşiyorsunuz. Üç gün sonra eve gidebilirsiniz."),
+ ("opa", "Drie dagen? Morgen.", "Üç gün mü? Yarın."),
+ ("meneer", "Drie dagen.", "Üç gün."),
+ ("oma", "Hij is weer de oude.", "Eski hâline döndü.")]},
+}
+src, dst = sys.argv[1], sys.argv[2]
+L = json.load(open(src, encoding="utf-8"))
+for no in H:
+    les = L[no - 1]; assert les["bolum"] == no
+    for key, img in H[no].items():
+        hits = [w for w in les["kelimeler"] if w["nl"] == key] or \
+               [w for w in les["kelimeler"] if key in [p.strip() for p in w["nl"].replace("–", "/").split("/")]]
+        assert len(hits) == 1, (no, key)
+        hits[0]["hayal"] = img
+    les["kaliplar"] = [{"nl": a, "tr": b} for a, b in K[no]]
+    les["sahne"] = {"giris": S[no]["giris"], "satirlar": [{"rol": r, "nl": n, "tr": t} for r, n, t in S[no]["satirlar"]]}
+json.dump(L, open(dst, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+print("ok", len(L))
