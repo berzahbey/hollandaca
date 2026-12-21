@@ -112,6 +112,7 @@
   <div id="testres"></div>
   <div id="pregen"></div>
   <div id="ttserr" style="color:#e57373"></div>
+  <div class="row"><button id="restart">↺ Dersleri en baştan başlat</button></div>
   <div id="version"></div>
   <div>Ses ve ara değişiklikleri bir sonraki turda geçerli olur.</div>
 </details>
@@ -707,6 +708,16 @@ async function testVoice(lang) {
   // ayrı bir ses öğesi: dersin çalarını etkilemesin
   new Audio(r.url.replace(/text=(.*)$/, (m, t) => "text=" + encodeURIComponent(t))).play().catch(() => {});
 }
+$("restart").onclick = async () => {
+  if (!confirm("Dersler yolun en başından (ilk bölümden) başlasın mı? Dinleme süren ve istatistiklerin silinmez.")) return;
+  if (mode !== "les") await switchMode("les");
+  setPlaying(false);
+  const r = await (await fetch("api/lesson/restart", { method: "POST" })).json();
+  st = { ...st, ...r }; lesSt = st; cur = null; nextRound = null;
+  $("play").innerHTML = "▶<small>Dinlemeye başla</small>";
+  show();
+  window.scrollTo(0, 0);
+};
 $("test_nl").onclick = () => testVoice("nl");
 $("test_tr").onclick = () => testVoice("tr");
 $("s_nl").onchange = (e) => saveVoice({ nl_voice: e.target.value });

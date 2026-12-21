@@ -110,7 +110,7 @@ def migrate_path():
     meta_set("yol_v", 1)
 TENSES = ("simdi", "gecmis", "gelecek")
 
-VERSION = "2026-12-21 19:00"  # Ayarlar'da görünür: güncellemenin kurulduğunu doğrulamak için
+VERSION = "2026-12-21 19:45"  # Ayarlar'da görünür: güncellemenin kurulduğunu doğrulamak için
 
 DEFAULT_SETTINGS = {
     "nl_voice": os.environ.get("NL_VOICE", "edge:nl-NL-FennaNeural"),
@@ -900,6 +900,17 @@ def api_set_state(st: State):
         raise HTTPException(400, "geçersiz bölüm")
     meta_set("state", st.model_dump())
     return state_info(st.model_dump())
+
+
+@app.post("/api/lesson/restart")
+def api_lesson_restart():
+    """Yolu baştan başlat: ilk bölüme dön, "öğrendim" listesini sıfırla (yedeği saklanır).
+    Dinleme süreleri, konuşma istatistikleri ve ayarlar silinmez."""
+    meta_set("learned_yedek", sorted(learned()))
+    meta_set("learned", [])
+    st = {"lesson": PATH[0], "round": 0, "index": 0}
+    meta_set("state", st)
+    return state_info(st)
 
 
 @app.post("/api/lesson/{direction}")
