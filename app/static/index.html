@@ -26,6 +26,8 @@
   #play { flex:1; border:0; border-radius:24px; background:var(--card); color:#fff;
     font-size:64px; min-height:220px; }
   #play.on { background:var(--acc); }
+  .expl { border:0; border-radius:14px; background:#3a3320; color:var(--fg); font-size:16px; padding:14px; }
+  .expl.on { background:#7a6420; }
   #play small { display:block; font-size:17px; margin-top:10px; opacity:.85; }
   .row { display:flex; gap:10px; }
   .row button { flex:1; padding:16px 8px; border:0; border-radius:14px; background:var(--card);
@@ -78,6 +80,7 @@
   <div id="credit" hidden></div>
 </div>
 <button id="play">▶<small>Dinlemeye başla</small></button>
+<button id="expl" class="expl" hidden>💡 Bu bölümün açıklamasını dinle</button>
 <div class="row">
   <button id="prev">← Önceki</button>
   <button id="next">Öğrendim, sonraki bölüm →</button>
@@ -151,6 +154,7 @@ function show(msg) {
   $("prev").parentElement.hidden = mode === "news";
   $("bookbar").hidden = mode !== "book";
   $("newsbar").hidden = mode !== "news";
+  $("expl").hidden = !(mode === "les" && st && st.aciklama);
   const cb = mode === "book" && st ? bookList.find((x) => x.id === String(st.lesson).split("|")[0]) : null;
   const credit = cb && cb.kaynak ? cb.kaynak : "";
   $("credit").textContent = credit;
@@ -249,6 +253,7 @@ audio.addEventListener("ended", () => {
 });
 function setPlaying(on) {
   if (on && (!st || mode === "speak")) return;
+  if (on && explOn) explStop();
   playing = on;
   $("play").classList.toggle("on", on);
   $("play").innerHTML = on ? "❚❚<small>Durdur</small>" : "▶<small>Devam et</small>";
@@ -283,11 +288,13 @@ async function switchMode(m) {
   if (m === mode) return;
   setPlaying(false);
   if (mode === "speak") spStop();
+  if (explOn) explStop();
   const speakMode = m === "speak";
   $("speak").hidden = !speakMode;
   for (const id of ["title", "play"]) $(id).hidden = speakMode;
   $("prev").parentElement.hidden = speakMode;
   if (speakMode) {
+    $("expl").hidden = true;
     if (mode === "les") lesSt = st; else if (mode === "news") newsSt = st; else if (mode === "book") bookSt = st;
     $("bookbar").hidden = true; $("newsbar").hidden = true;
     mode = "speak"; markModes(); spStatus();
@@ -300,7 +307,7 @@ async function switchMode(m) {
     mode = "book"; st = null; cur = null;
     markModes();
     $("bookbar").hidden = false; $("newsbar").hidden = true; $("prev").parentElement.hidden = true;
-    $("no").textContent = "Kitaplar"; $("name").textContent = "Henüz kitap yok";
+    $("no").textContent = "Kitaplar"; $("name").textContent = "Henüz kitap yok"; $("expl").hidden = true;
     $("sub").textContent = "Bir EPUB, PDF ya da TXT kitap yükleyin (Türkçe ya da Hollandaca).";
     return;
   }
@@ -330,6 +337,30 @@ $("m_les").onclick = () => switchMode("les");
 $("m_news").onclick = () => switchMode("news");
 $("m_book").onclick = () => switchMode("book");
 $("m_speak").onclick = () => switchMode("speak");
+
+// Dilbilgisi açıklaması: ayrı bir ses öğesinde çalar, dersin kaldığı yeri bozmaz
+let explOn = false;
+function explStop() {
+  explOn = false; spAudio.pause(); spAudio.onended = null;
+  $("expl").classList.remove("on"); $("expl").textContent = "💡 Bu bölümün açıklamasını dinle";
+}
+$("expl").onclick = async () => {
+  if (explOn) return explStop();
+  setPlaying(false);
+  spAudio.src = silentWav(); spAudio.play().catch(() => {});  // iPhone: dokunuşla sesi aç
+  explOn = true; $("expl").classList.add("on"); $("expl").textContent = "⏳ Hazırlanıyor… (durdurmak için dokun)";
+  try {
+    const r = await fetch(`api/aciklama?lesson=${st.lesson}&gap=${local.gap}`);
+    const j = await r.json();
+    if (!r.ok) throw new Error(j.detail || r.status);
+    if (!explOn) return;
+    spAudio.src = j.url; spAudio.playbackRate = Number(local.rate);
+    spAudio.onended = explStop;
+    await spAudio.play();
+    $("expl").textContent = "■ Açıklamayı durdur";
+  } catch (e) { explStop(); $("sub").textContent = `Açıklama çalınamadı: ${e.message || e}`; }
+};
+audio.addEventListener("play", () => { if (explOn) explStop(); });
 
 // ------------------------------------------------ İlerleme paneli
 const dk = (m) => (m >= 60 ? `${Math.floor(m / 60)} sa ${m % 60} dk` : `${m} dk`);
@@ -629,7 +660,7 @@ const label = (v) => v.startsWith("edge:") ? `${v.split("-")[2].replace("Neural"
 async function init() {
   const s = await (await fetch("api/state")).json();
   st = { lesson: s.lesson, round: s.round, index: s.index, baslik: s.baslik,
-    toplam_bolum: s.toplam_bolum, kelime: s.kelime, cumle: s.cumle };
+    toplam_bolum: s.toplam_bolum, aciklama: s.aciklama, kelime: s.kelime, cumle: s.cumle };
   show();
   for (const v of s.voices.nl) $("s_nl").add(new Option(label(v), v));
   for (const v of s.voices.tr) $("s_tr").add(new Option(label(v), v));

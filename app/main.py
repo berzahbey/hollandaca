@@ -37,7 +37,7 @@ DB_PATH = DATA / "app.db"
 LESSONS = json.loads((CONTENT / "lessen" / "lessen.json").read_text(encoding="utf-8"))
 TENSES = ("simdi", "gecmis", "gelecek")
 
-VERSION = "2026-12-21 08:00"  # Ayarlar'da görünür: güncellemenin kurulduğunu doğrulamak için
+VERSION = "2026-12-21 18:00"  # Ayarlar'da görünür: güncellemenin kurulduğunu doğrulamak için
 
 DEFAULT_SETTINGS = {
     "nl_voice": os.environ.get("NL_VOICE", "edge:nl-NL-FennaNeural"),
@@ -119,7 +119,9 @@ def playlist(lesson_no: int, rnd: int) -> list[dict]:
     if rnd == 0:
         # İlk tur: sırayla, Hollandaca üç kez (normal, yavaş, normal)
         items.append({"id": "intro", "parts": [
-            tr(f"Bölüm {les['bolum']}. {les['baslik']}. Önce kelimeler."), pause(1200)]})
+            tr(f"Bölüm {les['bolum']}. {les['baslik']}."), pause(1000)]})
+        items += explanation_items(les)
+        items.append({"id": "intro-k", "parts": [tr("Önce kelimeler."), pause(1200)]})
         for iid, n, t in words:
             items.append({"id": iid, "parts": [nl(n), pause(700), nl(n, True), pause(1200),
                                                tr(t), pause(700), nl(n), pause(1500)]})
@@ -149,6 +151,17 @@ def playlist(lesson_no: int, rnd: int) -> list[dict]:
             items.append({"id": iid, "parts": parts})
         items += review_items(lesson_no, rnd)
     return items
+
+
+def explanation_items(les: dict) -> list[dict]:
+    """Bölümün sesli dilbilgisi açıklaması (lessen.json "aciklama"): Türkçe anlatım + Hollandaca örnekler."""
+    out = []
+    for i, p in enumerate(les.get("aciklama") or []):
+        if p.get("tr"):
+            out.append({"id": f"aciklama-{i}", "parts": [tr(p["tr"]), pause(900)]})
+        elif p.get("nl"):
+            out.append({"id": f"aciklama-{i}", "parts": [nl(p["nl"]), pause(700), nl(p["nl"], True), pause(1500)]})
+    return out
 
 
 SPACING = (1, 2, 4, 8, 16, 32)  # kaç bölüm geriden tekrar: aralıklı tekrar
@@ -428,7 +441,7 @@ app = FastAPI(title="Hollandaca", lifespan=lifespan)
 # ---------------------------------------------------------------------- API
 def state_info(st: dict) -> dict:
     les = LESSONS[st["lesson"] - 1]
-    return {**st, "baslik": les["baslik"], "toplam_bolum": len(LESSONS),
+    return {**st, "baslik": les["baslik"], "toplam_bolum": len(LESSONS), "aciklama": bool(les.get("aciklama")),
             "kelime": len(les["kelimeler"]), "cumle": len(les["cumleler"]) * 3}
 
 
@@ -486,6 +499,17 @@ def ease(kind: str, key: str, stamp, texts_fn) -> dict:
             pct = None
         _cov_cache[ck] = {"kolaylik": pct, "seviye": seviye.label(pct)}
     return _cov_cache[ck]
+
+
+@app.get("/api/aciklama")
+def api_aciklama(lesson: int, gap: float = 1.0):
+    """Bölümün açıklaması tek MP3 olarak ("Açıklamayı dinle" düğmesi)."""
+    if not 1 <= lesson <= len(LESSONS) or not LESSONS[lesson - 1].get("aciklama"):
+        raise HTTPException(404, "bu bölümde açıklama yok")
+    les = LESSONS[lesson - 1]
+    items = [{"id": "intro", "parts": [tr(f"Bölüm {lesson} açıklaması."), pause(800)]}] + explanation_items(les)
+    path, starts = render(items, f"aciklama-{lesson}", min(max(gap, 0.5), 3))
+    return {"url": f"api/round_audio/{path.name}", "starts": starts}
 
 
 @app.get("/api/news")

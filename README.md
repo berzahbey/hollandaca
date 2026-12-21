@@ -16,6 +16,13 @@
 
 Dersler `data/lessen/lessen.json` dosyasındadır; yeni bölüm eklenebilir.
 
+### Dilbilgisi açıklamaları
+
+Bazı bölümlerin başında kısa, sesli bir Türkçe açıklama var (ör. gelecek zamanda "gaan" ile "zullen" farkı,
+geçmiş zamanda "heb" ile "ben" farkı, bağlaçlardan sonra kelime sırası). Açıklama, örnek Hollandaca cümlelerle
+birlikte 1. turun başında çalar. Dersler ekranındaki "💡 Bu bölümün açıklamasını dinle" düğmesiyle istediğin
+zaman yeniden dinlenebilir; dersin kaldığı yer bozulmaz.
+
 ### Aralıklı tekrar
 
 Karışık turların (2. turdan itibaren) sonunda iki kısa ek bölüm gelir:
