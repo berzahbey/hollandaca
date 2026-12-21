@@ -115,7 +115,7 @@ def migrate_path():
     meta_set("yol_v", 1)
 TENSES = ("simdi", "gecmis", "gelecek")
 
-VERSION = "2026-12-21 20:00"  # Ayarlar'da görünür: güncellemenin kurulduğunu doğrulamak için
+VERSION = "2026-12-21 20:15"  # Ayarlar'da görünür: güncellemenin kurulduğunu doğrulamak için
 
 DEFAULT_SETTINGS = {
     "nl_voice": os.environ.get("NL_VOICE", "edge:nl-NL-FennaNeural"),
@@ -252,7 +252,13 @@ def playlist(lesson_no: int, rnd: int) -> list[dict]:
                                                    tr(t), pause(800), nl(n), pause(1600)]})
         items += scene_items(les, rnd)
     else:
-        # Sonraki turlar: karışık; 2. turda cümleler hâlâ iki kez Hollandaca
+        # Sonraki turlar: karışık; 2. turda cümleler hâlâ iki kez Hollandaca.
+        # Zahir: her tur bölümün açıklamasıyla başlasın, sonra ders devam etsin (düğme sadece tekrar için).
+        expl = explanation_items(les, short)
+        if expl:
+            items.append({"id": "intro", "parts": [tr(f"Ders {ders_no(les['bolum'])}. Önce kısa açıklama."), pause(900)]})
+            items += expl
+            items.append({"id": "intro-k", "parts": [tr("Şimdi ders."), pause(1200)]})
         mixed = words + sents + pats
         rng = random.Random(f"{lesson_no}-{rnd}")
         rng.shuffle(mixed)
