@@ -100,6 +100,10 @@ class TTS:
     def _edge(self, text, name, slow, out: Path) -> Path:
         import edge_tts
         tmp = out.with_suffix(".tmp.mp3")
+        # Sahne karakterleri: "AD|perde|hız" (ör. çocuk sesi için perde yükseltilir)
+        name, *extra = name.split("|")
+        pitch = extra[0] if extra else "+0Hz"
+        rate_adj = int(extra[1].rstrip("%")) if len(extra) > 1 else 0
         # Türkçe kısa kelimeler hızlı okununca yutuluyor ("elma" -> "ema"): Türkçe biraz daha yavaş,
         # tek kelimeler ise daha da yavaş ve sonuna nokta konarak (tam vurgu ile) okunur.
         turkish = name.startswith("tr-")
@@ -108,7 +112,8 @@ class TTS:
         rate = "-25%" if slow else ("-15%" if turkish else "-5%")
         if turkish and len(text.split()) <= 2:
             rate = "-25%"
-        edge_tts.Communicate(text, name, rate=rate).save_sync(str(tmp))
+        rate = f"{int(rate.rstrip('%')) + rate_adj:+d}%"
+        edge_tts.Communicate(text, name, rate=rate, pitch=pitch).save_sync(str(tmp))
         if tmp.stat().st_size < 500:
             raise RuntimeError("boş ses")
         tmp.rename(out)

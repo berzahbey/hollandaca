@@ -167,8 +167,30 @@ def get_state() -> dict:
 
 
 # ------------------------------------------------------------ çalma listesi
-def nl(text, slow=False):
-    return {"lang": "nl", "text": text, "slow": slow}
+def nl(text, slow=False, rol=None):
+    d = {"lang": "nl", "text": text, "slow": slow}
+    if rol:
+        d["rol"] = rol
+    return d
+
+
+# Sahnelerdeki karakterlerin sesleri (sadece Hollandaca ses edge ise; değilse herkes seçili sesle konuşur).
+# Biçim: edge:AD|perde|hız
+ROLE_VOICES = {
+    "papa": "edge:nl-NL-MaartenNeural",
+    "mama": "edge:nl-NL-FennaNeural",
+    "deniz": "edge:nl-NL-ColetteNeural|+12Hz|+0%",
+    "can": "edge:nl-NL-ColetteNeural|+35Hz|+3%",
+    "henk": "edge:nl-NL-MaartenNeural|-18Hz|-10%",
+}
+
+
+def voice_for(p: dict, s: dict) -> str:
+    if p["lang"] != "nl":
+        return s["tr_voice"]
+    if p.get("rol") in ROLE_VOICES and s["nl_voice"].startswith("edge:"):
+        return ROLE_VOICES[p["rol"]]
+    return s["nl_voice"]
 
 
 def tr(text):
@@ -187,6 +209,7 @@ def playlist(lesson_no: int, rnd: int) -> list[dict]:
              if not (short and w["nl"].lower() in LONG_WORDS)]
     sents = [(f"c{i}-{t}", c[t]["nl"], c[t]["tr"])
              for i, c in enumerate(les["cumleler"]) for t in TENSES if not (short and too_long(c[t]["nl"]))]
+    pats = [(f"p{i}", p["nl"], p["tr"]) for i, p in enumerate(les.get("kaliplar") or [])]
     questions = {f"c{i}-{t}": c[t]["soru"]
                  for i, c in enumerate(les["cumleler"]) for t in TENSES if "soru" in c[t]}
     items = []
@@ -197,17 +220,25 @@ def playlist(lesson_no: int, rnd: int) -> list[dict]:
         items += explanation_items(les, short)
         items.append({"id": "intro-k", "parts": [tr("Önce kelimeler."), pause(1200)]})
         for iid, n, t in words:
-            items.append({"id": iid, "parts": [nl(n), pause(700), nl(n, True), pause(1200),
-                                               tr(t), pause(700), nl(n), pause(1500)]})
+            img = les["kelimeler"][int(iid[1:])].get("hayal")
+            pre = [tr(img), pause(1500)] if img else []
+            items.append({"id": iid, "parts": pre + [nl(n), pause(700), nl(n, True), pause(1200),
+                                                     tr(t), pause(700), nl(n), pause(1500)]})
         items.append({"id": "intro2", "parts": [
             tr("Şimdi cümleler. Her cümle önce şimdiki, sonra geçmiş, sonra gelecek zamanda."),
             pause(1200)]})
         for iid, n, t in sents:
             items.append({"id": iid, "parts": [nl(n), pause(800), nl(n, True), pause(1500),
                                                tr(t), pause(800), nl(n), pause(1800)]})
+        if pats:
+            items.append({"id": "intro-p", "parts": [tr("Şimdi aynı kelimeler başka durumlarda."), pause(1200)]})
+            for iid, n, t in pats:
+                items.append({"id": iid, "parts": [nl(n), pause(800), nl(n, True), pause(1200),
+                                                   tr(t), pause(800), nl(n), pause(1600)]})
+        items += scene_items(les, rnd)
     else:
         # Sonraki turlar: karışık; 2. turda cümleler hâlâ iki kez Hollandaca
-        mixed = words + sents
+        mixed = words + sents + pats
         rng = random.Random(f"{lesson_no}-{rnd}")
         rng.shuffle(mixed)
         for iid, n, t in mixed:
@@ -223,8 +254,39 @@ def playlist(lesson_no: int, rnd: int) -> list[dict]:
                 parts += [nl(n, True), pause(1200)]
             parts += [tr(t), pause(800), nl(n), pause(1600)]
             items.append({"id": iid, "parts": parts})
+        items += scene_items(les, rnd)
         items += review_items(lesson_no, rnd)
     return items
+
+
+def scene_items(les: dict, rnd: int) -> list[dict]:
+    """Aile sahnesi (lessen.json "sahne"): her karakter kendi sesiyle. 1. tur: önce Türkçe giriş, sahnenin tamamı
+    Hollandaca, sonra satır satır Türkçesiyle, sonra yine tamamı. 2.-3. tur: tamamı + satır satır.
+    4. turdan sonra Türkçesiz (çocuk gibi bağlamdan anla); "anlatici" satırları Türkçe sahne notudur."""
+    sc = les.get("sahne")
+    if not sc:
+        return []
+    lines = sc["satirlar"]
+
+    def full(tag):
+        parts = []
+        for ln in lines:
+            parts += ([tr(ln["tr"]), pause(900)] if ln["rol"] == "anlatici" else [nl(ln["nl"], rol=ln["rol"]), pause(650)])
+        return {"id": f"sahne-{tag}", "parts": parts + [pause(1500)]}
+
+    out = [{"id": "sahne", "parts": [tr("Şimdi kısa bir sahne." if rnd else "Şimdi kısa bir sahne. " + sc["giris"]),
+                                     pause(1200)]}, full("a")]
+    if rnd <= 2:
+        out.append({"id": "sahne-tr", "parts": [tr("Şimdi satır satır."), pause(900)]})
+        for i, ln in enumerate(lines):
+            if ln["rol"] == "anlatici":
+                out.append({"id": f"sahne-{i}", "parts": [tr(ln["tr"]), pause(900)]})
+                continue
+            out.append({"id": f"sahne-{i}", "parts": [nl(ln["nl"], rol=ln["rol"]), pause(800), tr(ln["tr"]), pause(800),
+                                                      nl(ln["nl"], rol=ln["rol"]), pause(1400)]})
+    if rnd == 0 or rnd > 2:
+        out.append(full("b"))
+    return out
 
 
 def explanation_items(les: dict, short: bool = False) -> list[dict]:
@@ -411,10 +473,10 @@ def lesson_texts(lesson_no: int):
         for it in playlist(lesson_no, rnd):
             for p in it["parts"]:
                 if "text" in p:
-                    key = (p["lang"], p["text"], p.get("slow", False))
+                    key = (p["lang"], p["text"], p.get("slow", False), p.get("rol"))
                     if key not in seen:
                         seen.add(key)
-                        yield key
+                        yield p
 
 
 def pregen_job():
@@ -426,8 +488,8 @@ def pregen_job():
             todo = []
             for no in (st["lesson"], next_lesson(st["lesson"])):
                 if no:
-                    for lang, text, slow in lesson_texts(no):
-                        v = s["nl_voice"] if lang == "nl" else s["tr_voice"]
+                    for p in lesson_texts(no):
+                        v, text, slow = voice_for(p, s), p["text"], p.get("slow", False)
                         if not tts.cache_path(text, v, slow).exists():
                             todo.append((text, v, slow))
             status["pregen"] = f"{len(todo)} ses hazırlanacak" if todo else "hazır"
@@ -483,7 +545,7 @@ def render(items: list[dict], name: str, gap: float) -> tuple[Path, list[float]]
                 if "pause" in p:
                     b = b"\0\0" * int(SR * p["pause"] * gap / 1000)
                 else:
-                    v = s["nl_voice"] if p["lang"] == "nl" else s["tr_voice"]
+                    v = voice_for(p, s)
                     # her konuşmanın başına kısa sessizlik: ilk hece kırpılmasın
                     b = b"\0\0" * int(SR * 0.15) + pcm(tts.speak(p["text"], v, p.get("slow", False)))
                 chunks.append(b)
