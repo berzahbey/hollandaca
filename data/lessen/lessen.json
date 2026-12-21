@@ -17723,6 +17723,25 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Ev işlerinde çoğu fiil {doen} ile kurulur: {de afwas doen}, bulaşık yıkamak; {de was doen}, çamaşır yıkamak.",
+    "nl_uitleg": "Veel klusjes zeg je met doen: de afwas doen, de was doen."
+   },
+   {
+    "nl": "Ik doe de afwas."
+   },
+   {
+    "nl": "Wie doet de was?"
+   },
+   {
+    "tr": "Çöpü dışarı çıkarmak {buitenzetten}. Ayrılır: {ik zet de vuilnis buiten}.",
+    "nl_uitleg": "Buitenzetten gaat in twee stukken."
+   },
+   {
+    "nl": "Ik zet de vuilnis buiten."
+   }
   ]
  },
  {
@@ -18131,6 +18150,25 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Doktorda şikâyetini söylemek: {ik heb last van}, ya da {ik heb pijn in}.",
+    "nl_uitleg": "Bij de dokter zeg je: ik heb last van, of: ik heb pijn in."
+   },
+   {
+    "nl": "Ik heb last van mijn keel."
+   },
+   {
+    "nl": "Ik ben duizelig."
+   },
+   {
+    "tr": "Randevu almak: {een afspraak maken}. Reçete {het recept}, eczaneden alınır.",
+    "nl_uitleg": "Een afspraak maken. Met het recept ga je naar de apotheek."
+   },
+   {
+    "nl": "Ik wil graag een afspraak maken."
+   }
   ]
  },
  {
@@ -18524,6 +18562,25 @@
       "tr": "Tekrar gelmeden önce ne yapacaksın?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Resmî yerlerde {u} denir, siz demek. Fiil {jij} gibi çekilir: {heeft u}, {kunt u}.",
+    "nl_uitleg": "Bij de gemeente zeg je u. Kunt u mij helpen?"
+   },
+   {
+    "nl": "Kunt u mij helpen?"
+   },
+   {
+    "nl": "Heeft u een afspraak?"
+   },
+   {
+    "tr": "Form doldurmak {invullen}, imzalamak {ondertekenen}.",
+    "nl_uitleg": "Een formulier vul je in en onderteken je."
+   },
+   {
+    "nl": "Hier ondertekenen, alstublieft."
    }
   ]
  },
@@ -18940,6 +18997,25 @@
       "tr": "Bu akşam eve gelince ne yapacaksın?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "İşe başvurmak {solliciteren}. Başvurduğun yere {naar} ya da {bij} gelir.",
+    "nl_uitleg": "Solliciteren naar een baan, bij een bedrijf."
+   },
+   {
+    "nl": "Ik solliciteer naar een baan."
+   },
+   {
+    "nl": "Ik heb gesolliciteerd bij de gemeente."
+   },
+   {
+    "tr": "Toplantı {de vergadering}. Toplantıdayım: {ik zit in een vergadering}.",
+    "nl_uitleg": "Ik zit in een vergadering: ik ben er nu."
+   },
+   {
+    "nl": "Ik zit in een vergadering."
    }
   ]
  },
@@ -19753,6 +19829,22 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Haber dili resmîdir ve cümleler uzundur. Fiil çoğu zaman en sona gider. Önce anahtar kelimeleri yakala, sonra bütün cümleyi.",
+    "nl_uitleg": "Het nieuws is formeel en de zinnen zijn lang. Luister eerst naar de belangrijke woorden."
+   },
+   {
+    "nl": "Het wordt morgen zonnig."
+   },
+   {
+    "tr": "Hava raporunda: sağanak {de bui}, gök gürültüsü {het onweer}, derece {graden}.",
+    "nl_uitleg": "Een bui, onweer, graden."
+   },
+   {
+    "nl": "Morgen wordt het twintig graden."
+   }
   ]
  },
  {
@@ -20117,6 +20209,22 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Haber dili resmîdir ve cümleler uzundur. Fiil çoğu zaman en sona gider. Önce anahtar kelimeleri yakala, sonra bütün cümleyi.",
+    "nl_uitleg": "Het nieuws is formeel en de zinnen zijn lang. Luister eerst naar de belangrijke woorden."
+   },
+   {
+    "tr": "Trafikte: kuyruk {de file}, kapanış {de afsluiting}, alternatif yol {de omleiding}.",
+    "nl_uitleg": "Een file, een afsluiting, een omleiding."
+   },
+   {
+    "nl": "Er staat een file op de A2."
+   },
+   {
+    "nl": "Er is een omleiding."
+   }
   ]
  },
  {
@@ -20472,6 +20580,22 @@
       "tr": "Yeni bakan ne zaman seçilecek?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Haber dili resmîdir ve cümleler uzundur. Fiil çoğu zaman en sona gider. Önce anahtar kelimeleri yakala, sonra bütün cümleyi.",
+    "nl_uitleg": "Het nieuws is formeel en de zinnen zijn lang. Luister eerst naar de belangrijke woorden."
+   },
+   {
+    "tr": "Siyaset: hükümet {de regering} ya da {het kabinet}, meclis {de Tweede Kamer}, seçim {de verkiezingen}.",
+    "nl_uitleg": "De regering, de Tweede Kamer, de verkiezingen."
+   },
+   {
+    "nl": "Ik ga stemmen."
+   },
+   {
+    "nl": "Het kabinet heeft een besluit genomen."
    }
   ]
  },
@@ -20829,6 +20953,22 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Haber dili resmîdir ve cümleler uzundur. Fiil çoğu zaman en sona gider. Önce anahtar kelimeleri yakala, sonra bütün cümleyi.",
+    "nl_uitleg": "Het nieuws is formeel en de zinnen zijn lang. Luister eerst naar de belangrijke woorden."
+   },
+   {
+    "tr": "Ekonomi: yükselmek {stijgen}, düşmek {dalen}. Geçmişleri: {steeg}, {daalde}.",
+    "nl_uitleg": "Stijgen en dalen. Verleden: steeg en daalde."
+   },
+   {
+    "nl": "De prijzen stijgen."
+   },
+   {
+    "nl": "De huur is gestegen."
+   }
   ]
  },
  {
@@ -21184,6 +21324,22 @@
       "tr": "Bir yıl sonra ne kadar anlayacaksın?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Haber dili resmîdir ve cümleler uzundur. Fiil çoğu zaman en sona gider. Önce anahtar kelimeleri yakala, sonra bütün cümleyi.",
+    "nl_uitleg": "Het nieuws is formeel en de zinnen zijn lang. Luister eerst naar de belangrijke woorden."
+   },
+   {
+    "tr": "Olay haberlerinde: yangın çıkmak {uitbreken}, gözaltına almak {aanhouden}, şüpheli {de verdachte}.",
+    "nl_uitleg": "Een brand breekt uit. De politie houdt een verdachte aan."
+   },
+   {
+    "nl": "Er is brand uitgebroken."
+   },
+   {
+    "nl": "De politie heeft een verdachte aangehouden."
    }
   ]
  },
@@ -21545,6 +21701,22 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Komşudan rahatsız olmak: {last hebben van}. Kibarca söylenir.",
+    "nl_uitleg": "Last hebben van: het stoort je."
+   },
+   {
+    "nl": "Ik heb last van het geluid."
+   },
+   {
+    "tr": "Komşunun paketini almak: {een pakketje aannemen}.",
+    "nl_uitleg": "Een pakketje aannemen voor de buren."
+   },
+   {
+    "nl": "Wilt u een pakketje voor mij aannemen?"
+   }
   ]
  },
  {
@@ -21892,6 +22064,25 @@
       "tr": "Daha çok kazanırsan ne yapacaksınız?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Kartla ödemek {pinnen}, nakit {contant}. Hollanda'da çoğu yerde kart kullanılır.",
+    "nl_uitleg": "Pinnen: betalen met je pas. Contant: met geld."
+   },
+   {
+    "nl": "Kan ik pinnen?"
+   },
+   {
+    "nl": "Ik betaal contant."
+   },
+   {
+    "tr": "Para göndermek {overmaken}. Ayrılır: {ik maak het geld over}.",
+    "nl_uitleg": "Overmaken gaat in twee stukken."
+   },
+   {
+    "nl": "Ik maak het geld vandaag over."
    }
   ]
  },
@@ -22253,6 +22444,25 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Telefonu açınca kendi adınla başlarsın: {met Murat}, ben Murat.",
+    "nl_uitleg": "Neem je op? Dan zeg je: met, en je naam."
+   },
+   {
+    "nl": "Hallo, met Murat."
+   },
+   {
+    "tr": "Anlamadıysan tekrar iste: {kunt u dat herhalen}? Yavaş: {langzamer}.",
+    "nl_uitleg": "Begrijp je het niet? Vraag: kunt u dat herhalen?"
+   },
+   {
+    "nl": "Kunt u dat herhalen?"
+   },
+   {
+    "nl": "Kunt u wat langzamer praten?"
+   }
   ]
  },
  {
@@ -22598,6 +22808,22 @@
       "tr": "Ne umuyorsun?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Kiracı {de huurder}, ev sahibi {de verhuurder}. Depozito {de borg}.",
+    "nl_uitleg": "De huurder huurt. De verhuurder verhuurt. De borg krijg je later terug."
+   },
+   {
+    "nl": "Hoeveel is de borg?"
+   },
+   {
+    "tr": "Evi görmek {de bezichtiging}. Bekleme listesi {de wachtlijst}.",
+    "nl_uitleg": "Je gaat het huis bekijken: de bezichtiging."
+   },
+   {
+    "nl": "Wanneer is de bezichtiging?"
    }
   ]
  },
@@ -22958,6 +23184,25 @@
       "tr": "Bir dahaki sefere ne yapacaksın?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "İade için fiş {de bon} lazım. Değiştirmek {ruilen}, geri getirmek {terugbrengen}.",
+    "nl_uitleg": "Wil je iets terugbrengen of ruilen? Neem de bon mee."
+   },
+   {
+    "nl": "Mag ik dit ruilen?"
+   },
+   {
+    "nl": "Ik wil het terugbrengen."
+   },
+   {
+    "tr": "Paranı geri almak: {het geld terugkrijgen}.",
+    "nl_uitleg": "Krijg ik mijn geld terug?"
+   },
+   {
+    "nl": "Krijg ik mijn geld terug?"
    }
   ]
  },
@@ -23327,6 +23572,25 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Restoranda sipariş verirken {ik wil graag} ya da {mag ik} dersin.",
+    "nl_uitleg": "Bestellen doe je met: ik wil graag, of: mag ik."
+   },
+   {
+    "nl": "Ik wil graag de soep."
+   },
+   {
+    "nl": "Mag ik de rekening?"
+   },
+   {
+    "tr": "Hollanda'da bahşiş {de fooi} zorunlu değil. Hesabı yuvarlamak yeter.",
+    "nl_uitleg": "Fooi is niet verplicht."
+   },
+   {
+    "nl": "Laat maar zitten."
+   }
   ]
  },
  {
@@ -23678,6 +23942,22 @@
       "tr": "Ona ne soracaksın?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Kuaförde ne istediğini söylersin: {kort}, kısa; {een beetje}, biraz.",
+    "nl_uitleg": "Bij de kapper zeg je wat je wilt: kort, of een beetje."
+   },
+   {
+    "nl": "Een beetje korter, alstublieft."
+   },
+   {
+    "tr": "Saçımı kestirdim: {ik heb mijn haar laten knippen}. {Laten} yaptırmak demek.",
+    "nl_uitleg": "Laten betekent: iemand anders doet het."
+   },
+   {
+    "nl": "Ik heb mijn haar laten knippen."
    }
   ]
  },
@@ -24038,6 +24318,25 @@
       "tr": "Ocaktan itibaren ne yasak olacak?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Veli görüşmesinde sık duyulanlar: ilerlemek {vooruitgaan}, geride kalmak {achterlopen}.",
+    "nl_uitleg": "Op school hoor je: vooruitgaan en achterlopen."
+   },
+   {
+    "nl": "Hij gaat goed vooruit."
+   },
+   {
+    "nl": "Ze loopt achter met rekenen."
+   },
+   {
+    "tr": "Dikkatini toplamak {zich concentreren}: {hij concentreert zich}.",
+    "nl_uitleg": "Zich concentreren: goed opletten."
+   },
+   {
+    "nl": "Hij kan zich niet concentreren."
    }
   ]
  },
@@ -24406,6 +24705,25 @@
       "tr": "Her gün ne yapacaksın?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Sınavı geçmek {slagen}, kalmak {zakken}. İkisi de geçmişte {ben} alır.",
+    "nl_uitleg": "Slagen en zakken krijgen ben: ik ben geslaagd."
+   },
+   {
+    "nl": "Ik ben geslaagd!"
+   },
+   {
+    "nl": "Hij is gezakt."
+   },
+   {
+    "tr": "Telaffuz {de uitspraak}. Pratik yapmak {oefenen}.",
+    "nl_uitleg": "De uitspraak oefen je door te luisteren en te praten."
+   },
+   {
+    "nl": "Ik oefen mijn uitspraak."
    }
   ]
  },
@@ -25365,6 +25683,25 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Meslek söylerken artikel kullanılmaz: {ik ben leraar}. Türkçede de öğretmenim deriz.",
+    "nl_uitleg": "Bij een beroep zeg je geen de of een: ik ben leraar."
+   },
+   {
+    "nl": "Ik ben ingenieur."
+   },
+   {
+    "nl": "Zij is advocaat."
+   },
+   {
+    "tr": "Mesleği sormak: {wat is uw beroep} ya da kısaca {wat doe je}?",
+    "nl_uitleg": "Vraag: wat is uw beroep? Of: wat doe je?"
+   },
+   {
+    "nl": "Wat doe je voor werk?"
+   }
   ]
  },
  {
@@ -25748,6 +26085,28 @@
       "tr": "Eşyalarla ne yapacaksın?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Her ismin artikeli ya {de} ya {het}. Çoğu kelime {de} alır. Artikeli kelimeyle birlikte ezberle: {de muur}, {het tapijt}.",
+    "nl_uitleg": "Elk woord heeft de of het. Leer het woord altijd met de of het."
+   },
+   {
+    "nl": "De muur."
+   },
+   {
+    "nl": "Het tapijt."
+   },
+   {
+    "nl": "De vloer."
+   },
+   {
+    "tr": "Küçültme eki {je} olan her kelime {het} alır: {het kamertje}.",
+    "nl_uitleg": "Een woord met je, klein gemaakt, krijgt altijd het."
+   },
+   {
+    "nl": "Het kamertje."
    }
   ]
  },
@@ -26185,6 +26544,22 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Vücut kelimelerinde de {mijn} denir: {mijn knie doet pijn}.",
+    "nl_uitleg": "Bij je lichaam zeg je mijn: mijn knie, mijn nek."
+   },
+   {
+    "nl": "Mijn knie doet pijn."
+   },
+   {
+    "tr": "Ağrı söylemenin ikinci yolu: {ik heb pijn in}.",
+    "nl_uitleg": "Of je zegt: ik heb pijn in mijn schouder."
+   },
+   {
+    "nl": "Ik heb pijn in mijn schouder."
+   }
   ]
  },
  {
@@ -26540,6 +26915,22 @@
       "tr": "Neden bunlardan ders çıkaracaksın?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Evlilikle gelen akraba: {schoon}. Kayınpeder {schoonvader}, kayınvalide {schoonmoeder}.",
+    "nl_uitleg": "Familie van je man of vrouw: schoonvader, schoonmoeder."
+   },
+   {
+    "nl": "Mijn schoonvader woont in Turkije."
+   },
+   {
+    "tr": "Torun {het kleinkind}. {Nicht} hem kuzen hem yeğen demek.",
+    "nl_uitleg": "Nicht kan twee dingen zijn: de dochter van je broer of van je oom."
+   },
+   {
+    "nl": "Mijn nicht komt op bezoek."
    }
   ]
  },
@@ -26925,6 +27316,25 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Bir yer sorarken {waar is} ya da {is er hier ergens} dersin.",
+    "nl_uitleg": "Zoek je iets? Vraag: waar is? Of: is er hier ergens?"
+   },
+   {
+    "nl": "Is er hier ergens een apotheek?"
+   },
+   {
+    "tr": "Yer edatları: köşede {op de hoek}, karşısında {tegenover}, yanında {naast}.",
+    "nl_uitleg": "Op de hoek, tegenover, naast."
+   },
+   {
+    "nl": "Het postkantoor is op de hoek."
+   },
+   {
+    "nl": "Tegenover de bioscoop."
+   }
   ]
  },
  {
@@ -27305,6 +27715,25 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Mutfakta çok emir duyarsın: {pas op}, dikkat; {dek de tafel}, sofrayı kur.",
+    "nl_uitleg": "In de keuken hoor je opdrachten: pas op, dek de tafel."
+   },
+   {
+    "nl": "Pas op, het mes is scherp!"
+   },
+   {
+    "nl": "Kun jij de tafel dekken?"
+   },
+   {
+    "tr": "Rica ederken {kun je} ya da {wil je} dersin.",
+    "nl_uitleg": "Vraag je iets beleefd? Zeg: kun je, of wil je."
+   },
+   {
+    "nl": "Wil je de pan pakken?"
+   }
   ]
  },
  {
@@ -27654,6 +28083,25 @@
       "tr": "Neyi yazacaksın?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Sayılamayan yiyeceklerde {een} kullanılmaz: {ik koop vlees}. Sayılanlarda çoğul: {druiven}.",
+    "nl_uitleg": "Vlees en suiker tel je niet. Druiven en bonen wel: meer druiven."
+   },
+   {
+    "nl": "Ik koop gehakt."
+   },
+   {
+    "nl": "Ik koop druiven."
+   },
+   {
+    "tr": "Yemekten önce {eet smakelijk} denir, afiyet olsun.",
+    "nl_uitleg": "Voor het eten zeg je: eet smakelijk."
+   },
+   {
+    "nl": "Eet smakelijk!"
    }
   ]
  },
@@ -28008,6 +28456,25 @@
       "tr": "Bu sefer ne yapacaksın?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Mağazada fiyat sorarken {hoeveel kost} dersin. İndirim {korting}.",
+    "nl_uitleg": "Wil je de prijs weten? Vraag: hoeveel kost dit?"
+   },
+   {
+    "nl": "Hoeveel kost deze jas?"
+   },
+   {
+    "nl": "Is er korting?"
+   },
+   {
+    "tr": "Denemek için {mag ik dit passen}?",
+    "nl_uitleg": "Wil je kleren proberen? Vraag: mag ik dit passen?"
+   },
+   {
+    "nl": "Mag ik dit passen?"
    }
   ]
  },
@@ -28372,6 +28839,25 @@
       "tr": "Ne yapacaksın?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Hayvan çoğulları: çoğunlukla {en}, bazen {s}: {de duif}, {de duiven}; {de dolfijn}, {de dolfijnen}.",
+    "nl_uitleg": "Meer dieren: meestal en, soms s."
+   },
+   {
+    "nl": "Een duif. Veel duiven."
+   },
+   {
+    "nl": "Een goudvis. Twee goudvissen."
+   },
+   {
+    "tr": "Bir yerde var demek için {er zijn} ya da {zitten} kullanılır: {in de boom zit een kraai}.",
+    "nl_uitleg": "In de boom zit een kraai."
+   },
+   {
+    "nl": "In de boom zit een kraai."
    }
   ]
  },
@@ -28773,6 +29259,28 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Birazdan {dadelijk}, birden {opeens}, sonunda {eindelijk}, hâlâ {nog steeds}.",
+    "nl_uitleg": "Dadelijk: straks. Opeens: plotseling. Eindelijk: na lang wachten. Nog steeds: het gaat nog door."
+   },
+   {
+    "nl": "Ik kom dadelijk."
+   },
+   {
+    "nl": "Opeens ging het licht uit."
+   },
+   {
+    "nl": "Hij slaapt nog steeds."
+   },
+   {
+    "tr": "Bu kelimelerle cümle başlarsa fiil hemen arkasından gelir.",
+    "nl_uitleg": "Begin je de zin met zo'n woord? Dan komt het werkwoord direct daarna."
+   },
+   {
+    "nl": "Eindelijk is het weekend."
+   }
   ]
  },
  {
@@ -29134,6 +29642,25 @@
       "tr": "Ağacı neden bağlayacaksın?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Yavru hayvanların çoğu küçültme ekiyle söylenir: {het lammetje}, {het biggetje}. Hepsi {het} alır.",
+    "nl_uitleg": "Jonge dieren klinken vaak klein: lammetje, biggetje. Ze krijgen het."
+   },
+   {
+    "nl": "Het lammetje."
+   },
+   {
+    "nl": "Het biggetje."
+   },
+   {
+    "tr": "Hayvan sesleri de fiildir: horoz öter {kraaien}.",
+    "nl_uitleg": "De haan kraait."
+   },
+   {
+    "nl": "De haan kraait om vijf uur."
    }
   ]
  },
@@ -29605,6 +30132,25 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Bir karakteri anlatırken {hij is} ve sıfat: {hij is nieuwsgierig}. Ruh hâli: {in een goed humeur}.",
+    "nl_uitleg": "Een karakter: hij is nieuwsgierig. Een stemming: in een goed humeur."
+   },
+   {
+    "nl": "Hij is verlegen."
+   },
+   {
+    "nl": "Mijn vader is in een goed humeur."
+   },
+   {
+    "tr": "Kıskanç {jaloers op}, âşık {verliefd op}. İkisinde de {op} gelir.",
+    "nl_uitleg": "Jaloers op, verliefd op: allebei met op."
+   },
+   {
+    "nl": "Hij is verliefd op een meisje."
+   }
   ]
  },
  {
@@ -29972,6 +30518,25 @@
       "tr": "Umarım nasıl olur?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Acil durumda bir bir iki aranır. Yardım istemek: {help}!",
+    "nl_uitleg": "Bij een noodgeval bel je 112."
+   },
+   {
+    "nl": "Bel 112!"
+   },
+   {
+    "nl": "Help!"
+   },
+   {
+    "tr": "Uyarı kalıpları: {pas op}, {kijk uit}, dikkat!",
+    "nl_uitleg": "Pas op en kijk uit betekenen: let goed op."
+   },
+   {
+    "nl": "Kijk uit!"
    }
   ]
  },
@@ -30364,6 +30929,22 @@
       "tr": "Yazın nereye gideceksiniz?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Yolculuk kelimeleri: bavul {de koffer}, varış yeri {de bestemming}, son durak {het eindpunt}.",
+    "nl_uitleg": "De koffer, de bestemming, het eindpunt."
+   },
+   {
+    "nl": "Ik pak mijn koffer in."
+   },
+   {
+    "tr": "Seyahate çıkmak: {op reis gaan}.",
+    "nl_uitleg": "Op reis gaan: je gaat ver weg."
+   },
+   {
+    "nl": "Morgen gaan we op reis."
    }
   ]
  },
@@ -30790,6 +31371,29 @@
       "tr": "Öğrenecek mi?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Bu yüzden {daarom}. {Daarom} kelimesinden sonra fiil hemen gelir: {daarom ga ik}.",
+    "nl_uitleg": "Daarom: de reden staat ervoor. Na daarom komt direct het werkwoord."
+   },
+   {
+    "nl": "Ik ben moe, daarom ga ik naar bed."
+   },
+   {
+    "tr": "Çünkü yerine konuşmada çok {namelijk} duyarsın. O cümlenin ortasına gelir.",
+    "nl_uitleg": "Namelijk geeft ook een reden. Het staat midden in de zin."
+   },
+   {
+    "nl": "Ik kan niet komen; ik moet namelijk werken."
+   },
+   {
+    "tr": "Bu arada {trouwens}, örneğin {bijvoorbeeld}.",
+    "nl_uitleg": "Trouwens: nog iets. Bijvoorbeeld: een voorbeeld."
+   },
+   {
+    "nl": "Trouwens, heb je mijn sleutels gezien?"
    }
   ]
  },
@@ -31221,6 +31825,22 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Tekil {enkelvoud}, çoğul {meervoud}. Anlam {betekenis}. Sözlükte bakmak {opzoeken}.",
+    "nl_uitleg": "Een ding: enkelvoud. Meer dingen: meervoud. Een woord opzoeken in het woordenboek."
+   },
+   {
+    "nl": "Huis is enkelvoud. Huizen is meervoud."
+   },
+   {
+    "tr": "Bir kelimenin anlamını sormak: {wat betekent dit woord}?",
+    "nl_uitleg": "Vraag: wat betekent dit woord?"
+   },
+   {
+    "nl": "Wat betekent dit woord?"
+   }
   ]
  },
  {
@@ -31596,6 +32216,25 @@
       "tr": "Yarın ne kadar yiyeceksin?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Zıt çiftler: yuvarlak {rond}, köşeli {hoekig}. Minicik {piepklein}, kocaman {enorm}.",
+    "nl_uitleg": "Rond en hoekig. Piepklein en enorm."
+   },
+   {
+    "nl": "De tafel is rond."
+   },
+   {
+    "nl": "De kast is hoekig."
+   },
+   {
+    "tr": "Bir şeyin neyden yapıldığını {van} ile söylersin: {van hout}, ahşaptan.",
+    "nl_uitleg": "Waar is het van gemaakt? Van hout, van plastic."
+   },
+   {
+    "nl": "De stoel is van hout."
    }
   ]
  },
@@ -32001,6 +32640,25 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Mesafe sorarken {hoe ver is het} dersin. Yakında {vlakbij}, aşağı yukarı {ongeveer}.",
+    "nl_uitleg": "Hoe ver is het? Vlakbij, ongeveer vijf minuten."
+   },
+   {
+    "nl": "Hoe ver is het naar het station?"
+   },
+   {
+    "nl": "Het is vlakbij."
+   },
+   {
+    "tr": "Asansör {de lift}, kat {de etage} ya da {de verdieping}.",
+    "nl_uitleg": "De lift gaat naar de vierde etage."
+   },
+   {
+    "nl": "Neem de lift."
+   }
   ]
  },
  {
@@ -32388,6 +33046,22 @@
       "tr": "Hatıra olarak ne alacaksın?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Lunapark {de kermis}. Hollanda'da her kasabada yılda bir kurulur.",
+    "nl_uitleg": "De kermis komt elk jaar in de stad."
+   },
+   {
+    "nl": "We gaan naar de kermis."
+   },
+   {
+    "tr": "Sergi {de tentoonstelling}, müzede olur.",
+    "nl_uitleg": "Een tentoonstelling zie je in een museum."
+   },
+   {
+    "nl": "Er is een nieuwe tentoonstelling."
    }
   ]
  },
@@ -32784,6 +33458,22 @@
       "tr": "İnsanlar belki nereye yolculuk eder?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "İklim haberlerinde çok duyulanlar: salınım {de uitstoot}, zararlı {schadelijk}, azot {de stikstof}.",
+    "nl_uitleg": "Uitstoot, schadelijk, stikstof: woorden uit het nieuws."
+   },
+   {
+    "nl": "De uitstoot moet omlaag."
+   },
+   {
+    "tr": "Zararlı bir şey: {schadelijk voor}.",
+    "nl_uitleg": "Schadelijk voor de gezondheid."
+   },
+   {
+    "nl": "Roken is schadelijk voor je gezondheid."
    }
   ]
  },
@@ -33195,6 +33885,22 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "İş ilanlarında aranan özellikler: bağımsız {zelfstandig}, çalışkan {hardwerkend}, strese dayanıklı {stressbestendig}.",
+    "nl_uitleg": "In een vacature lees je: zelfstandig, hardwerkend, stressbestendig."
+   },
+   {
+    "nl": "Ik ben zelfstandig en hardwerkend."
+   },
+   {
+    "tr": "Kendini tanıtırken {ik ben} ve sıfat.",
+    "nl_uitleg": "Over jezelf zeg je: ik ben, en een eigenschap."
+   },
+   {
+    "nl": "Ik ben geduldig."
+   }
   ]
  },
  {
@@ -33567,6 +34273,25 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Meslekte artikel yok: {zij is verpleegster}. Kadın biçimi bazen {ster} ya da {e} ile biter.",
+    "nl_uitleg": "Bij een beroep zeg je geen de. Een vrouw: verpleegster, laborante."
+   },
+   {
+    "nl": "Zij is verpleegster."
+   },
+   {
+    "nl": "Hij is chirurg."
+   },
+   {
+    "tr": "Ne iş yapıyorsun: {wat doe je voor werk}?",
+    "nl_uitleg": "Wat doe je voor werk?"
+   },
+   {
+    "nl": "Wat doe je voor werk?"
+   }
   ]
  },
  {
@@ -33936,6 +34661,22 @@
       "tr": "İleride ne vereceksin?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Haklar ve ödevler: {rechten en plichten}. Ödenek {de uitkering}, masraf karşılığı {de vergoeding}.",
+    "nl_uitleg": "Rechten en plichten. Een uitkering, een vergoeding."
+   },
+   {
+    "nl": "Ik krijg een vergoeding voor de reiskosten."
+   },
+   {
+    "tr": "Bir şeye hakkın varsa: {recht hebben op}.",
+    "nl_uitleg": "Recht hebben op: het is voor jou."
+   },
+   {
+    "nl": "Je hebt recht op vakantie."
    }
   ]
  },
@@ -34413,6 +35154,22 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Bu derste zıt kavramlar var: dost {de vriend}, düşman {de vijand}; barış {de vrede}, savaş {de oorlog}.",
+    "nl_uitleg": "Woorden in paren: vriend en vijand, vrede en oorlog."
+   },
+   {
+    "nl": "Vrede is beter dan oorlog."
+   },
+   {
+    "tr": "Sebep {de oorzaak}, sonuç {het gevolg}. Yaşamak ya da görmek: {meemaken}.",
+    "nl_uitleg": "Oorzaak en gevolg. Iets meemaken: je was erbij."
+   },
+   {
+    "nl": "Mijn opa heeft de oorlog meegemaakt."
+   }
   ]
  },
  {
@@ -34858,6 +35615,25 @@
       "tr": "Yazın dolaptan ne çıkaracaksın?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Ev eşyalarının artikeline dikkat: {de tandenborstel}, {het waspoeder}. Artikeli kelimeyle beraber duy.",
+    "nl_uitleg": "Leer elk woord met de of het."
+   },
+   {
+    "nl": "De tandenborstel."
+   },
+   {
+    "nl": "Het waspoeder."
+   },
+   {
+    "tr": "Nerede: yatağın üstünde {op het bed}, dolabın içinde {in de kast}.",
+    "nl_uitleg": "Op het bed, in de kast."
+   },
+   {
+    "nl": "De handdoek ligt in de kast."
    }
   ]
  },
@@ -35333,6 +36109,28 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Sohbeti yumuşatan küçük kelimeler: {nou}, {oké}, {tuurlijk}. Özür: {het spijt me}.",
+    "nl_uitleg": "Kleine woorden in een gesprek: nou, oké, tuurlijk. Het spijt me: sorry."
+   },
+   {
+    "nl": "Nou, oké."
+   },
+   {
+    "nl": "Tuurlijk!"
+   },
+   {
+    "nl": "Het spijt me."
+   },
+   {
+    "tr": "Tanıştığına memnun oldum: {aangenaam}.",
+    "nl_uitleg": "Aangenaam zeg je als je iemand ontmoet."
+   },
+   {
+    "nl": "Aangenaam!"
+   }
   ]
  },
  {
@@ -35670,6 +36468,25 @@
       "tr": "Kimlerle tanışmak istiyorsun?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "İnsanlar {de mensen}. Kendin {jezelf}, kendisi {zichzelf}. İkisi de {allebei}.",
+    "nl_uitleg": "Mensen. Jezelf en zichzelf. Allebei: de twee samen."
+   },
+   {
+    "nl": "Wij komen allebei."
+   },
+   {
+    "nl": "Hij denkt alleen aan zichzelf."
+   },
+   {
+    "tr": "-an kişi demek için {degene die}: {degene die het laatst gaat}, en son giden kişi.",
+    "nl_uitleg": "Degene die: de persoon die."
+   },
+   {
+    "nl": "Degene die het laatst gaat, doet het licht uit."
    }
   ]
  },
@@ -36151,6 +36968,25 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Bu fiiller çok sık. Geçmişlerinin bazıları düzensiz: {slaan}, {sloeg}; {sluiten}, {sloot}; {stelen}, {stal}.",
+    "nl_uitleg": "Deze werkwoorden hoor je vaak. Sommige hebben een vreemd verleden: sloeg, sloot, stal."
+   },
+   {
+    "nl": "Hij sloot de deur."
+   },
+   {
+    "nl": "Iemand stal mijn fiets."
+   },
+   {
+    "tr": "Tanıştırmak {voorstellen aan}: {mag ik je voorstellen aan mijn vrouw}?",
+    "nl_uitleg": "Iemand voorstellen: mag ik je voorstellen aan mijn vrouw?"
+   },
+   {
+    "nl": "Mag ik je voorstellen aan mijn vrouw?"
+   }
   ]
  },
  {
@@ -36492,6 +37328,22 @@
       "tr": "Bir dahaki sefere ne seçeceksin?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Suç haberlerinde: fail {de dader}, kurban {het slachtoffer}, kanıt {het bewijs}.",
+    "nl_uitleg": "De dader doet het. Het slachtoffer is de persoon die het overkomt."
+   },
+   {
+    "nl": "De dader is gepakt."
+   },
+   {
+    "tr": "Haberde edilgen çok duyulur: {hij werd gearresteerd}.",
+    "nl_uitleg": "In het nieuws: hij werd gearresteerd."
+   },
+   {
+    "nl": "De man werd gearresteerd."
    }
   ]
  },
@@ -36952,6 +37804,25 @@
       "tr": "Neyi hatırlayacaksın?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Soyut kelimeler: şans {de kans} ya da {het geluk}. {De kans} fırsat, {het geluk} talih ve mutluluk.",
+    "nl_uitleg": "De kans: een mogelijkheid. Het geluk: als het goed gaat, of als je blij bent."
+   },
+   {
+    "nl": "Dit is je kans!"
+   },
+   {
+    "nl": "Veel geluk!"
+   },
+   {
+    "tr": "Durumunda: {in dat geval}.",
+    "nl_uitleg": "In dat geval: als dat zo is."
+   },
+   {
+    "nl": "In dat geval kom ik morgen."
    }
   ]
  },
@@ -37461,6 +38332,28 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "{Hoeven} gerek yok demek ve hep {niet} ya da {geen} ile gelir: {je hoeft niet te komen}.",
+    "nl_uitleg": "Hoeven gebruik je met niet of geen: je hoeft niet te komen."
+   },
+   {
+    "nl": "Je hoeft niet te betalen."
+   },
+   {
+    "nl": "Je hoeft geen jas aan."
+   },
+   {
+    "tr": "Tanımak {kennen}, bilmek {weten}: bir insanı tanırsın, bir bilgiyi bilirsin.",
+    "nl_uitleg": "Kennen: een persoon of een plek. Weten: een feit."
+   },
+   {
+    "nl": "Ik ken hem."
+   },
+   {
+    "nl": "Ik weet het niet."
+   }
   ]
  },
  {
@@ -37958,6 +38851,28 @@
       "tr": "Ne dedi?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Acele et: {schiet op}! Devam et {doorgaan}, bırak {ophouden}.",
+    "nl_uitleg": "Schiet op: snel! Doorgaan: verder. Ophouden: stoppen."
+   },
+   {
+    "nl": "Schiet op!"
+   },
+   {
+    "nl": "Hou op!"
+   },
+   {
+    "nl": "Ga door!"
+   },
+   {
+    "tr": "Bunlar ayrılabilir: {ik schiet op}, {ik ga door}.",
+    "nl_uitleg": "Deze werkwoorden gaan in twee stukken."
+   },
+   {
+    "nl": "We gaan morgen door."
    }
   ]
  },
@@ -38531,6 +39446,25 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Kötü, daha kötü, en kötü: {erg}, {erger}, {het ergst}.",
+    "nl_uitleg": "Erg, erger, het ergst."
+   },
+   {
+    "nl": "Het is erg."
+   },
+   {
+    "nl": "Het wordt erger."
+   },
+   {
+    "tr": "İmkânsız için başına {on} gelir: {mogelijk}, {onmogelijk}.",
+    "nl_uitleg": "On voor een woord betekent: niet. Mogelijk, onmogelijk."
+   },
+   {
+    "nl": "Dat is onmogelijk!"
+   }
   ]
  },
  {
@@ -39085,6 +40019,25 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Bir şeyin adını tekrar etmemek için {daar} ya da {hier} edatla birleşir: {daarmee}, onunla; {hiervoor}, bunun için.",
+    "nl_uitleg": "Je zegt het ding niet opnieuw. Daarmee, hiermee, daarvoor, hiervoor."
+   },
+   {
+    "nl": "Wat doe je daarmee?"
+   },
+   {
+    "nl": "Hiervoor heb ik geen tijd."
+   },
+   {
+    "tr": "Gidiş dönüş bilet: {heen en terug}.",
+    "nl_uitleg": "Heen: je gaat. Terug: je komt weer."
+   },
+   {
+    "nl": "Een kaartje heen en terug, alstublieft."
+   }
   ]
  },
  {
@@ -39465,6 +40418,22 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Medya: gazete {de krant}, makale {het artikel}, mesaj {het bericht}.",
+    "nl_uitleg": "De krant, het artikel, het bericht."
+   },
+   {
+    "nl": "Heb je mijn bericht gezien?"
+   },
+   {
+    "tr": "Gazetede okudum: {ik las het in de krant}.",
+    "nl_uitleg": "Ik las het in de krant."
+   },
+   {
+    "nl": "Ik las het in de krant."
+   }
   ]
  },
  {
@@ -39768,6 +40737,22 @@
       "tr": "Yarın kim basın toplantısı yapacak?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Hollanda bir krallık: kral {de koning}, hükümet {de overheid}, vatandaşlar {de burgers}.",
+    "nl_uitleg": "Nederland heeft een koning. De overheid regelt het land."
+   },
+   {
+    "nl": "De koning houdt een toespraak."
+   },
+   {
+    "tr": "Kral ve kraliçeye hitap: {Majesteit}.",
+    "nl_uitleg": "Tegen de koning zeg je: Majesteit."
+   },
+   {
+    "nl": "Dank u, Majesteit."
    }
   ]
  },
@@ -40149,6 +41134,22 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Vücut çoğulları: {de benen}, {de armen}, {de knieën}. Çoğu {en} ile.",
+    "nl_uitleg": "Meer dan één: benen, armen, knieën."
+   },
+   {
+    "nl": "Mijn knieën doen pijn."
+   },
+   {
+    "tr": "Nefes almak {ademen}: {adem rustig}.",
+    "nl_uitleg": "Ademen: lucht naar binnen en naar buiten."
+   },
+   {
+    "nl": "Adem rustig in en uit."
+   }
   ]
  },
  {
@@ -40520,6 +41521,22 @@
       "tr": "Neyi anlatmayı tercih edersin?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Gökyüzü {de hemel}. Aynı kelime cennet demek de. Cehennem {de hel}.",
+    "nl_uitleg": "Hemel is de lucht, en ook het paradijs."
+   },
+   {
+    "nl": "De sterren aan de hemel."
+   },
+   {
+    "tr": "Doğa kelimelerinin çoğu {de} alır, ama {het universum}, {het weer}.",
+    "nl_uitleg": "De meeste woorden hier hebben de. Maar: het universum."
+   },
+   {
+    "nl": "Het universum is groot."
    }
   ]
  },
@@ -40921,6 +41938,25 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Duygular isim olarak: üzüntü {het verdriet}, öfke {de woede}, sabır {het geduld}.",
+    "nl_uitleg": "Gevoelens als woord: verdriet, woede, geduld."
+   },
+   {
+    "nl": "Ik heb verdriet."
+   },
+   {
+    "nl": "Heb geduld!"
+   },
+   {
+    "tr": "Sabırsız olmak: {geen geduld hebben}.",
+    "nl_uitleg": "Geen geduld: je wilt het nu."
+   },
+   {
+    "nl": "Hij heeft geen geduld."
+   }
   ]
  },
  {
@@ -41286,6 +42322,22 @@
       "tr": "Gelecek yıl fiyatlar nasıl olacak?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Ticaret: müşteri {de klant}, teklif {het aanbod}, anlaşma {de overeenkomst}.",
+    "nl_uitleg": "De klant, het aanbod, de overeenkomst."
+   },
+   {
+    "nl": "We hebben een overeenkomst."
+   },
+   {
+    "tr": "İş görüşmek: {zaken doen}.",
+    "nl_uitleg": "Zaken doen: samen handel drijven."
+   },
+   {
+    "nl": "We doen zaken met Duitsland."
    }
   ]
  },
@@ -42756,6 +43808,22 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "İçinden geçmek için {door} ve sonda {heen}: {door het dak heen}.",
+    "nl_uitleg": "Door iets heen: van de ene kant naar de andere kant."
+   },
+   {
+    "nl": "Het regent door het dak heen."
+   },
+   {
+    "tr": "Bodrum {de kelder}, çatı {het dak}. Evin altı ve üstü.",
+    "nl_uitleg": "De kelder is onder het huis. Het dak is boven."
+   },
+   {
+    "nl": "De fietsen staan in de kelder."
+   }
   ]
  },
  {
@@ -43186,6 +44254,22 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Soyut kelimeler çoğunlukla {ing} ile biter ve {de} alır: {de bedoeling}, {de verklaring}.",
+    "nl_uitleg": "Woorden met ing hebben altijd de: de bedoeling."
+   },
+   {
+    "nl": "Het was niet mijn bedoeling."
+   },
+   {
+    "tr": "Sorumluluk {de verantwoordelijkheid}. {Heid} ile bitenler de hep {de} alır.",
+    "nl_uitleg": "Woorden met heid hebben ook de."
+   },
+   {
+    "nl": "Dat is jouw verantwoordelijkheid."
+   }
   ]
  },
  {
@@ -43598,6 +44682,22 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Çok kibar teşekkür: {dank u zeer}. {Zeer} çok demek, resmî.",
+    "nl_uitleg": "Zeer betekent heel. Het klinkt netjes."
+   },
+   {
+    "nl": "Dank u zeer."
+   },
+   {
+    "tr": "Kimin: {wiens}. Birinin: {iemands}.",
+    "nl_uitleg": "Van wie? Wiens. Van iemand: iemands."
+   },
+   {
+    "nl": "Wiens jas is dit?"
+   }
   ]
  },
  {
@@ -43960,6 +45060,28 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Günlük tepkiler: hayret {wauw}, şükür {godzijdank}, şerefe {proost}, çok yazık {wat zonde}.",
+    "nl_uitleg": "Wauw, godzijdank, proost, wat zonde."
+   },
+   {
+    "nl": "Proost!"
+   },
+   {
+    "nl": "Wat zonde!"
+   },
+   {
+    "tr": "Şaka {een geintje}. Görüşürüz, samimi: {doei}.",
+    "nl_uitleg": "Een geintje is een grap. Doei is dag."
+   },
+   {
+    "nl": "Het was maar een geintje."
+   },
+   {
+    "nl": "Doei!"
+   }
   ]
  },
  {
@@ -44267,6 +45389,22 @@
       "tr": "Arkadaşın pazar ne yapacak?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Çoğullar: {de broers}, {de dochters}. Kişi kelimelerinin çoğunda çoğul {s} ile.",
+    "nl_uitleg": "Meer personen: broers, dochters, vaders."
+   },
+   {
+    "nl": "Ik heb twee dochters."
+   },
+   {
+    "tr": "Düğün {de bruiloft}, gelin {de bruid}, damat {de bruidegom}.",
+    "nl_uitleg": "Bij een bruiloft: de bruid en de bruidegom."
+   },
+   {
+    "nl": "De bruid is mooi."
    }
   ]
  },
@@ -44603,6 +45741,22 @@
       "tr": "Ne büyük rol oynuyor?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Mahkeme {de rechtszaak}. İtiraz {het bezwaar}. Resmî bir karara itiraz etmek: {bezwaar maken}.",
+    "nl_uitleg": "Ben je het niet eens met een besluit? Dan maak je bezwaar."
+   },
+   {
+    "nl": "Ik maak bezwaar."
+   },
+   {
+    "tr": "Mahkûm olmak: {veroordeeld worden}.",
+    "nl_uitleg": "Veroordeeld: de rechter zegt dat je schuldig bent."
+   },
+   {
+    "nl": "Hij is veroordeeld."
    }
   ]
  },
@@ -45072,6 +46226,25 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Bu fiillerin çoğu ayrılabilir: {binnenkomen}, {afmaken}, {meegaan}. Ön parça sona gider.",
+    "nl_uitleg": "Binnenkomen, afmaken, meegaan: het eerste stuk staat aan het eind."
+   },
+   {
+    "nl": "Kom binnen!"
+   },
+   {
+    "nl": "Ik maak het af."
+   },
+   {
+    "tr": "Özür dilemek: {zich excuseren}, araya {me} girer.",
+    "nl_uitleg": "Ik excuseer me."
+   },
+   {
+    "nl": "Ik excuseer me voor de fout."
+   }
   ]
  },
  {
@@ -45471,6 +46644,22 @@
       "tr": "Gelecek hafta neye kavuşacaksınız?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Zıt çiftler: açık {open}, kapalı {gesloten}; diri {levend}, ölü {dood}.",
+    "nl_uitleg": "Open en gesloten. Levend en dood."
+   },
+   {
+    "nl": "Het museum is gesloten."
+   },
+   {
+    "tr": "Güçlü sıfatlar: muhteşem {schitterend}, iğrenç {walgelijk}.",
+    "nl_uitleg": "Schitterend: heel mooi. Walgelijk: heel vies."
+   },
+   {
+    "nl": "Wat een schitterend uitzicht!"
    }
   ]
  },
@@ -47661,7 +48850,26 @@
      "tr": "Aferin. Bir dahaki sefere yatakta çikolata yok."
     }
    ]
-  }
+  },
+  "aciklama": [
+   {
+    "tr": "Bir olayı anlatırken çoğu fiil {heb} ve {ge} ile söylenir: {ik heb het geprobeerd}.",
+    "nl_uitleg": "Vertel je wat er gebeurde? Dan zeg je meestal heb en ge."
+   },
+   {
+    "nl": "Ik heb het geprobeerd."
+   },
+   {
+    "nl": "Hij heeft gelogen."
+   },
+   {
+    "tr": "Başarmak için {het is gelukt} dersin. Özne sen değil, iş.",
+    "nl_uitleg": "Ging het goed? Dan zeg je: het is gelukt."
+   },
+   {
+    "nl": "Het is gelukt!"
+   }
+  ]
  },
  {
   "bolum": 103,
@@ -48191,6 +49399,25 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Bir işle meşgulsen {bezig zijn met}: {ik ben bezig met koken}.",
+    "nl_uitleg": "Bezig zijn: je doet het nu."
+   },
+   {
+    "nl": "Ik ben bezig."
+   },
+   {
+    "nl": "Ik ben bezig met koken."
+   },
+   {
+    "tr": "Öğrenmek, farkına varmak: {erachter komen}. Kaçıp gitmek: {ervandoor gaan}.",
+    "nl_uitleg": "Erachter komen: je ontdekt het. Ervandoor gaan: je gaat snel weg."
+   },
+   {
+    "nl": "Ik kwam erachter dat het niet waar was."
+   }
   ]
  },
  {
@@ -48646,6 +49873,19 @@
       "tr": "Kral Günü'nde ne olacak?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Haber dili resmîdir ve cümleler uzundur. Fiil çoğu zaman en sona gider. Önce anahtar kelimeleri yakala, sonra bütün cümleyi.",
+    "nl_uitleg": "Het nieuws is formeel en de zinnen zijn lang. Luister eerst naar de belangrijke woorden."
+   },
+   {
+    "tr": "Güvenlik haberlerinde çoğul çok: {de agenten}, {de schoten}. Haberde edilgen: {er werden schoten gelost}.",
+    "nl_uitleg": "Er werden schoten gelost: iemand schoot."
+   },
+   {
+    "nl": "Er werden schoten gehoord."
    }
   ]
  },
@@ -50029,7 +51269,26 @@
      "tr": "Tabii ki. Anahtarlarımı bulursam."
     }
    ]
-  }
+  },
+  "aciklama": [
+   {
+    "tr": "Düzenli fiillerin geçmişi iki türlü: {de} ya da {te}. Fiil kökü sert seslerle bitiyorsa {te}: {maakte}. Diğerleri {de}: {gebruikte}.",
+    "nl_uitleg": "Het verleden krijgt de of te. Na een harde klank, zoals k, p, s, f, t, ch: te. Anders: de."
+   },
+   {
+    "nl": "Ik maakte een tekening."
+   },
+   {
+    "nl": "We gebruikten de oude fiets."
+   },
+   {
+    "tr": "Bitmiş iş için {heb} ve {ge}: {ik heb het vertaald}.",
+    "nl_uitleg": "Is het klaar? Dan zeg je heb en ge: ik heb het vertaald."
+   },
+   {
+    "nl": "Mijn dochter heeft de brief vertaald."
+   }
+  ]
  },
  {
   "bolum": 107,
@@ -50694,7 +51953,29 @@
      "tr": "Henk değilse tabii."
     }
    ]
-  }
+  },
+  "aciklama": [
+   {
+    "tr": "Sıfat ismin önünde sona {e} alır. Konuşmada kısa hâller de olur: {mijn ouwe fiets}.",
+    "nl_uitleg": "Voor een ding krijgt het woord een e. In de spreektaal hoor je ook: ouwe."
+   },
+   {
+    "nl": "Een vaste baan."
+   },
+   {
+    "nl": "Hete soep."
+   },
+   {
+    "tr": "Aynı: {de} kelimeleriyle {dezelfde}, {het} kelimeleriyle {hetzelfde}.",
+    "nl_uitleg": "Dezelfde bij de-woorden, hetzelfde bij het-woorden."
+   },
+   {
+    "nl": "Dezelfde jas."
+   },
+   {
+    "nl": "Hetzelfde huis."
+   }
+  ]
  },
  {
   "bolum": 108,
@@ -51968,6 +53249,22 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "İşe koyulmak: {aan de slag gaan}. Çok duyulan bir kalıp.",
+    "nl_uitleg": "Aan de slag gaan: beginnen met werken."
+   },
+   {
+    "nl": "Kom op, we gaan aan de slag!"
+   },
+   {
+    "tr": "Muziplik yapmak: {een streek uithalen}.",
+    "nl_uitleg": "Een streek uithalen: een grap met iemand doen."
+   },
+   {
+    "nl": "De kinderen hebben een streek uitgehaald."
+   }
   ]
  },
  {
@@ -52359,6 +53656,25 @@
       "tr": "Ne zaman eve dönebilecek?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Doktor dili: tansiyon {de bloeddruk}, belirtiler {de symptomen}, mide bulantısı {misselijk}.",
+    "nl_uitleg": "De bloeddruk, de symptomen. Misselijk: je wilt overgeven."
+   },
+   {
+    "nl": "Ik ben misselijk."
+   },
+   {
+    "nl": "Mijn bloeddruk is hoog."
+   },
+   {
+    "tr": "Teşhis {de diagnose}.",
+    "nl_uitleg": "De diagnose: wat je hebt."
+   },
+   {
+    "nl": "Wat is de diagnose?"
    }
   ]
  },
@@ -52910,6 +54226,22 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Bir şeye alışmak: {wennen aan}. Arkasından hep {aan} gelir.",
+    "nl_uitleg": "Wennen aan: het wordt normaal voor je."
+   },
+   {
+    "nl": "Ik moet nog wennen aan het weer."
+   },
+   {
+    "tr": "Ele almak, çözmek: {aanpakken}. Ayrılabilir: {we pakken het aan}.",
+    "nl_uitleg": "Aanpakken: een probleem oplossen. Het gaat in twee stukken."
+   },
+   {
+    "nl": "We pakken het probleem samen aan."
+   }
   ]
  },
  {
@@ -53377,6 +54709,22 @@
       "tr": "Yakında her şeyi nasıl halledeceğim?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Toplu taşıma {het openbaar vervoer}, kısaca {ov}. Kanun {de wet}, çoğul {de wetten}.",
+    "nl_uitleg": "Het openbaar vervoer heet ook het ov."
+   },
+   {
+    "nl": "Ik reis met het openbaar vervoer."
+   },
+   {
+    "tr": "Terfi {de promotie}: {promotie maken}.",
+    "nl_uitleg": "Promotie maken: een betere functie krijgen."
+   },
+   {
+    "nl": "Hij heeft promotie gemaakt."
    }
   ]
  },
@@ -54026,7 +55374,26 @@
      "tr": "Ben dürüstüm Can. Deli değil."
     }
    ]
-  }
+  },
+  "aciklama": [
+   {
+    "tr": "Bir insanı anlatırken {is} ve sıfat yeter: {hij is streng}. İsimden önce sona {e} gelir: {een strenge baas}.",
+    "nl_uitleg": "Hij is streng. Een strenge baas: met een e."
+   },
+   {
+    "nl": "Mijn baas is streng."
+   },
+   {
+    "nl": "Een strenge baas."
+   },
+   {
+    "tr": "Tipik Hollandaca bir sıfat: {nuchter}, sakin ve gerçekçi.",
+    "nl_uitleg": "Nuchter betekent: rustig en praktisch."
+   },
+   {
+    "nl": "Nederlanders zijn nuchter."
+   }
+  ]
  },
  {
   "bolum": 114,
@@ -54518,6 +55885,22 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Cüzdan {de portemonnee}. {De} kelimeleri için, eşya da olsa, {hij} dersin: {hij zat in mijn jasje}.",
+    "nl_uitleg": "Bij een de-woord zeg je vaak hij, ook bij een ding."
+   },
+   {
+    "nl": "Waar is mijn portemonnee? Hij zat in mijn jas."
+   },
+   {
+    "tr": "{Het} kelimeleri için {het} dersin: {het jasje}, {het hangt daar}.",
+    "nl_uitleg": "Bij een het-woord zeg je het."
+   },
+   {
+    "nl": "Het jasje? Het hangt daar."
+   }
   ]
  },
  {
@@ -54795,6 +56178,22 @@
       "tr": "Ne daha iyi olacak?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Ergen {de tiener}, gençler {de jongeren}. Hobi {de hobby}.",
+    "nl_uitleg": "Een tiener is tussen dertien en negentien."
+   },
+   {
+    "nl": "Mijn zoon is een tiener."
+   },
+   {
+    "tr": "Üniversitede okumak {studeren}, okulda öğrenmek {leren}.",
+    "nl_uitleg": "Studeren doe je aan de universiteit. Leren doe je overal."
+   },
+   {
+    "nl": "Zij studeert in Utrecht."
    }
   ]
  },
@@ -55161,6 +56560,25 @@
       "tr": "Yarın gelebilir miyim?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Bıkmak {het beu zijn}: {ik ben het beu}. Hayal kırıklığına uğratmak {teleurstellen}.",
+    "nl_uitleg": "Ik ben het beu: ik wil het niet meer. Teleurstellen: iemand is niet blij met jou."
+   },
+   {
+    "nl": "Ik ben het beu!"
+   },
+   {
+    "nl": "Je stelt me teleur."
+   },
+   {
+    "tr": "İltifat etmek: {een compliment geven}.",
+    "nl_uitleg": "Een compliment geven: iets aardigs zeggen."
+   },
+   {
+    "nl": "Dank je voor het compliment."
    }
   ]
  },
@@ -55532,6 +56950,22 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "İş ve teknoloji kelimelerinin çoğulu çoğunlukla {en}: {de bestanden}, {de systemen}.",
+    "nl_uitleg": "Meer bestanden, meer systemen: met en."
+   },
+   {
+    "nl": "Ik stuur je de bestanden."
+   },
+   {
+    "tr": "Sistem çalışmıyor: {het systeem ligt plat}.",
+    "nl_uitleg": "Het systeem ligt plat: het werkt niet."
+   },
+   {
+    "nl": "Het systeem ligt plat."
+   }
   ]
  },
  {
@@ -55851,6 +57285,22 @@
       "tr": "Doğum günü için ne alacak?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "{De knoop} hem düğme hem düğüm. Bağlamdan anlarsın.",
+    "nl_uitleg": "De knoop zit aan je jas, of in een touw."
+   },
+   {
+    "nl": "Er is een knoop van mijn jas."
+   },
+   {
+    "tr": "Yığın {de stapel}: {een stapel papier}.",
+    "nl_uitleg": "Een stapel: veel dingen op elkaar."
+   },
+   {
+    "nl": "Een stapel boeken."
    }
   ]
  },
@@ -56270,6 +57720,25 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Bulunmak, resmî: {zich bevinden}. Günlük dilde {is} ya da {zit} dersin.",
+    "nl_uitleg": "Zich bevinden klinkt netjes. Normaal zeg je: is, of zit."
+   },
+   {
+    "nl": "De uitgang bevindt zich achteraan."
+   },
+   {
+    "nl": "De uitgang is achteraan."
+   },
+   {
+    "tr": "Geri vermek: {teruggeven}. Ayrılır: {ik geef het terug}.",
+    "nl_uitleg": "Teruggeven gaat in twee stukken."
+   },
+   {
+    "nl": "Ik geef je boek morgen terug."
+   }
   ]
  },
  {
@@ -56569,6 +58038,22 @@
       "tr": "Oğlun ileride ne olmak istiyor?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Toplu hayvanlar: sürü {de kudde}, büyükbaş {het vee}. Yuva {het nest}.",
+    "nl_uitleg": "De kudde: veel dieren samen."
+   },
+   {
+    "nl": "Een kudde schapen."
+   },
+   {
+    "tr": "Bir yerde durmak, yatay şeyler için {liggen}: {de heuvel ligt achter ons huis}.",
+    "nl_uitleg": "Liggen gebruik je ook voor een plek: de heuvel ligt achter het huis."
+   },
+   {
+    "nl": "Achter ons huis ligt een heuvel."
    }
   ]
  },
@@ -56916,6 +58401,22 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Sıra sayıları: birinci {eerste}, ikinci {tweede}, üçüncü {derde}, dördüncü {vierde}, beşinci {vijfde}.",
+    "nl_uitleg": "Eerste, tweede, derde, vierde, vijfde."
+   },
+   {
+    "nl": "Ik woon op de vijfde verdieping."
+   },
+   {
+    "tr": "Yüzyıl {de eeuw}, yüzyıllardır {al eeuwen}.",
+    "nl_uitleg": "Een eeuw is honderd jaar."
+   },
+   {
+    "nl": "Deze kerk staat er al eeuwen."
+   }
   ]
  },
  {
@@ -57228,6 +58729,22 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Haber dili resmîdir ve cümleler uzundur. Fiil çoğu zaman en sona gider. Önce anahtar kelimeleri yakala, sonra bütün cümleyi.",
+    "nl_uitleg": "Het nieuws is formeel en de zinnen zijn lang. Luister eerst naar de belangrijke woorden."
+   },
+   {
+    "tr": "Soymak {beroven}: {hij is beroofd}. Hırsız {de dief}, çoğul {de dieven}.",
+    "nl_uitleg": "Beroven: iemand pakt je spullen af."
+   },
+   {
+    "nl": "Een man is beroofd."
+   },
+   {
+    "nl": "De dieven zijn gepakt."
+   }
   ]
  },
  {
@@ -57437,6 +58954,22 @@
       "tr": "Törenden sonra ne yapacaksınız?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Eleştiri {de kritiek}, yorum {het commentaar}. Kanal {de zender}.",
+    "nl_uitleg": "De kritiek, het commentaar, de zender."
+   },
+   {
+    "nl": "Ik heb kritiek op de film."
+   },
+   {
+    "tr": "Televizyonda ne var: {wat is er op tv}?",
+    "nl_uitleg": "Wat is er op tv?"
+   },
+   {
+    "nl": "Wat is er vanavond op tv?"
    }
   ]
  },
@@ -57762,6 +59295,25 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Ortaya çıkmak {ontstaan}, kaybolmak {verdwijnen}. Geçmişleri düzensiz: {ontstond}, {verdween}.",
+    "nl_uitleg": "Ontstaan wordt ontstond. Verdwijnen wordt verdween."
+   },
+   {
+    "nl": "De brand ontstond in de keuken."
+   },
+   {
+    "nl": "Mijn sleutels verdwenen."
+   },
+   {
+    "tr": "Kabul etmek {bekennen}, inkâr etmek {ontkennen}.",
+    "nl_uitleg": "Bekennen: ja zeggen. Ontkennen: nee zeggen."
+   },
+   {
+    "nl": "Hij ontkent alles."
+   }
   ]
  },
  {
@@ -58077,6 +59629,22 @@
       "tr": "Ne zor olacak?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Karar vermek: {een beslissing nemen}. Hollandaca kararı alırsın.",
+    "nl_uitleg": "Een beslissing neem je."
+   },
+   {
+    "nl": "We moeten een beslissing nemen."
+   },
+   {
+    "tr": "Bir şeyin eksikliği: {een gebrek aan}.",
+    "nl_uitleg": "Een gebrek aan: er is te weinig van."
+   },
+   {
+    "nl": "Er is een gebrek aan tijd."
    }
   ]
  },
@@ -58504,6 +60072,25 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Sıfat ismin önünde {e} alır. Bazı kelimelerde yazımı değişir ama sesi aynı kalır: {officieel}, {officiële}.",
+    "nl_uitleg": "Voor een ding komt er een e bij. Soms klinkt het woord dan iets anders."
+   },
+   {
+    "nl": "Een simpele vraag."
+   },
+   {
+    "nl": "Moderne muziek."
+   },
+   {
+    "tr": "Sıfat {het} kelimesiyle ve {een} ile gelirse {e} almaz: {een lelijk huis}.",
+    "nl_uitleg": "Met een en een het-woord: geen e."
+   },
+   {
+    "nl": "Een lelijk huis."
+   }
   ]
  },
  {
@@ -58854,6 +60441,25 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Fiil çekimi: ben {ik herken}, sen ve o {herkent}, biz ve onlar {herkennen}.",
+    "nl_uitleg": "Ik herken, jij herkent, wij herkennen."
+   },
+   {
+    "nl": "Ik herken je stem."
+   },
+   {
+    "nl": "De hond herkent mij."
+   },
+   {
+    "tr": "Bir şey şaşırtıyorsa özne o şeydir: {het verbaast me}.",
+    "nl_uitleg": "Het verbaast me: het ding doet het."
+   },
+   {
+    "nl": "Het verbaast me niet."
+   }
   ]
  },
  {
@@ -59190,6 +60796,25 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Sevgiyle küçültme: {het cadeautje}, {het plekje}, {het kleintje}. Hepsi {het} alır.",
+    "nl_uitleg": "Met je maak je iets klein of lief. Het krijgt altijd het."
+   },
+   {
+    "nl": "Een cadeautje voor jou."
+   },
+   {
+    "nl": "Een plekje in de zon."
+   },
+   {
+    "tr": "Oğullar {de zonen}, kız kardeşler {de zussen}.",
+    "nl_uitleg": "Eén zoon, twee zonen."
+   },
+   {
+    "nl": "Ik heb twee zussen."
+   }
   ]
  },
  {
@@ -59514,6 +61139,19 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Haber dili resmîdir ve cümleler uzundur. Fiil çoğu zaman en sona gider. Önce anahtar kelimeleri yakala, sonra bütün cümleyi.",
+    "nl_uitleg": "Het nieuws is formeel en de zinnen zijn lang. Luister eerst naar de belangrijke woorden."
+   },
+   {
+    "tr": "Suçlamak {beschuldigen}: {hij wordt beschuldigd van}. Arkasından {van} gelir.",
+    "nl_uitleg": "Beschuldigen van: iemand zegt dat jij het deed."
+   },
+   {
+    "nl": "Hij wordt beschuldigd van diefstal."
+   }
   ]
  },
  {
@@ -59734,6 +61372,28 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Deyimler kelime kelime çevrilmez. Önce bütün cümleyi duy, sonra anlamını. Hollandalılar bunları günlük konuşmada çok kullanır.",
+    "nl_uitleg": "Een uitdrukking vertaal je niet woord voor woord. Hoor de hele zin, en dan de betekenis."
+   },
+   {
+    "nl": "Ik heb er zin in!"
+   },
+   {
+    "nl": "Het maakt niet uit."
+   },
+   {
+    "nl": "Het hangt ervan af."
+   },
+   {
+    "tr": "{Het valt mee} beklediğimden iyi, {het valt tegen} beklediğimden kötü demek.",
+    "nl_uitleg": "Het valt mee: beter dan je dacht. Het valt tegen: slechter."
+   },
+   {
+    "nl": "Het valt mee."
+   }
   ]
  },
  {
@@ -59940,6 +61600,25 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Deyimler kelime kelime çevrilmez. Önce bütün cümleyi duy, sonra anlamını. Hollandalılar bunları günlük konuşmada çok kullanır.",
+    "nl_uitleg": "Een uitdrukking vertaal je niet woord voor woord. Hoor de hele zin, en dan de betekenis."
+   },
+   {
+    "nl": "Het regent pijpenstelen."
+   },
+   {
+    "nl": "Hij is zo gezond als een vis."
+   },
+   {
+    "tr": "{Op het puntje van mijn tong}: dilimin ucunda. Türkçedeki gibi.",
+    "nl_uitleg": "Op het puntje van mijn tong: je weet het bijna."
+   },
+   {
+    "nl": "Het ligt op het puntje van mijn tong."
+   }
   ]
  },
  {
@@ -60103,6 +61782,25 @@
       "tr": "Ne yapmalıyız?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Deyimler kelime kelime çevrilmez. Önce bütün cümleyi duy, sonra anlamını.",
+    "nl_uitleg": "Een uitdrukking vertaal je niet woord voor woord. Hoor de hele zin, en dan de betekenis."
+   },
+   {
+    "nl": "Met de deur in huis vallen."
+   },
+   {
+    "tr": "{Met de deur in huis vallen}: lafı dolandırmadan doğrudan konuya girmek. Hollandalılar bunu çok yapar.",
+    "nl_uitleg": "Met de deur in huis vallen: direct zeggen wat je wilt."
+   },
+   {
+    "nl": "Ik val maar meteen met de deur in huis."
+   },
+   {
+    "nl": "Het liep uit de hand."
    }
   ]
  },
@@ -60280,6 +61978,22 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Deyimler kelime kelime çevrilmez. Önce bütün cümleyi duy, sonra anlamını. Hollandalılar bunları günlük konuşmada çok kullanır.",
+    "nl_uitleg": "Een uitdrukking vertaal je niet woord voor woord. Hoor de hele zin, en dan de betekenis."
+   },
+   {
+    "nl": "Je neemt me in de maling!"
+   },
+   {
+    "tr": "{Iemand in de maling nemen} ve {iemand voor de gek houden}: biriyle dalga geçmek.",
+    "nl_uitleg": "In de maling nemen: een grapje met iemand maken."
+   },
+   {
+    "nl": "Hou je me voor de gek?"
+   }
   ]
  },
  {
@@ -60443,6 +62157,21 @@
       "tr": "Yoluna girecek mi?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Atasözleri. Türkçede benzerleri var: {beter laat dan nooit}, geç olsun güç olmasın.",
+    "nl_uitleg": "Een spreekwoord is een wijze zin. Beter laat dan nooit."
+   },
+   {
+    "nl": "Beter laat dan nooit."
+   },
+   {
+    "nl": "Oost west, thuis best."
+   },
+   {
+    "nl": "Geen nieuws, goed nieuws."
    }
   ]
  },
@@ -61152,7 +62881,29 @@
      "tr": "Baba, inekler de güzel."
     }
    ]
-  }
+  },
+  "aciklama": [
+   {
+    "tr": "Dışarıda çok duyulan ayrılabilen fiiller: {meenemen}, {instappen}, {uitstappen}, {oversteken}. Ön parça sona gider.",
+    "nl_uitleg": "Deze werkwoorden gaan in twee stukken. Het eerste stuk staat aan het eind."
+   },
+   {
+    "nl": "Neem je jas mee."
+   },
+   {
+    "nl": "We stappen hier uit."
+   },
+   {
+    "nl": "Steek hier over."
+   },
+   {
+    "tr": "Geçmişte {ge} ortaya girer: {meegenomen}, {uitgestapt}.",
+    "nl_uitleg": "In het verleden staat ge in het midden: meegenomen, uitgestapt."
+   },
+   {
+    "nl": "Ik heb mijn jas meegenomen."
+   }
+  ]
  },
  {
   "bolum": 137,
@@ -61463,7 +63214,26 @@
      "tr": "Seneyi şimdiden dört gözle bekliyorum. Ama önce bir hafta uyuyacağım."
     }
    ]
-  }
+  },
+  "aciklama": [
+   {
+    "tr": "İş ve duygu fiilleri de ayrılır: {invullen}, {uitleggen}, {uitnodigen}, {meedoen}.",
+    "nl_uitleg": "Ook hier gaan de werkwoorden in twee stukken."
+   },
+   {
+    "nl": "Vul je naam in."
+   },
+   {
+    "nl": "Kunt u dat uitleggen?"
+   },
+   {
+    "tr": "Bir şeyi dört gözle beklemek: {uitkijken naar}.",
+    "nl_uitleg": "Heb je zin in iets wat nog komt? Dan kijk je ernaar uit."
+   },
+   {
+    "nl": "Ik kijk uit naar de vakantie."
+   }
+  ]
  },
  {
   "bolum": 138,
@@ -61635,6 +63405,22 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Deyimler kelime kelime çevrilmez. Önce bütün cümleyi duy, sonra anlamını. Hollandalılar bunları günlük konuşmada çok kullanır.",
+    "nl_uitleg": "Een uitdrukking vertaal je niet woord voor woord. Hoor de hele zin, en dan de betekenis."
+   },
+   {
+    "nl": "De handen uit de mouwen steken."
+   },
+   {
+    "tr": "Kararı vermek: {de knoop doorhakken}, düğümü kesmek.",
+    "nl_uitleg": "De knoop doorhakken: eindelijk beslissen."
+   },
+   {
+    "nl": "We hakken de knoop door."
+   }
   ]
  },
  {
@@ -61798,6 +63584,25 @@
       "tr": "Hafta sonu neye zaman ayıracaksın?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Deyimler kelime kelime çevrilmez. Önce bütün cümleyi duy, sonra anlamını. Hollandalılar bunları günlük konuşmada çok kullanır.",
+    "nl_uitleg": "Een uitdrukking vertaal je niet woord voor woord. Hoor de hele zin, en dan de betekenis."
+   },
+   {
+    "nl": "Tijd is geld."
+   },
+   {
+    "nl": "De tijd vliegt."
+   },
+   {
+    "tr": "Parayı su gibi harcamak: {geld als water uitgeven}. Türkçedeki gibi.",
+    "nl_uitleg": "Geld als water uitgeven: veel te veel geld uitgeven."
+   },
+   {
+    "nl": "Hij geeft zijn geld uit als water."
    }
   ]
  },
@@ -63947,7 +65752,26 @@
      "tr": "Eskiden her şey daha iyi değildi. Ama çok gülerdik."
     }
    ]
-  }
+  },
+  "aciklama": [
+   {
+    "tr": "Eskiden hep yapılan şeyler için düz geçmiş kullanılır: {speelde}, {liep}. Türkçedeki -ardı, -erdi gibi.",
+    "nl_uitleg": "Wat je vroeger vaak deed, zeg je met het gewone verleden: speelde, liep."
+   },
+   {
+    "nl": "Vroeger speelde ik altijd buiten."
+   },
+   {
+    "nl": "Elke dag liep ik naar school."
+   },
+   {
+    "tr": "Küçükken: {toen ik klein was}. Arkasından fiil hemen gelir.",
+    "nl_uitleg": "Toen ik klein was: daarna komt direct het werkwoord."
+   },
+   {
+    "nl": "Toen ik klein was, woonden we in een dorp."
+   }
+  ]
  },
  {
   "bolum": 146,
@@ -64489,6 +66313,22 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Teknoloji kelimelerinin çoğu İngilizceden gelir ama Hollandaca çekilir: {downloaden}, {gedownload}.",
+    "nl_uitleg": "Veel woorden komen uit het Engels: downloaden, gedownload."
+   },
+   {
+    "nl": "Ik heb de app gedownload."
+   },
+   {
+    "tr": "Şarj etmek {opladen}. Ayrılır: {ik laad mijn telefoon op}.",
+    "nl_uitleg": "Opladen gaat in twee stukken."
+   },
+   {
+    "nl": "Ik laad mijn telefoon op."
+   }
   ]
  },
  {
@@ -64704,6 +66544,22 @@
       "tr": "Cumartesi neye yardım edeceksiniz?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Çöpü ayırmak {afval scheiden}. Hollanda'da plastik, kâğıt ve cam ayrı atılır.",
+    "nl_uitleg": "Afval scheiden: plastic, papier en glas apart."
+   },
+   {
+    "nl": "Wij scheiden ons afval."
+   },
+   {
+    "tr": "Tasarruf etmek {besparen}: {energie besparen}.",
+    "nl_uitleg": "Besparen: minder gebruiken."
+   },
+   {
+    "nl": "We besparen energie."
    }
   ]
  },
@@ -64929,6 +66785,25 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Barışmak {het goedmaken}. Kavga {de ruzie}.",
+    "nl_uitleg": "Na een ruzie maak je het weer goed."
+   },
+   {
+    "nl": "We hadden ruzie."
+   },
+   {
+    "nl": "We hebben het goedgemaakt."
+   },
+   {
+    "tr": "Özlemek {missen}: {ik mis je}. Türkçedeki gibi kişi doğrudan gelir.",
+    "nl_uitleg": "Ik mis je."
+   },
+   {
+    "nl": "Ik mis mijn familie."
+   }
   ]
  },
  {
@@ -65136,6 +67011,25 @@
       "tr": "Ne zaman eve gidebilecek?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Hastaneye yatırılmak: {opgenomen worden}. Sonuç {de uitslag}.",
+    "nl_uitleg": "Opgenomen worden: je blijft in het ziekenhuis."
+   },
+   {
+    "nl": "Mijn vader is opgenomen."
+   },
+   {
+    "nl": "Wanneer krijg ik de uitslag?"
+   },
+   {
+    "tr": "Uzman doktora sevk: {doorverwijzen naar}.",
+    "nl_uitleg": "De huisarts verwijst je door naar de specialist."
+   },
+   {
+    "nl": "De huisarts verwijst me door."
    }
   ]
  },
@@ -65353,6 +67247,25 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "İade etmek {retourneren}. Teslim etmek {bezorgen}: {het pakket wordt bezorgd}.",
+    "nl_uitleg": "Retourneren: terugsturen. Bezorgen: brengen."
+   },
+   {
+    "nl": "Het pakket wordt morgen bezorgd."
+   },
+   {
+    "nl": "Ik retourneer de schoenen."
+   },
+   {
+    "tr": "Beden uymadıysa: {te klein} ya da {te groot}.",
+    "nl_uitleg": "Past het niet? Dan is het te klein of te groot."
+   },
+   {
+    "nl": "De broek is te klein."
+   }
   ]
  },
  {
@@ -65568,6 +67481,25 @@
       "tr": "Ne umuyorsun?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Benzin almak {tanken}. Arabada bir lamba yanıyorsa: {er brandt een lampje}.",
+    "nl_uitleg": "Tanken doe je bij het tankstation. Er brandt een lampje: er is een probleem."
+   },
+   {
+    "nl": "Ik moet tanken."
+   },
+   {
+    "nl": "Er brandt een lampje."
+   },
+   {
+    "tr": "Muayene {de APK}, Hollanda'da her yıl.",
+    "nl_uitleg": "De APK is de keuring van je auto."
+   },
+   {
+    "nl": "Mijn auto moet voor de APK."
    }
   ]
  },
@@ -65788,6 +67720,28 @@
       "tr": "Yarın onu nasıl pişireceksin?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Tarif dili emirlerle: kes {snijd}, ekle {voeg toe}, karıştır {roer}.",
+    "nl_uitleg": "Een recept geeft opdrachten: snijd, voeg toe, roer."
+   },
+   {
+    "nl": "Snijd de ui."
+   },
+   {
+    "nl": "Voeg het zout toe."
+   },
+   {
+    "nl": "Roer goed."
+   },
+   {
+    "tr": "Pişirme fiilleri düzensiz olabilir: {snijden}, {sneed}, {gesneden}.",
+    "nl_uitleg": "Snijden, sneed, gesneden."
+   },
+   {
+    "nl": "Ik heb de ui gesneden."
    }
   ]
  },
@@ -67117,7 +69071,29 @@
      "tr": "Hemen şimdi. Ve unutma: cips yok."
     }
    ]
-  }
+  },
+  "aciklama": [
+   {
+    "tr": "{Er is} var demek, çoğulda {er zijn}. Geçmişte {er was}, {er waren}.",
+    "nl_uitleg": "Er is: iets bestaat. Er zijn: meer dingen. Verleden: er was, er waren."
+   },
+   {
+    "nl": "Er is geen melk."
+   },
+   {
+    "nl": "Er zijn veel toeristen."
+   },
+   {
+    "tr": "Bir şeyin adını tekrar etmemek için {er} ile edat birleşir: {erin}, içinde; {erop}, üstünde.",
+    "nl_uitleg": "Je zegt het ding niet nog een keer. Je zegt erin, erop, ermee."
+   },
+   {
+    "nl": "Mijn sleutels zitten erin."
+   },
+   {
+    "nl": "Ik ben erop gaan zitten."
+   }
+  ]
  },
  {
   "bolum": 158,
@@ -67345,6 +69321,22 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Resmî mektuplarda süre {de termijn}, ceza {de boete}. Mektup {geachte} ile başlar, sayın demek.",
+    "nl_uitleg": "Een officiële brief begint met geachte. De termijn is de tijd die je hebt."
+   },
+   {
+    "nl": "Geachte heer, geachte mevrouw."
+   },
+   {
+    "tr": "Mektup sonunda: {met vriendelijke groet}.",
+    "nl_uitleg": "Je sluit af met: met vriendelijke groet."
+   },
+   {
+    "nl": "Met vriendelijke groet."
+   }
   ]
  },
  {
@@ -67552,6 +69544,22 @@
       "tr": "Bu akşam ne yapacaksın?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Deyimler kelime kelime çevrilmez. Önce bütün cümleyi duy, sonra anlamını. Hollandalılar bunları günlük konuşmada çok kullanır.",
+    "nl_uitleg": "Een uitdrukking vertaal je niet woord voor woord. Hoor de hele zin, en dan de betekenis."
+   },
+   {
+    "nl": "Het loopt op rolletjes."
+   },
+   {
+    "tr": "Bir şeyi iyice öğrenmek: {iets onder de knie hebben}.",
+    "nl_uitleg": "Iets onder de knie hebben: je kunt het goed."
+   },
+   {
+    "nl": "Ik heb het onder de knie."
    }
   ]
  },
@@ -68104,6 +70112,25 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Kilo vermek {afvallen}, kilo almak {aankomen}. İkisi de ayrılır.",
+    "nl_uitleg": "Afvallen: minder kilo. Aankomen: meer kilo."
+   },
+   {
+    "nl": "Ik ben drie kilo afgevallen."
+   },
+   {
+    "nl": "Hij is aangekomen."
+   },
+   {
+    "tr": "Spor salonu {de sportschool}. Üyelik {het abonnement}.",
+    "nl_uitleg": "Voor de sportschool heb je een abonnement."
+   },
+   {
+    "nl": "Ik ga naar de sportschool."
+   }
   ]
  },
  {
@@ -68311,6 +70338,25 @@
       "tr": "Bu akşam ne deneyeceksin?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Denemek {passen}, deneme kabini {het pashokje}. Yakışmak: {het staat je goed}.",
+    "nl_uitleg": "Passen in het pashokje. Staat het goed? Dan staat het je goed."
+   },
+   {
+    "nl": "Mag ik dit passen?"
+   },
+   {
+    "nl": "Het staat je goed!"
+   },
+   {
+    "tr": "İndirim dönemi {de uitverkoop}.",
+    "nl_uitleg": "In de uitverkoop is alles goedkoper."
+   },
+   {
+    "nl": "Het is uitverkoop."
    }
   ]
  },
@@ -68528,6 +70574,28 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "İş yerinde: ertelemek {uitstellen}, iptal etmek {afzeggen}, önermek {voorstellen}. Hepsi ayrılır.",
+    "nl_uitleg": "Uitstellen, afzeggen, voorstellen: in twee stukken."
+   },
+   {
+    "nl": "We stellen de vergadering uit."
+   },
+   {
+    "nl": "Ik zeg de afspraak af."
+   },
+   {
+    "nl": "Ik stel voor dat we morgen beginnen."
+   },
+   {
+    "tr": "E-postada {graag} çok kullanılır: {graag tot morgen}.",
+    "nl_uitleg": "In een mail zeg je vaak graag."
+   },
+   {
+    "nl": "Graag tot morgen."
+   }
   ]
  },
  {
@@ -68743,6 +70811,22 @@
       "tr": "Bu yıl nereye gideceksiniz?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Rezervasyon {boeken}: {ik boek een hotel}. Uçuş {de vlucht}.",
+    "nl_uitleg": "Boeken: je reserveert. De vlucht: je gaat met het vliegtuig."
+   },
+   {
+    "nl": "Ik boek een vlucht."
+   },
+   {
+    "tr": "Valiz hazırlamak {inpakken}, ayrılır: {ik pak mijn koffer in}.",
+    "nl_uitleg": "Inpakken gaat in twee stukken."
+   },
+   {
+    "nl": "Ik pak mijn koffer in."
    }
   ]
  },
@@ -69618,6 +71702,25 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Tadilat {verbouwen}. Boyamak {schilderen}, duvar kâğıdı {behangen}.",
+    "nl_uitleg": "Verbouwen: het huis veranderen. Schilderen en behangen."
+   },
+   {
+    "nl": "We verbouwen de keuken."
+   },
+   {
+    "nl": "Ik schilder de muur."
+   },
+   {
+    "tr": "Su sızdırıyor: {het lekt}.",
+    "nl_uitleg": "Het lekt: er komt water door."
+   },
+   {
+    "nl": "Het dak lekt."
+   }
   ]
  },
  {
@@ -69829,6 +71932,22 @@
       "tr": "Gelecek yıl ne kadar götüreceksin?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Hollanda gelenekleri: {Sinterklaas} akşamı {pakjesavond}, kral günü {Koningsdag}, yılbaşı {oud en nieuw}.",
+    "nl_uitleg": "Pakjesavond, Koningsdag, oud en nieuw."
+   },
+   {
+    "nl": "Op Koningsdag is er een vrijmarkt."
+   },
+   {
+    "tr": "Bebek doğunca {beschuit met muisjes} ikram edilir.",
+    "nl_uitleg": "Bij een baby eet je beschuit met muisjes."
+   },
+   {
+    "nl": "Beschuit met muisjes!"
    }
   ]
  },
@@ -70045,6 +72164,25 @@
       "tr": "Parayı ne zaman geri alacaksın?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Müşteri hizmetlerinde: bağlamak {doorverbinden}, iptal etmek {opzeggen}, arıza {de storing}.",
+    "nl_uitleg": "Doorverbinden, opzeggen, de storing."
+   },
+   {
+    "nl": "Ik wil mijn abonnement opzeggen."
+   },
+   {
+    "nl": "Er is een storing."
+   },
+   {
+    "tr": "Bekletilirken: {een ogenblikje}, bir saniye.",
+    "nl_uitleg": "Een ogenblikje: even wachten."
+   },
+   {
+    "nl": "Een ogenblikje, alstublieft."
    }
   ]
  },
@@ -70360,7 +72498,23 @@
      "tr": "Bu gelmiş geçmiş en tatlı sır."
     }
    ]
-  }
+  },
+  "aciklama": [
+   {
+    "tr": "Amaç söylerken {om} ve {te} kullanılır. Fiil en sona, {te} kelimesinden sonra gelir: almak için {om te kopen}.",
+    "nl_uitleg": "Wil je een doel zeggen? Dan zeg je om, en aan het eind te en het werkwoord."
+   },
+   {
+    "nl": "Ik spaar om een fiets te kopen."
+   },
+   {
+    "tr": "-meden {zonder te}, yerine {in plaats van te}.",
+    "nl_uitleg": "Zonder te: je doet het niet. In plaats van te: je doet iets anders."
+   },
+   {
+    "nl": "Hij ging weg zonder gedag te zeggen."
+   }
+  ]
  },
  {
   "bolum": 171,
@@ -71032,7 +73186,32 @@
      "tr": "Merak etmeyin. Max bütün gece nöbet tuttu."
     }
    ]
-  }
+  },
+  "aciklama": [
+   {
+    "tr": "Üstünde {op}, içinde {in}. Duvarda asılıysa ya da bir şeye bağlıysa {aan}. Birinin yanında ya da evinde {bij}.",
+    "nl_uitleg": "Op: bovenop. In: binnen. Aan: vast aan iets, zoals aan de muur. Bij: bij iemand, of in de buurt."
+   },
+   {
+    "nl": "De sleutels liggen op tafel."
+   },
+   {
+    "nl": "Ze zitten in mijn jas."
+   },
+   {
+    "nl": "De foto hangt aan de muur."
+   },
+   {
+    "nl": "Ik ben bij oma."
+   },
+   {
+    "tr": "Masada oturmak: {aan tafel}. Fırında: {bij de bakker}.",
+    "nl_uitleg": "Je zit aan tafel. Je koopt brood bij de bakker."
+   },
+   {
+    "nl": "We zitten aan tafel."
+   }
+  ]
  },
  {
   "bolum": 173,
@@ -71597,6 +73776,26 @@
       "tr": "Bundan sonra her sabah ne yapacaksın?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Deyimler kelime kelime çevrilmez. Önce bütün cümleyi duy, sonra anlamını. Hollandalılar bunları günlük konuşmada çok kullanır.",
+    "nl_uitleg": "Een uitdrukking vertaal je niet woord voor woord. Hoor de hele zin, en dan de betekenis."
+   },
+   {
+    "tr": "{Met de kippen op stok gaan}: tavuklarla yatmak, yani çok erken yatmak.",
+    "nl_uitleg": "Met de kippen op stok: heel vroeg naar bed."
+   },
+   {
+    "nl": "Ik ga met de kippen op stok."
+   },
+   {
+    "tr": "{De kat uit de boom kijken}: önce bekleyip görmek.",
+    "nl_uitleg": "De kat uit de boom kijken: eerst afwachten."
+   },
+   {
+    "nl": "Ik kijk eerst de kat uit de boom."
    }
   ]
  },
@@ -72835,6 +75034,25 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Sınıfta kalmak {blijven zitten}, sınıf geçmek {overgaan}. Okul kaçırmak {spijbelen}.",
+    "nl_uitleg": "Blijven zitten: het jaar nog een keer. Overgaan: naar de volgende klas."
+   },
+   {
+    "nl": "Hij is overgegaan."
+   },
+   {
+    "nl": "Ze is blijven zitten."
+   },
+   {
+    "tr": "Veli toplantısı {de ouderavond}.",
+    "nl_uitleg": "Op de ouderavond praat je met de leraar."
+   },
+   {
+    "nl": "Ik ga naar de ouderavond."
+   }
   ]
  },
  {
@@ -73042,6 +75260,26 @@
       "tr": "Belki ne zaman bir tane alacak?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Deyimler kelime kelime çevrilmez. Önce bütün cümleyi duy, sonra anlamını. Hollandalılar bunları günlük konuşmada çok kullanır.",
+    "nl_uitleg": "Een uitdrukking vertaal je niet woord voor woord. Hoor de hele zin, en dan de betekenis."
+   },
+   {
+    "tr": "Ezberlemek: {uit je hoofd leren}.",
+    "nl_uitleg": "Uit je hoofd leren: je weet het zonder papier."
+   },
+   {
+    "nl": "Ik leer het gedicht uit mijn hoofd."
+   },
+   {
+    "tr": "Göz kulak olmak: {een oogje in het zeil houden}.",
+    "nl_uitleg": "Een oogje in het zeil houden: goed opletten."
+   },
+   {
+    "nl": "Hou jij een oogje in het zeil?"
    }
   ]
  },

@@ -227,7 +227,12 @@ async function start() {
       load(await getRound(st.lesson, st.round, (p) =>
         show(`Ses hazırlanıyor: ${p.hazir} / ${p.toplam || "?"} (ilk seferde biraz sürer)`)), st.index);
     }
-    await audio.play();
+    try { await audio.play(); }
+    catch (e) {  // başka bir yükleme oynatmayı kestiyse bir kez daha dene
+      if (e.name !== "AbortError") throw e;
+      await new Promise((r) => setTimeout(r, 300));
+      await audio.play();
+    }
     show();
   } catch (e) {
     show(`Çalınamadı: ${e.message || e}`);
@@ -263,6 +268,8 @@ audio.addEventListener("timeupdate", () => {
 audio.addEventListener("seeked", () => { track.last = audio.currentTime; });
 audio.addEventListener("pause", () => progFlush());
 audio.addEventListener("ended", () => {
+  // iPhone için çalınan kısa sessiz açılış sesi bittiğinde tur bitmiş sayılmasın (Safari "operation was aborted")
+  if (unlocking || !cur || !audio.src.includes("round_audio")) return;
   progFlush(1); track.last = null;
   // Tur bitti: aynı bölümün bir sonraki (karışık) turu
   st.round++; st.index = 0; save();

@@ -87,12 +87,9 @@ def known_lessons(cur: int) -> set[int]:
 
 
 def next_lesson(cur: int) -> int | None:
-    """Öğrendim'den sonra: yolda henüz öğrenilmemiş ilk bölüm (atlanmış temel bölümler önce gelir)."""
-    done = learned() | {cur}
-    for no in PATH:
-        if no not in done:
-            return no
-    return None
+    """Sonraki ders: yolda hemen sonraki (Zahir: ileri / geri her zaman sırayla, atlama yok)."""
+    i = POS.get(cur, -1)
+    return PATH[i + 1] if i + 1 < len(PATH) else None
 
 
 def ders_no(no: int) -> int:
@@ -115,7 +112,7 @@ def migrate_path():
     meta_set("yol_v", 1)
 TENSES = ("simdi", "gecmis", "gelecek")
 
-VERSION = "2026-12-21 20:15"  # Ayarlar'da görünür: güncellemenin kurulduğunu doğrulamak için
+VERSION = "2026-12-21 20:30"  # Ayarlar'da görünür: güncellemenin kurulduğunu doğrulamak için
 
 DEFAULT_SETTINGS = {
     "nl_voice": os.environ.get("NL_VOICE", "edge:nl-NL-FennaNeural"),
