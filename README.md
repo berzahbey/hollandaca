@@ -36,6 +36,12 @@ Ayrıca **Türkçe haberler** seçeneği var: BBC Türkçe ve DW Türkçe'nin g�
 Hollandacaya çevrilip aynı şekilde dinletilir (konusu tanıdık olduğu için takip etmesi kolaydır).
 Haberler ekranındaki listeden seçilir.
 
+### Haberdeki yeni kelimeler
+
+Her haberden önce (1. ve 2. turda), o haberde geçen ama derslerde henüz duymadığın en sık 5 kelime
+Hollandaca, yavaş Hollandaca, Türkçe, Hollandaca olarak öğretilir; sonra haber dinletilir. Kelime çevirileri
+bir kere yapılıp saklanır.
+
 ### Kolaylık etiketi
 
 Haber ve kitap listelerinde her birinin yanında "kolay / orta / zor %…" yazar. Yüzde, metindeki kelimelerin

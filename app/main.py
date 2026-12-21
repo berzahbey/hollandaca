@@ -37,7 +37,7 @@ DB_PATH = DATA / "app.db"
 LESSONS = json.loads((CONTENT / "lessen" / "lessen.json").read_text(encoding="utf-8"))
 TENSES = ("simdi", "gecmis", "gelecek")
 
-VERSION = "2026-12-21 03:00"  # Ayarlar'da görünür: güncellemenin kurulduğunu doğrulamak için
+VERSION = "2026-12-21 08:00"  # Ayarlar'da görünür: güncellemenin kurulduğunu doğrulamak için
 
 DEFAULT_SETTINGS = {
     "nl_voice": os.environ.get("NL_VOICE", "edge:nl-NL-FennaNeural"),
@@ -199,6 +199,8 @@ def news_playlist(news_id: str, rnd: int) -> list[dict]:
     for h, art in enumerate(d["haberler"]):
         cs = art["cumleler"]
         items.append({"id": f"h{h}", "parts": [tr(f"Haber {h + 1}."), pause(800)]})
+        if rnd <= 1:
+            items += news_words(h, cs)
         if rnd > 0:
             full = []
             for c in cs:
@@ -212,6 +214,58 @@ def news_playlist(news_id: str, rnd: int) -> list[dict]:
                 parts += [nl(c["nl"]), pause(1200)]
             items.append({"id": f"h{h}-{i}", "parts": parts})
     return items
+
+
+_word_tr_lock = threading.Lock()
+
+
+def word_tr(words: list[str]) -> dict[str, str]:
+    """Kelimelerin Türkçesi; bir kere çevrilip news/kelimeler.json'da saklanır."""
+    f = NEWS_DIR / "kelimeler.json"
+    with _word_tr_lock:
+        cache = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+        new = False
+        for w in words:
+            if w not in cache:
+                try:
+                    cache[w] = news.translate(w, "nl", "tr").strip().rstrip(".")
+                    new = True
+                except Exception as e:
+                    log.warning("kelime çevrilemedi %s: %s", w, e)
+        if new:
+            NEWS_DIR.mkdir(parents=True, exist_ok=True)
+            f.write_text(json.dumps(cache, ensure_ascii=False, indent=0), encoding="utf-8")
+    return {w: cache[w] for w in words if cache.get(w)}
+
+
+def news_words(h: int, cs: list[dict], limit: int = 5) -> list[dict]:
+    """Haberi dinlemeden önce: haberde geçen, derslerde henüz duymadığın en sık kelimeler."""
+    lesson = get_state()["lesson"]
+    known = _cov_cache.get(("known", lesson))
+    if known is None:
+        known = _cov_cache[("known", lesson)] = seviye.known_words(LESSONS, lesson)
+    count: dict[str, int] = {}
+    form: dict[str, str] = {}
+    for c in cs:
+        for i, w in enumerate(seviye.TOKEN.findall(c["nl"])):
+            if (i > 0 and w[:1].isupper()) or len(w) < 4:
+                continue
+            st = seviye.stem(w)
+            if st in known:
+                continue
+            count[st] = count.get(st, 0) + 1
+            form.setdefault(st, w.lower())
+    top = [form[st] for st, _ in sorted(count.items(), key=lambda x: (-x[1], x[0]))[:limit]]
+    if not top:
+        return []
+    trs = word_tr(top)
+    out = [{"id": f"h{h}-kelimeler", "parts": [tr("Önce bu haberdeki yeni kelimeler."), pause(900)]}]
+    for w in top:
+        if w in trs and trs[w].lower() != w:
+            out.append({"id": f"h{h}-k-{w}", "parts": [nl(w), pause(600), nl(w, True), pause(900),
+                                                       tr(trs[w]), pause(700), nl(w), pause(1300)]})
+    out.append({"id": f"h{h}-dinle", "parts": [tr("Şimdi haberi dinle."), pause(900)]})
+    return out if len(out) > 2 else []
 
 
 def book_playlist(bid: str, part: int, rnd: int) -> list[dict]:
@@ -247,6 +301,8 @@ def news_job():
             status["news"] = "hazırlanıyor"
             ok = [lang for lang in ("nl", "tr") if _try(news.build_today, NEWS_DIR, lang)]
             status["news"] = "hazır" if ok else "alınamadı"
+            for n in news.list_news(NEWS_DIR)[:2]:  # yeni kelimelerin çevirisi önceden hazır olsun
+                _try(news_playlist, n["id"], 0)
         except Exception as e:
             status["news"] = f"hata: {e}"
             log.exception("news")
