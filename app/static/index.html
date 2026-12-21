@@ -124,16 +124,28 @@ let st = null, playing = false, cur = null, nextRound = null;
 let mode = "les", lesSt = null, newsSt = null, bookSt = null, bookList = [];  // dersler / haberler ayrı ilerler
 
 // Bir tur = tek MP3 (aralar dahil). iPhone kilitliyken de kesintisiz çalar.
-async function getRound(lesson, round) {
+// Sunucu uzun hazırlıklarda {hazirlaniyor, hazir, toplam} döner: hazır olana kadar birkaç saniyede bir sor.
+async function fetchAudio(url, onProgress, stillWanted = () => true) {
+  for (;;) {
+    const r = await fetch(url);
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(j.detail || r.status);
+    if (!j.hazirlaniyor) return j;
+    if (!stillWanted()) throw new Error("vazgeçildi");
+    if (onProgress) onProgress(j);
+    await new Promise((res) => setTimeout(res, 2500));
+  }
+}
+async function getRound(lesson, round, onProgress) {
   let url = `api/round?lesson=${lesson}&round=${round}&gap=${local.gap}`;
   if (mode === "news") url = `api/news_round?id=${encodeURIComponent(lesson)}&round=${round}&gap=${local.gap}`;
   if (mode === "book") {  // lesson = "kitapId|parça"
     const [id, part] = String(lesson).split("|");
     url = `api/book_round?id=${id}&part=${part}&round=${round}&gap=${local.gap}`;
   }
-  const r = await fetch(url);
-  if (!r.ok) throw new Error((await r.json()).detail || r.status);
-  return { lesson, round, ...(await r.json()) };
+  const m = mode;
+  const j = await fetchAudio(url, onProgress, () => mode === m);
+  return { lesson, round, ...j };
 }
 function save() {
   if (mode === "book") {
@@ -204,8 +216,15 @@ function load(round, startIndex) {
 async function start() {
   try {
     if (!cur || cur.lesson !== st.lesson || cur.round !== st.round) {
+      // iPhone: hazırlık uzun sürerse sonraki play() dokunuştan sayılmaz; öğeyi şimdi, dokunuş anında aç
+      unlocking = true;
+      const sil = silentWav();
+      audio.src = sil;
+      audio.play().then(() => { if (audio.src === sil) audio.pause(); }).catch(() => {})
+        .finally(() => setTimeout(() => (unlocking = false), 50));
       show("Ses hazırlanıyor… (ilk seferde biraz sürebilir)");
-      load(await getRound(st.lesson, st.round), st.index);
+      load(await getRound(st.lesson, st.round, (p) =>
+        show(`Ses hazırlanıyor: ${p.hazir} / ${p.toplam || "?"} (ilk seferde biraz sürer)`)), st.index);
     }
     await audio.play();
     show();
@@ -261,7 +280,8 @@ function setPlaying(on) {
   if ("mediaSession" in navigator) navigator.mediaSession.playbackState = on ? "playing" : "paused";
   if (on) start(); else audio.pause();
 }
-audio.addEventListener("pause", () => { if (playing && !audio.ended) setPlaying(false); });
+let unlocking = false;
+audio.addEventListener("pause", () => { if (!unlocking && playing && !audio.ended) setPlaying(false); });
 audio.addEventListener("play", () => { if (!playing) { playing = true; setPlaying(true); } });
 $("play").onclick = () => setPlaying(!playing);
 
@@ -351,9 +371,9 @@ $("expl").onclick = async () => {
   spAudio.src = silentWav(); spAudio.play().catch(() => {});  // iPhone: dokunuşla sesi aç
   explOn = true; $("expl").classList.add("on"); $("expl").textContent = "⏳ Hazırlanıyor… (durdurmak için dokun)";
   try {
-    const r = await fetch(`api/aciklama?lesson=${st.lesson}&gap=${local.gap}`);
-    const j = await r.json();
-    if (!r.ok) throw new Error(j.detail || r.status);
+    const j = await fetchAudio(`api/aciklama?lesson=${st.lesson}&gap=${local.gap}`,
+      (p) => { $("expl").textContent = `⏳ Hazırlanıyor ${p.hazir} / ${p.toplam || "?"} (durdurmak için dokun)`; },
+      () => explOn);
     if (!explOn) return;
     spAudio.src = j.url; spAudio.playbackRate = Number(local.rate);
     spAudio.onended = explStop;

@@ -15,6 +15,7 @@ import sqlite3
 import subprocess
 import threading
 import time
+from concurrent.futures import ThreadPoolExecutor
 from contextlib import asynccontextmanager
 from pathlib import Path
 
@@ -109,7 +110,7 @@ def migrate_path():
     meta_set("yol_v", 1)
 TENSES = ("simdi", "gecmis", "gelecek")
 
-VERSION = "2026-12-21 18:00"  # Ayarlar'da görünür: güncellemenin kurulduğunu doğrulamak için
+VERSION = "2026-12-21 19:00"  # Ayarlar'da görünür: güncellemenin kurulduğunu doğrulamak için
 
 DEFAULT_SETTINGS = {
     "nl_voice": os.environ.get("NL_VOICE", "edge:nl-NL-FennaNeural"),
@@ -497,11 +498,9 @@ def pregen_job():
                 gap = meta_get("gap", 1.0)
                 for r in (st["round"], st["round"] + 1):
                     build_round(st["lesson"], r, gap)
-            for text, v, slow in todo[:10]:
-                before = tts.fallbacks
-                tts.speak(text, v, slow)
-                if tts.fallbacks != before:
-                    break  # ses servisi çalışmıyor; günlüğü doldurma, sonra tekrar dene
+            before = tts.fallbacks
+            list(_tts_pool.map(lambda k: tts.speak(*k), todo[:TTS_WORKERS * 4]))  # paralel
+            # yedek sese düştüyse (ses servisi çalışmıyor) aşağıdaki uzun bekleme devreye girer
             time.sleep(300 if time.time() - tts.failed_at < 300 else (1 if todo else 30))
         except Exception as e:
             status["pregen"] = f"hata: {e}"
@@ -527,27 +526,60 @@ def build_round(lesson_no: int, rnd: int, gap: float) -> tuple[Path, list[float]
     return render(playlist(lesson_no, rnd), f"{lesson_no}-{rnd}", gap)
 
 
-def render(items: list[dict], name: str, gap: float) -> tuple[Path, list[float]]:
-    s = settings()
+TTS_WORKERS = int(os.environ.get("TTS_WORKERS", "6"))
+_tts_pool = ThreadPoolExecutor(max_workers=TTS_WORKERS, thread_name_prefix="tts")
+
+
+def _round_paths(items: list[dict], name: str, gap: float, s: dict) -> tuple[Path, Path]:
     key = hashlib.sha1(json.dumps(["r2", gap, s["nl_voice"], s["tr_voice"], items]).encode()).hexdigest()[:16]
     out = ROUND_DIR / f"{name}-{key}.mp3"
-    meta = out.with_suffix(".json")
+    return out, out.with_suffix(".json")
+
+
+def _speech_parts(items: list[dict], s: dict) -> list[tuple[str, str, bool]]:
+    seen, out = set(), []
+    for it in items:
+        for p in it["parts"]:
+            if "pause" not in p:
+                k = (p["text"], voice_for(p, s), p.get("slow", False))
+                if k not in seen:
+                    seen.add(k)
+                    out.append(k)
+    return out
+
+
+def render(items: list[dict], name: str, gap: float, progress: dict | None = None) -> tuple[Path, list[float]]:
+    """Turu tek MP3 yap. Konuşmalar paralel üretilir ve çözülür (TTS_WORKERS iş parçacığı);
+    birleştirme kilit altında ama hızlı. progress verilirse {"hazir", "toplam"} güncellenir."""
+    s = settings()
+    out, meta = _round_paths(items, name, gap, s)
     if out.exists() and meta.exists():
         return out, json.loads(meta.read_text())
+    parts = _speech_parts(items, s)
+    if progress is not None:
+        progress.update(hazir=0, toplam=len(parts))
+    fallbacks_before = tts.fallbacks
+
+    def job(k):
+        text, v, slow = k
+        b = pcm(tts.speak(text, v, slow))
+        if progress is not None:
+            progress["hazir"] += 1
+        return k, b
+
+    audio = dict(_tts_pool.map(job, parts))
     with _round_lock:
         if out.exists() and meta.exists():
             return out, json.loads(meta.read_text())
         chunks, starts, total = [], [], 0
-        fallbacks_before = tts.fallbacks
+        lead = b"\0\0" * int(SR * 0.15)  # her konuşmanın başına kısa sessizlik: ilk hece kırpılmasın
         for it in items:
             starts.append(total / (2 * SR))
             for p in it["parts"]:
                 if "pause" in p:
                     b = b"\0\0" * int(SR * p["pause"] * gap / 1000)
                 else:
-                    v = voice_for(p, s)
-                    # her konuşmanın başına kısa sessizlik: ilk hece kırpılmasın
-                    b = b"\0\0" * int(SR * 0.15) + pcm(tts.speak(p["text"], v, p.get("slow", False)))
+                    b = lead + audio[(p["text"], voice_for(p, s), p.get("slow", False))]
                 chunks.append(b)
                 total += len(b)
         ROUND_DIR.mkdir(parents=True, exist_ok=True)
@@ -565,12 +597,49 @@ def render(items: list[dict], name: str, gap: float) -> tuple[Path, list[float]]
             log.warning("tur yedek sesle üretildi: %s", tts.last_error)
             out = out.with_name(f"{out.stem}-yedek{int(time.time())}.mp3")
             tmp.rename(out)
-        # eski tur dosyalarını temizle (son 30 kalsın)
-        old = sorted(ROUND_DIR.glob("*.mp3"), key=lambda f: f.stat().st_mtime)[:-30]
+        # eski tur dosyalarını temizle (son 40 kalsın)
+        old = sorted(ROUND_DIR.glob("*.mp3"), key=lambda f: f.stat().st_mtime)[:-40]
         for f in old:
             f.unlink(missing_ok=True)
             f.with_suffix(".json").unlink(missing_ok=True)
         return out, starts
+
+
+# Uzun süren tur hazırlığı isteği bekletmesin (Cloudflare 100 sn'de keser): arka planda hazırlanır,
+# istemci birkaç saniyede bir sorar ve "Ses hazırlanıyor 40 / 180" görür.
+_jobs: dict[str, dict] = {}
+_jobs_lock = threading.Lock()
+
+
+def render_api(items: list[dict], name: str, gap: float, wait: float = 8.0) -> dict:
+    s = settings()
+    out, meta = _round_paths(items, name, gap, s)
+    if out.exists() and meta.exists():
+        return {"url": f"api/round_audio/{out.name}", "starts": json.loads(meta.read_text())}
+    key = out.name
+    with _jobs_lock:
+        job = _jobs.get(key)
+        if job is None or job.get("hata"):
+            job = _jobs[key] = {"hazir": 0, "toplam": 0, "bitti": threading.Event()}
+
+            def run(job=job):
+                try:
+                    job["sonuc"] = render(items, name, gap, job)
+                except Exception as e:
+                    log.exception("tur hazırlanamadı")
+                    job["hata"] = str(e)
+                job["bitti"].set()
+
+            threading.Thread(target=run, daemon=True).start()
+    job["bitti"].wait(wait)  # kısa işler hemen biter, uzunlar için ilerleme döner
+    if job.get("sonuc"):
+        with _jobs_lock:
+            _jobs.pop(key, None)
+        path, starts = job["sonuc"]
+        return {"url": f"api/round_audio/{path.name}", "starts": starts}
+    if job.get("hata"):
+        raise HTTPException(503, f"ses hazırlanamadı: {job['hata']}")
+    return {"hazirlaniyor": True, "hazir": job["hazir"], "toplam": job["toplam"]}
 
 
 @asynccontextmanager
@@ -628,12 +697,7 @@ def api_round(lesson: int, round: int, gap: float = 1.0):
         raise HTTPException(400, "geçersiz")
     if meta_get("gap", 1.0) != gap:
         meta_set("gap", gap)
-    try:
-        path, starts = build_round(lesson, round, gap)
-    except Exception as e:
-        log.exception("round")
-        raise HTTPException(503, f"ses hazırlanamadı: {e}")
-    return {"url": f"api/round_audio/{path.name}", "starts": starts}
+    return render_api(playlist(lesson, round), f"{lesson}-{round}", gap)
 
 
 _cov_cache: dict = {}
@@ -662,8 +726,7 @@ def api_aciklama(lesson: int, gap: float = 1.0):
         raise HTTPException(404, "bu bölümde açıklama yok")
     les = LESSONS[lesson - 1]
     items = [{"id": "intro", "parts": [tr(f"Bölüm {lesson} açıklaması."), pause(800)]}] + explanation_items(les)
-    path, starts = render(items, f"aciklama-{lesson}", min(max(gap, 0.5), 3))
-    return {"url": f"api/round_audio/{path.name}", "starts": starts}
+    return render_api(items, f"aciklama-{lesson}", min(max(gap, 0.5), 3))
 
 
 @app.get("/api/news")
@@ -684,12 +747,7 @@ def api_news_round(id: str, round: int, gap: float = 1.0):
         items = news_playlist(id, round)
     except FileNotFoundError:
         raise HTTPException(404, "haber yok")
-    try:
-        path, starts = render(items, f"news-{Path(id).name}-{round}", gap)
-    except Exception as e:
-        log.exception("news round")
-        raise HTTPException(503, f"ses hazırlanamadı: {e}")
-    return {"url": f"api/round_audio/{path.name}", "starts": starts}
+    return render_api(items, f"news-{Path(id).name}-{round}", gap)
 
 
 class NewsState(BaseModel):
@@ -750,12 +808,7 @@ def api_book_round(id: str, part: int, round: int, gap: float = 1.0):
         raise HTTPException(503, f"kitap hazırlanamadı: {e}")
     # sonraki parçanın çevirisini arka planda hazırla
     threading.Thread(target=lambda: _safe(library.part, id, part + 1), daemon=True).start()
-    try:
-        path, starts = render(items, f"book-{Path(id).name}-{part}-{round}", gap)
-    except Exception as e:
-        log.exception("book round")
-        raise HTTPException(503, f"ses hazırlanamadı: {e}")
-    return {"url": f"api/round_audio/{path.name}", "starts": starts}
+    return render_api(items, f"book-{Path(id).name}-{part}-{round}", gap)
 
 
 def _safe(fn, *a):

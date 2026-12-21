@@ -42,6 +42,7 @@ class TTS:
         self._voices = {}
         self._lock = threading.Lock()
         self.failed_at = 0.0
+        self._vlock = threading.Lock()
         self.fallbacks = 0          # yedek sese düşülen konuşma sayısı (tur önbelleği için)
         self.last_error = ""  # Piper aynı anda tek iş yapsın (CPU)
 
@@ -68,6 +69,10 @@ class TTS:
         return onnx
 
     def voice(self, voice: str):
+        with self._vlock:
+            return self._voice(voice)
+
+    def _voice(self, voice: str):
         if voice not in self._voices:
             from piper_tts import PiperVoice
             onnx = self._download_voice(voice)
@@ -99,7 +104,7 @@ class TTS:
 
     def _edge(self, text, name, slow, out: Path) -> Path:
         import edge_tts
-        tmp = out.with_suffix(".tmp.mp3")
+        tmp = out.with_suffix(f".{threading.get_ident()}.tmp.mp3")  # paralel üretimde çakışmasın
         # Sahne karakterleri: "AD|perde|hız" (ör. çocuk sesi için perde yükseltilir)
         name, *extra = name.split("|")
         pitch = extra[0] if extra else "+0Hz"
@@ -130,7 +135,7 @@ class TTS:
         return out
 
     def _to_mp3(self, wav: bytes, out: Path, afilter: str | None = None):
-        tmp = out.with_suffix(".tmp.mp3")
+        tmp = out.with_suffix(f".{threading.get_ident()}.tmp.mp3")  # paralel üretimde çakışmasın
         cmd = ["ffmpeg", "-loglevel", "error", "-y", "-f", "wav", "-i", "pipe:0", "-ac", "1"]
         if afilter:
             cmd += ["-filter:a", afilter]
