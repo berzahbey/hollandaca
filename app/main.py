@@ -183,6 +183,9 @@ ROLE_VOICES = {
     "deniz": "edge:nl-NL-ColetteNeural|+12Hz|+0%",
     "can": "edge:nl-NL-ColetteNeural|+35Hz|+3%",
     "henk": "edge:nl-NL-MaartenNeural|-18Hz|-10%",
+    "baas": "edge:nl-NL-MaartenNeural|+10Hz|+6%",
+    "juf": "edge:nl-NL-ColetteNeural|+0Hz|-3%",
+    "sanne": "edge:nl-NL-FennaNeural|+30Hz|+3%",
 }
 
 
