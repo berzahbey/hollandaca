@@ -5,6 +5,7 @@ import logging
 import os
 import subprocess
 import threading
+import time
 import urllib.request
 import wave
 from pathlib import Path
@@ -31,6 +32,9 @@ NL_VOICES = [
 FALLBACK = {"nl": "nl_NL-mls-medium", "tr": "tr_TR-dfki-medium"}
 TR_VOICES = ["edge:tr-TR-EmelNeural", "edge:tr-TR-AhmetNeural",
              *(["chatterbox:tr"] if CHATTERBOX_URL else []), "tr_TR-dfki-medium", "tr_TR-fahrettin-medium", "tr_TR-fettah-medium"]
+
+
+_EDGE_SEM = threading.BoundedSemaphore(int(os.environ.get("EDGE_PARALEL", "4")))
 
 
 class TTS:
@@ -103,6 +107,19 @@ class TTS:
         return self._piper(text, voice, slow, out)
 
     def _edge(self, text, name, slow, out: Path) -> Path:
+        """Microsoft sesine en fazla EDGE_PARALEL bağlantı; geçici hatalarda 3 kez dener."""
+        last = None
+        for attempt in range(3):
+            try:
+                with _EDGE_SEM:
+                    return self._edge_once(text, name, slow, out)
+            except Exception as e:
+                last = e
+                log.info("edge denemesi %d başarısız (%s): %s", attempt + 1, e, text[:40])
+                time.sleep(1.5 * (attempt + 1) ** 2)
+        raise last
+
+    def _edge_once(self, text, name, slow, out: Path) -> Path:
         import edge_tts
         tmp = out.with_suffix(f".{threading.get_ident()}.tmp.mp3")  # paralel üretimde çakışmasın
         # Sahne karakterleri: "AD|perde|hız" (ör. çocuk sesi için perde yükseltilir)
@@ -118,10 +135,13 @@ class TTS:
         if turkish and len(text.split()) <= 2:
             rate = "-25%"
         rate = f"{int(rate.rstrip('%')) + rate_adj:+d}%"
-        edge_tts.Communicate(text, name, rate=rate, pitch=pitch).save_sync(str(tmp))
-        if tmp.stat().st_size < 500:
-            raise RuntimeError("boş ses")
-        tmp.rename(out)
+        try:
+            edge_tts.Communicate(text, name, rate=rate, pitch=pitch).save_sync(str(tmp))
+            if tmp.stat().st_size < 500:
+                raise RuntimeError("boş ses")
+            tmp.replace(out)
+        finally:
+            tmp.unlink(missing_ok=True)
         return out
 
     def _chatterbox(self, text, lang, slow, out: Path) -> Path:

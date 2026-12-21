@@ -112,7 +112,7 @@ def migrate_path():
     meta_set("yol_v", 1)
 TENSES = ("simdi", "gecmis", "gelecek")
 
-VERSION = "2026-12-21 20:30"  # Ayarlar'da görünür: güncellemenin kurulduğunu doğrulamak için
+VERSION = "2026-12-21 20:45"  # Ayarlar'da görünür: güncellemenin kurulduğunu doğrulamak için
 
 DEFAULT_SETTINGS = {
     "nl_voice": os.environ.get("NL_VOICE", "edge:nl-NL-FennaNeural"),
@@ -600,6 +600,10 @@ def _speech_parts(items: list[dict], s: dict) -> list[tuple[str, str, bool]]:
     return out
 
 
+class Iptal(Exception):
+    pass
+
+
 def render(items: list[dict], name: str, gap: float, progress: dict | None = None) -> tuple[Path, list[float]]:
     """Turu tek MP3 yap. Konuşmalar paralel üretilir ve çözülür (TTS_WORKERS iş parçacığı);
     birleştirme kilit altında ama hızlı. progress verilirse {"hazir", "toplam"} güncellenir."""
@@ -613,14 +617,37 @@ def render(items: list[dict], name: str, gap: float, progress: dict | None = Non
         progress.update(hazir=0, toplam=len(parts))
     fallbacks_before = tts.fallbacks
 
+    plock = threading.Lock()
+
     def job(k):
+        if progress is not None and progress.get("iptal"):
+            return k, None  # başka derse geçildi: bu hazırlık boşuna, sırayı meşgul etme
         text, v, slow = k
-        b = pcm(tts.speak(text, v, slow))
+        b = None
+        for attempt in range(2):
+            try:
+                path = tts.speak(text, v, slow)
+                b = pcm(path)
+                if b:
+                    break
+                path.unlink(missing_ok=True)  # bozuk ya da boş önbellek dosyası: sil, yeniden üret
+            except Exception as e:
+                log.warning("konuşma üretilemedi (%s): %s", e, text[:50])
+                try:
+                    tts.cache_path(text, v, slow).unlink(missing_ok=True)
+                except Exception:
+                    pass
+        if not b:
+            tts.fallbacks += 1  # tur saklanmasın; bu parça yerine kısa sessizlik
+            b = b"\0\0" * int(SR * 0.5)
         if progress is not None:
-            progress["hazir"] += 1
+            with plock:
+                progress["hazir"] += 1
         return k, b
 
     audio = dict(_tts_pool.map(job, parts))
+    if progress is not None and progress.get("iptal"):
+        raise Iptal("başka derse geçildi")
     with _round_lock:
         if out.exists() and meta.exists():
             return out, json.loads(meta.read_text())
@@ -664,7 +691,8 @@ _jobs: dict[str, dict] = {}
 _jobs_lock = threading.Lock()
 
 
-def render_api(items: list[dict], name: str, gap: float, wait: float = 8.0) -> dict:
+def render_api(items: list[dict], name: str, gap: float, wait: float = 8.0, grup: str = "") -> dict:
+    """grup: aynı ders / haber / kitap parçası. Başka bir gruba geçilince eski hazırlıklar iptal edilir."""
     items = expand_items(items)
     s = settings()
     out, meta = _round_paths(items, name, gap, s)
@@ -672,13 +700,20 @@ def render_api(items: list[dict], name: str, gap: float, wait: float = 8.0) -> d
         return {"url": f"api/round_audio/{out.name}", "starts": json.loads(meta.read_text())}
     key = out.name
     with _jobs_lock:
+        for k, j in list(_jobs.items()):
+            if grup and j.get("grup") != grup and not j["bitti"].is_set():
+                j["iptal"] = True
+            if j["bitti"].is_set() and (j.get("iptal") or j.get("hata")):
+                _jobs.pop(k, None)
         job = _jobs.get(key)
-        if job is None or job.get("hata"):
-            job = _jobs[key] = {"hazir": 0, "toplam": 0, "bitti": threading.Event()}
+        if job is None or job.get("hata") or job.get("iptal"):
+            job = _jobs[key] = {"hazir": 0, "toplam": 0, "bitti": threading.Event(), "grup": grup}
 
             def run(job=job):
                 try:
                     job["sonuc"] = render(items, name, gap, job)
+                except Iptal:
+                    pass
                 except Exception as e:
                     log.exception("tur hazırlanamadı")
                     job["hata"] = str(e)
@@ -752,7 +787,7 @@ def api_round(lesson: int, round: int, gap: float = 1.0):
         raise HTTPException(400, "geçersiz")
     if meta_get("gap", 1.0) != gap:
         meta_set("gap", gap)
-    return render_api(playlist(lesson, round), f"{lesson}-{round}", gap)
+    return render_api(playlist(lesson, round), f"{lesson}-{round}", gap, grup=f"les-{lesson}")
 
 
 _cov_cache: dict = {}
@@ -781,7 +816,7 @@ def api_aciklama(lesson: int, gap: float = 1.0):
         raise HTTPException(404, "bu bölümde açıklama yok")
     les = LESSONS[lesson - 1]
     items = [{"id": "intro", "parts": [tr(f"Ders {ders_no(lesson)} açıklaması."), pause(800)]}] + explanation_items(les)
-    return render_api(items, f"aciklama-{lesson}", min(max(gap, 0.5), 3))
+    return render_api(items, f"aciklama-{lesson}", min(max(gap, 0.5), 3), grup=f"les-{lesson}")
 
 
 @app.get("/api/news")
@@ -802,7 +837,7 @@ def api_news_round(id: str, round: int, gap: float = 1.0):
         items = news_playlist(id, round)
     except FileNotFoundError:
         raise HTTPException(404, "haber yok")
-    return render_api(items, f"news-{Path(id).name}-{round}", gap)
+    return render_api(items, f"news-{Path(id).name}-{round}", gap, grup=f"news-{id}")
 
 
 class NewsState(BaseModel):
@@ -863,7 +898,7 @@ def api_book_round(id: str, part: int, round: int, gap: float = 1.0):
         raise HTTPException(503, f"kitap hazırlanamadı: {e}")
     # sonraki parçanın çevirisini arka planda hazırla
     threading.Thread(target=lambda: _safe(library.part, id, part + 1), daemon=True).start()
-    return render_api(items, f"book-{Path(id).name}-{part}-{round}", gap)
+    return render_api(items, f"book-{Path(id).name}-{part}-{round}", gap, grup=f"book-{id}-{part}")
 
 
 def _safe(fn, *a):

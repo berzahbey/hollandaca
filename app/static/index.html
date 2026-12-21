@@ -127,10 +127,21 @@ let mode = "les", lesSt = null, newsSt = null, bookSt = null, bookList = [];  //
 // Bir tur = tek MP3 (aralar dahil). iPhone kilitliyken de kesintisiz çalar.
 // Sunucu uzun hazırlıklarda {hazirlaniyor, hazir, toplam} döner: hazır olana kadar birkaç saniyede bir sor.
 async function fetchAudio(url, onProgress, stillWanted = () => true) {
+  let fails = 0;
   for (;;) {
-    const r = await fetch(url);
-    const j = await r.json().catch(() => ({}));
-    if (!r.ok) throw new Error(j.detail || r.status);
+    let r, j;
+    try {
+      r = await fetch(url);
+      j = await r.json().catch(() => ({}));
+    } catch (e) { r = { ok: false, status: 0 }; j = { detail: e.message || "bağlantı yok" }; }
+    if (!r.ok) {
+      // Geçici hatalar (ağ, ses servisi, sunucu yeniden başlıyor): birkaç kez kendiliğinden tekrar dene
+      if (r.status === 400 || r.status === 404 || ++fails > 4 || !stillWanted()) throw new Error(j.detail || r.status);
+      if (onProgress) onProgress({ hazir: "…", toplam: "", tekrar: fails });
+      await new Promise((res) => setTimeout(res, 2000 * fails));
+      continue;
+    }
+    fails = 0;
     if (!j.hazirlaniyor) return j;
     if (!stillWanted()) throw new Error("vazgeçildi");
     if (onProgress) onProgress(j);
@@ -225,7 +236,8 @@ async function start() {
         .finally(() => setTimeout(() => (unlocking = false), 50));
       show("Ses hazırlanıyor… (ilk seferde biraz sürebilir)");
       load(await getRound(st.lesson, st.round, (p) =>
-        show(`Ses hazırlanıyor: ${p.hazir} / ${p.toplam || "?"} (ilk seferde biraz sürer)`)), st.index);
+        show(p.tekrar ? `Ses hazırlanıyor… (bağlantı sorunu, tekrar deneniyor ${p.tekrar}/4)`
+                      : `Ses hazırlanıyor: ${p.hazir} / ${p.toplam || "?"} (ilk seferde biraz sürer)`)), st.index);
     }
     try { await audio.play(); }
     catch (e) {  // başka bir yükleme oynatmayı kestiyse bir kez daha dene

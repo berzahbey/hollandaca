@@ -25295,11 +25295,13 @@
    },
    {
     "nl": "de buschauffeur",
-    "tr": "otobüs şoförü"
+    "tr": "otobüs şoförü",
+    "hayal": "Büyük bir direksiyon, kapıların tıslaması, binen yolcular."
    },
    {
     "nl": "de piloot",
-    "tr": "pilot"
+    "tr": "pilot",
+    "hayal": "Kokpitte düğmeler, ışıklar. Bulutların üstünde uçuyorsun."
    },
    {
     "nl": "de kapitein",
@@ -25315,7 +25317,8 @@
    },
    {
     "nl": "de dierenarts",
-    "tr": "veteriner"
+    "tr": "veteriner",
+    "hayal": "Masada titreyen bir köpek. Biri onu sakince okşuyor."
    },
    {
     "nl": "de kunstenaar",
@@ -25702,7 +25705,111 @@
    {
     "nl": "Wat doe je voor werk?"
    }
-  ]
+  ],
+  "kaliplar": [
+   {
+    "nl": "Wat wil jij later worden?",
+    "tr": "Sen büyüyünce ne olmak istiyorsun?"
+   },
+   {
+    "nl": "Word dierenarts! Je houdt van dieren.",
+    "tr": "Veteriner ol! Hayvanları seviyorsun."
+   },
+   {
+    "nl": "Zullen we de piloot vragen?",
+    "tr": "Pilota soralım mı?"
+   },
+   {
+    "nl": "Ik hoop dat ze advocaat wordt.",
+    "tr": "Umarım avukat olur."
+   },
+   {
+    "nl": "Niet zeggen dat het een saai beroep is!",
+    "tr": "Bunun sıkıcı bir meslek olduğunu söyleme!"
+   },
+   {
+    "nl": "Nee, een architect bouwt geen huizen. Hij tekent ze.",
+    "tr": "Hayır, mimar ev yapmaz. Onları çizer."
+   },
+   {
+    "nl": "Ik wilde vroeger soldaat worden, maar ik werd ingenieur.",
+    "tr": "Eskiden asker olmak isterdim, ama mühendis oldum."
+   },
+   {
+    "nl": "Ik heb de baan gekregen!",
+    "tr": "İşi aldım!"
+   }
+  ],
+  "sahne": {
+   "giris": "Can'ın okulunda meslek günü. Her çocuk büyüyünce ne olmak istediğini anlatacak. Akşam yemeğinde prova yapılıyor.",
+   "satirlar": [
+    {
+     "rol": "mama",
+     "nl": "Can, wat wil jij later worden?",
+     "tr": "Can, sen büyüyünce ne olmak istiyorsun?"
+    },
+    {
+     "rol": "can",
+     "nl": "Piloot. Net als de nieuwe buurman.",
+     "tr": "Pilot. Tıpkı yeni komşu gibi."
+    },
+    {
+     "rol": "papa",
+     "nl": "Goed beroep. Je ziet de hele wereld.",
+     "tr": "İyi meslek. Bütün dünyayı görürsün."
+    },
+    {
+     "rol": "can",
+     "nl": "En dierenarts. Voor Max.",
+     "tr": "Ve veteriner. Max için."
+    },
+    {
+     "rol": "deniz",
+     "nl": "Je kunt niet allebei worden.",
+     "tr": "İkisi birden olamazsın."
+    },
+    {
+     "rol": "can",
+     "nl": "Jawel. Dan word ik piloot voor dieren.",
+     "tr": "Olurum. O zaman hayvanlar için pilot olurum."
+    },
+    {
+     "rol": "mama",
+     "nl": "En jij, Deniz?",
+     "tr": "Ya sen Deniz?"
+    },
+    {
+     "rol": "deniz",
+     "nl": "Advocaat. Want ik win altijd als ik ruzie maak.",
+     "tr": "Avukat. Çünkü kavga edince hep ben kazanıyorum."
+    },
+    {
+     "rol": "papa",
+     "nl": "Dat klopt helaas.",
+     "tr": "Maalesef doğru."
+    },
+    {
+     "rol": "can",
+     "nl": "Papa, wat wilde jij vroeger worden?",
+     "tr": "Baba, sen eskiden ne olmak istiyordun?"
+    },
+    {
+     "rol": "papa",
+     "nl": "Buschauffeur. Ik vond die grote bus prachtig.",
+     "tr": "Otobüs şoförü. O büyük otobüse bayılırdım."
+    },
+    {
+     "rol": "can",
+     "nl": "En wat ben je geworden?",
+     "tr": "Peki ne oldun?"
+    },
+    {
+     "rol": "papa",
+     "nl": "Ingenieur. Nu ga ik elke dag met de bus. Maar achterin.",
+     "tr": "Mühendis. Şimdi her gün otobüsle gidiyorum. Ama arkada."
+    }
+   ]
+  }
  },
  {
   "bolum": 51,
@@ -25746,7 +25853,8 @@
    },
    {
     "nl": "de lade",
-    "tr": "çekmece"
+    "tr": "çekmece",
+    "hayal": "Bir çekmeceyi çekiyorsun. İçinde kalemler, piller, eski anahtarlar."
    },
    {
     "nl": "het laken",
@@ -25754,15 +25862,18 @@
    },
    {
     "nl": "de gloeilamp",
-    "tr": "ampul"
+    "tr": "ampul",
+    "hayal": "Tavanda bir ampul titriyor. Tık. Söndü."
    },
    {
     "nl": "de stofzuiger",
-    "tr": "elektrik süpürgesi"
+    "tr": "elektrik süpürgesi",
+    "hayal": "Vrrrrr. Halının üstünde gürültüyle giden bir makine."
    },
    {
     "nl": "de bezem",
-    "tr": "süpürge"
+    "tr": "süpürge",
+    "hayal": "Uzun saplı süpürge. Yere sürtünen sert kıllar."
    },
    {
     "nl": "het afval",
@@ -26108,7 +26219,126 @@
    {
     "nl": "Het kamertje."
    }
-  ]
+  ],
+  "kaliplar": [
+   {
+    "nl": "Waar is de bezem?",
+    "tr": "Süpürge nerede?"
+   },
+   {
+    "nl": "Pak de stofzuiger!",
+    "tr": "Elektrik süpürgesini al!"
+   },
+   {
+    "nl": "Zullen we het tapijt wegdoen?",
+    "tr": "Halıyı kaldıralım mı?"
+   },
+   {
+    "nl": "Ik denk dat hij onder het bureau zit.",
+    "tr": "Bence masanın altında."
+   },
+   {
+    "nl": "Niet op het bed springen!",
+    "tr": "Yatağın üstünde zıplama!"
+   },
+   {
+    "nl": "Nee, niet in de badkamer, in de slaapkamer.",
+    "tr": "Hayır, banyoda değil, yatak odasında."
+   },
+   {
+    "nl": "De gloeilamp is kapot gegaan.",
+    "tr": "Ampul patladı."
+   },
+   {
+    "nl": "Hij is weg! Het huis is weer veilig.",
+    "tr": "Gitti! Ev yine güvenli."
+   }
+  ],
+  "sahne": {
+   "giris": "Gece yarısı. Elif mutfakta bir ses duyuyor. Bir fare! Bütün aile ayakta.",
+   "satirlar": [
+    {
+     "rol": "mama",
+     "nl": "Murat! Er is een muis in de keuken!",
+     "tr": "Murat! Mutfakta fare var!"
+    },
+    {
+     "rol": "papa",
+     "nl": "Een muis? Waar?",
+     "tr": "Fare mi? Nerede?"
+    },
+    {
+     "rol": "mama",
+     "nl": "Hij liep onder het bureau. Nu zit hij achter de prullenbak.",
+     "tr": "Masanın altından koştu. Şimdi çöp kutusunun arkasında."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Murat bir süpürge kapıyor. Elif bir sandalyenin üstüne çıkmış."
+    },
+    {
+     "rol": "papa",
+     "nl": "Ik pak hem met de bezem.",
+     "tr": "Onu süpürgeyle yakalarım."
+    },
+    {
+     "rol": "deniz",
+     "nl": "Papa, niet slaan! Hij is klein!",
+     "tr": "Baba, vurma! O küçük!"
+    },
+    {
+     "rol": "papa",
+     "nl": "Ik sla niet. Ik... duw hem naar buiten.",
+     "tr": "Vurmuyorum. Onu... dışarı itiyorum."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Fare halının üstünden yatak odasına kaçıyor. Murat peşinden koşuyor. Ampul patlıyor. Karanlık."
+    },
+    {
+     "rol": "can",
+     "nl": "Ik zie niks!",
+     "tr": "Hiçbir şey görmüyorum!"
+    },
+    {
+     "rol": "papa",
+     "nl": "Waar is de zaklamp? In de lade?",
+     "tr": "El feneri nerede? Çekmecede mi?"
+    },
+    {
+     "rol": "mama",
+     "nl": "In de lade liggen alleen jouw oude sleutels. Twintig stuks.",
+     "tr": "Çekmecede sadece senin eski anahtarların var. Yirmi tane."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Biri kapıyı çalıyor. Henk, pijamasıyla. Yanında Max."
+    },
+    {
+     "rol": "henk",
+     "nl": "Ik hoorde lawaai. Is er iets?",
+     "tr": "Gürültü duydum. Bir şey mi var?"
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Max içeri dalıyor, yatak odasına koşuyor. Bir saniye sonra fare kapıdan dışarı, bahçe çitinin altından gidiyor."
+    },
+    {
+     "rol": "deniz",
+     "nl": "Hij is weg! Max is de held!",
+     "tr": "Gitti! Kahraman Max!"
+    },
+    {
+     "rol": "papa",
+     "nl": "Ik had hem bijna.",
+     "tr": "Neredeyse yakalıyordum."
+    }
+   ]
+  }
  },
  {
   "bolum": 52,
@@ -26124,7 +26354,8 @@
    },
    {
     "nl": "het hart",
-    "tr": "kalp"
+    "tr": "kalp",
+    "hayal": "Koştuktan sonra göğsünde hızlı bir küt küt."
    },
    {
     "nl": "het bloed",
@@ -26144,7 +26375,8 @@
    },
    {
     "nl": "de schouder",
-    "tr": "omuz"
+    "tr": "omuz",
+    "hayal": "Ağır bir çantayı omzuna asıyorsun. Bir tarafın çekiliyor."
    },
    {
     "nl": "de borst",
@@ -26156,11 +26388,13 @@
    },
    {
     "nl": "de knie",
-    "tr": "diz"
+    "tr": "diz",
+    "hayal": "Merdiven çıkarken dizinde küçük bir sızı."
    },
    {
     "nl": "de teen",
-    "tr": "ayak parmağı"
+    "tr": "ayak parmağı",
+    "hayal": "Masanın ayağına çarpıyorsun. Küçük parmağın! Ah!"
    },
    {
     "nl": "de duim",
@@ -26560,7 +26794,121 @@
    {
     "nl": "Ik heb pijn in mijn schouder."
    }
-  ]
+  ],
+  "kaliplar": [
+   {
+    "nl": "Doet je schouder pijn?",
+    "tr": "Omzun ağrıyor mu?"
+   },
+   {
+    "nl": "Strek je benen!",
+    "tr": "Bacaklarını uzat!"
+   },
+   {
+    "nl": "Zullen we samen gaan trainen?",
+    "tr": "Birlikte antrenman yapalım mı?"
+   },
+   {
+    "nl": "Ik verwacht dat het morgen pijn doet.",
+    "tr": "Yarın ağrıyacağını tahmin ediyorum."
+   },
+   {
+    "nl": "Niet te zwaar tillen!",
+    "tr": "Çok ağır kaldırma!"
+   },
+   {
+    "nl": "Nee, het is niet je hart. Het is je maag.",
+    "tr": "Hayır, kalbin değil. Miden."
+   },
+   {
+    "nl": "Ik heb mijn teen gestoten.",
+    "tr": "Ayak parmağımı çarptım."
+   },
+   {
+    "nl": "Ik heb het volgehouden! Een uur lang!",
+    "tr": "Dayandım! Tam bir saat!"
+   }
+  ],
+  "sahne": {
+   "giris": "Murat spor salonuna üye oldu. İlk antrenman bugündü. Eve geliyor ve kapıdan zor giriyor.",
+   "satirlar": [
+    {
+     "rol": "mama",
+     "nl": "En? Hoe was het?",
+     "tr": "Eee? Nasıldı?"
+    },
+    {
+     "rol": "papa",
+     "nl": "Geweldig. Ik ben heel sterk.",
+     "tr": "Harika. Çok güçlüyüm."
+    },
+    {
+     "rol": "mama",
+     "nl": "Waarom loop je zo?",
+     "tr": "Neden öyle yürüyorsun?"
+    },
+    {
+     "rol": "papa",
+     "nl": "Mijn knie doet een beetje pijn. En mijn schouder. En mijn nek.",
+     "tr": "Dizim biraz ağrıyor. Ve omzum. Ve boynum."
+    },
+    {
+     "rol": "can",
+     "nl": "En je teen?",
+     "tr": "Ya ayak parmağın?"
+    },
+    {
+     "rol": "papa",
+     "nl": "Ook mijn teen. Er viel een gewicht op.",
+     "tr": "Ayak parmağım da. Üstüne bir ağırlık düştü."
+    },
+    {
+     "rol": "deniz",
+     "nl": "Papa, hoe lang heb je getraind?",
+     "tr": "Baba, ne kadar antrenman yaptın?"
+    },
+    {
+     "rol": "papa",
+     "nl": "Een uur.",
+     "tr": "Bir saat."
+    },
+    {
+     "rol": "mama",
+     "nl": "Een uur?",
+     "tr": "Bir saat mi?"
+    },
+    {
+     "rol": "papa",
+     "nl": "Tien minuten trainen. Vijftig minuten praten met de trainer.",
+     "tr": "On dakika antrenman. Elli dakika antrenörle sohbet."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Murat kanepeye oturmaya çalışıyor. Yavaş yavaş. Çok yavaş."
+    },
+    {
+     "rol": "can",
+     "nl": "Papa, doet je hart ook pijn?",
+     "tr": "Baba, kalbin de ağrıyor mu?"
+    },
+    {
+     "rol": "papa",
+     "nl": "Nee. Mijn hart is blij. Mijn lichaam niet.",
+     "tr": "Hayır. Kalbim mutlu. Vücudum değil."
+    },
+    {
+     "rol": "mama",
+     "nl": "Morgen ga je weer?",
+     "tr": "Yarın yine gidiyor musun?"
+    },
+    {
+     "rol": "papa",
+     "nl": "Morgen rust ik. Dat zei de trainer. Denk ik.",
+     "tr": "Yarın dinleniyorum. Antrenör öyle dedi. Galiba."
+    }
+   ]
+  }
  },
  {
   "bolum": 53,
@@ -26572,7 +26920,8 @@
    },
    {
     "nl": "het huwelijk",
-    "tr": "evlilik"
+    "tr": "evlilik",
+    "hayal": "Beyaz bir gelinlik, davul zurna, halay çeken akrabalar."
    },
    {
     "nl": "de nicht",
@@ -26600,11 +26949,13 @@
    },
    {
     "nl": "de generatie",
-    "tr": "nesil"
+    "tr": "nesil",
+    "hayal": "Bir sofrada dede, baba ve torun. Üç nesil yan yana."
    },
    {
     "nl": "de stamboom",
-    "tr": "soy ağacı"
+    "tr": "soy ağacı",
+    "hayal": "Büyük bir kâğıt. Ortada bir ağaç, dallarında isimler ve fotoğraflar."
    },
    {
     "nl": "het verleden",
@@ -26932,7 +27283,121 @@
    {
     "nl": "Mijn nicht komt op bezoek."
    }
-  ]
+  ],
+  "kaliplar": [
+   {
+    "nl": "Wie is jouw schoonmoeder?",
+    "tr": "Kayınvaliden kim?"
+   },
+   {
+    "nl": "Vertel eens over jullie huwelijk!",
+    "tr": "Düğününüzü biraz anlat!"
+   },
+   {
+    "nl": "Zullen we een stamboom maken?",
+    "tr": "Bir soy ağacı yapalım mı?"
+   },
+   {
+    "nl": "Ik hoop dat ik mijn kleinkinderen nog zie.",
+    "tr": "Umarım torunlarımı görürüm."
+   },
+   {
+    "nl": "Niet vergeten: opa's verjaardag!",
+    "tr": "Unutma: dedemin doğum günü!"
+   },
+   {
+    "nl": "Nee, ze is niet mijn tante. Ze is mijn nicht.",
+    "tr": "Hayır, teyzem değil. Kuzenim."
+   },
+   {
+    "nl": "Ik had zijn naam verkeerd geschreven.",
+    "tr": "Adını yanlış yazmışım."
+   },
+   {
+    "nl": "De stamboom is klaar! Vijf generaties!",
+    "tr": "Soy ağacı hazır! Beş nesil!"
+   }
+  ],
+  "sahne": {
+   "giris": "Deniz okul için soy ağacı yapıyor. Masada kocaman bir kâğıt. Murat'ın Türkiye'deki ailesi çok kalabalık.",
+   "satirlar": [
+    {
+     "rol": "deniz",
+     "nl": "Papa, hoeveel broers had jouw vader?",
+     "tr": "Baba, senin babanın kaç erkek kardeşi vardı?"
+    },
+    {
+     "rol": "papa",
+     "nl": "Zes. En vier zussen.",
+     "tr": "Altı. Ve dört kız kardeşi."
+    },
+    {
+     "rol": "deniz",
+     "nl": "Tien? Dan is mijn papier te klein.",
+     "tr": "On mu? O zaman kâğıdım çok küçük."
+    },
+    {
+     "rol": "papa",
+     "nl": "En ze hebben allemaal vijf kinderen.",
+     "tr": "Ve hepsinin beşer çocuğu var."
+    },
+    {
+     "rol": "deniz",
+     "nl": "Dus ik heb vijftig neven en nichten?",
+     "tr": "Yani elli kuzenim mi var?"
+    },
+    {
+     "rol": "papa",
+     "nl": "Ongeveer. Ik ken ze niet allemaal.",
+     "tr": "Aşağı yukarı. Hepsini tanımıyorum."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Elif geliyor ve kâğıda bakıyor."
+    },
+    {
+     "rol": "mama",
+     "nl": "Mijn kant is makkelijk. Opa, oma, één zus. Klaar.",
+     "tr": "Benim tarafım kolay. Dedem, anneannem, bir kız kardeş. Bitti."
+    },
+    {
+     "rol": "deniz",
+     "nl": "Papa, wie is jouw schoonmoeder?",
+     "tr": "Baba, senin kayınvaliden kim?"
+    },
+    {
+     "rol": "papa",
+     "nl": "Oma. De moeder van mama.",
+     "tr": "Anneannen. Annenin annesi."
+    },
+    {
+     "rol": "deniz",
+     "nl": "Dus oma is jouw schoonmoeder en mijn oma tegelijk?",
+     "tr": "Yani anneannem hem senin kayınvaliden hem de benim anneannem mi?"
+    },
+    {
+     "rol": "papa",
+     "nl": "Precies. Zo werkt het huwelijk.",
+     "tr": "Aynen. Evlilik böyle işler."
+    },
+    {
+     "rol": "deniz",
+     "nl": "Raar. Maar leuk.",
+     "tr": "Tuhaf. Ama güzel."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Bir saat sonra soy ağacı hazır. Murat'ın tarafı kâğıdın üç sayfasını kaplıyor. Elif'in tarafı yarım sayfa."
+    },
+    {
+     "rol": "deniz",
+     "nl": "Vijf generaties! En de helft heet Mehmet.",
+     "tr": "Beş nesil! Ve yarısının adı Mehmet."
+    }
+   ]
+  }
  },
  {
   "bolum": 54,
@@ -26960,7 +27425,8 @@
    },
    {
     "nl": "de haven",
-    "tr": "liman"
+    "tr": "liman",
+    "hayal": "Gemiler, vinçler, martı sesleri, tuzlu bir koku."
    },
    {
     "nl": "het vliegveld",
@@ -26984,7 +27450,8 @@
    },
    {
     "nl": "de windmolen",
-    "tr": "yel değirmeni"
+    "tr": "yel değirmeni",
+    "hayal": "Kocaman kanatlar rüzgârda yavaşça dönüyor. Gıcırtılı bir ses."
    },
    {
     "nl": "het pad",
@@ -27000,7 +27467,8 @@
    },
    {
     "nl": "het uitzicht",
-    "tr": "manzara"
+    "tr": "manzara",
+    "hayal": "Bir tepedesin. Önünde bütün şehir, ışıklar, nehir."
    },
    {
     "nl": "ergens / nergens",
@@ -27012,7 +27480,8 @@
    },
    {
     "nl": "tegenover",
-    "tr": "karşısında"
+    "tr": "karşısında",
+    "hayal": "Sokağın karşı tarafında, tam karşında bir fırın."
    },
    {
     "nl": "langs",
@@ -27335,7 +27804,111 @@
    {
     "nl": "Tegenover de bioscoop."
    }
-  ]
+  ],
+  "kaliplar": [
+   {
+    "nl": "Waar is het postkantoor?",
+    "tr": "Postane nerede?"
+   },
+   {
+    "nl": "Ga hier links en dan rechtdoor!",
+    "tr": "Buradan sola, sonra düz git!"
+   },
+   {
+    "nl": "Zullen we langs de haven lopen?",
+    "tr": "Liman boyunca yürüyelim mi?"
+   },
+   {
+    "nl": "Ik denk dat het ergens hier is.",
+    "tr": "Bence buralarda bir yerde."
+   },
+   {
+    "nl": "Niet over het gras lopen!",
+    "tr": "Çimlere basma!"
+   },
+   {
+    "nl": "Nee, het is niet links van de bioscoop, maar tegenover.",
+    "tr": "Hayır, sinemanın solunda değil, karşısında."
+   },
+   {
+    "nl": "We zijn verdwaald doordat ik de verkeerde route nam.",
+    "tr": "Yanlış yolu seçtiğim için kaybolduk."
+   },
+   {
+    "nl": "Gevonden! Daar is het!",
+    "tr": "Bulduk! İşte orada!"
+   }
+  ],
+  "sahne": {
+   "giris": "Cumartesi, Utrecht'in merkezi. Turist bir kadın Murat'a yol soruyor. Murat burayı çok iyi bildiğinden emin. Deniz yanında.",
+   "satirlar": [
+    {
+     "rol": "mevrouw",
+     "nl": "Pardon, meneer. Weet u waar het postkantoor is?",
+     "tr": "Afedersiniz beyefendi. Postanenin nerede olduğunu biliyor musunuz?"
+    },
+    {
+     "rol": "papa",
+     "nl": "Natuurlijk. Ik woon hier al tien jaar.",
+     "tr": "Tabii ki. On yıldır burada yaşıyorum."
+    },
+    {
+     "rol": "papa",
+     "nl": "U gaat hier links, langs het plein. Dan rechts. Het is tegenover de bioscoop.",
+     "tr": "Buradan sola gidiyorsunuz, meydanın yanından. Sonra sağa. Sinemanın karşısında."
+    },
+    {
+     "rol": "deniz",
+     "nl": "Papa, dat is niet het postkantoor. Dat is de gevangenis.",
+     "tr": "Baba, orası postane değil. Orası hapishane."
+    },
+    {
+     "rol": "papa",
+     "nl": "De oude gevangenis. Nu is het een museum.",
+     "tr": "Eski hapishane. Şimdi müze."
+    },
+    {
+     "rol": "deniz",
+     "nl": "Nee. Het is nog steeds een gevangenis.",
+     "tr": "Hayır. Hâlâ hapishane."
+    },
+    {
+     "rol": "mevrouw",
+     "nl": "Ik wil liever geen brief naar de gevangenis sturen.",
+     "tr": "Hapishaneye mektup göndermesem daha iyi."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Deniz telefonuna bakıyor."
+    },
+    {
+     "rol": "deniz",
+     "nl": "Het postkantoor is hier op de hoek. Rechts van de bakker. Twintig meter.",
+     "tr": "Postane burada, köşede. Fırının sağında. Yirmi metre."
+    },
+    {
+     "rol": "mevrouw",
+     "nl": "Dank je wel, slimme meid!",
+     "tr": "Çok teşekkürler, akıllı kız!"
+    },
+    {
+     "rol": "papa",
+     "nl": "Ik was er dichtbij.",
+     "tr": "Yakındım."
+    },
+    {
+     "rol": "deniz",
+     "nl": "Je was een kilometer verkeerd, papa.",
+     "tr": "Bir kilometre yanlıştın baba."
+    },
+    {
+     "rol": "papa",
+     "nl": "Een kilometer is dichtbij. In Turkije.",
+     "tr": "Bir kilometre yakındır. Türkiye'de."
+    }
+   ]
+  }
  },
  {
   "bolum": 55,
@@ -27367,7 +27940,8 @@
    },
    {
     "nl": "de waterkoker",
-    "tr": "su ısıtıcısı"
+    "tr": "su ısıtıcısı",
+    "hayal": "Su kaynıyor, fokurduyor, sonra tık diye kapanıyor."
    },
    {
     "nl": "de eettafel",
@@ -27383,7 +27957,8 @@
    },
    {
     "nl": "de kaasschaaf",
-    "tr": "peynir dilimleyici"
+    "tr": "peynir dilimleyici",
+    "hayal": "Peynirin üstünden kayan ince bir bıçak. Kâğıt gibi ince bir dilim."
    },
    {
     "nl": "het rietje",
@@ -27403,7 +27978,8 @@
    },
    {
     "nl": "de weegschaal",
-    "tr": "tartı"
+    "tr": "tartı",
+    "hayal": "Unu tartıya döküyorsun. İbre yavaş yavaş yükseliyor."
    },
    {
     "nl": "het pond",
@@ -27411,7 +27987,8 @@
    },
    {
     "nl": "scherp / bot",
-    "tr": "keskin / kör"
+    "tr": "keskin / kör",
+    "hayal": "Bıçak domatesi tereyağı gibi kesiyor. Öbürü ise ezip geçiyor."
    },
    {
     "nl": "en",
@@ -27734,7 +28311,126 @@
    {
     "nl": "Wil je de pan pakken?"
    }
-  ]
+  ],
+  "kaliplar": [
+   {
+    "nl": "Waar is de kaasschaaf?",
+    "tr": "Peynir rendesi nerede?"
+   },
+   {
+    "nl": "Zet de waterkoker aan!",
+    "tr": "Su ısıtıcısını aç!"
+   },
+   {
+    "nl": "Zullen we de vaatwasser uitruimen?",
+    "tr": "Bulaşık makinesini boşaltalım mı?"
+   },
+   {
+    "nl": "Ik verwacht dat de taart om zes uur klaar is.",
+    "tr": "Pastanın saat altıda hazır olmasını bekliyorum."
+   },
+   {
+    "nl": "Niet met dat scherpe mes spelen!",
+    "tr": "O keskin bıçakla oynama!"
+   },
+   {
+    "nl": "Nee, dat is geen pond, dat is een kilo.",
+    "tr": "Hayır, bu yarım kilo değil, bir kilo."
+   },
+   {
+    "nl": "Ik heb de suiker en het zout verwisseld.",
+    "tr": "Şekerle tuzu karıştırdım."
+   },
+   {
+    "nl": "Het is gelukt! Kijk wat een taart!",
+    "tr": "Oldu! Bak ne pasta!"
+   }
+  ],
+  "sahne": {
+   "giris": "Elif bugün geç gelecek. Murat ve Can sürpriz bir pasta yapmaya karar veriyor. Mutfak savaş alanına dönüyor.",
+   "satirlar": [
+    {
+     "rol": "papa",
+     "nl": "Recept: een pond bloem. Can, pak de weegschaal.",
+     "tr": "Tarif: yarım kilo un. Can, tartıyı getir."
+    },
+    {
+     "rol": "can",
+     "nl": "Wat is een pond?",
+     "tr": "Yarım kilo ne?"
+    },
+    {
+     "rol": "papa",
+     "nl": "Een halve kilo. Zo zeggen de Nederlanders.",
+     "tr": "Yarım kilo. Hollandalılar öyle diyor."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Un her yerde. Can'ın saçında, Murat'ın burnunda, yerde."
+    },
+    {
+     "rol": "can",
+     "nl": "Papa, mag ik de eieren breken?",
+     "tr": "Baba, yumurtaları ben kırabilir miyim?"
+    },
+    {
+     "rol": "papa",
+     "nl": "Ja, maar niet op de vloer.",
+     "tr": "Evet, ama yere değil."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Bir yumurta yerde. Murat iç çekiyor."
+    },
+    {
+     "rol": "papa",
+     "nl": "Nu de chocolade. Waar is een scherp mes?",
+     "tr": "Şimdi çikolata. Keskin bir bıçak nerede?"
+    },
+    {
+     "rol": "can",
+     "nl": "Gebruik de kaasschaaf! Die gebruikt Henk voor alles.",
+     "tr": "Peynir rendesini kullan! Henk her şey için onu kullanıyor."
+    },
+    {
+     "rol": "papa",
+     "nl": "Voor chocolade?",
+     "tr": "Çikolata için mi?"
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Murat deniyor. Kâğıt gibi ince çikolata dilimleri. Mükemmel."
+    },
+    {
+     "rol": "papa",
+     "nl": "Wauw. Die Nederlanders. Ze zijn slim.",
+     "tr": "Vay. Bu Hollandalılar. Akıllılar."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Saat altı. Kapı açılıyor. Elif mutfağı görüyor. Her yer un. Ama masada bir pasta."
+    },
+    {
+     "rol": "mama",
+     "nl": "Wat is hier gebeurd?",
+     "tr": "Burada ne oldu?"
+    },
+    {
+     "rol": "can",
+     "nl": "Een taart! Voor jou! Met kaasschaaf-chocolade!",
+     "tr": "Pasta! Senin için! Peynir rendesi çikolatalı!"
+    },
+    {
+     "rol": "mama",
+     "nl": "Hij is prachtig. En de keuken... die maken jullie straks schoon.",
+     "tr": "Harika. Mutfak ise... onu birazdan siz temizliyorsunuz."
+    }
+   ]
+  }
  },
  {
   "bolum": 56,
@@ -27766,7 +28462,8 @@
    },
    {
     "nl": "de kikkererwten",
-    "tr": "nohut"
+    "tr": "nohut",
+    "hayal": "Bir tencere nohut, soğan ve salça kokusu. Kaynıyor."
    },
    {
     "nl": "de erwt",
@@ -27798,7 +28495,8 @@
    },
    {
     "nl": "de reep chocolade",
-    "tr": "çikolata (tablet)"
+    "tr": "çikolata (tablet)",
+    "hayal": "Gümüş kâğıdı yırtıyorsun. Çikolatadan bir parça koparıyorsun."
    },
    {
     "nl": "de kauwgom",
@@ -27806,7 +28504,8 @@
    },
    {
     "nl": "gekruid",
-    "tr": "baharatlı"
+    "tr": "baharatlı",
+    "hayal": "Kimyon, pul biber, nane. Ağzında sıcak bir his."
    },
    {
     "nl": "heerlijk",
@@ -27818,7 +28517,8 @@
    },
    {
     "nl": "de groenteboer",
-    "tr": "manav"
+    "tr": "manav",
+    "hayal": "Sandıklarda domates, biber, maydanoz. Satıcı bağırıyor."
    },
    {
     "nl": "de visboer",
@@ -28103,7 +28803,121 @@
    {
     "nl": "Eet smakelijk!"
    }
-  ]
+  ],
+  "kaliplar": [
+   {
+    "nl": "Is het gekruid?",
+    "tr": "Baharatlı mı?"
+   },
+   {
+    "nl": "Proef eens!",
+    "tr": "Bir tat!"
+   },
+   {
+    "nl": "Zullen we naar de groenteboer gaan?",
+    "tr": "Manava gidelim mi?"
+   },
+   {
+    "nl": "Ik hoop dat Henk het lekker vindt.",
+    "tr": "Umarım Henk beğenir."
+   },
+   {
+    "nl": "Niet zoveel snoep!",
+    "tr": "Bu kadar şeker yeme!"
+   },
+   {
+    "nl": "Nee, dat zijn geen erwten, dat zijn kikkererwten.",
+    "tr": "Hayır, onlar bezelye değil, nohut."
+   },
+   {
+    "nl": "Ik heb te veel peper erin gedaan.",
+    "tr": "İçine çok fazla biber koydum."
+   },
+   {
+    "nl": "Eet smakelijk! Het is heerlijk geworden!",
+    "tr": "Afiyet olsun! Nefis oldu!"
+   }
+  ],
+  "sahne": {
+   "giris": "Murat, Henk'e ilk kez gerçek bir Türk yemeği yapacak: kıymalı nohut. Henk baharata alışık değil.",
+   "satirlar": [
+    {
+     "rol": "papa",
+     "nl": "Henk, vanavond eet je bij ons. Kikkererwten met gehakt.",
+     "tr": "Henk, bu akşam bizde yiyorsun. Kıymalı nohut."
+    },
+    {
+     "rol": "henk",
+     "nl": "Kikker wat? Met kikkers?",
+     "tr": "Kurbağa ne? Kurbağalı mı?"
+    },
+    {
+     "rol": "papa",
+     "nl": "Nee! Kikkererwten. Een soort bonen.",
+     "tr": "Hayır! Nohut. Bir çeşit fasulye."
+    },
+    {
+     "rol": "henk",
+     "nl": "O. Gelukkig.",
+     "tr": "Ah. Neyse ki."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Akşam. Masa hazır. Pilav, nohut, yoğurt, salata. Henk tabağa şüpheyle bakıyor."
+    },
+    {
+     "rol": "henk",
+     "nl": "Is het gekruid?",
+     "tr": "Baharatlı mı?"
+    },
+    {
+     "rol": "papa",
+     "nl": "Een beetje. Normaal.",
+     "tr": "Biraz. Normal."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Henk ilk kaşığı alıyor. Bir saniye sessizlik. Yüzü kızarıyor."
+    },
+    {
+     "rol": "henk",
+     "nl": "Water! Water!",
+     "tr": "Su! Su!"
+    },
+    {
+     "rol": "can",
+     "nl": "Neem yoghurt, Henk. Dat helpt.",
+     "tr": "Yoğurt al Henk. Yardımcı olur."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Henk bir kaşık yoğurt alıyor. Sonra bir kaşık nohut daha. Sonra bir tane daha."
+    },
+    {
+     "rol": "henk",
+     "nl": "Het is heet. Maar het is... heerlijk.",
+     "tr": "Acı. Ama... nefis."
+    },
+    {
+     "rol": "mama",
+     "nl": "Wil je nog wat?",
+     "tr": "Biraz daha ister misin?"
+    },
+    {
+     "rol": "henk",
+     "nl": "Ja, graag. En ook nog wat yoghurt.",
+     "tr": "Evet, lütfen. Biraz da yoğurt."
+    },
+    {
+     "rol": "papa",
+     "nl": "Welkom in Turkije, Henk.",
+     "tr": "Türkiye'ye hoş geldin Henk."
+    }
+   ]
+  }
  },
  {
   "bolum": 57,
@@ -28111,7 +28925,8 @@
   "kelimeler": [
    {
     "nl": "het warenhuis",
-    "tr": "büyük mağaza"
+    "tr": "büyük mağaza",
+    "hayal": "Kat kat bir mağaza. Yürüyen merdivenler, parfüm kokusu, müzik."
    },
    {
     "nl": "de kledingzaak",
@@ -28127,7 +28942,8 @@
    },
    {
     "nl": "de korting",
-    "tr": "indirim"
+    "tr": "indirim",
+    "hayal": "Etikette kırmızı bir yazı: yüzde elli indirim!"
    },
    {
     "nl": "waard zijn",
@@ -28167,11 +28983,13 @@
    },
    {
     "nl": "het horloge",
-    "tr": "kol saati"
+    "tr": "kol saati",
+    "hayal": "Bileğinde tik tak eden küçük bir saat."
    },
    {
     "nl": "de paraplu",
-    "tr": "şemsiye"
+    "tr": "şemsiye",
+    "hayal": "Yağmur başlıyor. Şemsiyeni açıyorsun, damlalar üstüne vuruyor."
    },
    {
     "nl": "het garantiebewijs",
@@ -28476,7 +29294,126 @@
    {
     "nl": "Mag ik dit passen?"
    }
-  ]
+  ],
+  "kaliplar": [
+   {
+    "nl": "Waar is de afdeling voor herenkleding?",
+    "tr": "Erkek giyim reyonu nerede?"
+   },
+   {
+    "nl": "Pas deze eens!",
+    "tr": "Bunu bir dene!"
+   },
+   {
+    "nl": "Zullen we eerst naar de kledingzaak gaan?",
+    "tr": "Önce giyim mağazasına gidelim mi?"
+   },
+   {
+    "nl": "Ik hoop dat er korting is.",
+    "tr": "Umarım indirim vardır."
+   },
+   {
+    "nl": "Niet weer zo'n jas!",
+    "tr": "Yine böyle bir mont olmaz!"
+   },
+   {
+    "nl": "Nee, die is het niet waard.",
+    "tr": "Hayır, o buna değmez."
+   },
+   {
+    "nl": "Ik ben het garantiebewijs kwijt.",
+    "tr": "Garanti belgesini kaybettim."
+   },
+   {
+    "nl": "Vijftig procent korting! Wat een koopje!",
+    "tr": "Yüzde elli indirim! Ne kelepir!"
+   }
+  ],
+  "sahne": {
+   "giris": "Elif, Murat'ı büyük bir mağazaya götürüyor. Hedef: o çirkin mont yerine yeni bir mont. Murat'ın başka planları var.",
+   "satirlar": [
+    {
+     "rol": "mama",
+     "nl": "We gaan naar de afdeling voor herenkleding. Je krijgt een nieuwe jas.",
+     "tr": "Erkek giyim reyonuna gidiyoruz. Yeni bir mont alıyorsun."
+    },
+    {
+     "rol": "papa",
+     "nl": "Ik heb al een jas. Een originele.",
+     "tr": "Benim montum var zaten. Orijinal."
+    },
+    {
+     "rol": "mama",
+     "nl": "Die is twintig jaar oud.",
+     "tr": "O yirmi yaşında."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Reyonda. Elif şık, lacivert bir mont gösteriyor."
+    },
+    {
+     "rol": "mama",
+     "nl": "Pas deze eens. Van wol. Een goed merk.",
+     "tr": "Bunu bir dene. Yün. İyi marka."
+    },
+    {
+     "rol": "papa",
+     "nl": "Hij is mooi. Maar honderdvijftig euro? Die is het niet waard.",
+     "tr": "Güzel. Ama yüz elli avro mu? Buna değmez."
+    },
+    {
+     "rol": "mama",
+     "nl": "Er is vijftig procent korting.",
+     "tr": "Yüzde elli indirim var."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Murat başka bir rafa bakıyor. Kahverengi, ekoseli, dirsekleri yamalı bir mont. Elif'in yüzü donuyor."
+    },
+    {
+     "rol": "papa",
+     "nl": "Kijk! Deze lijkt op mijn oude jas!",
+     "tr": "Bak! Bu eski montuma benziyor!"
+    },
+    {
+     "rol": "mama",
+     "nl": "Murat. Nee.",
+     "tr": "Murat. Hayır."
+    },
+    {
+     "rol": "papa",
+     "nl": "Hij is ook in de uitverkoop.",
+     "tr": "Bu da indirimde."
+    },
+    {
+     "rol": "mama",
+     "nl": "Natuurlijk. Niemand wil hem.",
+     "tr": "Tabii ki. Kimse istemiyor."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Sonunda kasada. Murat lacivert montu giymiş. Aynaya bakıyor ve gülümsüyor."
+    },
+    {
+     "rol": "papa",
+     "nl": "Oké. Hij staat me goed.",
+     "tr": "Tamam. Bana yakışıyor."
+    },
+    {
+     "rol": "mama",
+     "nl": "Heel goed. En de oude gaat naar de kringloop.",
+     "tr": "Çok iyi. Eskisi de ikinci el dükkânına gidiyor."
+    },
+    {
+     "rol": "papa",
+     "nl": "Dan koop ik hem daar terug.",
+     "tr": "O zaman onu oradan geri alırım."
+    }
+   ]
+  }
  },
  {
   "bolum": 58,
@@ -28516,7 +29453,8 @@
    },
    {
     "nl": "de goudvis",
-    "tr": "japon balığı"
+    "tr": "japon balığı",
+    "hayal": "Cam fanusta turuncu bir balık dönüp duruyor."
    },
    {
     "nl": "de vissenkom",
@@ -28524,11 +29462,13 @@
    },
    {
     "nl": "de mug",
-    "tr": "sivrisinek"
+    "tr": "sivrisinek",
+    "hayal": "Karanlıkta kulağının dibinde: vızzzz. Sonra sessizlik. Sonra yine vızzz."
    },
    {
     "nl": "het spinnenweb",
-    "tr": "örümcek ağı"
+    "tr": "örümcek ağı",
+    "hayal": "Köşede ince, parlak iplikler. Ortada bekleyen bir örümcek."
    },
    {
     "nl": "de poot",
@@ -28556,7 +29496,8 @@
    },
    {
     "nl": "de bos bloemen",
-    "tr": "çiçek buketi"
+    "tr": "çiçek buketi",
+    "hayal": "Kâğıda sarılmış rengârenk çiçekler. Kokusunu içine çekiyorsun."
    },
    {
     "nl": "de vaas",
@@ -28859,7 +29800,116 @@
    {
     "nl": "In de boom zit een kraai."
    }
-  ]
+  ],
+  "kaliplar": [
+   {
+    "nl": "Hoor je die mug?",
+    "tr": "O sivrisineği duyuyor musun?"
+   },
+   {
+    "nl": "Doe het raam dicht!",
+    "tr": "Pencereyi kapat!"
+   },
+   {
+    "nl": "Zullen we de bloemen in een vaas zetten?",
+    "tr": "Çiçekleri vazoya koyalım mı?"
+   },
+   {
+    "nl": "Ik denk dat er een spin in de hoek zit.",
+    "tr": "Bence köşede bir örümcek var."
+   },
+   {
+    "nl": "Niet het spinnenweb weghalen!",
+    "tr": "Örümcek ağını kaldırma!"
+   },
+   {
+    "nl": "Nee, een walvis is geen vis.",
+    "tr": "Hayır, balina balık değil."
+   },
+   {
+    "nl": "Ik sloeg tegen de muur in plaats van de mug.",
+    "tr": "Sivrisinek yerine duvara vurdum."
+   },
+   {
+    "nl": "Hij is weg! Eindelijk rust!",
+    "tr": "Gitti! Sonunda huzur!"
+   }
+  ],
+  "sahne": {
+   "giris": "Yaz gecesi. Pencere açık kalmış. Saat ikide yatak odasında bir ses: vızzzz. Elif uyuyor. Murat uyuyamıyor.",
+   "satirlar": [
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Vızzzz. Murat ışığı açıyor."
+    },
+    {
+     "rol": "papa",
+     "nl": "Waar ben je? Ik hoor je.",
+     "tr": "Neredesin? Seni duyuyorum."
+    },
+    {
+     "rol": "mama",
+     "nl": "Murat, doe het licht uit.",
+     "tr": "Murat, ışığı kapat."
+    },
+    {
+     "rol": "papa",
+     "nl": "Er is een mug. Ik moet hem pakken.",
+     "tr": "Sivrisinek var. Onu yakalamam lazım."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Sivrisinek duvarda. Murat terliğini alıyor. Şak! Duvarda iz kalıyor. Sivrisinek uçup gidiyor."
+    },
+    {
+     "rol": "mama",
+     "nl": "Je hebt de muur geslagen. Niet de mug.",
+     "tr": "Duvara vurdun. Sivrisineğe değil."
+    },
+    {
+     "rol": "papa",
+     "nl": "De muur had het verdiend.",
+     "tr": "Duvar bunu hak etmişti."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Vızzzz. Şimdi tavana yakın, köşede."
+    },
+    {
+     "rol": "papa",
+     "nl": "Daar! In de hoek!",
+     "tr": "Orada! Köşede!"
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Murat sandalyeye çıkıyor. Ama köşede bir örümcek ağı var. Sivrisinek ağa takılıyor. Örümcek yavaşça yaklaşıyor."
+    },
+    {
+     "rol": "papa",
+     "nl": "Elif... de spin heeft hem.",
+     "tr": "Elif... örümcek yakaladı."
+    },
+    {
+     "rol": "mama",
+     "nl": "Mooi. Dan blijft de spin.",
+     "tr": "Güzel. O zaman örümcek kalıyor."
+    },
+    {
+     "rol": "papa",
+     "nl": "Je wilde altijd dat ik de spinnenwebben weghaalde.",
+     "tr": "Hep örümcek ağlarını temizlememi isterdin."
+    },
+    {
+     "rol": "mama",
+     "nl": "Deze niet. Deze spin is nu familie. Welterusten.",
+     "tr": "Bunu değil. Bu örümcek artık aileden. İyi geceler."
+    }
+   ]
+  }
  },
  {
   "bolum": 59,
@@ -28871,7 +29921,8 @@
    },
    {
     "nl": "opeens",
-    "tr": "aniden"
+    "tr": "aniden",
+    "hayal": "Her şey sessiz. Birden kapı çarpıyor."
    },
    {
     "nl": "eindelijk",
@@ -28883,7 +29934,8 @@
    },
    {
     "nl": "het kwartier",
-    "tr": "çeyrek saat"
+    "tr": "çeyrek saat",
+    "hayal": "Saatin büyük kolu üçe kadar gidiyor. On beş dakika."
    },
    {
     "nl": "anderhalf",
@@ -28899,11 +29951,13 @@
    },
    {
     "nl": "de bedtijd",
-    "tr": "yatma vakti"
+    "tr": "yatma vakti",
+    "hayal": "Saat sekiz. Pijamalar, diş fırçası, masal kitabı."
    },
    {
     "nl": "de nachtmerrie",
-    "tr": "kâbus"
+    "tr": "kâbus",
+    "hayal": "Gece yarısı ter içinde uyanıyorsun. Kalbin hızlı çarpıyor."
    },
    {
     "nl": "de kalender",
@@ -29281,7 +30335,121 @@
    {
     "nl": "Eindelijk is het weekend."
    }
-  ]
+  ],
+  "kaliplar": [
+   {
+    "nl": "Ben je nog steeds wakker?",
+    "tr": "Hâlâ uyanık mısın?"
+   },
+   {
+    "nl": "Kom dadelijk naar bed!",
+    "tr": "Hemen yatağa gel!"
+   },
+   {
+    "nl": "Zullen we nog een kwartiertje lezen?",
+    "tr": "Bir çeyrek saat daha okuyalım mı?"
+   },
+   {
+    "nl": "Ik denk dat het een nachtmerrie was.",
+    "tr": "Bence bir kâbustu."
+   },
+   {
+    "nl": "Niet zo laat opblijven!",
+    "tr": "Bu kadar geç yatma!"
+   },
+   {
+    "nl": "Nee, er is niks. Het was een droom.",
+    "tr": "Hayır, bir şey yok. Rüyaydı."
+   },
+   {
+    "nl": "Opeens werd ik wakker.",
+    "tr": "Birden uyandım."
+   },
+   {
+    "nl": "Eindelijk slaapt hij!",
+    "tr": "Sonunda uyudu!"
+   }
+  ],
+  "sahne": {
+   "giris": "Gece saat iki. Can'ın odasından bir çığlık. Murat yarı uykulu koşuyor.",
+   "satirlar": [
+    {
+     "rol": "can",
+     "nl": "Papa! Papa!",
+     "tr": "Baba! Baba!"
+    },
+    {
+     "rol": "papa",
+     "nl": "Ik ben hier. Wat is er?",
+     "tr": "Buradayım. Ne oldu?"
+    },
+    {
+     "rol": "can",
+     "nl": "Ik had een nachtmerrie. Er was een enorm monster onder mijn bed.",
+     "tr": "Kâbus gördüm. Yatağımın altında kocaman bir canavar vardı."
+    },
+    {
+     "rol": "papa",
+     "nl": "Er is niks onder je bed. Kijk.",
+     "tr": "Yatağının altında hiçbir şey yok. Bak."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Murat yere eğiliyor. Yatağın altında: bir çorap, iki lego, bir muz kabuğu."
+    },
+    {
+     "rol": "papa",
+     "nl": "Wel een bananenschil. Hoe lang ligt die er al?",
+     "tr": "Ama bir muz kabuğu var. Ne zamandır orada?"
+    },
+    {
+     "rol": "can",
+     "nl": "Een poosje.",
+     "tr": "Bir süredir."
+    },
+    {
+     "rol": "can",
+     "nl": "Papa, ik ben nog steeds bang.",
+     "tr": "Baba, hâlâ korkuyorum."
+    },
+    {
+     "rol": "papa",
+     "nl": "Zal ik een kwartiertje blijven?",
+     "tr": "Bir çeyrek saat kalayım mı?"
+    },
+    {
+     "rol": "can",
+     "nl": "Anderhalf uur.",
+     "tr": "Bir buçuk saat."
+    },
+    {
+     "rol": "papa",
+     "nl": "Een kwartier. En dan ga je slapen.",
+     "tr": "Bir çeyrek. Sonra uyuyorsun."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Murat yatağın kenarına oturuyor. Can'ın saçını okşuyor. Bir dakika. İki dakika. Opeens: horultu."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Sabah. Elif kapıyı açıyor. Can yatakta mışıl mışıl. Murat yerde, halının üstünde uyuyor."
+    },
+    {
+     "rol": "mama",
+     "nl": "Murat? Ben je hier de hele nacht gebleven?",
+     "tr": "Murat? Bütün gece burada mı kaldın?"
+    },
+    {
+     "rol": "papa",
+     "nl": "Een kwartiertje. Dacht ik.",
+     "tr": "Bir çeyrek saat. Sanmıştım."
+    }
+   ]
+  }
  },
  {
   "bolum": 60,
@@ -29297,7 +30465,8 @@
    },
    {
     "nl": "de schuur",
-    "tr": "ambar, ahır"
+    "tr": "ambar, ahır",
+    "hayal": "Saman kokusu, karanlık bir ahır, tavandan sızan ışık."
    },
    {
     "nl": "het hok",
@@ -29321,7 +30490,8 @@
    },
    {
     "nl": "de ezel",
-    "tr": "eşek"
+    "tr": "eşek",
+    "hayal": "Bir eşek duruyor. İpi çekiyorsun. Bir adım bile atmıyor."
    },
    {
     "nl": "de stier / het kalf",
@@ -29329,7 +30499,8 @@
    },
    {
     "nl": "het biggetje",
-    "tr": "domuz yavrusu"
+    "tr": "domuz yavrusu",
+    "hayal": "Pembe, küçük bir domuz yavrusu. Çamurda koşuyor, cıyaklıyor."
    },
    {
     "nl": "de hengst / het veulen",
@@ -29341,7 +30512,8 @@
    },
    {
     "nl": "de egel",
-    "tr": "kirpi"
+    "tr": "kirpi",
+    "hayal": "Çimenlerde dikenli, küçük bir top. Burnu oynuyor."
    },
    {
     "nl": "het gras",
@@ -29662,7 +30834,126 @@
    {
     "nl": "De haan kraait om vijf uur."
    }
-  ]
+  ],
+  "kaliplar": [
+   {
+    "nl": "Mag ik het lammetje aaien?",
+    "tr": "Kuzuyu sevebilir miyim?"
+   },
+   {
+    "nl": "Trek aan het touw!",
+    "tr": "İpi çek!"
+   },
+   {
+    "nl": "Zullen we de kippen voeren?",
+    "tr": "Tavukları besleyelim mi?"
+   },
+   {
+    "nl": "Ik hoop dat de stier binnen blijft.",
+    "tr": "Umarım boğa içeride kalır."
+   },
+   {
+    "nl": "Niet over de schutting klimmen!",
+    "tr": "Çitin üstüne tırmanma!"
+   },
+   {
+    "nl": "Nee, dat is geen pony. Dat is een ezel.",
+    "tr": "Hayır, o midilli değil. O eşek."
+   },
+   {
+    "nl": "Ik ben in de modder gevallen.",
+    "tr": "Çamura düştüm."
+   },
+   {
+    "nl": "Ik heb de geit gemolken!",
+    "tr": "Keçiyi sağdım!"
+   }
+  ],
+  "sahne": {
+   "giris": "Elif'in kuzeni {Friesland} bölgesinde bir çiftlikte yaşıyor. Aile ilk kez ziyarete gidiyor. Murat köyde büyüdüğü için kendine çok güveniyor.",
+   "satirlar": [
+    {
+     "rol": "mevrouw",
+     "nl": "Welkom op de boerderij! Willen jullie helpen?",
+     "tr": "Çiftliğe hoş geldiniz! Yardım etmek ister misiniz?"
+    },
+    {
+     "rol": "papa",
+     "nl": "Natuurlijk. Ik ben opgegroeid in een dorp. Ik ken dieren.",
+     "tr": "Tabii ki. Ben köyde büyüdüm. Hayvanları bilirim."
+    },
+    {
+     "rol": "mevrouw",
+     "nl": "Mooi. Kun je de geit melken?",
+     "tr": "Güzel. Keçiyi sağabilir misin?"
+    },
+    {
+     "rol": "papa",
+     "nl": "Makkelijk.",
+     "tr": "Kolay."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Murat keçinin yanına oturuyor. Keçi ona bakıyor. Sonra tekme atıyor. Kova devriliyor."
+    },
+    {
+     "rol": "can",
+     "nl": "Papa ligt in de modder!",
+     "tr": "Babam çamura düştü!"
+    },
+    {
+     "rol": "papa",
+     "nl": "Deze geit is Nederlands. Ze begrijpt mij niet.",
+     "tr": "Bu keçi Hollandalı. Beni anlamıyor."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Deniz bir eşeği ipinden çekiyor. Eşek bir adım bile atmıyor."
+    },
+    {
+     "rol": "deniz",
+     "nl": "Hij wil niet!",
+     "tr": "İstemiyor!"
+    },
+    {
+     "rol": "mevrouw",
+     "nl": "Ezels zijn koppig. Geef hem een peer.",
+     "tr": "Eşekler inatçıdır. Ona bir armut ver."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Deniz bir armut uzatıyor. Eşek hemen yürümeye başlıyor."
+    },
+    {
+     "rol": "can",
+     "nl": "Mama, kijk! Een egel onder de schutting!",
+     "tr": "Anne, bak! Çitin altında kirpi!"
+    },
+    {
+     "rol": "mama",
+     "nl": "Niet aanraken. Hij heeft stekels.",
+     "tr": "Dokunma. Dikenleri var."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Akşam. Murat çamurlu ama mutlu. Elinde bir kova süt."
+    },
+    {
+     "rol": "papa",
+     "nl": "Ik heb de geit gemolken. Uiteindelijk.",
+     "tr": "Keçiyi sağdım. Sonunda."
+    },
+    {
+     "rol": "mevrouw",
+     "nl": "Knap! Maar de helft zit op je broek.",
+     "tr": "Aferin! Ama yarısı pantolonunda."
+    }
+   ]
+  }
  },
  {
   "bolum": 61,
@@ -29694,7 +30985,8 @@
    },
    {
     "nl": "jaloers",
-    "tr": "kıskanç"
+    "tr": "kıskanç",
+    "hayal": "Sevdiğin biri başkasına sarılıyor. İçinde küçük, acı bir sıkışma."
    },
    {
     "nl": "verlegen",
@@ -29702,11 +30994,13 @@
    },
    {
     "nl": "verrast",
-    "tr": "şaşırmış"
+    "tr": "şaşırmış",
+    "hayal": "Kapıyı açıyorsun: herkes orada, balonlar, sürpriz!"
    },
    {
     "nl": "koppig",
-    "tr": "inatçı"
+    "tr": "inatçı",
+    "hayal": "Kollarını kavuşturmuş bir çocuk: hayır, hayır, hayır."
    },
    {
     "nl": "nieuwsgierig",
@@ -29718,7 +31012,8 @@
    },
    {
     "nl": "somber / triest",
-    "tr": "kasvetli / üzücü"
+    "tr": "kasvetli / üzücü",
+    "hayal": "Gri bir gökyüzü, yağmur, pencereden dışarı bakan biri."
    },
    {
     "nl": "vervelend",
@@ -30151,7 +31446,121 @@
    {
     "nl": "Hij is verliefd op een meisje."
    }
-  ]
+  ],
+  "kaliplar": [
+   {
+    "nl": "Waarom ben je zo somber?",
+    "tr": "Neden bu kadar keyifsizsin?"
+   },
+   {
+    "nl": "Wees niet zo koppig!",
+    "tr": "Bu kadar inatçı olma!"
+   },
+   {
+    "nl": "Zullen we hem verrassen?",
+    "tr": "Ona sürpriz yapalım mı?"
+   },
+   {
+    "nl": "Ik hoop dat hij niet jaloers wordt.",
+    "tr": "Umarım kıskanmaz."
+   },
+   {
+    "nl": "Niet zo slordig!",
+    "tr": "Bu kadar dağınık olma!"
+   },
+   {
+    "nl": "Nee, hij is niet boos. Hij is verlegen.",
+    "tr": "Hayır, kızgın değil. Utangaç."
+   },
+   {
+    "nl": "Het was een domme grap.",
+    "tr": "Aptalca bir şakaydı."
+   },
+   {
+    "nl": "Wat een plezier! Iedereen lacht weer.",
+    "tr": "Ne keyif! Herkes yine gülüyor."
+   }
+  ],
+  "sahne": {
+   "giris": "Henk birkaç gündür keyifsiz. Köpeği Max yemek yemiyor, bahçede tek başına oturuyor. Murat yardım etmek istiyor.",
+   "satirlar": [
+    {
+     "rol": "papa",
+     "nl": "Henk, waarom ben je zo somber?",
+     "tr": "Henk, neden bu kadar keyifsizsin?"
+    },
+    {
+     "rol": "henk",
+     "nl": "Max is ziek, denk ik. Hij eet niet. Hij speelt niet.",
+     "tr": "Max hasta galiba. Yemiyor. Oynamıyor."
+    },
+    {
+     "rol": "papa",
+     "nl": "Sinds wanneer?",
+     "tr": "Ne zamandan beri?"
+    },
+    {
+     "rol": "henk",
+     "nl": "Sinds zaterdag. Toen kwam mijn kleindochter met haar nieuwe kitten.",
+     "tr": "Cumartesiden beri. O gün torunum yeni kedi yavrusuyla geldi."
+    },
+    {
+     "rol": "deniz",
+     "nl": "Een kitten? Waar is ze?",
+     "tr": "Kedi yavrusu mu? Nerede?"
+    },
+    {
+     "rol": "henk",
+     "nl": "Binnen. Op mijn schoot, de hele dag. Ze is heel lief.",
+     "tr": "İçeride. Bütün gün kucağımda. Çok tatlı."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Murat ve Deniz birbirine bakıyor."
+    },
+    {
+     "rol": "deniz",
+     "nl": "Henk, Max is niet ziek. Max is jaloers.",
+     "tr": "Henk, Max hasta değil. Max kıskanıyor."
+    },
+    {
+     "rol": "henk",
+     "nl": "Jaloers? Op een kitten?",
+     "tr": "Kıskanç mı? Bir kedi yavrusuna mı?"
+    },
+    {
+     "rol": "papa",
+     "nl": "Natuurlijk. Hij was tien jaar nummer één.",
+     "tr": "Tabii ki. On yıl bir numaraydı."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Henk bahçeye çıkıyor, Max'in yanına diz çöküyor ve ona uzun uzun sarılıyor."
+    },
+    {
+     "rol": "henk",
+     "nl": "Jij bent nog steeds mijn beste vriend, Max.",
+     "tr": "Sen hâlâ benim en iyi arkadaşımsın Max."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Max kuyruğunu sallıyor. Sonra mamasına koşuyor ve hepsini yiyor."
+    },
+    {
+     "rol": "henk",
+     "nl": "Ik ben verrast. Wat een slimme meid ben jij, Deniz.",
+     "tr": "Şaşırdım. Ne akıllı kızsın Deniz."
+    },
+    {
+     "rol": "deniz",
+     "nl": "Ik heb een broertje. Ik weet hoe dat voelt.",
+     "tr": "Bir erkek kardeşim var. Nasıl bir his olduğunu biliyorum."
+    }
+   ]
+  }
  },
  {
   "bolum": 62,
@@ -30986,7 +32395,8 @@
    },
    {
     "nl": "binnenkort",
-    "tr": "yakında"
+    "tr": "yakında",
+    "hayal": "Takvimde birkaç gün sonrası işaretli. Yakında."
    },
    {
     "nl": "tegenwoordig",
@@ -31002,7 +32412,8 @@
    },
    {
     "nl": "een ogenblikje",
-    "tr": "bir saniye"
+    "tr": "bir saniye",
+    "hayal": "Telefonda bekletiliyorsun. Sıkıcı bir müzik çalıyor."
    },
    {
     "nl": "nogmaals",
@@ -31038,7 +32449,8 @@
    },
    {
     "nl": "vrij / bezet",
-    "tr": "boş / dolu"
+    "tr": "boş / dolu",
+    "hayal": "Tuvalet kapısında küçük bir işaret: kırmızı. Dolu."
    },
    {
     "nl": "aanwezig / afwezig",
@@ -31395,7 +32807,121 @@
    {
     "nl": "Trouwens, heb je mijn sleutels gezien?"
    }
-  ]
+  ],
+  "kaliplar": [
+   {
+    "nl": "Alles in orde?",
+    "tr": "Her şey yolunda mı?"
+   },
+   {
+    "nl": "Een ogenblikje, alstublieft!",
+    "tr": "Bir saniye lütfen!"
+   },
+   {
+    "nl": "Zullen we binnenkort afspreken?",
+    "tr": "Yakında buluşalım mı?"
+   },
+   {
+    "nl": "Ik bel namelijk over mijn afspraak.",
+    "tr": "Aslında randevum için arıyorum."
+   },
+   {
+    "nl": "Niet ophangen!",
+    "tr": "Kapatma!"
+   },
+   {
+    "nl": "Nee, dat is verkeerd. Dinsdag is juist.",
+    "tr": "Hayır, o yanlış. Salı doğru."
+   },
+   {
+    "nl": "De lijn was steeds bezet.",
+    "tr": "Hat sürekli meşguldü."
+   },
+   {
+    "nl": "Eindelijk! Tenminste heb ik een afspraak.",
+    "tr": "Sonunda! En azından bir randevum var."
+   }
+  ],
+  "sahne": {
+   "giris": "Murat'ın ehliyetini yenilemesi gerekiyor. Belediyeyi arıyor. Hat sürekli meşgul. Sonunda biri açıyor.",
+   "satirlar": [
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Telefonda müzik. Aynı melodi. On dakikadır."
+    },
+    {
+     "rol": "papa",
+     "nl": "De lijn is steeds bezet. Al drie keer.",
+     "tr": "Hat sürekli meşgul. Üç kere oldu."
+    },
+    {
+     "rol": "mevrouw",
+     "nl": "Gemeente Utrecht, goedemiddag. Waarmee kan ik u helpen?",
+     "tr": "Utrecht Belediyesi, iyi günler. Size nasıl yardımcı olabilirim?"
+    },
+    {
+     "rol": "papa",
+     "nl": "Goedemiddag. Ik bel namelijk over mijn rijbewijs.",
+     "tr": "İyi günler. Aslında ehliyetim için arıyorum."
+    },
+    {
+     "rol": "mevrouw",
+     "nl": "Een ogenblikje, alstublieft.",
+     "tr": "Bir saniye lütfen."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Yine müzik. Murat gözlerini kapatıyor."
+    },
+    {
+     "rol": "mevrouw",
+     "nl": "Bent u er nog?",
+     "tr": "Hâlâ orada mısınız?"
+    },
+    {
+     "rol": "papa",
+     "nl": "Ja! Ik ben er nog. Nogmaals: mijn rijbewijs.",
+     "tr": "Evet! Buradayım. Tekrar ediyorum: ehliyetim."
+    },
+    {
+     "rol": "mevrouw",
+     "nl": "Dinsdag om tien uur is er nog een plek vrij.",
+     "tr": "Salı saat onda bir yer boş."
+    },
+    {
+     "rol": "papa",
+     "nl": "Dinsdag is goed. Trouwens, kan ik ook een nieuw paspoort aanvragen?",
+     "tr": "Salı iyi. Bu arada, yeni bir pasaport da başvurabilir miyim?"
+    },
+    {
+     "rol": "mevrouw",
+     "nl": "Daarvoor moet u apart bellen.",
+     "tr": "Onun için ayrıca aramanız gerekiyor."
+    },
+    {
+     "rol": "papa",
+     "nl": "Apart? Maar ik heb u nu toch?",
+     "tr": "Ayrıca mı? Ama şu an sizinle konuşuyorum ya?"
+    },
+    {
+     "rol": "mevrouw",
+     "nl": "Ik doe alleen rijbewijzen. Ik verbind u door.",
+     "tr": "Ben sadece ehliyete bakıyorum. Sizi aktarıyorum."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Müzik. Aynı melodi."
+    },
+    {
+     "rol": "papa",
+     "nl": "Tenminste ken ik nu het liedje uit mijn hoofd.",
+     "tr": "En azından artık şarkıyı ezbere biliyorum."
+    }
+   ]
+  }
  },
  {
   "bolum": 65,
@@ -31411,7 +32937,8 @@
    },
    {
     "nl": "het enkelvoud / het meervoud",
-    "tr": "tekil / çoğul"
+    "tr": "tekil / çoğul",
+    "hayal": "Bir elma. Sonra masada bir sürü elma."
    },
    {
     "nl": "de betekenis",
@@ -31419,7 +32946,8 @@
    },
    {
     "nl": "de volgorde",
-    "tr": "sıra"
+    "tr": "sıra",
+    "hayal": "Kartları yan yana diziyorsun: bir, iki, üç. Doğru sırayla."
    },
    {
     "nl": "cursief",
@@ -31451,7 +32979,8 @@
    },
    {
     "nl": "het woordenboek",
-    "tr": "sözlük"
+    "tr": "sözlük",
+    "hayal": "Kalın bir kitap. Sayfaları çeviriyorsun, parmağın kelimeleri arıyor."
    },
    {
     "nl": "de lezer",
@@ -31841,7 +33370,126 @@
    {
     "nl": "Wat betekent dit woord?"
    }
-  ]
+  ],
+  "kaliplar": [
+   {
+    "nl": "Wat is de betekenis van dit woord?",
+    "tr": "Bu kelimenin anlamı ne?"
+   },
+   {
+    "nl": "Zoek het op in het woordenboek!",
+    "tr": "Sözlükte bak!"
+   },
+   {
+    "nl": "Zullen we samen oefenen?",
+    "tr": "Birlikte çalışalım mı?"
+   },
+   {
+    "nl": "Ik hoop dat ik slaag.",
+    "tr": "Umarım geçerim."
+   },
+   {
+    "nl": "Niet in het boek schrijven!",
+    "tr": "Kitaba yazma!"
+   },
+   {
+    "nl": "Nee, dat is het meervoud. Het enkelvoud is huis.",
+    "tr": "Hayır, o çoğul. Tekili huis."
+   },
+   {
+    "nl": "Ik had de volgorde verkeerd.",
+    "tr": "Sırayı yanlış yapmışım."
+   },
+   {
+    "nl": "Alles goed! Tien op tien!",
+    "tr": "Hepsi doğru! On üzerinden on!"
+   }
+  ],
+  "sahne": {
+   "giris": "Murat'ın Hollandaca kursunda sınav yaklaşıyor. Akşam Deniz öğretmen oluyor. Babasına ödev yaptırıyor.",
+   "satirlar": [
+    {
+     "rol": "deniz",
+     "nl": "Oké, papa. Wat is het meervoud van kind?",
+     "tr": "Tamam baba. {kind} kelimesinin çoğulu ne?"
+    },
+    {
+     "rol": "papa",
+     "nl": "Kinds.",
+     "tr": "{Kinds}."
+    },
+    {
+     "rol": "deniz",
+     "nl": "Nee. Kinderen.",
+     "tr": "Hayır. {Kinderen}."
+    },
+    {
+     "rol": "papa",
+     "nl": "Waarom? Dat is niet logisch.",
+     "tr": "Neden? Bu mantıklı değil."
+    },
+    {
+     "rol": "deniz",
+     "nl": "Nederlands is niet logisch. Volgende. Zet de woorden in de goede volgorde: gisteren, ik, naar de winkel, ging.",
+     "tr": "Hollandaca mantıklı değil. Sıradaki. Kelimeleri doğru sıraya koy: dün, ben, mağazaya, gittim."
+    },
+    {
+     "rol": "papa",
+     "nl": "Gisteren ik ging naar de winkel.",
+     "tr": "Dün ben gittim mağazaya."
+    },
+    {
+     "rol": "deniz",
+     "nl": "Fout. Gisteren ging ik. Het werkwoord komt op plek twee.",
+     "tr": "Yanlış. {Gisteren ging ik}. Fiil ikinci sıraya gelir."
+    },
+    {
+     "rol": "papa",
+     "nl": "Gisteren ging ik naar de winkel.",
+     "tr": "Dün mağazaya gittim."
+    },
+    {
+     "rol": "deniz",
+     "nl": "Goed zo! Laatste vraag. De of het: meisje?",
+     "tr": "Aferin! Son soru. {de} mi {het} mi: {meisje}?"
+    },
+    {
+     "rol": "papa",
+     "nl": "De meisje. Want het is een vrouw.",
+     "tr": "{De meisje}. Çünkü o bir kız."
+    },
+    {
+     "rol": "deniz",
+     "nl": "Het meisje. Alle woorden met je zijn het.",
+     "tr": "{Het meisje}. Sonu {je} olan bütün kelimeler {het} alır."
+    },
+    {
+     "rol": "papa",
+     "nl": "Ook als het een meisje is?",
+     "tr": "Kız olsa bile mi?"
+    },
+    {
+     "rol": "deniz",
+     "nl": "Ook dan.",
+     "tr": "O zaman bile."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Murat sözlüğü kapatıyor ve derin bir nefes alıyor."
+    },
+    {
+     "rol": "papa",
+     "nl": "Jij wordt later juf.",
+     "tr": "Sen büyüyünce öğretmen olacaksın."
+    },
+    {
+     "rol": "deniz",
+     "nl": "Nee, advocaat. Maar voor jou maak ik een uitzondering.",
+     "tr": "Hayır, avukat. Ama senin için bir istisna yapıyorum."
+    }
+   ]
+  }
  },
  {
   "bolum": 66,
@@ -31861,7 +33509,8 @@
    },
    {
     "nl": "de rechthoek",
-    "tr": "dikdörtgen"
+    "tr": "dikdörtgen",
+    "hayal": "Uzun bir masa üstü. Dört köşe, iki uzun kenar."
    },
    {
     "nl": "rond / hoekig",
@@ -31869,11 +33518,13 @@
    },
    {
     "nl": "horizontaal / verticaal",
-    "tr": "yatay / dikey"
+    "tr": "yatay / dikey",
+    "hayal": "Bir raf yatay duruyor. Kapı ise dikey."
    },
    {
     "nl": "piepklein / enorm",
-    "tr": "minicik / devasa"
+    "tr": "minicik / devasa",
+    "hayal": "Avucunda minicik bir vida. Yanında kocaman bir dolap kutusu."
    },
    {
     "nl": "breed / wijd",
@@ -31913,7 +33564,8 @@
    },
    {
     "nl": "het zilver / het ijzer",
-    "tr": "gümüş / demir"
+    "tr": "gümüş / demir",
+    "hayal": "Soğuk, ağır, gri bir metal çubuk. Yanında parlayan gümüş bir kaşık."
    },
    {
     "nl": "het beton / het plastic",
@@ -32236,7 +33888,126 @@
    {
     "nl": "De stoel is van hout."
    }
-  ]
+  ],
+  "kaliplar": [
+   {
+    "nl": "Welke vorm heeft het?",
+    "tr": "Ne şekli var?"
+   },
+   {
+    "nl": "Houd hem verticaal!",
+    "tr": "Onu dik tut!"
+   },
+   {
+    "nl": "Zullen we eerst de handleiding lezen?",
+    "tr": "Önce kılavuzu okuyalım mı?"
+   },
+   {
+    "nl": "Ik denk dat dit stuk hier hoort.",
+    "tr": "Bence bu parça buraya ait."
+   },
+   {
+    "nl": "Niet zo hard draaien!",
+    "tr": "Bu kadar sert çevirme!"
+   },
+   {
+    "nl": "Nee, het moet horizontaal, niet verticaal.",
+    "tr": "Hayır, yatay olmalı, dikey değil."
+   },
+   {
+    "nl": "Ik heb de plank omgekeerd vastgezet.",
+    "tr": "Rafı ters taktım."
+   },
+   {
+    "nl": "Klaar! En er is maar één schroefje over!",
+    "tr": "Bitti! Ve sadece bir vida arttı!"
+   }
+  ],
+  "sahne": {
+   "giris": "Murat yeni bir kitaplık almış. Kutuda yüz parça, bir torba vida ve resimli bir kılavuz. Murat kılavuzu okumuyor.",
+   "satirlar": [
+    {
+     "rol": "mama",
+     "nl": "Lees eerst de handleiding.",
+     "tr": "Önce kılavuzu oku."
+    },
+    {
+     "rol": "papa",
+     "nl": "Niet nodig. Ik ben ingenieur.",
+     "tr": "Gerek yok. Ben mühendisim."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Bir saat sonra. Yerde tahtalar, vidalar, bir çekiç."
+    },
+    {
+     "rol": "papa",
+     "nl": "Deze rechthoek hoort hier. Verticaal.",
+     "tr": "Bu dikdörtgen buraya ait. Dikey."
+    },
+    {
+     "rol": "deniz",
+     "nl": "Papa, op het plaatje is hij horizontaal.",
+     "tr": "Baba, resimde yatay."
+    },
+    {
+     "rol": "papa",
+     "nl": "Het plaatje is fout.",
+     "tr": "Resim yanlış."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Bir saat daha. Kitaplık ayakta. Ama biraz eğri. Ve bütün raflar ters."
+    },
+    {
+     "rol": "can",
+     "nl": "Waarom zijn de gaatjes aan de voorkant?",
+     "tr": "Delikler neden önde?"
+    },
+    {
+     "rol": "papa",
+     "nl": "Dat is... modern. Een nieuw design.",
+     "tr": "O... modern. Yeni bir tasarım."
+    },
+    {
+     "rol": "mama",
+     "nl": "Murat, je hebt alles omgekeerd vastgezet.",
+     "tr": "Murat, her şeyi ters taktın."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Murat kılavuzu yerden alıyor. İlk kez açıyor. Uzun süre bakıyor."
+    },
+    {
+     "rol": "papa",
+     "nl": "Hm. Eerst stap één.",
+     "tr": "Hmm. Önce birinci adım."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Akşam. Kitaplık dimdik, düzgün, güzel. Murat elinde minicik bir vida tutuyor."
+    },
+    {
+     "rol": "papa",
+     "nl": "Klaar. Er is maar één schroefje over.",
+     "tr": "Bitti. Sadece bir vida arttı."
+    },
+    {
+     "rol": "mama",
+     "nl": "Waar hoort dat?",
+     "tr": "O nereye ait?"
+    },
+    {
+     "rol": "papa",
+     "nl": "Geen idee. Dat is een reserveonderdeel.",
+     "tr": "Hiçbir fikrim yok. O yedek parça."
+    }
+   ]
+  }
  },
  {
   "bolum": 67,
@@ -34694,7 +36465,8 @@
    },
    {
     "nl": "de vrede / de oorlog",
-    "tr": "barış / savaş"
+    "tr": "barış / savaş",
+    "hayal": "Önce bombalar ve korku. Sonra sessizlik, sokaklarda sevinen insanlar."
    },
    {
     "nl": "de oorzaak / het gevolg",
@@ -34702,7 +36474,8 @@
    },
    {
     "nl": "de begrafenis",
-    "tr": "cenaze töreni"
+    "tr": "cenaze töreni",
+    "hayal": "Siyah giysiler, çiçekler, sessizce yürüyen insanlar."
    },
    {
     "nl": "het graf",
@@ -34742,7 +36515,8 @@
    },
    {
     "nl": "de tweeling",
-    "tr": "ikizler"
+    "tr": "ikizler",
+    "hayal": "Aynı yüz, aynı gülüş. İki kardeş yan yana."
    },
    {
     "nl": "de volwassene",
@@ -35170,7 +36944,126 @@
    {
     "nl": "Mijn opa heeft de oorlog meegemaakt."
    }
-  ]
+  ],
+  "kaliplar": [
+   {
+    "nl": "Heeft opa de oorlog meegemaakt?",
+    "tr": "Dedem savaşı yaşadı mı?"
+   },
+   {
+    "nl": "Wees even stil.",
+    "tr": "Bir süre sessiz ol."
+   },
+   {
+    "nl": "Zullen we bloemen leggen?",
+    "tr": "Çiçek bırakalım mı?"
+   },
+   {
+    "nl": "Ik hoop dat er altijd vrede is.",
+    "tr": "Umarım hep barış olur."
+   },
+   {
+    "nl": "Niet lachen nu. Het is een stil moment.",
+    "tr": "Şimdi gülme. Bu sessizlik anı."
+   },
+   {
+    "nl": "Nee, het was geen vijand. Het was een vriend.",
+    "tr": "Hayır, o düşman değildi. Dosttu."
+   },
+   {
+    "nl": "Helaas is hij onlangs overleden.",
+    "tr": "Maalesef yakın zamanda vefat etti."
+   },
+   {
+    "nl": "Dankzij hem leefden ze.",
+    "tr": "Onun sayesinde yaşadılar."
+   }
+  ],
+  "sahne": {
+   "giris": "Dört Mayıs, Hollanda'da savaşta ölenleri anma günü. Akşam sekizde bütün ülke iki dakika susar. Aile dedeyle birlikte.",
+   "satirlar": [
+    {
+     "rol": "deniz",
+     "nl": "Opa, waarom is iedereen om acht uur stil?",
+     "tr": "Dede, saat sekizde neden herkes susuyor?"
+    },
+    {
+     "rol": "opa",
+     "nl": "Om de mensen te herdenken die in de oorlog zijn gestorven.",
+     "tr": "Savaşta ölen insanları anmak için."
+    },
+    {
+     "rol": "deniz",
+     "nl": "Heb jij de oorlog meegemaakt?",
+     "tr": "Sen savaşı yaşadın mı?"
+    },
+    {
+     "rol": "opa",
+     "nl": "Nee, ik ben na de oorlog geboren. Maar mijn vader wel.",
+     "tr": "Hayır, ben savaştan sonra doğdum. Ama babam yaşadı."
+    },
+    {
+     "rol": "can",
+     "nl": "Was hij een soldaat?",
+     "tr": "Asker miydi?"
+    },
+    {
+     "rol": "opa",
+     "nl": "Nee. Hij was boer. Maar hij verstopte een tweeling in zijn schuur. Twee jongens.",
+     "tr": "Hayır. Çiftçiydi. Ama ahırında ikiz saklamıştı. İki oğlan."
+    },
+    {
+     "rol": "deniz",
+     "nl": "Waarom?",
+     "tr": "Neden?"
+    },
+    {
+     "rol": "opa",
+     "nl": "Omdat ze in gevaar waren. Hij was niet hun vader. Maar hij hielp.",
+     "tr": "Çünkü tehlikedeydiler. Onların babası değildi. Ama yardım etti."
+    },
+    {
+     "rol": "papa",
+     "nl": "Dat was heel moedig.",
+     "tr": "Bu çok cesurcaydı."
+    },
+    {
+     "rol": "opa",
+     "nl": "Dankzij hem leefden ze. Later werden ze zijn beste vrienden.",
+     "tr": "Onun sayesinde yaşadılar. Sonra onun en iyi arkadaşları oldular."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Saat sekiz. Televizyonda Amsterdam'daki meydan. Herkes susuyor. Can bile."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "İki dakika sonra."
+    },
+    {
+     "rol": "can",
+     "nl": "Opa, leven de jongens nog?",
+     "tr": "Dede, oğlanlar hâlâ yaşıyor mu?"
+    },
+    {
+     "rol": "opa",
+     "nl": "Eén wel. Hij is negentig. Elk jaar op vijf mei belt hij mij.",
+     "tr": "Biri yaşıyor. Doksan yaşında. Her yıl beş mayısta beni arar."
+    },
+    {
+     "rol": "deniz",
+     "nl": "Waarom op vijf mei?",
+     "tr": "Neden beş mayısta?"
+    },
+    {
+     "rol": "opa",
+     "nl": "Dan vieren we de vrede.",
+     "tr": "O gün barışı kutlarız."
+    }
+   ]
+  }
  },
  {
   "bolum": 74,
@@ -36175,7 +38068,8 @@
    },
    {
     "nl": "dames en heren",
-    "tr": "hanımlar beyler"
+    "tr": "hanımlar beyler",
+    "hayal": "Biri kadehine çatalla vuruyor. Ting ting. Herkes susuyor."
    },
    {
     "nl": "de kerel / de knul",
@@ -36195,7 +38089,8 @@
    },
    {
     "nl": "het gezin",
-    "tr": "çekirdek aile"
+    "tr": "çekirdek aile",
+    "hayal": "Bir masa etrafında anne, baba, çocuklar. Akşam yemeği."
    },
    {
     "nl": "de relatie",
@@ -36207,7 +38102,8 @@
    },
    {
     "nl": "zwanger",
-    "tr": "hamile"
+    "tr": "hamile",
+    "hayal": "Bir kadın elini karnına koyuyor ve gülümsüyor."
    },
    {
     "nl": "het respect",
@@ -36215,7 +38111,8 @@
    },
    {
     "nl": "het vertrouwen / vertrouwen",
-    "tr": "güven / güvenmek"
+    "tr": "güven / güvenmek",
+    "hayal": "Gözlerin kapalı geriye düşüyorsun. Biri seni tutacak, biliyorsun."
    },
    {
     "nl": "en",
@@ -36488,7 +38385,131 @@
    {
     "nl": "Degene die het laatst gaat, doet het licht uit."
    }
-  ]
+  ],
+  "kaliplar": [
+   {
+    "nl": "Wie is die kerel?",
+    "tr": "O adam kim?"
+   },
+   {
+    "nl": "Vertrouw me maar.",
+    "tr": "Bana güven."
+   },
+   {
+    "nl": "Zullen we het aan de anderen vertellen?",
+    "tr": "Diğerlerine söyleyelim mi?"
+   },
+   {
+    "nl": "Ik hoop dat het een meisje wordt.",
+    "tr": "Umarım kız olur."
+   },
+   {
+    "nl": "Niet aan iedereen vertellen!",
+    "tr": "Herkese söyleme!"
+   },
+   {
+    "nl": "Nee, hij is niet haar man. Hij is haar partner.",
+    "tr": "Hayır, kocası değil. Partneri."
+   },
+   {
+    "nl": "Ik had het al geraden.",
+    "tr": "Ben zaten tahmin etmiştim."
+   },
+   {
+    "nl": "Gefeliciteerd! Wat een mooi nieuws!",
+    "tr": "Tebrikler! Ne güzel haber!"
+   }
+  ],
+  "sahne": {
+   "giris": "Pazar yemeği anneannelerde. Teyze yeni sevgilisi Kees'i ilk kez getiriyor. Kees uzun boylu, sessiz ve biraz gergin.",
+   "satirlar": [
+    {
+     "rol": "tante",
+     "nl": "Mam, pap, dit is Kees. Mijn partner.",
+     "tr": "Anne, baba, bu Kees. Partnerim."
+    },
+    {
+     "rol": "oom",
+     "nl": "Goedemiddag. Aangenaam.",
+     "tr": "İyi günler. Memnun oldum."
+    },
+    {
+     "rol": "opa",
+     "nl": "Dus jij bent de kerel waar ze het steeds over heeft.",
+     "tr": "Demek sürekli bahsettiği adam sensin."
+    },
+    {
+     "rol": "oom",
+     "nl": "Ik hoop alleen goede dingen.",
+     "tr": "Umarım sadece iyi şeyler."
+    },
+    {
+     "rol": "oma",
+     "nl": "Ga zitten, jongen. Er is genoeg eten.",
+     "tr": "Otur oğlum. Yeterince yemek var."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Yemek. Herkes konuşuyor. Kees hiç konuşmuyor. Murat ona göz kırpıyor."
+    },
+    {
+     "rol": "papa",
+     "nl": "Rustig maar. Twaalf jaar geleden zat ik op die stoel.",
+     "tr": "Rahat ol. On iki yıl önce o sandalyede ben oturuyordum."
+    },
+    {
+     "rol": "oom",
+     "nl": "En? Hoe ging het?",
+     "tr": "Eee? Nasıl geçti?"
+    },
+    {
+     "rol": "papa",
+     "nl": "Opa zei de hele avond niks. Daarna zei hij: jij mag blijven.",
+     "tr": "Dede bütün akşam hiçbir şey demedi. Sonra dedi ki: sen kalabilirsin."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Teyze kadehine çatalla vuruyor. Ting ting."
+    },
+    {
+     "rol": "tante",
+     "nl": "Dames en heren. We hebben nieuws. Ik ben zwanger.",
+     "tr": "Hanımlar beyler. Bir haberimiz var. Hamileyim."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Bir saniye sessizlik. Sonra anneanne ağlamaya başlıyor. Mutluluktan."
+    },
+    {
+     "rol": "oma",
+     "nl": "Een kleinkind! Nog een kleinkind!",
+     "tr": "Torun! Bir torun daha!"
+    },
+    {
+     "rol": "deniz",
+     "nl": "Dan krijg ik een neefje of een nichtje!",
+     "tr": "O zaman bir kuzenim olacak!"
+    },
+    {
+     "rol": "opa",
+     "nl": "Kees.",
+     "tr": "Kees."
+    },
+    {
+     "rol": "oom",
+     "nl": "Ja, meneer?",
+     "tr": "Evet efendim?"
+    },
+    {
+     "rol": "opa",
+     "nl": "Jij mag blijven.",
+     "tr": "Sen kalabilirsin."
+    }
+   ]
+  }
  },
  {
   "bolum": 77,
@@ -36508,7 +38529,8 @@
    },
    {
     "nl": "ontmoeten",
-    "tr": "buluşmak, tanışmak"
+    "tr": "buluşmak, tanışmak",
+    "hayal": "Kalabalık bir salonda birinin elini sıkıyorsun. İlk kez görüyorsun."
    },
    {
     "nl": "noemen",
@@ -36564,7 +38586,8 @@
    },
    {
     "nl": "verbergen",
-    "tr": "saklamak"
+    "tr": "saklamak",
+    "hayal": "Bir şeyi arkana saklıyorsun. Kimse görmesin."
    },
    {
     "nl": "verdwijnen",
@@ -36596,7 +38619,8 @@
    },
    {
     "nl": "lukken",
-    "tr": "başarmak ({het lukt})"
+    "tr": "başarmak ({het lukt})",
+    "hayal": "Son anda topu yakalıyorsun. Oldu!"
    },
    {
     "nl": "schelen",
@@ -36987,7 +39011,121 @@
    {
     "nl": "Mag ik je voorstellen aan mijn vrouw?"
    }
-  ]
+  ],
+  "kaliplar": [
+   {
+    "nl": "Mag ik je voorstellen aan mijn vrouw?",
+    "tr": "Seni eşimle tanıştırabilir miyim?"
+   },
+   {
+    "nl": "Pak je jas, we gaan!",
+    "tr": "Montunu al, gidiyoruz!"
+   },
+   {
+    "nl": "Zullen we het morgen bespreken?",
+    "tr": "Yarın konuşalım mı?"
+   },
+   {
+    "nl": "Ik hoop dat het lukt.",
+    "tr": "Umarım olur."
+   },
+   {
+    "nl": "Niet liegen over je naam!",
+    "tr": "Adın hakkında yalan söyleme!"
+   },
+   {
+    "nl": "Nee, zo heet hij niet.",
+    "tr": "Hayır, onun adı öyle değil."
+   },
+   {
+    "nl": "Ik ben zijn naam vergeten.",
+    "tr": "Adını unuttum."
+   },
+   {
+    "nl": "Het is gelukt! Niemand heeft het gemerkt.",
+    "tr": "Oldu! Kimse fark etmedi."
+   }
+  ],
+  "sahne": {
+   "giris": "Murat'ın şirketinde yılbaşı partisi. Eşler de davetli. Murat, Elif'i büyük patronla tanıştırmak zorunda. Ama patronun adını hatırlamıyor.",
+   "satirlar": [
+    {
+     "rol": "papa",
+     "nl": "Elif, daar is de grote baas. Ik moet je aan hem voorstellen.",
+     "tr": "Elif, işte büyük patron. Seni onunla tanıştırmam lazım."
+    },
+    {
+     "rol": "mama",
+     "nl": "Hoe heet hij?",
+     "tr": "Adı ne?"
+    },
+    {
+     "rol": "papa",
+     "nl": "Dat is het probleem. Ik ben het vergeten.",
+     "tr": "Sorun da bu. Unuttum."
+    },
+    {
+     "rol": "mama",
+     "nl": "Je werkt er al drie maanden!",
+     "tr": "Üç aydır orada çalışıyorsun!"
+    },
+    {
+     "rol": "papa",
+     "nl": "Iedereen noemt hem gewoon: de baas.",
+     "tr": "Herkes ona sadece patron diyor."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Patron yaklaşıyor. Göğsünde bir isim kartı var, ama kravatı önünde."
+    },
+    {
+     "rol": "baas",
+     "nl": "Murat! Fijn dat je er bent. En dit is?",
+     "tr": "Murat! Gelmene sevindim. Bu kim?"
+    },
+    {
+     "rol": "papa",
+     "nl": "Dit is mijn vrouw, Elif. Elif, dit is... onze directeur.",
+     "tr": "Bu eşim Elif. Elif, bu... müdürümüz."
+    },
+    {
+     "rol": "mama",
+     "nl": "Aangenaam. Hoe was uw naam ook alweer?",
+     "tr": "Memnun oldum. Adınız neydi bir daha?"
+    },
+    {
+     "rol": "baas",
+     "nl": "Willem. Zeg maar Willem.",
+     "tr": "Willem. Bana Willem deyin."
+    },
+    {
+     "rol": "mama",
+     "nl": "Willem. Murat praat heel veel over u. Hij noemt u altijd Willem.",
+     "tr": "Willem. Murat sizden çok bahsediyor. Size hep Willem diyor."
+    },
+    {
+     "rol": "baas",
+     "nl": "Echt? De meeste mensen noemen me gewoon de baas.",
+     "tr": "Gerçekten mi? Çoğu insan bana sadece patron der."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Patron gidiyor. Murat derin bir nefes alıyor."
+    },
+    {
+     "rol": "papa",
+     "nl": "Je hebt me gered.",
+     "tr": "Beni kurtardın."
+    },
+    {
+     "rol": "mama",
+     "nl": "Ik weet het. En nu verberg je je telefoon niet meer, want je schrijft zijn naam op.",
+     "tr": "Biliyorum. Şimdi telefonunu saklama, çünkü adını yazıyorsun."
+    }
+   ]
+  }
  },
  {
   "bolum": 78,
@@ -37908,7 +40046,8 @@
    },
    {
     "nl": "genieten",
-    "tr": "keyif almak"
+    "tr": "keyif almak",
+    "hayal": "Güneşte bir bankta oturuyorsun. Gözlerin kapalı, yüzün sıcak."
    },
    {
     "nl": "groeien",
@@ -37920,7 +40059,8 @@
    },
    {
     "nl": "herkennen",
-    "tr": "tanımak (görünce)"
+    "tr": "tanımak (görünce)",
+    "hayal": "Kalabalıkta bir yüz. Bir saniye sonra: aa, o!"
    },
    {
     "nl": "accepteren",
@@ -37940,7 +40080,8 @@
    },
    {
     "nl": "opgeven",
-    "tr": "vazgeçmek"
+    "tr": "vazgeçmek",
+    "hayal": "Elindeki havluyu yere atıyorsun. Yeter, bırakıyorum."
    },
    {
     "nl": "en",
@@ -38354,7 +40495,126 @@
    {
     "nl": "Ik weet het niet."
    }
-  ]
+  ],
+  "kaliplar": [
+   {
+    "nl": "Wat betekent dat?",
+    "tr": "Bu ne demek?"
+   },
+   {
+    "nl": "Probeer het nog een keer!",
+    "tr": "Bir daha dene!"
+   },
+   {
+    "nl": "Zullen we samen oefenen?",
+    "tr": "Birlikte çalışalım mı?"
+   },
+   {
+    "nl": "Ik hoop dat ze het herkent.",
+    "tr": "Umarım tanır."
+   },
+   {
+    "nl": "Niet opgeven!",
+    "tr": "Pes etme!"
+   },
+   {
+    "nl": "Nee, zo bedoel ik het niet.",
+    "tr": "Hayır, öyle demek istemiyorum."
+   },
+   {
+    "nl": "Ik dacht dat het makkelijk was.",
+    "tr": "Kolay sanmıştım."
+   },
+   {
+    "nl": "Ze heeft het geleerd! Ze geniet ervan.",
+    "tr": "Öğrendi! Keyif alıyor."
+   }
+  ],
+  "sahne": {
+   "giris": "Murat'ın annesi Türkiye'den görüntülü arayacak. Anneanne ona Türkçe bir şey söylemek istiyor. Murat ders veriyor.",
+   "satirlar": [
+    {
+     "rol": "oma",
+     "nl": "Murat, ik wil iets in het Turks zeggen. Iets liefs.",
+     "tr": "Murat, Türkçe bir şey söylemek istiyorum. Tatlı bir şey."
+    },
+    {
+     "rol": "papa",
+     "nl": "Wat bedoel je? Zoiets als: hoe gaat het?",
+     "tr": "Ne demek istiyorsun? Nasılsın gibi bir şey mi?"
+    },
+    {
+     "rol": "oma",
+     "nl": "Nee. Iets van het hart. Dat ik blij ben dat Murat bij ons is.",
+     "tr": "Hayır. İçten bir şey. Murat'ın bizimle olmasına sevindiğimi."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Murat bir an duruyor. Sonra yavaşça bir cümle söylüyor. Anneanne tekrar ediyor. Yanlış."
+    },
+    {
+     "rol": "oma",
+     "nl": "Dit is onmogelijk. Ik geef het op.",
+     "tr": "Bu imkânsız. Pes ediyorum."
+    },
+    {
+     "rol": "deniz",
+     "nl": "Niet opgeven, oma! Probeer het nog een keer. Langzaam.",
+     "tr": "Pes etme anneanne! Bir daha dene. Yavaşça."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "On kere. Yirmi kere. Can gülüyor. Anneanne de gülüyor ama bırakmıyor."
+    },
+    {
+     "rol": "oma",
+     "nl": "Klinkt het nu goed?",
+     "tr": "Şimdi kulağa iyi geliyor mu?"
+    },
+    {
+     "rol": "papa",
+     "nl": "Bijna perfect.",
+     "tr": "Neredeyse mükemmel."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Telefon çalıyor. Ekranda Murat'ın annesi. Anneanne öne çıkıyor ve cümlesini söylüyor."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Ekranda sessizlik. Sonra Murat'ın annesi elini ağzına kapatıyor. Gözleri doluyor."
+    },
+    {
+     "rol": "papa",
+     "nl": "Ze heeft het herkend. Ze huilt.",
+     "tr": "Anladı. Ağlıyor."
+    },
+    {
+     "rol": "oma",
+     "nl": "Goed of slecht huilen?",
+     "tr": "İyi mi kötü mü ağlıyor?"
+    },
+    {
+     "rol": "papa",
+     "nl": "Goed. Heel goed.",
+     "tr": "İyi. Çok iyi."
+    },
+    {
+     "rol": "oma",
+     "nl": "Dan heb ik ervan genoten. Wat zegt ze terug?",
+     "tr": "O zaman keyif aldım. O ne diyor?"
+    },
+    {
+     "rol": "papa",
+     "nl": "Ze zegt dat jij nu ook familie bent.",
+     "tr": "Senin de artık aileden olduğunu söylüyor."
+    }
+   ]
+  }
  },
  {
   "bolum": 81,
@@ -38362,7 +40622,8 @@
   "kelimeler": [
    {
     "nl": "opschieten",
-    "tr": "acele etmek"
+    "tr": "acele etmek",
+    "hayal": "Saate bakıyorsun. Ayakkabını giymeden koşuyorsun."
    },
    {
     "nl": "doorgaan",
@@ -38434,7 +40695,8 @@
    },
    {
     "nl": "ontspannen",
-    "tr": "rahatlamak"
+    "tr": "rahatlamak",
+    "hayal": "Kumda uzanmışsın. Dalgaların sesi. Omuzların gevşiyor."
    },
    {
     "nl": "storen",
@@ -38466,7 +40728,8 @@
    },
    {
     "nl": "schreeuwen",
-    "tr": "bağırmak"
+    "tr": "bağırmak",
+    "hayal": "Arabanın arka koltuğundan iki çocuk aynı anda bağırıyor."
    },
    {
     "nl": "zwijgen",
@@ -38478,7 +40741,8 @@
    },
    {
     "nl": "zingen",
-    "tr": "şarkı söylemek"
+    "tr": "şarkı söylemek",
+    "hayal": "Arabada herkes aynı şarkıyı söylüyor. Yanlış ama yüksek sesle."
    },
    {
     "nl": "en",
@@ -38874,7 +41138,131 @@
    {
     "nl": "We gaan morgen door."
    }
-  ]
+  ],
+  "kaliplar": [
+   {
+    "nl": "Zijn we er bijna?",
+    "tr": "Geldik mi az kaldı mı?"
+   },
+   {
+    "nl": "Schiet op!",
+    "tr": "Acele et!"
+   },
+   {
+    "nl": "Zullen we een liedje zingen?",
+    "tr": "Bir şarkı söyleyelim mi?"
+   },
+   {
+    "nl": "Ik hoop dat het droog blijft.",
+    "tr": "Umarım kuru kalır."
+   },
+   {
+    "nl": "Hou op met schreeuwen!",
+    "tr": "Bağırmayı kes!"
+   },
+   {
+    "nl": "Nee, we keren niet om.",
+    "tr": "Hayır, geri dönmüyoruz."
+   },
+   {
+    "nl": "We zijn de afslag voorbij gereden.",
+    "tr": "Sapağı geçtik."
+   },
+   {
+    "nl": "Eindelijk! We zijn er. Nu ontspannen.",
+    "tr": "Sonunda! Geldik. Şimdi rahatlayalım."
+   }
+  ],
+  "sahne": {
+   "giris": "Yaz. Zeeland'a kamp yolculuğu. Araba ağzına kadar dolu. Çocuklar arkada. Yol iki saat sürecek. Teorik olarak.",
+   "satirlar": [
+    {
+     "rol": "mama",
+     "nl": "Schiet op, Murat. Het is al tien uur.",
+     "tr": "Acele et Murat. Saat on oldu bile."
+    },
+    {
+     "rol": "papa",
+     "nl": "Ik zoek de sleutels.",
+     "tr": "Anahtarları arıyorum."
+    },
+    {
+     "rol": "deniz",
+     "nl": "Ze zitten in je hand.",
+     "tr": "Elinde."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Yarım saat sonra, otoyolda."
+    },
+    {
+     "rol": "can",
+     "nl": "Zijn we er bijna?",
+     "tr": "Geldik mi?"
+    },
+    {
+     "rol": "papa",
+     "nl": "Nee. We zijn net vertrokken.",
+     "tr": "Hayır. Daha yeni çıktık."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Beş dakika sonra."
+    },
+    {
+     "rol": "can",
+     "nl": "Zijn we er nu bijna?",
+     "tr": "Şimdi geldik mi?"
+    },
+    {
+     "rol": "deniz",
+     "nl": "Can! Hou op! En hou op met duwen!",
+     "tr": "Can! Kes! Ve itmeyi kes!"
+    },
+    {
+     "rol": "can",
+     "nl": "Zij duwt mij!",
+     "tr": "O beni itiyor!"
+    },
+    {
+     "rol": "mama",
+     "nl": "Ophouden, allebei! Zullen we een liedje zingen?",
+     "tr": "Kesin ikiniz de! Bir şarkı söyleyelim mi?"
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Herkes şarkı söylüyor. Yanlış ama yüksek sesle. Murat da. Ve sapağı kaçırıyor."
+    },
+    {
+     "rol": "mama",
+     "nl": "Murat! De afslag!",
+     "tr": "Murat! Sapak!"
+    },
+    {
+     "rol": "papa",
+     "nl": "Geen probleem. Ik keer bij de volgende.",
+     "tr": "Sorun değil. Bir sonrakinde dönerim."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Dört saat sonra. Kamp alanı. Yağmur. Murat çadırı kuruyor. Çadır iki kere uçuyor."
+    },
+    {
+     "rol": "papa",
+     "nl": "Eindelijk. Nu gaan we ontspannen.",
+     "tr": "Sonunda. Şimdi rahatlayacağız."
+    },
+    {
+     "rol": "can",
+     "nl": "Papa, wanneer gaan we weer naar huis?",
+     "tr": "Baba, eve ne zaman dönüyoruz?"
+    }
+   ]
+  }
  },
  {
   "bolum": 82,
@@ -38958,7 +41346,8 @@
    },
    {
     "nl": "nerveus",
-    "tr": "gergin"
+    "tr": "gergin",
+    "hayal": "Sahne arkasındasın. Elin titriyor, midende kelebekler."
    },
    {
     "nl": "gek",
@@ -38978,7 +41367,8 @@
    },
    {
     "nl": "schattig",
-    "tr": "sevimli"
+    "tr": "sevimli",
+    "hayal": "Kocaman gözlü küçük bir yavru kedi. Pati sallıyor."
    },
    {
     "nl": "ernstig",
@@ -39014,7 +41404,8 @@
    },
    {
     "nl": "dapper",
-    "tr": "cesur"
+    "tr": "cesur",
+    "hayal": "Korkuyorsun ama mikrofona doğru yürüyorsun."
    },
    {
     "nl": "beroemd",
@@ -39030,7 +41421,8 @@
    },
    {
     "nl": "briljant",
-    "tr": "parlak, dâhice"
+    "tr": "parlak, dâhice",
+    "hayal": "Son nota. Bir an sessizlik. Sonra bütün salon ayağa kalkıyor."
    },
    {
     "nl": "verbaasd",
@@ -39465,7 +41857,116 @@
    {
     "nl": "Dat is onmogelijk!"
    }
-  ]
+  ],
+  "kaliplar": [
+   {
+    "nl": "Ben je nerveus?",
+    "tr": "Heyecanlı mısın?"
+   },
+   {
+    "nl": "Wees dapper!",
+    "tr": "Cesur ol!"
+   },
+   {
+    "nl": "Zullen we samen oefenen?",
+    "tr": "Birlikte prova yapalım mı?"
+   },
+   {
+    "nl": "Ik verwacht dat het perfect gaat.",
+    "tr": "Mükemmel geçeceğini düşünüyorum."
+   },
+   {
+    "nl": "Niet zo ongerust zijn!",
+    "tr": "Bu kadar endişelenme!"
+   },
+   {
+    "nl": "Nee, het is niet eng. Het is spannend.",
+    "tr": "Hayır, korkunç değil. Heyecanlı."
+   },
+   {
+    "nl": "Ik was mijn tekst kwijt.",
+    "tr": "Sözlerimi unuttum."
+   },
+   {
+    "nl": "Briljant! Je was uitstekend!",
+    "tr": "Harika! Mükemmeldin!"
+   }
+  ],
+  "sahne": {
+   "giris": "Deniz'in okulunda yetenek gösterisi. Deniz şarkı söyleyecek. İlk kez sahnede, yüz kişinin önünde.",
+   "satirlar": [
+    {
+     "rol": "deniz",
+     "nl": "Mama, ik ben zo nerveus. Mijn handen trillen.",
+     "tr": "Anne, çok heyecanlıyım. Ellerim titriyor."
+    },
+    {
+     "rol": "mama",
+     "nl": "Dat is normaal. Iedereen is nerveus.",
+     "tr": "Bu normal. Herkes heyecanlı."
+    },
+    {
+     "rol": "deniz",
+     "nl": "Wat als ik mijn tekst kwijt ben? Dat is het ergste.",
+     "tr": "Ya sözlerimi unutursam? En kötüsü bu."
+    },
+    {
+     "rol": "papa",
+     "nl": "Dan zing je gewoon la la la. Niemand merkt het.",
+     "tr": "O zaman la la la diye söylersin. Kimse fark etmez."
+    },
+    {
+     "rol": "deniz",
+     "nl": "Papa, dat is niet grappig.",
+     "tr": "Baba, bu komik değil."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Sahne. Işıklar. Deniz mikrofonun önünde. Müzik başlıyor. Deniz ağzını açıyor... ve hiçbir şey çıkmıyor."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Sessizlik. Sonra salonun ortasından bir ses. Can ayağa kalkmış."
+    },
+    {
+     "rol": "can",
+     "nl": "Kom op, Deniz! Je bent dapper!",
+     "tr": "Hadi Deniz! Sen cesursun!"
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Birkaç kişi gülüyor. Deniz gülümsüyor. Ve şarkı söylemeye başlıyor. Temiz, berrak bir ses."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Son nota. Bir an sessizlik. Sonra alkış. Kocaman bir alkış."
+    },
+    {
+     "rol": "juf",
+     "nl": "Briljant, Deniz! Uitstekend!",
+     "tr": "Harika Deniz! Mükemmel!"
+    },
+    {
+     "rol": "deniz",
+     "nl": "Can, dank je. Jij hebt me gered.",
+     "tr": "Can, teşekkürler. Beni sen kurtardın."
+    },
+    {
+     "rol": "can",
+     "nl": "Ik ben ook dapper. Ik ben opgestaan voor honderd mensen.",
+     "tr": "Ben de cesurum. Yüz kişinin önünde ayağa kalktım."
+    },
+    {
+     "rol": "papa",
+     "nl": "Ik ben zo trots. Op jullie allebei.",
+     "tr": "Çok gururluyum. İkinizle de."
+    }
+   ]
+  }
  },
  {
   "bolum": 83,
@@ -39545,7 +42046,8 @@
    },
    {
     "nl": "toevallig",
-    "tr": "tesadüfen"
+    "tr": "tesadüfen",
+    "hayal": "Süpermarkette reyonu dönüyorsun ve yıllardır görmediğin biriyle burun buruna geliyorsun."
    },
    {
     "nl": "eenmaal",
@@ -39589,7 +42091,8 @@
    },
    {
     "nl": "ondertussen",
-    "tr": "bu arada"
+    "tr": "bu arada",
+    "hayal": "Sen konuşurken çocuklar arkada sessizce sepete çikolata atıyor."
    },
    {
     "nl": "tegelijk",
@@ -39605,7 +42108,8 @@
    },
    {
     "nl": "sindsdien",
-    "tr": "o zamandan beri"
+    "tr": "o zamandan beri",
+    "hayal": "O günden beri her şey değişti. Bir çizgi, öncesi ve sonrası."
    },
    {
     "nl": "voorgoed",
@@ -40038,7 +42542,121 @@
    {
     "nl": "Een kaartje heen en terug, alstublieft."
    }
-  ]
+  ],
+  "kaliplar": [
+   {
+    "nl": "Wat doe jij hier toevallig?",
+    "tr": "Senin burada ne işin var, tesadüfe bak?"
+   },
+   {
+    "nl": "Kom gerust langs!",
+    "tr": "Çekinmeden uğra!"
+   },
+   {
+    "nl": "Zullen we ondertussen koffie drinken?",
+    "tr": "Bu arada kahve içelim mi?"
+   },
+   {
+    "nl": "Ik hoop dat we elkaar alweer zien.",
+    "tr": "Umarım yine görüşürüz."
+   },
+   {
+    "nl": "Niet zo snel weggaan!",
+    "tr": "Bu kadar çabuk gitme!"
+   },
+   {
+    "nl": "Nee, het was echter niet zo makkelijk.",
+    "tr": "Hayır, ama o kadar kolay değildi."
+   },
+   {
+    "nl": "Ik herkende je eerst amper.",
+    "tr": "Seni önce zor tanıdım."
+   },
+   {
+    "nl": "Sindsdien gaat het heel goed!",
+    "tr": "O zamandan beri çok iyi gidiyor!"
+   }
+  ],
+  "sahne": {
+   "giris": "Süpermarket. Murat sepetle reyonlar arasında. Birden yıllardır görmediği birini görüyor: ilk Hollandaca öğretmeni.",
+   "satirlar": [
+    {
+     "rol": "juf",
+     "nl": "Murat? Ben jij dat?",
+     "tr": "Murat? Sen misin?"
+    },
+    {
+     "rol": "papa",
+     "nl": "Mevrouw Jansen! Wat toevallig!",
+     "tr": "Bayan Jansen! Ne tesadüf!"
+    },
+    {
+     "rol": "juf",
+     "nl": "Ik herkende je eerst amper. Je had toen lang haar.",
+     "tr": "Seni önce zor tanıdım. O zaman uzun saçın vardı."
+    },
+    {
+     "rol": "papa",
+     "nl": "Dat was tien jaar geleden. Mijn eerste les bij u.",
+     "tr": "On yıl önceydi. Sizinle ilk dersim."
+    },
+    {
+     "rol": "juf",
+     "nl": "Ik weet het nog. Je zei alleen maar: ik begrijp het niet.",
+     "tr": "Hatırlıyorum. Sadece şunu diyordun: anlamıyorum."
+    },
+    {
+     "rol": "papa",
+     "nl": "Dat was ook zo. Ik begreep echt niks.",
+     "tr": "Öyleydi de. Gerçekten hiçbir şey anlamıyordum."
+    },
+    {
+     "rol": "juf",
+     "nl": "En nu? Hoe gaat het met je Nederlands?",
+     "tr": "Ya şimdi? Hollandacan nasıl?"
+    },
+    {
+     "rol": "papa",
+     "nl": "Beter. Ik werk als ingenieur. Mijn kinderen corrigeren me nog steeds. Maar ik praat.",
+     "tr": "Daha iyi. Mühendis olarak çalışıyorum. Çocuklarım hâlâ beni düzeltiyor. Ama konuşuyorum."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Bu arada Can arkada sessizce sepete çikolata atıyor."
+    },
+    {
+     "rol": "juf",
+     "nl": "Dat is geweldig. Weet je, ik heb er sindsdien vaak aan gedacht. Aan jouw klas.",
+     "tr": "Bu harika. Biliyor musun, o zamandan beri sık sık düşündüm. Senin sınıfını."
+    },
+    {
+     "rol": "papa",
+     "nl": "Echt waar?",
+     "tr": "Gerçekten mi?"
+    },
+    {
+     "rol": "juf",
+     "nl": "Jullie werkten zo hard. Bovendien was jij de enige die altijd te laat kwam.",
+     "tr": "Çok çalışıyordunuz. Üstelik hep geç kalan tek kişi sendin."
+    },
+    {
+     "rol": "papa",
+     "nl": "Dat is helaas niet veranderd.",
+     "tr": "Maalesef bu değişmedi."
+    },
+    {
+     "rol": "juf",
+     "nl": "Kom gerust een keer langs bij de cursus. Vertel de nieuwe cursisten jouw verhaal.",
+     "tr": "Bir ara kursa uğra. Yeni öğrencilere hikâyeni anlat."
+    },
+    {
+     "rol": "papa",
+     "nl": "Graag. Maar ik kom te laat.",
+     "tr": "Memnuniyetle. Ama geç kalırım."
+    }
+   ]
+  }
  },
  {
   "bolum": 84,
@@ -41170,7 +43788,8 @@
    },
    {
     "nl": "de ster / de sterren",
-    "tr": "yıldız / yıldızlar"
+    "tr": "yıldız / yıldızlar",
+    "hayal": "Gece. Başını kaldırıyorsun. Binlerce küçük ışık titreşiyor."
    },
    {
     "nl": "de planeet",
@@ -41214,15 +43833,18 @@
    },
    {
     "nl": "de schaduw",
-    "tr": "gölge"
+    "tr": "gölge",
+    "hayal": "Ay ışığında çadırın üstünde garip bir gölge kımıldıyor."
    },
    {
     "nl": "de duisternis",
-    "tr": "karanlık"
+    "tr": "karanlık",
+    "hayal": "Fener söndü. Elini önüne tutuyorsun ama göremiyorsun."
    },
    {
     "nl": "de stilte",
-    "tr": "sessizlik"
+    "tr": "sessizlik",
+    "hayal": "Hiçbir ses yok. Ne araba, ne rüzgâr. Sadece kalbin."
    },
    {
     "nl": "de paarden",
@@ -41538,7 +44160,121 @@
    {
     "nl": "Het universum is groot."
    }
-  ]
+  ],
+  "kaliplar": [
+   {
+    "nl": "Zie je die ster?",
+    "tr": "O yıldızı görüyor musun?"
+   },
+   {
+    "nl": "Kijk omhoog!",
+    "tr": "Yukarı bak!"
+   },
+   {
+    "nl": "Zullen we de sterren tellen?",
+    "tr": "Yıldızları sayalım mı?"
+   },
+   {
+    "nl": "Ik denk dat het een uil is.",
+    "tr": "Bence bir baykuş."
+   },
+   {
+    "nl": "Niet bang zijn in het donker.",
+    "tr": "Karanlıkta korkma."
+   },
+   {
+    "nl": "Nee, dat is geen monster. Dat is een schaduw.",
+    "tr": "Hayır, o canavar değil. O bir gölge."
+   },
+   {
+    "nl": "Ik dacht dat ik een wolf hoorde.",
+    "tr": "Bir kurt duyduğumu sandım."
+   },
+   {
+    "nl": "Wauw! Een vallende ster!",
+    "tr": "Vay! Kayan yıldız!"
+   }
+  ],
+  "sahne": {
+   "giris": "Zeeland'da kampın ilk gecesi. Yağmur durmuş. Gökyüzü açık. Aile çadırın önünde, sessizce yukarı bakıyor.",
+   "satirlar": [
+    {
+     "rol": "can",
+     "nl": "Papa, wat zijn die lichtjes?",
+     "tr": "Baba, o ışıklar ne?"
+    },
+    {
+     "rol": "papa",
+     "nl": "Dat zijn sterren. Heel ver weg.",
+     "tr": "Onlar yıldız. Çok uzakta."
+    },
+    {
+     "rol": "deniz",
+     "nl": "In de stad zie je ze bijna nooit.",
+     "tr": "Şehirde neredeyse hiç görünmüyorlar."
+    },
+    {
+     "rol": "papa",
+     "nl": "In mijn dorp zag ik er elke nacht duizenden. Zonder lampen, zonder auto's. Alleen stilte.",
+     "tr": "Köyümde her gece binlercesini görürdüm. Lambasız, arabasız. Sadece sessizlik."
+    },
+    {
+     "rol": "mama",
+     "nl": "Kijk, de maan komt op.",
+     "tr": "Bak, ay doğuyor."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Uzaktan bir ses geliyor. Uuu-huu. Can, Murat'a yapışıyor."
+    },
+    {
+     "rol": "can",
+     "nl": "Is dat een wolf?",
+     "tr": "O kurt mu?"
+    },
+    {
+     "rol": "papa",
+     "nl": "Nee. Er zijn hier geen wolven. Dat is een uil.",
+     "tr": "Hayır. Burada kurt yok. O bir baykuş."
+    },
+    {
+     "rol": "can",
+     "nl": "En die schaduw op de tent? Is dat een monster?",
+     "tr": "Ya çadırın üstündeki gölge? Canavar mı?"
+    },
+    {
+     "rol": "mama",
+     "nl": "Dat is jouw eigen hand, lieverd.",
+     "tr": "O senin kendi elin canım."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Sessizlik. Sonra gökyüzünde bir ışık hızla kayıyor."
+    },
+    {
+     "rol": "deniz",
+     "nl": "Wauw! Een vallende ster! Doe een wens!",
+     "tr": "Vay! Kayan yıldız! Bir dilek tut!"
+    },
+    {
+     "rol": "can",
+     "nl": "Ik wens dat er geen wolven zijn.",
+     "tr": "Kurt olmamasını diliyorum."
+    },
+    {
+     "rol": "papa",
+     "nl": "Je mag je wens niet hardop zeggen.",
+     "tr": "Dileğini yüksek sesle söylememelisin."
+    },
+    {
+     "rol": "can",
+     "nl": "Dan wens ik het nog een keer. Zachtjes.",
+     "tr": "O zaman bir daha diliyorum. Sessizce."
+    }
+   ]
+  }
  },
  {
   "bolum": 88,
@@ -41554,7 +44290,8 @@
    },
    {
     "nl": "de woede",
-    "tr": "öfke"
+    "tr": "öfke",
+    "hayal": "Yumrukların sıkılı, yüzün kıpkırmızı, kapıyı çarpıyorsun."
    },
    {
     "nl": "de paniek",
@@ -41574,7 +44311,8 @@
    },
    {
     "nl": "de vriendschap",
-    "tr": "arkadaşlık"
+    "tr": "arkadaşlık",
+    "hayal": "İki kız aynı salıncakta, aynı şarkıyı söylüyor."
    },
    {
     "nl": "de geliefde / de liefste",
@@ -41610,11 +44348,13 @@
    },
    {
     "nl": "vergeven",
-    "tr": "affetmek"
+    "tr": "affetmek",
+    "hayal": "Biri özür diliyor. İçindeki taş yavaşça eriyor."
    },
    {
     "nl": "het excuus / zich verontschuldigen",
-    "tr": "özür / özür dilemek"
+    "tr": "özür / özür dilemek",
+    "hayal": "Başın önde, sesin kısık: özür dilerim."
    },
    {
     "nl": "smeken",
@@ -41957,7 +44697,126 @@
    {
     "nl": "Hij heeft geen geduld."
    }
-  ]
+  ],
+  "kaliplar": [
+   {
+    "nl": "Neem je het me kwalijk?",
+    "tr": "Bana kızgın mısın?"
+   },
+   {
+    "nl": "Vergeef haar!",
+    "tr": "Onu affet!"
+   },
+   {
+    "nl": "Zullen we het goedmaken?",
+    "tr": "Barışalım mı?"
+   },
+   {
+    "nl": "Ik hoop dat ze sorry zegt.",
+    "tr": "Umarım özür diler."
+   },
+   {
+    "nl": "Niet wraak nemen!",
+    "tr": "İntikam alma!"
+   },
+   {
+    "nl": "Nee, ik haat haar niet. Ik ben gekwetst.",
+    "tr": "Hayır, ondan nefret etmiyorum. Kırgınım."
+   },
+   {
+    "nl": "Ik had dat geheim niet mogen vertellen.",
+    "tr": "O sırrı söylememeliydim."
+   },
+   {
+    "nl": "We zijn weer vriendinnen!",
+    "tr": "Yine arkadaşız!"
+   }
+  ],
+  "sahne": {
+   "giris": "Deniz okuldan ağlayarak geliyor. En yakın arkadaşı Lotte, Deniz'in Daan'la ilgili sırrını bütün sınıfa söylemiş.",
+   "satirlar": [
+    {
+     "rol": "mama",
+     "nl": "Wat is er, schat?",
+     "tr": "Ne oldu canım?"
+    },
+    {
+     "rol": "deniz",
+     "nl": "Lotte heeft mijn geheim aan iedereen verteld. Ik haat haar.",
+     "tr": "Lotte sırrımı herkese söyledi. Ondan nefret ediyorum."
+    },
+    {
+     "rol": "mama",
+     "nl": "Haat is een groot woord.",
+     "tr": "Nefret büyük bir kelime."
+    },
+    {
+     "rol": "deniz",
+     "nl": "Iedereen lachte. Ik wil haar nooit meer zien.",
+     "tr": "Herkes güldü. Onu bir daha görmek istemiyorum."
+    },
+    {
+     "rol": "papa",
+     "nl": "Wil je wraak?",
+     "tr": "İntikam mı istiyorsun?"
+    },
+    {
+     "rol": "mama",
+     "nl": "Murat!",
+     "tr": "Murat!"
+    },
+    {
+     "rol": "papa",
+     "nl": "Ik vraag het alleen.",
+     "tr": "Sadece soruyorum."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Kapı çalıyor. Lotte kapıda, gözleri kızarmış, elinde bir mektup."
+    },
+    {
+     "rol": "sanne",
+     "nl": "Deniz... het spijt me. Het was een domme fout. Ik schaam me.",
+     "tr": "Deniz... özür dilerim. Aptalca bir hataydı. Utanıyorum."
+    },
+    {
+     "rol": "deniz",
+     "nl": "Waarom deed je het?",
+     "tr": "Neden yaptın?"
+    },
+    {
+     "rol": "sanne",
+     "nl": "Ik was jaloers. Jij praat alleen nog maar over Daan.",
+     "tr": "Kıskandım. Sen artık sadece Daan'dan bahsediyorsun."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Uzun bir sessizlik. Deniz mektubu alıyor."
+    },
+    {
+     "rol": "deniz",
+     "nl": "Ik neem het je nog een beetje kwalijk.",
+     "tr": "Sana hâlâ biraz kırgınım."
+    },
+    {
+     "rol": "sanne",
+     "nl": "Dat snap ik.",
+     "tr": "Anlıyorum."
+    },
+    {
+     "rol": "deniz",
+     "nl": "Maar ik vergeef je. Kom binnen. We hebben chocolademelk.",
+     "tr": "Ama seni affediyorum. Gir içeri. Sıcak çikolatamız var."
+    },
+    {
+     "rol": "papa",
+     "nl": "Zie je? Geen wraak nodig.",
+     "tr": "Gördün mü? İntikama gerek yok."
+    }
+   ]
+  }
  },
  {
   "bolum": 89,
@@ -43452,11 +46311,13 @@
   "kelimeler": [
    {
     "nl": "het dak",
-    "tr": "çatı"
+    "tr": "çatı",
+    "hayal": "Çatıya yağmur vuruyor. Tıp tıp tıp."
    },
    {
     "nl": "de kelder",
-    "tr": "bodrum"
+    "tr": "bodrum",
+    "hayal": "Rutubet kokusu, loş bir ampul, eski bisikletler, örümcek ağları."
    },
    {
     "nl": "de deuren / de poort",
@@ -43468,7 +46329,8 @@
    },
    {
     "nl": "de taxi / het busje / de truck",
-    "tr": "taksi / minibüs / kamyon"
+    "tr": "taksi / minibüs / kamyon",
+    "hayal": "Yağmurda bir el kalkıyor. Bir taksi duruyor."
    },
    {
     "nl": "de motor",
@@ -43824,7 +46686,121 @@
    {
     "nl": "De fietsen staan in de kelder."
    }
-  ]
+  ],
+  "kaliplar": [
+   {
+    "nl": "Is er iemand in de kelder?",
+    "tr": "Bodrumda biri var mı?"
+   },
+   {
+    "nl": "Doe de deur open!",
+    "tr": "Kapıyı aç!"
+   },
+   {
+    "nl": "Zullen we een taxi nemen?",
+    "tr": "Taksiye binelim mi?"
+   },
+   {
+    "nl": "Ik denk dat de deur op slot is.",
+    "tr": "Bence kapı kilitli."
+   },
+   {
+    "nl": "Niet de deur dichtdoen!",
+    "tr": "Kapıyı kapatma!"
+   },
+   {
+    "nl": "Nee, niet aan deze kant, aan de andere kant.",
+    "tr": "Hayır, bu tarafta değil, öbür tarafta."
+   },
+   {
+    "nl": "Ik heb mezelf opgesloten.",
+    "tr": "Kendimi kilitledim."
+   },
+   {
+    "nl": "Vrij! Eindelijk buiten!",
+    "tr": "Kurtuldum! Sonunda dışarıdayım!"
+   }
+  ],
+  "sahne": {
+   "giris": "Akşam. Murat bisikletini koymak için apartmanın bodrumuna iniyor. Kapı arkasından kapanıyor. İçeriden açılmıyor.",
+   "satirlar": [
+    {
+     "rol": "papa",
+     "nl": "Hallo? Is daar iemand?",
+     "tr": "Alo? Kimse var mı?"
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Sessizlik. Telefon: çekmiyor. Bodrumda, toprağın altında."
+    },
+    {
+     "rol": "papa",
+     "nl": "Geen bereik. Natuurlijk niet.",
+     "tr": "Çekmiyor. Tabii ki."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Murat kapıya vuruyor. Sonra tavandaki küçük pencereye bakıyor. Pencere sokağa açılıyor, kaldırımın hizasında."
+    },
+    {
+     "rol": "papa",
+     "nl": "Hallo! Help! Ik zit in de kelder!",
+     "tr": "Alo! İmdat! Bodrumdayım!"
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Pencerenin önünde dört patili bir şey duruyor. Max. Burnunu cama dayıyor."
+    },
+    {
+     "rol": "papa",
+     "nl": "Max! Haal Henk! Haal Henk!",
+     "tr": "Max! Henk'i getir! Henk'i getir!"
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Max kuyruğunu sallıyor. Oturuyor. Hiçbir yere gitmiyor."
+    },
+    {
+     "rol": "papa",
+     "nl": "Je bent een held, maar geen slimme held.",
+     "tr": "Sen bir kahramansın ama akıllı bir kahraman değilsin."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Sonra Henk'in sesi."
+    },
+    {
+     "rol": "henk",
+     "nl": "Max, waar kijk je naar? Murat? Wat doe jij daar?",
+     "tr": "Max, neye bakıyorsun? Murat? Orada ne yapıyorsun?"
+    },
+    {
+     "rol": "papa",
+     "nl": "Ik heb mezelf opgesloten. De deur gaat aan deze kant niet open.",
+     "tr": "Kendimi kilitledim. Kapı bu taraftan açılmıyor."
+    },
+    {
+     "rol": "henk",
+     "nl": "Heb je geen sleutel?",
+     "tr": "Anahtarın yok mu?"
+    },
+    {
+     "rol": "papa",
+     "nl": "Jawel. Hij ligt boven. Op tafel.",
+     "tr": "Var. Yukarıda. Masanın üstünde."
+    },
+    {
+     "rol": "henk",
+     "nl": "Ik kom eraan. En Max blijft hier. Op wacht.",
+     "tr": "Geliyorum. Max da burada kalıyor. Nöbette."
+    }
+   ]
+  }
  },
  {
   "bolum": 93,
@@ -43832,7 +46808,8 @@
   "kelimeler": [
    {
     "nl": "de bedoeling",
-    "tr": "niyet, amaç"
+    "tr": "niyet, amaç",
+    "hayal": "Niyetin iyiydi. Ama sonuç başka oldu."
    },
    {
     "nl": "het verband",
@@ -43860,7 +46837,8 @@
    },
    {
     "nl": "de reactie",
-    "tr": "tepki"
+    "tr": "tepki",
+    "hayal": "Bir mesaj atıyorsun. Saniyeler sonra telefonun titriyor."
    },
    {
     "nl": "de poging",
@@ -43892,7 +46870,8 @@
    },
    {
     "nl": "de vergissing",
-    "tr": "yanılgı, hata"
+    "tr": "yanılgı, hata",
+    "hayal": "Gönder tuşuna basıyorsun. Sonra fark ediyorsun: yanlış kişiye!"
    },
    {
     "nl": "de kwestie",
@@ -44270,7 +47249,126 @@
    {
     "nl": "Dat is jouw verantwoordelijkheid."
    }
-  ]
+  ],
+  "kaliplar": [
+   {
+    "nl": "Wat was je bedoeling?",
+    "tr": "Niyetin neydi?"
+   },
+   {
+    "nl": "Leg het uit!",
+    "tr": "Açıkla!"
+   },
+   {
+    "nl": "Zullen we het verzoek bespreken?",
+    "tr": "Talebi konuşalım mı?"
+   },
+   {
+    "nl": "Ik hoop dat niemand het heeft gelezen.",
+    "tr": "Umarım kimse okumamıştır."
+   },
+   {
+    "nl": "Niet op allen beantwoorden klikken!",
+    "tr": "Tümünü yanıtla'ya tıklama!"
+   },
+   {
+    "nl": "Nee, het was geen toeval. Het was een vergissing.",
+    "tr": "Hayır, tesadüf değildi. Bir hataydı."
+   },
+   {
+    "nl": "Het was niet mijn bedoeling.",
+    "tr": "Niyetim bu değildi."
+   },
+   {
+    "nl": "De reactie was geweldig!",
+    "tr": "Tepki harikaydı!"
+   }
+  ],
+  "sahne": {
+   "giris": "Murat iş arkadaşı Bram'a bir e-posta yazıyor: toplantının sıkıcı olduğunu. Ama yanlışlıkla bütün şirkete gönderiyor.",
+   "satirlar": [
+    {
+     "rol": "papa",
+     "nl": "Nee. Nee, nee, nee.",
+     "tr": "Hayır. Hayır, hayır, hayır."
+    },
+    {
+     "rol": "meneer",
+     "nl": "Murat, wat is er? Je bent helemaal wit.",
+     "tr": "Murat, ne oldu? Bembeyaz oldun."
+    },
+    {
+     "rol": "papa",
+     "nl": "Ik heb een mail gestuurd. Over de vergadering van vanochtend. Dat die zo saai was.",
+     "tr": "Bir e-posta gönderdim. Bu sabahki toplantı hakkında. Çok sıkıcı olduğunu."
+    },
+    {
+     "rol": "meneer",
+     "nl": "En?",
+     "tr": "Eee?"
+    },
+    {
+     "rol": "papa",
+     "nl": "Niet aan jou. Aan allen. Tweehonderd mensen. Inclusief de baas.",
+     "tr": "Sana değil. Herkese. İki yüz kişiye. Patron dahil."
+    },
+    {
+     "rol": "meneer",
+     "nl": "Oei. Dat is een probleem.",
+     "tr": "Eyvah. Bu bir sorun."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Murat'ın telefonu titriyor. Patrondan bir mesaj: hemen ofisime gel."
+    },
+    {
+     "rol": "baas",
+     "nl": "Murat. Ga zitten. Ik heb je mail gelezen.",
+     "tr": "Murat. Otur. E-postanı okudum."
+    },
+    {
+     "rol": "papa",
+     "nl": "Het spijt me. Het was niet mijn bedoeling. Het was een vergissing.",
+     "tr": "Özür dilerim. Niyetim bu değildi. Bir hataydı."
+    },
+    {
+     "rol": "baas",
+     "nl": "Weet je hoeveel reacties ik heb gekregen?",
+     "tr": "Kaç tane cevap aldım biliyor musun?"
+    },
+    {
+     "rol": "papa",
+     "nl": "Veel boze?",
+     "tr": "Çok mu kızgın?"
+    },
+    {
+     "rol": "baas",
+     "nl": "Zestig. Ze zeggen allemaal hetzelfde: Murat heeft gelijk.",
+     "tr": "Altmış. Hepsi aynı şeyi söylüyor: Murat haklı."
+    },
+    {
+     "rol": "papa",
+     "nl": "Echt?",
+     "tr": "Gerçekten mi?"
+    },
+    {
+     "rol": "baas",
+     "nl": "Dus vanaf nu duren de vergaderingen maximaal een half uur. Jouw idee.",
+     "tr": "Yani bundan sonra toplantılar en fazla yarım saat sürecek. Senin fikrin."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Murat ofisten çıkıyor. Koridorda iş arkadaşları alkışlıyor."
+    },
+    {
+     "rol": "meneer",
+     "nl": "Held. Maar de volgende keer: eerst kijken waar je hem naartoe stuurt.",
+     "tr": "Kahraman. Ama bir dahaki sefere: önce kime gönderdiğine bak."
+    }
+   ]
+  }
  },
  {
   "bolum": 94,
@@ -44362,7 +47460,8 @@
    },
    {
     "nl": "ongelofelijk",
-    "tr": "inanılmaz"
+    "tr": "inanılmaz",
+    "hayal": "Gözlerine inanamıyorsun. Ağzın açık kalıyor."
    },
    {
     "nl": "jazeker / welnee",
@@ -44386,7 +47485,8 @@
    },
    {
     "nl": "het tijdje",
-    "tr": "bir süre"
+    "tr": "bir süre",
+    "hayal": "Bir süre oturuyorsun. Ne kısa ne uzun."
    },
    {
     "nl": "de seconde / de uren",
@@ -44394,7 +47494,8 @@
    },
    {
     "nl": "hoelang",
-    "tr": "ne kadar zamandır"
+    "tr": "ne kadar zamandır",
+    "hayal": "İstasyonda tabelaya bakıyorsun. Bir dakika, beş dakika, on dakika gecikme..."
    },
    {
     "nl": "constant",
@@ -44698,7 +47799,121 @@
    {
     "nl": "Wiens jas is dit?"
    }
-  ]
+  ],
+  "kaliplar": [
+   {
+    "nl": "Hoelang duurt het nog?",
+    "tr": "Daha ne kadar sürecek?"
+   },
+   {
+    "nl": "Wacht nog een tijdje!",
+    "tr": "Biraz daha bekle!"
+   },
+   {
+    "nl": "Zullen we ondertussen iets eten?",
+    "tr": "Bu arada bir şey yiyelim mi?"
+   },
+   {
+    "nl": "Ik betwijfel of de trein komt.",
+    "tr": "Trenin geleceğinden şüpheliyim."
+   },
+   {
+    "nl": "Niet constant klagen!",
+    "tr": "Sürekli şikâyet etme!"
+   },
+   {
+    "nl": "Welnee, dat is niet waar.",
+    "tr": "Yok canım, bu doğru değil."
+   },
+   {
+    "nl": "We hebben twee uur gewacht.",
+    "tr": "İki saat bekledik."
+   },
+   {
+    "nl": "Jazeker! Hij komt eraan!",
+    "tr": "Evet tabii! Geliyor!"
+   }
+  ],
+  "sahne": {
+   "giris": "Murat ve anneanne trenle Rotterdam'a gidiyor. İstasyonda tabela: gecikme. On dakika. Sonra yirmi. Sonra kırk.",
+   "satirlar": [
+    {
+     "rol": "papa",
+     "nl": "Veertig minuten vertraging. Ongelofelijk.",
+     "tr": "Kırk dakika gecikme. İnanılmaz."
+    },
+    {
+     "rol": "oma",
+     "nl": "Rustig maar. Dat is heel gewoon in Nederland.",
+     "tr": "Sakin ol. Hollanda'da bu çok normal."
+    },
+    {
+     "rol": "papa",
+     "nl": "Hoelang wacht u gewoonlijk?",
+     "tr": "Siz genelde ne kadar beklersiniz?"
+    },
+    {
+     "rol": "oma",
+     "nl": "Een tijdje. Daarom heb ik altijd iets lekkers bij me.",
+     "tr": "Bir süre. O yüzden yanımda hep güzel bir şey olur."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Anneanne çantasından bir paket stroopwafel çıkarıyor."
+    },
+    {
+     "rol": "papa",
+     "nl": "U bent ontzettend goed voorbereid.",
+     "tr": "Müthiş hazırlıklısınız."
+    },
+    {
+     "rol": "oma",
+     "nl": "Vijftig jaar treinervaring, jongen.",
+     "tr": "Elli yıllık tren tecrübesi, oğlum."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Yanlarında yaşlı bir adam oturuyor. O da paketle ilgileniyor."
+    },
+    {
+     "rol": "meneer",
+     "nl": "Neemt u mij niet kwalijk. Mag ik er ook een?",
+     "tr": "Kusura bakmayın. Ben de bir tane alabilir miyim?"
+    },
+    {
+     "rol": "oma",
+     "nl": "Jazeker. Neem er twee.",
+     "tr": "Tabii ki. İki tane alın."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Bir saat sonra. Beş yabancı aynı bankta, stroopwafel yiyor, sohbet ediyor, gülüyor. Anons: tren iptal."
+    },
+    {
+     "rol": "papa",
+     "nl": "Hij komt helemaal niet! Dat is terecht om boos over te zijn.",
+     "tr": "Hiç gelmiyor! Buna kızmakta haklıyım."
+    },
+    {
+     "rol": "oma",
+     "nl": "Welnee. Kijk: we hebben nieuwe vrienden.",
+     "tr": "Yok canım. Bak: yeni arkadaşlarımız var."
+    },
+    {
+     "rol": "meneer",
+     "nl": "Ik rij naar Rotterdam. Willen jullie mee?",
+     "tr": "Ben Rotterdam'a arabayla gidiyorum. Gelmek ister misiniz?"
+    },
+    {
+     "rol": "oma",
+     "nl": "Zie je, Murat. Altijd iets lekkers bij je hebben.",
+     "tr": "Gördün mü Murat. Yanında hep güzel bir şey olsun."
+    }
+   ]
+  }
  },
  {
   "bolum": 95,
@@ -44706,7 +47921,8 @@
   "kelimeler": [
    {
     "nl": "wauw / jeetje",
-    "tr": "vay / vay be"
+    "tr": "vay / vay be",
+    "hayal": "Biri ayağına basıyor. Ağzından küçük bir ses çıkıyor."
    },
    {
     "nl": "godzijdank",
@@ -44714,7 +47930,8 @@
    },
    {
     "nl": "proost",
-    "tr": "şerefe"
+    "tr": "şerefe",
+    "hayal": "Kadehler birbirine değiyor. Şıng!"
    },
    {
     "nl": "goedenacht",
@@ -44734,7 +47951,8 @@
    },
    {
     "nl": "pech hebben",
-    "tr": "şanssızlık"
+    "tr": "şanssızlık",
+    "hayal": "Otobüs tam önünden kalkıyor. Yağmur başlıyor. Şemsiye evde."
    },
    {
     "nl": "wat zonde",
@@ -44778,7 +47996,8 @@
    },
    {
     "nl": "flauw",
-    "tr": "tatsız, yavan (şaka)"
+    "tr": "tatsız, yavan (şaka)",
+    "hayal": "Biri çok bayat bir şaka yapıyor ve kendisi gülüyor."
    },
    {
     "nl": "betwijfelen",
@@ -45082,7 +48301,126 @@
    {
     "nl": "Doei!"
    }
-  ]
+  ],
+  "kaliplar": [
+   {
+    "nl": "Wat zonde!",
+    "tr": "Ne yazık!"
+   },
+   {
+    "nl": "Proost! Op het leven!",
+    "tr": "Şerefe! Hayata!"
+   },
+   {
+    "nl": "Zullen we een rondje feliciteren?",
+    "tr": "Bir tur tebrik edelim mi?"
+   },
+   {
+    "nl": "Ik hoop dat je wens uitkomt.",
+    "tr": "Umarım dileğin gerçekleşir."
+   },
+   {
+    "nl": "Niet zo flauw!",
+    "tr": "Bu kadar bayat olma!"
+   },
+   {
+    "nl": "Nee, dat is geen geintje. Het is echt.",
+    "tr": "Hayır, şaka değil. Gerçek."
+   },
+   {
+    "nl": "Ik had pech: de taart viel op de grond.",
+    "tr": "Şansım yoktu: pasta yere düştü."
+   },
+   {
+    "nl": "Bravo! Wat een eer!",
+    "tr": "Bravo! Ne büyük onur!"
+   }
+  ],
+  "sahne": {
+   "giris": "Murat'ın doğum günü. Elif, Hollanda usulü bir doğum günü yapıyor: herkes salonda bir daire şeklinde oturuyor. Murat bunu ilk kez yaşıyor.",
+   "satirlar": [
+    {
+     "rol": "henk",
+     "nl": "Gefeliciteerd, Murat! En gefeliciteerd met je man, Elif!",
+     "tr": "Doğum günün kutlu olsun Murat! Ve kocanın doğum günü kutlu olsun Elif!"
+    },
+    {
+     "rol": "papa",
+     "nl": "Waarom feliciteert hij jou? Ik ben jarig.",
+     "tr": "Neden seni tebrik ediyor? Doğum günü benim."
+    },
+    {
+     "rol": "mama",
+     "nl": "Zo doen we dat hier. Je feliciteert iedereen.",
+     "tr": "Burada böyle yapılır. Herkesi tebrik edersin."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Kapı çalıyor. Teyze, Kees, anneanne, dede, komşular. Herkes içeri girip daireyi dolaşıyor, herkesin elini sıkıyor."
+    },
+    {
+     "rol": "tante",
+     "nl": "Gefeliciteerd met je zwager! Gefeliciteerd met je schoonzoon!",
+     "tr": "Enişten için tebrikler! Damadın için tebrikler!"
+    },
+    {
+     "rol": "papa",
+     "nl": "Jeetje. Ik heb nu dertig handen geschud.",
+     "tr": "Vay be. Otuz el sıktım."
+    },
+    {
+     "rol": "henk",
+     "nl": "Weet je waarom de koe niet op de verjaardag kwam? Ze had geen zin. Boe!",
+     "tr": "İnek neden doğum gününe gelmedi biliyor musun? Canı istemedi. Möö!"
+    },
+    {
+     "rol": "deniz",
+     "nl": "Henk, dat is zo flauw.",
+     "tr": "Henk, bu çok bayat."
+    },
+    {
+     "rol": "henk",
+     "nl": "Dank je.",
+     "tr": "Teşekkür ederim."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Can pastayı getiriyor. Mumlar yanıyor. Ama halıya takılıyor."
+    },
+    {
+     "rol": "can",
+     "nl": "Oeps!",
+     "tr": "Hay aksi!"
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Pasta yerde. Herkes susuyor."
+    },
+    {
+     "rol": "can",
+     "nl": "Sorry, papa. Wat zonde.",
+     "tr": "Özür dilerim baba. Çok yazık."
+    },
+    {
+     "rol": "papa",
+     "nl": "Geen probleem. Dat is pech. Gelukkig heeft oma altijd iets lekkers bij zich.",
+     "tr": "Sorun değil. Şanssızlık. Neyse ki anneannenin yanında hep güzel bir şey vardır."
+    },
+    {
+     "rol": "oma",
+     "nl": "Stroopwafels, iemand?",
+     "tr": "Stroopwafel isteyen?"
+    },
+    {
+     "rol": "opa",
+     "nl": "Proost! Op Murat. Hij is nu echt een beetje Nederlands.",
+     "tr": "Şerefe! Murat'a. Artık gerçekten biraz Hollandalı."
+    }
+   ]
+  }
  },
  {
   "bolum": 96,
@@ -59670,7 +63008,8 @@
    },
    {
     "nl": "lelijk – een lelijke jas",
-    "tr": "çirkin"
+    "tr": "çirkin",
+    "hayal": "Kahverengi, ekoseli, dirsekleri yamalı eski bir mont. Kimse giymek istemez."
    },
    {
     "nl": "diep – diepe sneeuw",
@@ -59714,7 +63053,8 @@
    },
    {
     "nl": "origineel",
-    "tr": "orijinal"
+    "tr": "orijinal",
+    "hayal": "Dünyada bir tane daha yok. Kimse böyle bir şey görmemiş."
    },
    {
     "nl": "illegaal",
@@ -59758,7 +63098,8 @@
    },
    {
     "nl": "uitgeput",
-    "tr": "bitkin"
+    "tr": "bitkin",
+    "hayal": "Bütün gün ayaktasın. Kanepeye düşüyorsun, gözlerin kapanıyor."
    },
    {
     "nl": "ongelukkig",
@@ -60091,7 +63432,126 @@
    {
     "nl": "Een lelijk huis."
    }
-  ]
+  ],
+  "kaliplar": [
+   {
+    "nl": "Is dat een originele jas?",
+    "tr": "Bu orijinal bir mont mu?"
+   },
+   {
+    "nl": "Doe die lelijke jas uit!",
+    "tr": "Çıkar şu çirkin montu!"
+   },
+   {
+    "nl": "Zullen we naar de openbare bibliotheek gaan?",
+    "tr": "Halk kütüphanesine gidelim mi?"
+   },
+   {
+    "nl": "Ik hoop op een simpele oplossing.",
+    "tr": "Basit bir çözüm umuyorum."
+   },
+   {
+    "nl": "Niet die oude, maar de nieuwe!",
+    "tr": "Eskisini değil, yenisini!"
+   },
+   {
+    "nl": "Nee, dat is geen echte, dat is een valse.",
+    "tr": "Hayır, o gerçek değil, sahte."
+   },
+   {
+    "nl": "Ik heb de verkeerde jas gekocht.",
+    "tr": "Yanlış montu aldım."
+   },
+   {
+    "nl": "Wat een unieke vondst!",
+    "tr": "Ne eşsiz bir buluş!"
+   }
+  ],
+  "sahne": {
+   "giris": "Kral Günü, sokakta bit pazarı. Elif, Murat'ın en sevdiği çirkin eski montunu gizlice satışa koymuş. Murat ise pazarda dolaşıyor.",
+   "satirlar": [
+    {
+     "rol": "mama",
+     "nl": "Een lelijke jas. Vijf euro. Wie wil hem?",
+     "tr": "Çirkin bir mont. Beş avro. Kim ister?"
+    },
+    {
+     "rol": "henk",
+     "nl": "Elif, is dat niet de jas van Murat?",
+     "tr": "Elif, bu Murat'ın montu değil mi?"
+    },
+    {
+     "rol": "mama",
+     "nl": "Ssst. Hij is twintig jaar oud. Hij moet weg.",
+     "tr": "Şşşt. Yirmi yaşında. Gitmesi lazım."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Biraz ileride, başka bir tezgâhta. Bir kadın montu Elif'ten almış, şimdi yeniden satıyor."
+    },
+    {
+     "rol": "mevrouw",
+     "nl": "Een unieke, originele jas! Echt vintage. Vijftien euro.",
+     "tr": "Eşsiz, orijinal bir mont! Gerçek eski moda. On beş avro."
+    },
+    {
+     "rol": "papa",
+     "nl": "Wauw. Die lijkt precies op mijn jas.",
+     "tr": "Vay. Tıpkı benim montuma benziyor."
+    },
+    {
+     "rol": "mevrouw",
+     "nl": "Hij is heel bijzonder. Er is er maar één van.",
+     "tr": "Çok özel. Sadece bir tane var."
+    },
+    {
+     "rol": "papa",
+     "nl": "Ik neem hem.",
+     "tr": "Alıyorum."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Akşam. Murat eve geliyor, yorgun ama mutlu."
+    },
+    {
+     "rol": "papa",
+     "nl": "Elif, ik heb een originele jas gekocht. Net als mijn oude.",
+     "tr": "Elif, orijinal bir mont aldım. Tıpkı eskisi gibi."
+    },
+    {
+     "rol": "mama",
+     "nl": "Hoeveel heb je betaald?",
+     "tr": "Kaç para verdin?"
+    },
+    {
+     "rol": "papa",
+     "nl": "Vijftien euro. Een koopje.",
+     "tr": "On beş avro. Kelepir."
+    },
+    {
+     "rol": "mama",
+     "nl": "Ik heb hem vanochtend voor vijf euro verkocht.",
+     "tr": "Ben onu bu sabah beş avroya sattım."
+    },
+    {
+     "rol": "papa",
+     "nl": "Wat?",
+     "tr": "Ne?"
+    },
+    {
+     "rol": "mama",
+     "nl": "Je hebt je eigen lelijke jas teruggekocht.",
+     "tr": "Kendi çirkin montunu geri satın aldın."
+    },
+    {
+     "rol": "papa",
+     "nl": "Dan is hij nu nog origineler. Hij is twee keer van mij.",
+     "tr": "O zaman şimdi daha da orijinal. İki kere benim oldu."
+    }
+   ]
+  }
  },
  {
   "bolum": 127,
@@ -60099,7 +63559,8 @@
   "kelimeler": [
    {
     "nl": "herkennen – herkent – herkende",
-    "tr": "tanımak"
+    "tr": "tanımak",
+    "hayal": "Eski bir fotoğrafa bakıyorsun. O genç yüz... dedenin ta kendisi!"
    },
    {
     "nl": "reageren – reageert",
@@ -60123,7 +63584,8 @@
    },
    {
     "nl": "eruitzien – hoe het eruitziet",
-    "tr": "görünmek"
+    "tr": "görünmek",
+    "hayal": "Aynada kendine bakıyorsun: saçın, kıyafetin, yüzün."
    },
    {
     "nl": "verbazen – het verbaast me",
@@ -60155,7 +63617,8 @@
    },
    {
     "nl": "opgroeien – opgegroeid",
-    "tr": "büyümek"
+    "tr": "büyümek",
+    "hayal": "Kapı çerçevesindeki kalem çizgileri: her yıl biraz daha yukarı."
    },
    {
     "nl": "opvoeden – opgevoed",
@@ -60460,7 +63923,121 @@
    {
     "nl": "Het verbaast me niet."
    }
-  ]
+  ],
+  "kaliplar": [
+   {
+    "nl": "Herken je hem?",
+    "tr": "Onu tanıyor musun?"
+   },
+   {
+    "nl": "Kijk eens hoe opa eruitzag!",
+    "tr": "Bak dedem nasıl görünüyormuş!"
+   },
+   {
+    "nl": "Zullen we de oude foto's bespreken?",
+    "tr": "Eski fotoğraflar hakkında konuşalım mı?"
+   },
+   {
+    "nl": "Ik verwacht dat je je goed gedraagt.",
+    "tr": "Uslu durmanı bekliyorum."
+   },
+   {
+    "nl": "Niet zo reageren!",
+    "tr": "Böyle tepki verme!"
+   },
+   {
+    "nl": "Nee, dat betekent iets anders.",
+    "tr": "Hayır, bunun anlamı başka."
+   },
+   {
+    "nl": "Ik herkende hem eerst niet.",
+    "tr": "Önce onu tanıyamadım."
+   },
+   {
+    "nl": "Ze is opgegroeid tot een sterke vrouw.",
+    "tr": "Güçlü bir kadın olarak büyüdü."
+   }
+  ],
+  "sahne": {
+   "giris": "Deniz dedesiyle eski fotoğraf albümüne bakıyor. Siyah beyaz fotoğraflar, tuhaf saçlar, tuhaf kıyafetler.",
+   "satirlar": [
+    {
+     "rol": "opa",
+     "nl": "Herken je deze man?",
+     "tr": "Bu adamı tanıyor musun?"
+    },
+    {
+     "rol": "deniz",
+     "nl": "Nee. Wie is dat? Hij heeft lang haar en een gekke broek.",
+     "tr": "Hayır. Kim o? Uzun saçlı ve tuhaf bir pantolonu var."
+    },
+    {
+     "rol": "opa",
+     "nl": "Dat ben ik. In 1975.",
+     "tr": "O benim. 1975'te."
+    },
+    {
+     "rol": "deniz",
+     "nl": "Opa! Zo zag jij eruit?",
+     "tr": "Dede! Sen böyle mi görünüyordun?"
+    },
+    {
+     "rol": "opa",
+     "nl": "Iedereen zag er zo uit. Het was modern.",
+     "tr": "Herkes böyle görünüyordu. Modaydı."
+    },
+    {
+     "rol": "deniz",
+     "nl": "En wie is die vrouw?",
+     "tr": "Peki o kadın kim?"
+    },
+    {
+     "rol": "opa",
+     "nl": "Dat is oma. Toen we trouwden. Ze weigerde eerst.",
+     "tr": "O anneannen. Evlendiğimiz zaman. Önce reddetti."
+    },
+    {
+     "rol": "deniz",
+     "nl": "Waarom?",
+     "tr": "Neden?"
+    },
+    {
+     "rol": "opa",
+     "nl": "Vanwege mijn broek.",
+     "tr": "Pantolonum yüzünden."
+    },
+    {
+     "rol": "oma",
+     "nl": "Dat beweert hij altijd. Het was zijn haar.",
+     "tr": "Hep öyle iddia eder. Saçıydı."
+    },
+    {
+     "rol": "anlatici",
+     "nl": "",
+     "tr": "Deniz bir sayfa daha çeviriyor. Küçük bir kız, elinde bir kedi."
+    },
+    {
+     "rol": "deniz",
+     "nl": "En dit meisje?",
+     "tr": "Ya bu kız?"
+    },
+    {
+     "rol": "oma",
+     "nl": "Dat is je moeder. Daar is ze opgegroeid. In dit huis.",
+     "tr": "O annen. Burada büyüdü. Bu evde."
+    },
+    {
+     "rol": "deniz",
+     "nl": "Mama lijkt op mij!",
+     "tr": "Annem bana benziyor!"
+    },
+    {
+     "rol": "opa",
+     "nl": "Nee, jij lijkt op haar. Zo werkt dat.",
+     "tr": "Hayır, sen ona benziyorsun. İş öyle yürür."
+    }
+   ]
+  }
  },
  {
   "bolum": 128,
@@ -85062,6 +88639,1092 @@
    },
    {
     "nl": "Ik zie tien koeien."
+   }
+  ]
+ },
+ {
+  "bolum": 210,
+  "baslik": "Nerede? {naast}, {achter}, {voor}, {tussen}",
+  "kelimeler": [
+   {
+    "nl": "naast",
+    "tr": "yanında"
+   },
+   {
+    "nl": "achter",
+    "tr": "arkasında"
+   },
+   {
+    "nl": "voor",
+    "tr": "önünde"
+   },
+   {
+    "nl": "tussen",
+    "tr": "arasında"
+   },
+   {
+    "nl": "boven",
+    "tr": "yukarısında"
+   },
+   {
+    "nl": "onder",
+    "tr": "altında"
+   },
+   {
+    "nl": "bij",
+    "tr": "yanında (kişi, yer)"
+   },
+   {
+    "nl": "de stoel",
+    "tr": "sandalye"
+   },
+   {
+    "nl": "en",
+    "tr": "ve"
+   }
+  ],
+  "cumleler": [
+   {
+    "simdi": {
+     "nl": "De kat zit naast de hond.",
+     "tr": "Kedi köpeğin yanında oturuyor.",
+     "soru": {
+      "nl": "Waar zit de kat?",
+      "tr": "Kedi nerede oturuyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Gisteren zat ze achter de bank.",
+     "tr": "Dün kanepenin arkasındaydı.",
+     "soru": {
+      "nl": "Waar zat ze gisteren?",
+      "tr": "Dün neredeydi?"
+     }
+    },
+    "gelecek": {
+     "nl": "Straks ligt ze weer voor de kachel.",
+     "tr": "Birazdan yine sobanın önünde yatacak.",
+     "soru": {
+      "nl": "Waar ligt ze straks?",
+      "tr": "Birazdan nerede yatacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik zit tussen papa en mama.",
+     "tr": "Babamla annemin arasında oturuyorum.",
+     "soru": {
+      "nl": "Waar zit jij?",
+      "tr": "Nerede oturuyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "In de auto zat ik achter papa.",
+     "tr": "Arabada babamın arkasında oturdum.",
+     "soru": {
+      "nl": "Waar zat jij in de auto?",
+      "tr": "Arabada nerede oturdun?"
+     }
+    },
+    "gelecek": {
+     "nl": "Morgen zit ik voorin!",
+     "tr": "Yarın önde oturacağım!",
+     "soru": {
+      "nl": "Waar zit jij morgen?",
+      "tr": "Yarın nerede oturacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "De lamp hangt boven de tafel.",
+     "tr": "Lamba masanın yukarısında asılı.",
+     "soru": {
+      "nl": "Waar hangt de lamp?",
+      "tr": "Lamba nerede asılı?"
+     }
+    },
+    "gecmis": {
+     "nl": "De bal lag onder de stoel.",
+     "tr": "Top sandalyenin altındaydı.",
+     "soru": {
+      "nl": "Waar lag de bal?",
+      "tr": "Top neredeydi?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik leg hem straks in de kast.",
+     "tr": "Birazdan onu dolaba koyacağım.",
+     "soru": {
+      "nl": "Waar leg jij hem straks?",
+      "tr": "Birazdan onu nereye koyacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik sta voor de deur.",
+     "tr": "Kapının önünde duruyorum.",
+     "soru": {
+      "nl": "Waar sta jij?",
+      "tr": "Nerede duruyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik stond lang voor de deur te wachten.",
+     "tr": "Kapının önünde uzun süre bekledim.",
+     "soru": {
+      "nl": "Hoe lang stond jij te wachten?",
+      "tr": "Ne kadar bekledin?"
+     }
+    },
+    "gelecek": {
+     "nl": "Morgen neem ik een sleutel mee.",
+     "tr": "Yarın yanıma bir anahtar alacağım.",
+     "soru": {
+      "nl": "Wat neem jij morgen mee?",
+      "tr": "Yarın yanına ne alacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik ben bij oma.",
+     "tr": "Babaannemin yanındayım.",
+     "soru": {
+      "nl": "Waar ben jij?",
+      "tr": "Neredesin?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik was gisteren bij mijn vriendje.",
+     "tr": "Dün arkadaşımın yanındaydım.",
+     "soru": {
+      "nl": "Waar was jij gisteren?",
+      "tr": "Dün neredeydin?"
+     }
+    },
+    "gelecek": {
+     "nl": "Zaterdag slaap ik bij opa.",
+     "tr": "Cumartesi dedemde uyuyacağım.",
+     "soru": {
+      "nl": "Waar slaap jij zaterdag?",
+      "tr": "Cumartesi nerede uyuyacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Waar is mijn knuffel?",
+     "tr": "Oyuncak ayım nerede?",
+     "soru": {
+      "nl": "Wat zoekt Sara?",
+      "tr": "Sara ne arıyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Hij lag tussen de kussens.",
+     "tr": "Yastıkların arasındaydı.",
+     "soru": {
+      "nl": "Waar lag hij?",
+      "tr": "Neredeydi?"
+     }
+    },
+    "gelecek": {
+     "nl": "Vanavond slaapt hij naast mij.",
+     "tr": "Bu akşam yanımda uyuyacak.",
+     "soru": {
+      "nl": "Waar slaapt hij vanavond?",
+      "tr": "Bu akşam nerede uyuyacak?"
+     }
+    }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Yer bildiren kelimeler ismin önüne gelir. {naast} yanında, {achter} arkasında, {voor} önünde, {tussen} arasında demek.",
+    "nl_uitleg": "Naast, achter, voor en tussen staan voor het woord."
+   },
+   {
+    "nl": "De kat zit naast de hond."
+   },
+   {
+    "nl": "Ik zit tussen papa en mama."
+   }
+  ]
+ },
+ {
+  "bolum": 211,
+  "baslik": "Yemek: {lekker}, {vies}, {ik lust}",
+  "kelimeler": [
+   {
+    "nl": "lekker",
+    "tr": "lezzetli, güzel"
+   },
+   {
+    "nl": "vies",
+    "tr": "iğrenç, tadı kötü; kirli"
+   },
+   {
+    "nl": "ik lust het niet",
+    "tr": "onu sevmiyorum (yemek)"
+   },
+   {
+    "nl": "ik lust het wel",
+    "tr": "onu seviyorum (yemek)"
+   },
+   {
+    "nl": "proeven",
+    "tr": "tadına bakmak"
+   },
+   {
+    "nl": "zoet",
+    "tr": "tatlı"
+   },
+   {
+    "nl": "zuur",
+    "tr": "ekşi"
+   },
+   {
+    "nl": "zout",
+    "tr": "tuzlu"
+   },
+   {
+    "nl": "heet",
+    "tr": "çok sıcak"
+   },
+   {
+    "nl": "en",
+    "tr": "ve"
+   }
+  ],
+  "cumleler": [
+   {
+    "simdi": {
+     "nl": "Mmm, dit is lekker!",
+     "tr": "Mmm, bu çok lezzetli!",
+     "soru": {
+      "nl": "Hoe is het eten?",
+      "tr": "Yemek nasıl?"
+     }
+    },
+    "gecmis": {
+     "nl": "De soep van gisteren was vies.",
+     "tr": "Dünkü çorbanın tadı kötüydü.",
+     "soru": {
+      "nl": "Hoe was de soep van gisteren?",
+      "tr": "Dünkü çorba nasıldı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Morgen maakt oma pannenkoeken.",
+     "tr": "Yarın babaanne krep yapacak.",
+     "soru": {
+      "nl": "Wat maakt oma morgen?",
+      "tr": "Yarın babaanne ne yapacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik lust geen spruitjes.",
+     "tr": "Brüksel lahanası sevmiyorum.",
+     "soru": {
+      "nl": "Wat lust jij niet?",
+      "tr": "Neyi sevmiyorsun?"
+     }
+    },
+    "gecmis": {
+     "nl": "Vroeger lustte ik ook geen tomaten.",
+     "tr": "Eskiden domatesi de sevmezdim.",
+     "soru": {
+      "nl": "Wat lustte jij vroeger niet?",
+      "tr": "Eskiden neyi sevmezdin?"
+     }
+    },
+    "gelecek": {
+     "nl": "Misschien lust ik ze later wel.",
+     "tr": "Belki ileride severim.",
+     "soru": {
+      "nl": "Lust jij ze later?",
+      "tr": "İleride sever misin?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Proef eens!",
+     "tr": "Bir tadına bak!",
+     "soru": {
+      "nl": "Wat moet ik doen?",
+      "tr": "Ne yapmalıyım?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik proefde het, en het was zuur.",
+     "tr": "Tadına baktım, ekşiydi.",
+     "soru": {
+      "nl": "Hoe was het?",
+      "tr": "Nasıldı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik doe er straks suiker op.",
+     "tr": "Birazdan üstüne şeker koyacağım.",
+     "soru": {
+      "nl": "Wat doe jij erop?",
+      "tr": "Üstüne ne koyacaksın?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Pas op, de thee is heet!",
+     "tr": "Dikkat, çay çok sıcak!",
+     "soru": {
+      "nl": "Hoe is de thee?",
+      "tr": "Çay nasıl?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik brandde mijn tong.",
+     "tr": "Dilimi yaktım.",
+     "soru": {
+      "nl": "Wat gebeurde er?",
+      "tr": "Ne oldu?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik wacht tot hij koud is.",
+     "tr": "Soğuyana kadar bekleyeceğim.",
+     "soru": {
+      "nl": "Waarop wacht jij?",
+      "tr": "Neyi bekleyeceksin?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Snoep is zoet.",
+     "tr": "Şeker tatlı.",
+     "soru": {
+      "nl": "Hoe is snoep?",
+      "tr": "Şeker nasıl?"
+     }
+    },
+    "gecmis": {
+     "nl": "De chips waren heel zout.",
+     "tr": "Cipsler çok tuzluydu.",
+     "soru": {
+      "nl": "Hoe waren de chips?",
+      "tr": "Cipsler nasıldı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Ik drink straks een glas water.",
+     "tr": "Birazdan bir bardak su içeceğim.",
+     "soru": {
+      "nl": "Wat drink jij straks?",
+      "tr": "Birazdan ne içeceksin?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Wat eten we vanavond?",
+     "tr": "Bu akşam ne yiyoruz?",
+     "soru": {
+      "nl": "Wat vraagt Tim?",
+      "tr": "Tim ne soruyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Gisteren aten we vis.",
+     "tr": "Dün balık yedik.",
+     "soru": {
+      "nl": "Wat aten jullie gisteren?",
+      "tr": "Dün ne yediniz?"
+     }
+    },
+    "gelecek": {
+     "nl": "Vanavond eten we patat!",
+     "tr": "Bu akşam patates kızartması yiyeceğiz!",
+     "soru": {
+      "nl": "Wat eten jullie vanavond?",
+      "tr": "Bu akşam ne yiyeceksiniz?"
+     }
+    }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Bir yemeği beğenince {lekker} denir, beğenmeyince {vies}. {Ik lust het niet} ise ben onu sevmem, yemem demek. {Ik lust het wel} ise severim demek.",
+    "nl_uitleg": "Is het eten goed? Dan zeg je lekker. Is het niet goed? Dan zeg je vies. Ik lust het niet: ik eet het niet graag."
+   },
+   {
+    "nl": "Mmm, de soep is lekker."
+   },
+   {
+    "nl": "Ik lust geen spruitjes."
+   },
+   {
+    "tr": "Tadı anlatmak için {zoet} tatlı, {zuur} ekşi, {zout} tuzlu, {heet} acı ya da çok sıcak demek.",
+    "nl_uitleg": "Zoet, zuur, zout en heet zeggen hoe het eten smaakt."
+   },
+   {
+    "nl": "De citroen is zuur."
+   }
+  ]
+ },
+ {
+  "bolum": 212,
+  "baslik": "Kimin? {mijn}, {jouw}, {van wie}",
+  "kelimeler": [
+   {
+    "nl": "mijn",
+    "tr": "benim"
+   },
+   {
+    "nl": "jouw",
+    "tr": "senin"
+   },
+   {
+    "nl": "zijn",
+    "tr": "onun (erkek)"
+   },
+   {
+    "nl": "haar",
+    "tr": "onun (kız)"
+   },
+   {
+    "nl": "ons / onze",
+    "tr": "bizim"
+   },
+   {
+    "nl": "van wie is dit?",
+    "tr": "bu kimin?"
+   },
+   {
+    "nl": "dat is van mij",
+    "tr": "o benim"
+   },
+   {
+    "nl": "dat is van jou",
+    "tr": "o senin"
+   },
+   {
+    "nl": "en",
+    "tr": "ve"
+   },
+   {
+    "nl": "maar",
+    "tr": "ama"
+   },
+   {
+    "nl": "dat",
+    "tr": "ki, -dığını"
+   }
+  ],
+  "cumleler": [
+   {
+    "simdi": {
+     "nl": "Van wie is deze pet?",
+     "tr": "Bu şapka kimin?",
+     "soru": {
+      "nl": "Wat vraagt mama?",
+      "tr": "Annesi ne soruyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Die pet was van opa.",
+     "tr": "O şapka dedemindi.",
+     "soru": {
+      "nl": "Van wie was de pet?",
+      "tr": "Şapka kimindi?"
+     }
+    },
+    "gelecek": {
+     "nl": "Nu wordt hij van mij.",
+     "tr": "Artık benim olacak.",
+     "soru": {
+      "nl": "Van wie wordt hij?",
+      "tr": "Kimin olacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Dat is mijn bal!",
+     "tr": "O benim topum!",
+     "soru": {
+      "nl": "Van wie is de bal?",
+      "tr": "Top kimin?"
+     }
+    },
+    "gecmis": {
+     "nl": "Het was jouw bal, maar je gaf hem aan mij.",
+     "tr": "Senin topundu ama bana verdin.",
+     "soru": {
+      "nl": "Van wie was de bal?",
+      "tr": "Top kimindi?"
+     }
+    },
+    "gelecek": {
+     "nl": "Morgen spelen we samen met onze bal.",
+     "tr": "Yarın topumuzla birlikte oynayacağız.",
+     "soru": {
+      "nl": "Met welke bal spelen ze?",
+      "tr": "Hangi topla oynayacaklar?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Dit is zijn fiets en dat is haar fiets.",
+     "tr": "Bu onun bisikleti, şu da onun (kızın) bisikleti.",
+     "soru": {
+      "nl": "Van wie zijn de fietsen?",
+      "tr": "Bisikletler kimin?"
+     }
+    },
+    "gecmis": {
+     "nl": "Haar fiets was vroeger van Tim.",
+     "tr": "Onun bisikleti eskiden Tim'indi.",
+     "soru": {
+      "nl": "Van wie was haar fiets?",
+      "tr": "Onun bisikleti kimindi?"
+     }
+    },
+    "gelecek": {
+     "nl": "Straks krijgt Sara een eigen fiets.",
+     "tr": "Yakında Sara'nın kendi bisikleti olacak.",
+     "soru": {
+      "nl": "Wat krijgt Sara straks?",
+      "tr": "Sara yakında ne alacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Waar is jouw jas?",
+     "tr": "Senin montun nerede?",
+     "soru": {
+      "nl": "Wat vraagt papa?",
+      "tr": "Babası ne soruyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Mijn jas lag op school.",
+     "tr": "Montum okuldaydı.",
+     "soru": {
+      "nl": "Waar lag zijn jas?",
+      "tr": "Montu neredeydi?"
+     }
+    },
+    "gelecek": {
+     "nl": "Morgen neem ik hem mee naar huis.",
+     "tr": "Yarın onu eve getireceğim.",
+     "soru": {
+      "nl": "Wat doet hij morgen?",
+      "tr": "Yarın ne yapacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Dit is ons huis.",
+     "tr": "Burası bizim evimiz.",
+     "soru": {
+      "nl": "Wat is dit?",
+      "tr": "Burası ne?"
+     }
+    },
+    "gecmis": {
+     "nl": "Vroeger woonden we in een flat.",
+     "tr": "Eskiden bir apartman dairesinde otururduk.",
+     "soru": {
+      "nl": "Waar woonden ze vroeger?",
+      "tr": "Eskiden nerede otururlardı?"
+     }
+    },
+    "gelecek": {
+     "nl": "We blijven hier lang wonen.",
+     "tr": "Burada uzun süre oturacağız.",
+     "soru": {
+      "nl": "Blijven ze hier wonen?",
+      "tr": "Burada oturmaya devam edecekler mi?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Niet pakken, dat is van mij!",
+     "tr": "Alma, o benim!",
+     "soru": {
+      "nl": "Wat roept Tim?",
+      "tr": "Tim ne diye bağırıyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Sara pakte mijn auto af.",
+     "tr": "Sara arabamı elimden aldı.",
+     "soru": {
+      "nl": "Wat deed Sara?",
+      "tr": "Sara ne yaptı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Straks mag zij er ook mee spelen.",
+     "tr": "Birazdan o da onunla oynayabilir.",
+     "soru": {
+      "nl": "Wie mag er straks mee spelen?",
+      "tr": "Birazdan onunla kim oynayabilir?"
+     }
+    }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Sahiplik için {mijn} benim, {jouw} senin, {zijn} onun, {haar} kız için onun demek. Bu kelimeler ismin önüne gelir.",
+    "nl_uitleg": "Mijn, jouw, zijn en haar staan voor het woord."
+   },
+   {
+    "nl": "Dat is mijn bal."
+   },
+   {
+    "tr": "Kimin olduğunu sormak için {van wie} denir.",
+    "nl_uitleg": "Je vraagt: van wie is dit?"
+   },
+   {
+    "nl": "Van wie is deze pet?"
+   }
+  ]
+ },
+ {
+  "bolum": 213,
+  "baslik": "Neden? {waarom}, {omdat}",
+  "kelimeler": [
+   {
+    "nl": "waarom",
+    "tr": "neden"
+   },
+   {
+    "nl": "omdat",
+    "tr": "çünkü (fiil sona gider)"
+   },
+   {
+    "nl": "daarom",
+    "tr": "bu yüzden"
+   },
+   {
+    "nl": "waarom niet?",
+    "tr": "neden olmasın?"
+   },
+   {
+    "nl": "de lucht",
+    "tr": "gökyüzü"
+   },
+   {
+    "nl": "de maan",
+    "tr": "ay"
+   },
+   {
+    "nl": "de zon",
+    "tr": "güneş"
+   }
+  ],
+  "cumleler": [
+   {
+    "simdi": {
+     "nl": "Waarom is de lucht blauw?",
+     "tr": "Gökyüzü neden mavi?",
+     "soru": {
+      "nl": "Wat vraagt Sara?",
+      "tr": "Sara ne soruyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Gisteren was de lucht grijs, omdat het regende.",
+     "tr": "Dün gökyüzü griydi, çünkü yağmur yağıyordu.",
+     "soru": {
+      "nl": "Waarom was de lucht grijs?",
+      "tr": "Gökyüzü neden griydi?"
+     }
+    },
+    "gelecek": {
+     "nl": "Morgen is hij weer blauw.",
+     "tr": "Yarın yine mavi olacak.",
+     "soru": {
+      "nl": "Hoe is hij morgen?",
+      "tr": "Yarın nasıl olacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Waarom huil je?",
+     "tr": "Neden ağlıyorsun?",
+     "soru": {
+      "nl": "Wat vraagt mama?",
+      "tr": "Annesi ne soruyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik huilde, omdat mijn ballon wegvloog.",
+     "tr": "Ağladım, çünkü balonum uçtu gitti.",
+     "soru": {
+      "nl": "Waarom huilde ze?",
+      "tr": "Neden ağladı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Op het feest krijg ik een nieuwe.",
+     "tr": "Partide yenisini alacağım.",
+     "soru": {
+      "nl": "Wanneer krijgt ze een nieuwe?",
+      "tr": "Ne zaman yenisini alacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Waarom slaap jij nog niet?",
+     "tr": "Neden hâlâ uyumuyorsun?",
+     "soru": {
+      "nl": "Wat vraagt papa?",
+      "tr": "Babası ne soruyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik sliep niet, omdat de maan zo fel scheen.",
+     "tr": "Uyumadım, çünkü ay çok parlak parlıyordu.",
+     "soru": {
+      "nl": "Waarom sliep hij niet?",
+      "tr": "Neden uyumadı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Vanavond doe ik het gordijn dicht.",
+     "tr": "Bu akşam perdeyi kapatacağım.",
+     "soru": {
+      "nl": "Wat doet hij vanavond?",
+      "tr": "Bu akşam ne yapacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik ben moe, daarom ga ik slapen.",
+     "tr": "Yorgunum, bu yüzden uyumaya gidiyorum.",
+     "soru": {
+      "nl": "Waarom gaat hij slapen?",
+      "tr": "Neden uyumaya gidiyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Het regende, daarom bleven we binnen.",
+     "tr": "Yağmur yağıyordu, bu yüzden içeride kaldık.",
+     "soru": {
+      "nl": "Waarom bleven ze binnen?",
+      "tr": "Neden içeride kaldılar?"
+     }
+    },
+    "gelecek": {
+     "nl": "Morgen schijnt de zon, daarom gaan we naar het strand.",
+     "tr": "Yarın güneş açacak, bu yüzden sahile gideceğiz.",
+     "soru": {
+      "nl": "Waarom gaan ze naar het strand?",
+      "tr": "Neden sahile gidecekler?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Mag ik mee? Waarom niet!",
+     "tr": "Ben de gelebilir miyim? Neden olmasın!",
+     "soru": {
+      "nl": "Mag hij mee?",
+      "tr": "Gelebilir mi?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik mocht niet mee, omdat ik ziek was.",
+     "tr": "Gelemedim, çünkü hastaydım.",
+     "soru": {
+      "nl": "Waarom mocht hij niet mee?",
+      "tr": "Neden gelemedi?"
+     }
+    },
+    "gelecek": {
+     "nl": "Volgende keer ga ik wel mee.",
+     "tr": "Bir dahaki sefere geleceğim.",
+     "soru": {
+      "nl": "Gaat hij volgende keer mee?",
+      "tr": "Bir dahaki sefere gelecek mi?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Waarom heeft een zebra strepen?",
+     "tr": "Zebranın neden çizgileri var?",
+     "soru": {
+      "nl": "Wat vraagt Tim?",
+      "tr": "Tim ne soruyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Papa wist het ook niet.",
+     "tr": "Babası da bilmiyordu.",
+     "soru": {
+      "nl": "Wist papa het?",
+      "tr": "Babası biliyor muydu?"
+     }
+    },
+    "gelecek": {
+     "nl": "We gaan het in een boek opzoeken.",
+     "tr": "Bir kitapta arayacağız.",
+     "soru": {
+      "nl": "Waar gaan ze het opzoeken?",
+      "tr": "Nerede arayacaklar?"
+     }
+    }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "{Waarom} neden demek. Cevapta {omdat} kullanılır ve fiil en sona gider.",
+    "nl_uitleg": "Waarom is een vraag. Na omdat staat het werkwoord aan het eind."
+   },
+   {
+    "nl": "Ik huil, omdat mijn ballon wegvloog."
+   },
+   {
+    "tr": "{daarom} bu yüzden demek. Ondan sonra fiil hemen gelir.",
+    "nl_uitleg": "Na daarom komt het werkwoord direct."
+   },
+   {
+    "nl": "Het regent, daarom blijven we binnen."
+   }
+  ]
+ },
+ {
+  "bolum": 214,
+  "baslik": "Doğum günü partisi",
+  "kelimeler": [
+   {
+    "nl": "jarig zijn",
+    "tr": "doğum günü olmak"
+   },
+   {
+    "nl": "het feestje",
+    "tr": "parti"
+   },
+   {
+    "nl": "de taart",
+    "tr": "pasta"
+   },
+   {
+    "nl": "de kaarsjes",
+    "tr": "mumlar"
+   },
+   {
+    "nl": "uitblazen",
+    "tr": "üfleyip söndürmek"
+   },
+   {
+    "nl": "zingen",
+    "tr": "şarkı söylemek"
+   },
+   {
+    "nl": "het cadeautje",
+    "tr": "küçük hediye"
+   },
+   {
+    "nl": "uitpakken",
+    "tr": "paketi açmak"
+   },
+   {
+    "nl": "gefeliciteerd",
+    "tr": "tebrikler, iyi ki doğdun"
+   },
+   {
+    "nl": "en",
+    "tr": "ve"
+   }
+  ],
+  "cumleler": [
+   {
+    "simdi": {
+     "nl": "Vandaag ben ik jarig!",
+     "tr": "Bugün benim doğum günüm!",
+     "soru": {
+      "nl": "Wie is er jarig?",
+      "tr": "Kimin doğum günü?"
+     }
+    },
+    "gecmis": {
+     "nl": "Vorig jaar was mijn feestje in de speeltuin.",
+     "tr": "Geçen yıl partim oyun parkındaydı.",
+     "soru": {
+      "nl": "Waar was het feestje vorig jaar?",
+      "tr": "Geçen yıl parti neredeydi?"
+     }
+    },
+    "gelecek": {
+     "nl": "Dit jaar is het feestje thuis.",
+     "tr": "Bu yıl parti evde olacak.",
+     "soru": {
+      "nl": "Waar is het feestje dit jaar?",
+      "tr": "Bu yıl parti nerede olacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Er staan vijf kaarsjes op de taart.",
+     "tr": "Pastanın üstünde beş mum var.",
+     "soru": {
+      "nl": "Hoeveel kaarsjes zijn er?",
+      "tr": "Kaç mum var?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik blies ze allemaal in één keer uit.",
+     "tr": "Hepsini tek seferde üfledim.",
+     "soru": {
+      "nl": "Hoe blies hij ze uit?",
+      "tr": "Onları nasıl üfledi?"
+     }
+    },
+    "gelecek": {
+     "nl": "Volgend jaar zijn het er zes.",
+     "tr": "Gelecek yıl altı tane olacak.",
+     "soru": {
+      "nl": "Hoeveel zijn het volgend jaar?",
+      "tr": "Gelecek yıl kaç tane olacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Iedereen zingt voor mij.",
+     "tr": "Herkes benim için şarkı söylüyor.",
+     "soru": {
+      "nl": "Wat doet iedereen?",
+      "tr": "Herkes ne yapıyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Oma zong in het Turks.",
+     "tr": "Babaanne Türkçe söyledi.",
+     "soru": {
+      "nl": "In welke taal zong oma?",
+      "tr": "Babaanne hangi dilde söyledi?"
+     }
+    },
+    "gelecek": {
+     "nl": "Straks zingen we nog een keer.",
+     "tr": "Birazdan bir kez daha söyleyeceğiz.",
+     "soru": {
+      "nl": "Wat doen ze straks?",
+      "tr": "Birazdan ne yapacaklar?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Ik pak mijn cadeautjes uit.",
+     "tr": "Hediyelerimi açıyorum.",
+     "soru": {
+      "nl": "Wat doet hij?",
+      "tr": "Ne yapıyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik kreeg een puzzel en een boek.",
+     "tr": "Bir yapboz ve bir kitap aldım.",
+     "soru": {
+      "nl": "Wat kreeg hij?",
+      "tr": "Ne aldı?"
+     }
+    },
+    "gelecek": {
+     "nl": "Morgen maak ik de puzzel.",
+     "tr": "Yarın yapbozu yapacağım.",
+     "soru": {
+      "nl": "Wat doet hij morgen?",
+      "tr": "Yarın ne yapacak?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "Gefeliciteerd!",
+     "tr": "İyi ki doğdun!",
+     "soru": {
+      "nl": "Wat zeggen de gasten?",
+      "tr": "Misafirler ne diyor?"
+     }
+    },
+    "gecmis": {
+     "nl": "Mijn vriendjes kwamen om twee uur.",
+     "tr": "Arkadaşlarım saat ikide geldi.",
+     "soru": {
+      "nl": "Hoe laat kwamen de vriendjes?",
+      "tr": "Arkadaşları saat kaçta geldi?"
+     }
+    },
+    "gelecek": {
+     "nl": "Om vijf uur gaan ze weer naar huis.",
+     "tr": "Saat beşte evlerine gidecekler.",
+     "soru": {
+      "nl": "Hoe laat gaan ze naar huis?",
+      "tr": "Saat kaçta evlerine gidecekler?"
+     }
+    }
+   },
+   {
+    "simdi": {
+     "nl": "De taart is lekker.",
+     "tr": "Pasta çok lezzetli.",
+     "soru": {
+      "nl": "Hoe is de taart?",
+      "tr": "Pasta nasıl?"
+     }
+    },
+    "gecmis": {
+     "nl": "Ik at drie stukken taart.",
+     "tr": "Üç dilim pasta yedim.",
+     "soru": {
+      "nl": "Hoeveel stukken at hij?",
+      "tr": "Kaç dilim yedi?"
+     }
+    },
+    "gelecek": {
+     "nl": "Morgen eten we de rest op.",
+     "tr": "Yarın kalanını bitireceğiz.",
+     "soru": {
+      "nl": "Wat eten ze morgen op?",
+      "tr": "Yarın neyi bitirecekler?"
+     }
+    }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Hollandacada doğum günü olan kişi için {jarig} denir: {Ik ben jarig}, bugün benim doğum günüm demek. Ona {gefeliciteerd} denir, tebrikler demek. Hollandalılar aileye de {gefeliciteerd} der.",
+    "nl_uitleg": "Ben je vandaag jarig? Dan is het je verjaardag. Iedereen zegt: gefeliciteerd!"
+   },
+   {
+    "nl": "Ik ben vandaag jarig!"
+   },
+   {
+    "nl": "Gefeliciteerd met je verjaardag!"
+   },
+   {
+    "nl": "Gefeliciteerd met je zoon!"
    }
   ]
  }
