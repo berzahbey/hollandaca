@@ -95,6 +95,11 @@ def next_lesson(cur: int) -> int | None:
     return None
 
 
+def ders_no(no: int) -> int:
+    """Ekranda ve seste gösterilen sıra ("Ders 1"): yol.json'daki yer. Kayıt numarası (bolum) değişmez."""
+    return POS.get(no, no - 1) + 1
+
+
 def prev_lesson(cur: int) -> int | None:
     i = POS.get(cur, 0)
     return PATH[i - 1] if i > 0 else None
@@ -110,7 +115,7 @@ def migrate_path():
     meta_set("yol_v", 1)
 TENSES = ("simdi", "gecmis", "gelecek")
 
-VERSION = "2026-12-21 19:45"  # Ayarlar'da görünür: güncellemenin kurulduğunu doğrulamak için
+VERSION = "2026-12-21 20:00"  # Ayarlar'da görünür: güncellemenin kurulduğunu doğrulamak için
 
 DEFAULT_SETTINGS = {
     "nl_voice": os.environ.get("NL_VOICE", "edge:nl-NL-FennaNeural"),
@@ -186,6 +191,12 @@ ROLE_VOICES = {
     "baas": "edge:nl-NL-MaartenNeural|+10Hz|+6%",
     "juf": "edge:nl-NL-ColetteNeural|+0Hz|-3%",
     "sanne": "edge:nl-NL-FennaNeural|+30Hz|+3%",
+    "oma": "edge:nl-NL-FennaNeural|-15Hz|-12%",
+    "opa": "edge:nl-NL-MaartenNeural|-25Hz|-12%",
+    "tante": "edge:nl-NL-ColetteNeural|-5Hz|+5%",
+    "oom": "edge:nl-NL-MaartenNeural|-8Hz|+0%",
+    "mevrouw": "edge:nl-NL-ColetteNeural|-8Hz|-4%",
+    "meneer": "edge:nl-NL-MaartenNeural|+15Hz|-4%",
 }
 
 
@@ -220,7 +231,7 @@ def playlist(lesson_no: int, rnd: int) -> list[dict]:
     if rnd == 0:
         # İlk tur: sırayla, Hollandaca üç kez (normal, yavaş, normal)
         items.append({"id": "intro", "parts": [
-            tr(f"Bölüm {les['bolum']}. {les['baslik']}."), pause(1000)]})
+            tr(f"Ders {ders_no(les['bolum'])}. {les['baslik']}."), pause(1000)]})
         items += explanation_items(les, short)
         items.append({"id": "intro-k", "parts": [tr("Önce kelimeler."), pause(1200)]})
         for iid, n, t in words:
@@ -705,7 +716,8 @@ def state_info(st: dict) -> dict:
             "sira": POS.get(st["lesson"], 0) + 1, "asama": stage["ad"],
             "asama_sira": in_stage.index(st["lesson"]) + 1 if st["lesson"] in in_stage else 0,
             "asama_toplam": len(in_stage), "ogrenilen": len(learned()),
-            "sonraki": nxt, "onceki": prev_lesson(st["lesson"])}
+            "sonraki": nxt, "onceki": prev_lesson(st["lesson"]),
+            "sonraki_ders": ders_no(nxt) if nxt else None}
 
 
 @app.get("/api/state")
@@ -765,7 +777,7 @@ def api_aciklama(lesson: int, gap: float = 1.0):
     if not 1 <= lesson <= len(LESSONS) or not LESSONS[lesson - 1].get("aciklama"):
         raise HTTPException(404, "bu bölümde açıklama yok")
     les = LESSONS[lesson - 1]
-    items = [{"id": "intro", "parts": [tr(f"Bölüm {lesson} açıklaması."), pause(800)]}] + explanation_items(les)
+    items = [{"id": "intro", "parts": [tr(f"Ders {ders_no(lesson)} açıklaması."), pause(800)]}] + explanation_items(les)
     return render_api(items, f"aciklama-{lesson}", min(max(gap, 0.5), 3))
 
 
@@ -1137,11 +1149,12 @@ def api_progress():
     for l in lessons.values():
         l["dakika"] = round(l["dakika"])
         l["baslik"] = strip_marks(LESSONS[l["bolum"] - 1]["baslik"]) if l["bolum"] <= len(LESSONS) else ""
+        l["ders"] = ders_no(l["bolum"])
     return {"bugun_dakika": round(by_day.get(today.isoformat(), 0) / 60),
             "toplam_dakika": round(sum(by_day.values()) / 60), "seri_gun": streak, "hafta": week,
             "tur_dakika": {k: round(v / 60) for k, v in kinds.items()},
             "konusma": {"soylenen": said, "dogru": correct}, "su_anki_bolum": cur,
-            "bolumler": [lessons[k] for k in sorted(lessons)]}
+            "bolumler": sorted(lessons.values(), key=lambda l: l["ders"])}
 
 
 @app.get("/api/tts_test")

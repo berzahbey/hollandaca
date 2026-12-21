@@ -191,8 +191,8 @@ function show(msg) {
       (st.round === 0 ? "1. tur (cümle cümle)" : `${st.round + 1}. tur (önce haberin tamamı)`);
     return;
   }
-  $("no").textContent = st.asama ? `${st.asama} · ${st.asama_sira}/${st.asama_toplam} · Bölüm ${st.lesson}`
-                                  : `Bölüm ${st.lesson} / ${st.toplam_bolum}`;
+  $("no").textContent = st.asama ? `Ders ${st.sira} · ${st.asama} (${st.asama_sira}/${st.asama_toplam})`
+                                  : `Ders ${st.sira || st.lesson} / ${st.toplam_bolum}`;
   $("name").textContent = st.baslik;
   $("sub").textContent = msg || (`${st.kelime} kelime · ${st.cumle} cümle · ` +
     (st.round === 0 ? "1. tur (sıralı)" : `${st.round + 1}. tur (karışık)`));
@@ -302,7 +302,7 @@ async function changeLesson(dir) {
   if (wasPlaying || dir === "next") setPlaying(true);
 }
 $("next").onclick = () => {
-  if (mode === "book" || confirm(`Sonraki bölüme (${st.sonraki}) geçilsin mi?`)) changeLesson("next");
+  if (mode === "book" || confirm(`Sonraki derse (Ders ${st.sonraki_ders || ""}) geçilsin mi?`)) changeLesson("next");
 };
 $("prev").onclick = () => changeLesson("prev");
 
@@ -400,8 +400,8 @@ async function loadProgress() {
       Kitaplar ${dk(p.tur_dakika.book || 0)} · Konuşma ${dk(p.tur_dakika.speak || 0)}</div>
     <div>Konuşmada doğru: ${k.dogru} / ${k.soylenen}${k.soylenen ? ` (%${pct})` : ""}</div>`;
   if (p.bolumler.length) {
-    h += `<table><tr><th>Bölüm</th><th>Tur</th><th>Dinleme</th><th>Konuşma</th></tr>` +
-      p.bolumler.map((l) => `<tr class="${l.bolum === p.su_anki_bolum ? "cur" : ""}"><td>${l.bolum}. ${esc(l.baslik)}</td>
+    h += `<table><tr><th>Ders</th><th>Tur</th><th>Dinleme</th><th>Konuşma</th></tr>` +
+      p.bolumler.map((l) => `<tr class="${l.bolum === p.su_anki_bolum ? "cur" : ""}"><td>${l.ders}. ${esc(l.baslik)}</td>
         <td>${l.tur}</td><td>${dk(l.dakika)}</td>
         <td>${l.soylenen ? `%${Math.round((100 * l.dogru) / l.soylenen)} (${l.soylenen})` : "–"}</td></tr>`).join("") + `</table>`;
   }
@@ -670,7 +670,7 @@ $("bookFile").onchange = async (e) => {
 };
 
 if ("mediaSession" in navigator) {
-  navigator.mediaSession.metadata = new MediaMetadata({ title: "Dedplay Hollandaca", artist: "Bölüm dersleri",
+  navigator.mediaSession.metadata = new MediaMetadata({ title: "Dedplay Hollandaca", artist: "Dersler",
     artwork: [{ src: "icons/icon-512.png", sizes: "512x512", type: "image/png" }] });
   navigator.mediaSession.setActionHandler("play", () => setPlaying(true));
   navigator.mediaSession.setActionHandler("pause", () => setPlaying(false));
@@ -683,7 +683,7 @@ async function init() {
   const s = await (await fetch("api/state")).json();
   st = { lesson: s.lesson, round: s.round, index: s.index, baslik: s.baslik,
     toplam_bolum: s.toplam_bolum, aciklama: s.aciklama, kelime: s.kelime, cumle: s.cumle,
-    asama: s.asama, asama_sira: s.asama_sira, asama_toplam: s.asama_toplam, sonraki: s.sonraki, onceki: s.onceki };
+    asama: s.asama, asama_sira: s.asama_sira, asama_toplam: s.asama_toplam, sonraki: s.sonraki, onceki: s.onceki, sira: s.sira, sonraki_ders: s.sonraki_ders };
   show();
   for (const v of s.voices.nl) $("s_nl").add(new Option(label(v), v));
   for (const v of s.voices.tr) $("s_tr").add(new Option(label(v), v));
