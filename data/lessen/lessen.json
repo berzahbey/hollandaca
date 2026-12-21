@@ -479,6 +479,35 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Kısa bir açıklama. Hollandacada her cümleyi üç zamanda duyacaksın."
+   },
+   {
+    "tr": "Şimdiki zamanda fiil hemen özneden sonra gelir."
+   },
+   {
+    "nl": "Ik eet brood."
+   },
+   {
+    "tr": "Geçmişte en çok heb kelimesi ve ge ile başlayan fiil kullanılır. Ge ile başlayan fiil cümlenin sonuna gider."
+   },
+   {
+    "nl": "Ik heb brood gegeten."
+   },
+   {
+    "tr": "Gelecekte ga kelimesi ve fiilin yalın hâli kullanılır. Fiil yine sona gider."
+   },
+   {
+    "nl": "Ik ga brood eten."
+   },
+   {
+    "tr": "Want, çünkü demek. Want'tan sonra kelime sırası değişmez."
+   },
+   {
+    "nl": "Ik eet brood, want ik heb honger."
+   }
   ]
  },
  {
@@ -964,6 +993,23 @@
       "tr": "Yarın neden erken yatacaksın?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Bazı fiiller geçmişte heb değil, ben ile kurulur. Bunlar çoğunlukla gitmek, gelmek, kalmak gibi hareket ya da durum değişikliği bildiren fiillerdir."
+   },
+   {
+    "nl": "Ik ben thuis gebleven."
+   },
+   {
+    "nl": "Ik ben naar huis gegaan."
+   },
+   {
+    "tr": "Omdat da çünkü demek, ama omdat'tan sonra fiil cümlenin en sonuna gider."
+   },
+   {
+    "nl": "Ik blijf thuis, omdat het regent."
    }
   ]
  },
@@ -1957,6 +2003,20 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Als, eğer ya da -ınca demek. Als'tan sonra da fiil sona gider."
+   },
+   {
+    "nl": "Ik koop een tas, als hij goedkoper is."
+   },
+   {
+    "tr": "Als ile başlarsan, ikinci cümlede fiil öne gelir."
+   },
+   {
+    "nl": "Als het regent, neem ik de bus."
+   }
   ]
  },
  {
@@ -2473,6 +2533,17 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Toen, geçmişte bir kez olan bir an için kullanılır: -dığında. Gelecekte ve her zaman olanlar için als kullanılır."
+   },
+   {
+    "nl": "Toen ik klein was, woonde ik in Turkije."
+   },
+   {
+    "nl": "Als ik moe ben, ga ik slapen."
+   }
   ]
  },
  {
@@ -2935,6 +3006,20 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Dat, ki ya da -dığını demek. Dat'tan sonra fiil sona gider."
+   },
+   {
+    "nl": "Ik denk dat mijn vriend thuis is."
+   },
+   {
+    "tr": "Wordt, olacak ya da oluyor demek. Gelecek için sık kullanılır."
+   },
+   {
+    "nl": "Het wordt morgen gezellig."
+   }
   ]
  },
  {
@@ -3394,6 +3479,26 @@
       "tr": "Yarın neden yorgun olacaksın?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Opstaan gibi bazı fiiller ikiye ayrılır. Şimdiki zamanda op kısmı cümlenin sonuna gider."
+   },
+   {
+    "nl": "Ik sta vroeg op."
+   },
+   {
+    "tr": "Geçmişte ge kelimenin ortasına girer."
+   },
+   {
+    "nl": "Ik ben vroeg opgestaan."
+   },
+   {
+    "tr": "Gelecekte fiil bütün hâliyle sona gider."
+   },
+   {
+    "nl": "Ik ga vroeg opstaan."
    }
   ]
  },
@@ -5776,6 +5881,29 @@
       "tr": "Baban sofrayı kurarken annen ne yapacak?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Geçmiş zamanın ikinci şekli de var. Özellikle zijn ve hebben fiillerinde kısa şekil çok kullanılır."
+   },
+   {
+    "tr": "Ben yerine was, hebben yerine had denir. Tekilde was ve had, çoğulda waren ve hadden."
+   },
+   {
+    "nl": "Ik was moe."
+   },
+   {
+    "nl": "Wij waren thuis."
+   },
+   {
+    "nl": "Ik had honger."
+   },
+   {
+    "nl": "Wij hadden geen tijd."
+   },
+   {
+    "tr": "Bir hikâye ya da durum anlatırken was ve had, olmuş bitmiş bir iş için heb gegeten kullanılır."
    }
   ]
  },
@@ -12359,6 +12487,17 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Om ... te, -mek için ya da -meye demek. Fiil en sona, te'den sonra gelir."
+   },
+   {
+    "nl": "Ik spaar om een fiets te kopen."
+   },
+   {
+    "nl": "Ik heb geen zin om te sporten."
+   }
   ]
  },
  {
@@ -15260,6 +15399,41 @@
       "tr": "Ona ne zaman inanacaksın?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Gelecek zamanın iki yolu var. Günlük konuşmada en çok gaan kullanılır: plan ve yakın gelecek için."
+   },
+   {
+    "nl": "Ik ga morgen werken."
+   },
+   {
+    "tr": "Zal ise söz verirken, tahmin ederken ya da resmî konuşurken kullanılır."
+   },
+   {
+    "nl": "Ik zal je helpen."
+   },
+   {
+    "nl": "Het zal wel goed komen."
+   },
+   {
+    "tr": "Zullen we ile teklif yapılır: -elim mi."
+   },
+   {
+    "nl": "Zullen we koffie drinken?"
+   },
+   {
+    "tr": "Şimdiki zaman ve morgen gibi bir kelime de gelecek bildirir. Bu da çok yaygın."
+   },
+   {
+    "nl": "Morgen werk ik thuis."
+   },
+   {
+    "tr": "Zou, zal'ın geçmişidir: -ecekti ya da kibar istek."
+   },
+   {
+    "nl": "Ik dacht dat het zou regenen."
    }
   ]
  },
@@ -56067,6 +56241,20 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Hollandacada fiil cümlenin ikinci yerindedir. Cümle gisteren ya da morgen gibi bir kelimeyle başlarsa, fiil hemen ondan sonra gelir, özne fiilden sonraya geçer."
+   },
+   {
+    "nl": "Ik werk vandaag thuis."
+   },
+   {
+    "nl": "Vandaag werk ik thuis."
+   },
+   {
+    "nl": "Gisteren werkte ik op kantoor."
+   }
   ]
  },
  {
@@ -56288,6 +56476,17 @@
       "tr": "Ne yapacaksın?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Omdat, dat, als, of, waarom gibi kelimelerden sonraki cümlede fiil en sona gider."
+   },
+   {
+    "nl": "Ik blijf thuis, omdat ik ziek ben."
+   },
+   {
+    "nl": "Ik weet niet of hij thuis is."
    }
   ]
  },
@@ -56518,6 +56717,17 @@
       "tr": "Yarın ne yapacaksın?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Kunnen, willen, moeten, mogen gibi bir yardımcı fiil varsa, asıl fiil yalın hâlde cümlenin sonuna gider."
+   },
+   {
+    "nl": "Ik kan vandaag niet komen."
+   },
+   {
+    "nl": "Ik moet morgen vroeg opstaan."
    }
   ]
  },
@@ -56756,6 +56966,20 @@
       "tr": "Gelecek hafta ne oluyorsun?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Geçmişte heb mi ben mi? Çoğu fiil heb alır. Gitmek, gelmek, kalmak, olmak, düşmek, taşınmak gibi yer ya da durum değiştiren fiiller ben alır."
+   },
+   {
+    "nl": "Ik heb gewerkt."
+   },
+   {
+    "nl": "Ik ben gegaan."
+   },
+   {
+    "nl": "Ik ben gevallen."
    }
   ]
  },
@@ -57390,6 +57614,14 @@
       "tr": "Gelecek yıl burada kaç yıldır oturuyor olacaksın?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Terwijl, voordat, nadat, zodra, totdat ve sinds'ten sonra da fiil sona gider."
+   },
+   {
+    "nl": "Ik luister naar de radio terwijl ik kook."
    }
   ]
  },
@@ -59331,6 +59563,17 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Die ve dat, ki o anlamında cümleleri bağlar. De kelimeleri ve çoğullar için die, het kelimeleri için dat. Fiil yine sona gider."
+   },
+   {
+    "nl": "De man die daar staat, is mijn buurman."
+   },
+   {
+    "nl": "Het huis dat we huren, is klein."
+   }
   ]
  },
  {
@@ -59534,6 +59777,17 @@
       "tr": "Partide hangi diller konuşulacak?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Yapılıyor, yapıldı demek için worden ve ge ile başlayan fiil kullanılır. Geçmişte werd."
+   },
+   {
+    "nl": "Het vuilnis wordt opgehaald."
+   },
+   {
+    "nl": "De brug werd gebouwd."
    }
   ]
  },
@@ -60390,6 +60644,17 @@
       "tr": "Belki ne kuracaksın?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Zou ile kibar istek ve hayal kurulur: -erdi."
+   },
+   {
+    "nl": "Zou je het raam dicht willen doen?"
+   },
+   {
+    "nl": "Als ik meer tijd had, zou ik sporten."
    }
   ]
  },
@@ -61443,6 +61708,17 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Niet genellikle fiilden sonra, cümlenin sonuna yakın gelir. İsimle hiç ya da yok derken geen kullanılır."
+   },
+   {
+    "nl": "Ik begrijp het niet."
+   },
+   {
+    "nl": "Ik heb geen tijd."
+   }
   ]
  },
  {
@@ -61646,6 +61922,17 @@
       "tr": "Gelecek yıl ne gezdireceksin?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Geçmişte daha önce olmuş bir şey için had ya da was ve ge ile başlayan fiil kullanılır: -mişti."
+   },
+   {
+    "nl": "Toen ik kwam, was de trein al vertrokken."
+   },
+   {
+    "nl": "Ik had al gegeten."
    }
   ]
  },
@@ -63527,6 +63814,20 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Bazı sık fiillerin geçmişi düzensizdir. Bunları dinleyerek ezberlemek en iyisi."
+   },
+   {
+    "nl": "gaan, ging, gegaan"
+   },
+   {
+    "nl": "zien, zag, gezien"
+   },
+   {
+    "nl": "eten, at, gegeten"
+   }
   ]
  },
  {
@@ -64609,6 +64910,23 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Zijn fiilinin geçmişi: tekil kişilerle was, çoğul kişilerle waren."
+   },
+   {
+    "nl": "Ik was moe."
+   },
+   {
+    "nl": "Hij was ziek."
+   },
+   {
+    "nl": "Wij waren thuis."
+   },
+   {
+    "nl": "Zij waren blij."
+   }
   ]
  },
  {
@@ -64838,6 +65156,20 @@
       "tr": "Kaç ev eklenecek?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Hava, saat ve gün için het was denir. Bir şeyin var olduğunu söylerken er was ya da er waren."
+   },
+   {
+    "nl": "Het was koud."
+   },
+   {
+    "nl": "Er was een probleem."
+   },
+   {
+    "nl": "Er waren veel mensen."
    }
   ]
  },
@@ -65077,6 +65409,20 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Hebben fiilinin geçmişi: tekilde had, çoğulda hadden. Türkçedeki vardı ya da -dım anlamını verir."
+   },
+   {
+    "nl": "Ik had een fiets."
+   },
+   {
+    "nl": "Wij hadden een hond."
+   },
+   {
+    "nl": "Ik had honger."
+   }
   ]
  },
  {
@@ -65306,6 +65652,17 @@
       "tr": "Bir dahaki sefere nereye geleceğiz?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Was, geçmişteki durumu anlatır. Is geweest ise olmuş bitmiş bir deneyimi anlatır: bulundum, oldum."
+   },
+   {
+    "nl": "Gisteren was ik ziek."
+   },
+   {
+    "nl": "Ik ben in Parijs geweest."
    }
   ]
  },
@@ -65541,6 +65898,14 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Geçmişte bir şey yapıyorken başka bir şey olduysa: was aan het ve fiil."
+   },
+   {
+    "nl": "Ik was aan het koken toen je belde."
+   }
   ]
  },
  {
@@ -65749,6 +66114,17 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Op, bir şeyin üstünde, ona değerek demek. In ise içinde demek."
+   },
+   {
+    "nl": "Het boek ligt op tafel."
+   },
+   {
+    "nl": "De melk staat in de koelkast."
+   }
   ]
  },
  {
@@ -65952,6 +66328,20 @@
       "tr": "Yılbaşı günü nerede yiyeceksiniz?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Zamanda günler ve tarihlerle op, aylar ve yıllarla in, saatlerle om kullanılır."
+   },
+   {
+    "nl": "op maandag"
+   },
+   {
+    "nl": "in mei"
+   },
+   {
+    "nl": "om acht uur"
    }
   ]
  },
@@ -66160,6 +66550,20 @@
       "tr": "Nerede güvenle oynayabilecekler?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Bazı yerlerle op kullanılır: okul, iş, istasyon, sokak, pazar. Bunları kalıp olarak öğren."
+   },
+   {
+    "nl": "op school"
+   },
+   {
+    "nl": "op het werk"
+   },
+   {
+    "nl": "op straat"
    }
   ]
  },
@@ -66372,6 +66776,20 @@
       "tr": "Ne umuyorsun?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Bazı fiiller hep op ile birlikte kullanılır. Türkçede bunlar -i ya da -e ekine karşılık gelir."
+   },
+   {
+    "nl": "Ik wacht op de bus."
+   },
+   {
+    "nl": "Let op!"
+   },
+   {
+    "nl": "Ze lijkt op haar moeder."
    }
   ]
  },
@@ -66588,6 +67006,17 @@
       "tr": "Vazgeçecek misin?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Op ile başlayan fiillerde op cümlenin en sonuna gider."
+   },
+   {
+    "nl": "Ik sta om zeven uur op."
+   },
+   {
+    "nl": "Ik haal de kinderen op."
    }
   ]
  },
@@ -66835,6 +67264,17 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Er is ve er zijn, var demek. Tekilde er is, çoğulda er zijn."
+   },
+   {
+    "nl": "Er is een supermarkt."
+   },
+   {
+    "nl": "Er zijn drie kamers."
+   }
   ]
  },
  {
@@ -67030,6 +67470,14 @@
       "tr": "Pazar orada ne yapacaksınız?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Er bazen orada anlamına gelir. Daar kelimesinin vurgusuz hâlidir."
+   },
+   {
+    "nl": "Mijn broer woont er."
    }
   ]
  },
@@ -67234,6 +67682,14 @@
       "tr": "Yarın ne yapacak?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Sayı söylerken er, ondan anlamını verir. Türkçede söylenmez ama Hollandacada gerekir."
+   },
+   {
+    "nl": "Ik heb er twee."
    }
   ]
  },
@@ -67443,6 +67899,17 @@
      }
     }
    }
+  ],
+  "aciklama": [
+   {
+    "tr": "Bir eşyadan bahsederken op het yerine erop, met het yerine ermee denir."
+   },
+   {
+    "nl": "Je zit erop."
+   },
+   {
+    "nl": "Ik schrijf ermee."
+   }
   ]
  },
  {
@@ -67646,6 +68113,17 @@
       "tr": "Ne yapıyorsunuz?"
      }
     }
+   }
+  ],
+  "aciklama": [
+   {
+    "tr": "Kimin yaptığı önemli değilse er ve wordt kullanılır."
+   },
+   {
+    "nl": "Er wordt gebeld."
+   },
+   {
+    "nl": "Wat is er gebeurd?"
    }
   ]
  }
