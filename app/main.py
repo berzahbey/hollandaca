@@ -8,6 +8,7 @@ import json
 import logging
 import os
 import random
+import re
 import asyncio
 import hashlib
 import sqlite3
@@ -35,6 +36,77 @@ DATA.mkdir(parents=True, exist_ok=True)
 DB_PATH = DATA / "app.db"
 
 LESSONS = json.loads((CONTENT / "lessen" / "lessen.json").read_text(encoding="utf-8"))
+
+
+def _load_path() -> tuple[list[int], dict[int, int], list[dict]]:
+    """Ders sırası (data/lessen/yol.json): çocuk dil edinimine göre aşamalar. Bölüm numaraları kimlik olarak
+    kalır (ilerleme kaydı onlarla tutulur); sadece çalma sırası değişir. Dosya yoksa numara sırası."""
+    f = CONTENT / "lessen" / "yol.json"
+    stages = json.loads(f.read_text(encoding="utf-8"))["asamalar"] if f.exists() else []
+    order, seen = [], set()
+    for a in stages:
+        for no in a["bolumler"]:
+            if 1 <= no <= len(LESSONS) and no not in seen:
+                order.append(no); seen.add(no)
+    if not stages:
+        stages = [{"ad": "", "bolumler": []}]
+    order += [no for no in range(1, len(LESSONS) + 1) if no not in seen]  # yolda olmayanlar sona
+    stage_of = {}
+    for si, a in enumerate(stages):
+        for no in a["bolumler"]:
+            stage_of.setdefault(no, si)
+    return order, stage_of, stages
+
+
+PATH, STAGE_OF, STAGES = _load_path()
+POS = {no: i for i, no in enumerate(PATH)}
+# Küçük çocuk aşamasında çalınmayan uzun / bağlaçlı cümleler (çocuk önce kısa cümle kurar)
+LONG_WORDS = {"want", "omdat", "als", "toen", "terwijl", "voordat", "nadat", "zodra", "dus", "zodat", "hoewel",
+              "totdat", "tenzij", "doordat", "sinds", "maar"}
+SHORT_MAX = 7
+
+
+def is_short_stage(no: int) -> bool:
+    si = STAGE_OF.get(no)
+    return si is not None and bool(STAGES[si].get("kisa"))
+
+
+def too_long(text: str) -> bool:
+    w = [x.strip(".,!?;:'\"").lower() for x in text.split()]
+    return len(w) > SHORT_MAX or bool(LONG_WORDS & set(w)) or bool(re.search(r"\w{4,}, dat ", text.lower()))
+
+
+def learned() -> set[int]:
+    return set(meta_get("learned", []))
+
+
+def known_lessons(cur: int) -> set[int]:
+    """Duymuş sayıldığın bölümler: yolda şu ana kadarki bölümler + "Öğrendim" dediklerin."""
+    return set(PATH[: POS.get(cur, 0) + 1]) | learned()
+
+
+def next_lesson(cur: int) -> int | None:
+    """Öğrendim'den sonra: yolda henüz öğrenilmemiş ilk bölüm (atlanmış temel bölümler önce gelir)."""
+    done = learned() | {cur}
+    for no in PATH:
+        if no not in done:
+            return no
+    return None
+
+
+def prev_lesson(cur: int) -> int | None:
+    i = POS.get(cur, 0)
+    return PATH[i - 1] if i > 0 else None
+
+
+def migrate_path():
+    """İlk açılışta: eski sırayla geçtiğin bölümler (şu anki bölümden küçükler) öğrenilmiş sayılır."""
+    if meta_get("yol_v") == 1:
+        return
+    if meta_get("learned") is None:
+        cur = meta_get("state", {"lesson": 1})["lesson"]
+        meta_set("learned", list(range(1, cur)))
+    meta_set("yol_v", 1)
 TENSES = ("simdi", "gecmis", "gelecek")
 
 VERSION = "2026-12-21 18:00"  # Ayarlar'da görünür: güncellemenin kurulduğunu doğrulamak için
@@ -110,9 +182,11 @@ def pause(ms):
 def playlist(lesson_no: int, rnd: int) -> list[dict]:
     """Bir turun parçaları. Her öğe: Hollandaca -> Türkçe -> Hollandaca."""
     les = LESSONS[lesson_no - 1]
-    words = [(f"k{i}", w["nl"], w["tr"]) for i, w in enumerate(les["kelimeler"])]
+    short = is_short_stage(lesson_no)
+    words = [(f"k{i}", w["nl"], w["tr"]) for i, w in enumerate(les["kelimeler"])
+             if not (short and w["nl"].lower() in LONG_WORDS)]
     sents = [(f"c{i}-{t}", c[t]["nl"], c[t]["tr"])
-             for i, c in enumerate(les["cumleler"]) for t in TENSES]
+             for i, c in enumerate(les["cumleler"]) for t in TENSES if not (short and too_long(c[t]["nl"]))]
     questions = {f"c{i}-{t}": c[t]["soru"]
                  for i, c in enumerate(les["cumleler"]) for t in TENSES if "soru" in c[t]}
     items = []
@@ -120,7 +194,7 @@ def playlist(lesson_no: int, rnd: int) -> list[dict]:
         # İlk tur: sırayla, Hollandaca üç kez (normal, yavaş, normal)
         items.append({"id": "intro", "parts": [
             tr(f"Bölüm {les['bolum']}. {les['baslik']}."), pause(1000)]})
-        items += explanation_items(les)
+        items += explanation_items(les, short)
         items.append({"id": "intro-k", "parts": [tr("Önce kelimeler."), pause(1200)]})
         for iid, n, t in words:
             items.append({"id": iid, "parts": [nl(n), pause(700), nl(n, True), pause(1200),
@@ -153,10 +227,15 @@ def playlist(lesson_no: int, rnd: int) -> list[dict]:
     return items
 
 
-def explanation_items(les: dict) -> list[dict]:
-    """Bölümün sesli dilbilgisi açıklaması (lessen.json "aciklama"): Türkçe anlatım + Hollandaca örnekler."""
-    out = []
+def explanation_items(les: dict, short: bool = False) -> list[dict]:
+    """Bölümün sesli dilbilgisi açıklaması (lessen.json "aciklama"): Türkçe anlatım + Hollandaca örnekler.
+    short: küçük çocuk aşamasında bağlaç anlatan parçalar (ve örnekleri) atlanır."""
+    out, skip = [], False
     for i, p in enumerate(les.get("aciklama") or []):
+        if p.get("tr"):
+            skip = short and bool(LONG_WORDS & {x.strip(".,'").lower() for x in p["tr"].split()[:2]})
+        if skip:
+            continue
         if p.get("tr"):
             out.append({"id": f"aciklama-{i}", "parts": [tr(p["tr"]), pause(900)]})
         elif p.get("nl"):
@@ -173,10 +252,11 @@ def review_items(lesson_no: int, rnd: int) -> list[dict]:
     out = []
     rng = random.Random(f"tekrar-{lesson_no}-{rnd}")
     wrong = meta_get("speak_wrong", {})
+    known = known_lessons(lesson_no)
     hard = []
     for sid, n in sorted(wrong.items(), key=lambda x: -x[1]):
         try:
-            if int(sid.split("-")[0]) <= lesson_no:
+            if int(sid.split("-")[0]) in known:
                 hard.append(speak_item(sid))
         except Exception:
             continue
@@ -188,7 +268,8 @@ def review_items(lesson_no: int, rnd: int) -> list[dict]:
             out.append({"id": "zor-" + it["id"], "parts": [
                 nl(it["nl"]), pause(800), nl(it["nl"], True), pause(1200), tr(it["tr"]), pause(800),
                 nl(it["nl"]), pause(1600)]})
-    back = [lesson_no - d for d in SPACING if lesson_no - d >= 1]
+    i = POS.get(lesson_no, 0)
+    back = [PATH[i - d] for d in SPACING if i - d >= 0]
     if back:
         k = len(back)
         picks = [back[(rnd + i) % k] for i in range(min(3, k))]
@@ -198,6 +279,8 @@ def review_items(lesson_no: int, rnd: int) -> list[dict]:
             w = rng.choice(les["kelimeler"])
             ci = rng.randrange(len(les["cumleler"]))
             c = les["cumleler"][ci][rng.choice(TENSES)]
+            if is_short_stage(lesson_no) and too_long(c["nl"]):
+                c = les["cumleler"][ci]["simdi"]
             for iid, n, t in ((f"t{no}-k", w["nl"], w["tr"]), (f"t{no}-c{ci}", c["nl"], c["tr"])):
                 out.append({"id": iid, "parts": [nl(n), pause(800), tr(t), pause(800), nl(n), pause(1600)]})
     return out
@@ -256,7 +339,7 @@ def news_words(h: int, cs: list[dict], limit: int = 5) -> list[dict]:
     lesson = get_state()["lesson"]
     known = _cov_cache.get(("known", lesson))
     if known is None:
-        known = _cov_cache[("known", lesson)] = seviye.known_words(LESSONS, lesson)
+        known = _cov_cache[("known", lesson)] = seviye.known_words(LESSONS, known_lessons(lesson))
     count: dict[str, int] = {}
     form: dict[str, str] = {}
     for c in cs:
@@ -341,8 +424,8 @@ def pregen_job():
         try:
             s, st = settings(), get_state()
             todo = []
-            for no in (st["lesson"], st["lesson"] + 1):
-                if no <= len(LESSONS):
+            for no in (st["lesson"], next_lesson(st["lesson"])):
+                if no:
                     for lang, text, slow in lesson_texts(no):
                         v = s["nl_voice"] if lang == "nl" else s["tr_voice"]
                         if not tts.cache_path(text, v, slow).exists():
@@ -430,6 +513,7 @@ def render(items: list[dict], name: str, gap: float) -> tuple[Path, list[float]]
 
 @asynccontextmanager
 async def lifespan(app):
+    migrate_path()
     threading.Thread(target=pregen_job, daemon=True).start()
     threading.Thread(target=news_job, daemon=True).start()
     yield
@@ -441,8 +525,16 @@ app = FastAPI(title="Hollandaca", lifespan=lifespan)
 # ---------------------------------------------------------------------- API
 def state_info(st: dict) -> dict:
     les = LESSONS[st["lesson"] - 1]
+    si = STAGE_OF.get(st["lesson"])
+    stage = STAGES[si] if si is not None else {"ad": "", "bolumler": []}
+    in_stage = [no for no in stage["bolumler"] if no in POS]
+    nxt = next_lesson(st["lesson"])
     return {**st, "baslik": les["baslik"], "toplam_bolum": len(LESSONS), "aciklama": bool(les.get("aciklama")),
-            "kelime": len(les["kelimeler"]), "cumle": len(les["cumleler"]) * 3}
+            "kelime": len(les["kelimeler"]), "cumle": len(les["cumleler"]) * 3,
+            "sira": POS.get(st["lesson"], 0) + 1, "asama": stage["ad"],
+            "asama_sira": in_stage.index(st["lesson"]) + 1 if st["lesson"] in in_stage else 0,
+            "asama_toplam": len(in_stage), "ogrenilen": len(learned()),
+            "sonraki": nxt, "onceki": prev_lesson(st["lesson"])}
 
 
 @app.get("/api/state")
@@ -492,7 +584,7 @@ def ease(kind: str, key: str, stamp, texts_fn) -> dict:
     if ck not in _cov_cache:
         known = _cov_cache.get(("known", lesson))
         if known is None:
-            known = _cov_cache[("known", lesson)] = seviye.known_words(LESSONS, lesson)
+            known = _cov_cache[("known", lesson)] = seviye.known_words(LESSONS, known_lessons(lesson))
         try:
             pct = seviye.coverage(texts_fn(), known)
         except Exception:
@@ -658,8 +750,12 @@ def api_set_state(st: State):
 @app.post("/api/lesson/{direction}")
 def api_lesson(direction: str):
     st = get_state()
-    step = 1 if direction == "next" else -1
-    st = {"lesson": min(max(1, st["lesson"] + step), len(LESSONS)), "round": 0, "index": 0}
+    if direction == "next":
+        meta_set("learned", sorted(learned() | {st["lesson"]}))
+        to = next_lesson(st["lesson"])
+    else:
+        to = prev_lesson(st["lesson"])
+    st = {"lesson": to or st["lesson"], "round": 0, "index": 0}
     meta_set("state", st)
     return state_info(st)
 
@@ -745,7 +841,8 @@ def api_speak_next():
     Bağlaçlı cümleler önce iki yarısı ayrı ayrı, sonra birleşik olarak gelir."""
     cur, lv = get_state()["lesson"], speak_level()
     rng = random.Random()
-    pool = [p for p in SPEAK_POOL if p[2] <= cur]
+    known = known_lessons(cur)
+    pool = [p for p in SPEAK_POOL if p[2] in known]
     want = lv if lv == 1 or rng.random() < 0.75 else rng.randint(1, lv - 1)
     cands = [p for p in pool if p[1] == want] or [p for p in pool if p[1] <= lv] or pool
     here = [p for p in cands if p[2] == cur]

@@ -19,9 +19,11 @@ def stem(w: str) -> str:
     return w
 
 
-def known_words(lessons: list[dict], upto: int) -> set[str]:
+def known_words(lessons: list[dict], upto) -> set[str]:
+    """upto: bölüm sayısı (ilk upto bölüm) ya da bölüm numaraları kümesi."""
     out = set()
-    for les in lessons[:upto]:
+    nos = range(1, upto + 1) if isinstance(upto, int) else upto
+    for les in (lessons[n - 1] for n in sorted(nos) if 1 <= n <= len(lessons)):
         texts = [w["nl"] for w in les["kelimeler"]]
         for c in les["cumleler"]:
             for t in c.values():

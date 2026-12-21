@@ -178,13 +178,14 @@ function show(msg) {
       (st.round === 0 ? "1. tur (cümle cümle)" : `${st.round + 1}. tur (önce haberin tamamı)`);
     return;
   }
-  $("no").textContent = `Bölüm ${st.lesson} / ${st.toplam_bolum}`;
+  $("no").textContent = st.asama ? `${st.asama} · ${st.asama_sira}/${st.asama_toplam} · Bölüm ${st.lesson}`
+                                  : `Bölüm ${st.lesson} / ${st.toplam_bolum}`;
   $("name").textContent = st.baslik;
   $("sub").textContent = msg || (`${st.kelime} kelime · ${st.cumle} cümle · ` +
     (st.round === 0 ? "1. tur (sıralı)" : `${st.round + 1}. tur (karışık)`));
-  $("prev").disabled = st.lesson <= 1;
-  $("next").disabled = st.lesson >= st.toplam_bolum;
-  $("next").textContent = st.lesson >= st.toplam_bolum ? "Son bölüm" : "Öğrendim, sonraki bölüm →";
+  $("prev").disabled = !st.onceki;
+  $("next").disabled = !st.sonraki;
+  $("next").textContent = !st.sonraki ? "Son bölüm" : "Öğrendim, sonraki bölüm →";
 }
 function prefetchNext() {  // sonraki tur hazır olsun ki geçiş anında beklemesin
   nextRound = null;
@@ -280,7 +281,7 @@ async function changeLesson(dir) {
   if (wasPlaying || dir === "next") setPlaying(true);
 }
 $("next").onclick = () => {
-  if (mode === "book" || confirm(`Bölüm ${st.lesson + 1}'e geçilsin mi?`)) changeLesson("next");
+  if (mode === "book" || confirm(`Sonraki bölüme (${st.sonraki}) geçilsin mi?`)) changeLesson("next");
 };
 $("prev").onclick = () => changeLesson("prev");
 
@@ -660,7 +661,8 @@ const label = (v) => v.startsWith("edge:") ? `${v.split("-")[2].replace("Neural"
 async function init() {
   const s = await (await fetch("api/state")).json();
   st = { lesson: s.lesson, round: s.round, index: s.index, baslik: s.baslik,
-    toplam_bolum: s.toplam_bolum, aciklama: s.aciklama, kelime: s.kelime, cumle: s.cumle };
+    toplam_bolum: s.toplam_bolum, aciklama: s.aciklama, kelime: s.kelime, cumle: s.cumle,
+    asama: s.asama, asama_sira: s.asama_sira, asama_toplam: s.asama_toplam, sonraki: s.sonraki, onceki: s.onceki };
   show();
   for (const v of s.voices.nl) $("s_nl").add(new Option(label(v), v));
   for (const v of s.voices.tr) $("s_tr").add(new Option(label(v), v));

@@ -14,7 +14,7 @@
 - Bölümü öğrendiğinizde **"Öğrendim, sonraki bölüm"** düğmesine basarsınız.
 - Uygulamayı kapatıp açınca **kaldığınız yerden** devam eder (sunucuda saklanır).
 
-Dersler `data/lessen/lessen.json` dosyasındadır; yeni bölüm eklenebilir.
+Dersler `data/lessen/lessen.json` dosyasındadır; yeni bölüm eklenebilir. Çalma sırası `data/lessen/yol.json` (çocuk dil edinimine göre aşamalar); bölüm numaraları değişmez, "Öğrendim" yoldaki ilk öğrenilmemiş bölüme geçer. Yeni bölümü yol.json içinde doğru aşamaya da ekle.
 
 ### Dilbilgisi açıklamaları
 
