@@ -41,6 +41,12 @@
   #spBtn.on { background:#7a2b5a; }
   #spBtn small { display:block; font-size:17px; margin-top:10px; opacity:.85; }
   #spMark { font-size:56px; min-height:64px; }
+  #lessonList { max-height:60vh; overflow-y:auto; margin-top:8px; }
+  #lessonList h4 { color:var(--muted); font-size:13px; font-weight:600; margin:14px 0 6px; }
+  #lessonList button { display:block; width:100%; text-align:left; border:0; border-radius:10px; margin:4px 0;
+    padding:10px 12px; background:var(--bg); color:var(--fg); font-size:15px; }
+  #lessonList button.cur { background:#2b4a7a; }
+  #lessonList button .ok { color:#8fd19e; float:right; }
   #progBody { color:var(--fg); font-size:15px; line-height:1.5; }
   #progBody .big { display:flex; gap:10px; text-align:center; margin:8px 0; }
   #progBody .big div { flex:1; background:var(--bg); border-radius:10px; padding:8px 4px; }
@@ -69,6 +75,7 @@
   <button id="m_speak">Konuş</button>
 </div>
 <div id="newsbar" hidden><select id="newsSel"></select></div>
+<div id="newsEmpty" class="row" hidden><button id="newsFetch">↻ Haberleri şimdi getir</button></div>
 <div id="bookbar" hidden>
   <select id="bookSel"></select>
   <label class="upload">+ Kitap yükle<input id="bookFile" type="file" accept=".epub,.pdf,.txt" hidden></label>
@@ -94,6 +101,10 @@
   <div id="spInfo"></div>
 </div>
 <audio id="spAudio" playsinline></audio>
+<details id="allLessons">
+  <summary>📚 Tüm dersler (istediğin derse git)</summary>
+  <div id="lessonList">Yükleniyor…</div>
+</details>
 <details id="prog">
   <summary>İlerleme</summary>
   <div id="progBody">Yükleniyor…</div>
@@ -327,6 +338,7 @@ $("prev").onclick = () => changeLesson("prev");
 
 async function switchMode(m) {
   if (m === mode) return;
+  $("newsEmpty").hidden = true;
   setPlaying(false);
   if (mode === "speak") spStop();
   if (explOn) explStop();
@@ -353,12 +365,23 @@ async function switchMode(m) {
     return;
   }
   if (m === "news") {
-    const n = await (await fetch("api/news")).json();
+    let n;
+    try {
+      const r = await fetch("api/news");
+      n = await r.json();
+      if (!r.ok || !n.list) throw new Error(n.detail || r.status);
+    } catch (e) { n = { list: [], status: `sunucuya ulaşılamadı: ${e.message || e}` }; }
     if (!n.list.length) {
-      $("no").textContent = "Haber dinleme"; $("name").textContent = "";
-      $("sub").textContent = `Haberler henüz hazır değil (${n.status}). Biraz sonra tekrar deneyin.`;
+      // Haber yoksa da sekmeye geç: durumu ve "şimdi getir" düğmesini göster
+      mode = "news"; st = null; newsSt = null; cur = null; nextRound = null;
+      markModes();
+      $("newsbar").hidden = true; $("bookbar").hidden = true; $("expl").hidden = true;
+      $("prev").parentElement.hidden = true; $("newsEmpty").hidden = false;
+      $("no").textContent = "Haberler"; $("name").textContent = "Haberler henüz hazır değil";
+      $("sub").textContent = `Durum: ${n.status}`;
       return;
     }
+    $("newsEmpty").hidden = true;
     newsList = n.list; newsSaved = n.state;
     $("newsSel").innerHTML = "";
     for (const x of n.list) $("newsSel").add(new Option(x.baslik + easeTag(x), x.id));
@@ -378,6 +401,49 @@ $("m_les").onclick = () => switchMode("les");
 $("m_news").onclick = () => switchMode("news");
 $("m_book").onclick = () => switchMode("book");
 $("m_speak").onclick = () => switchMode("speak");
+// ------------------------------------------------ Tüm dersler listesi: istenen derse doğrudan git
+async function loadLessonList() {
+  const r = await (await fetch("api/lessons")).json();
+  const box = $("lessonList"); box.textContent = "";
+  let stage = null, curBtn = null;
+  for (const l of r.list) {
+    if (l.asama !== stage) {
+      stage = l.asama;
+      const h = document.createElement("h4"); h.textContent = stage || "Diğer dersler"; box.appendChild(h);
+    }
+    const b = document.createElement("button");
+    b.textContent = `Ders ${l.ders} · ${l.baslik}`;
+    if (l.ogrenildi) { const ok = document.createElement("span"); ok.className = "ok"; ok.textContent = "✓"; b.appendChild(ok); }
+    if (l.simdiki) { b.className = "cur"; curBtn = b; }
+    b.addEventListener("click", () => gotoLesson(l.bolum));
+    box.appendChild(b);
+  }
+  if (curBtn) curBtn.scrollIntoView({ block: "center" });
+}
+async function gotoLesson(no) {
+  if (mode !== "les") await switchMode("les");
+  setPlaying(false);
+  const r = await (await fetch(`api/lesson/goto/${no}`, { method: "POST" })).json();
+  st = { ...st, ...r }; lesSt = st; cur = null; nextRound = null;
+  $("allLessons").open = false;
+  $("play").innerHTML = "▶<small>Dinlemeye başla</small>";
+  show();
+  window.scrollTo(0, 0);
+}
+$("allLessons").addEventListener("toggle", () => { if ($("allLessons").open) loadLessonList().catch(() => {}); });
+$("newsFetch").onclick = async () => {
+  $("newsFetch").disabled = true;
+  $("sub").textContent = "Haberler getiriliyor ve çevriliyor (1-2 dakika sürebilir)…";
+  try { await fetch("api/news_refresh?yenile=false", { method: "POST" }); } catch (e) {}
+  for (let i = 0; i < 60 && mode === "news" && !st; i++) {
+    await new Promise((r) => setTimeout(r, 5000));
+    let n;
+    try { n = await (await fetch("api/news")).json(); } catch (e) { continue; }
+    if (n.list && n.list.length) { mode = "les"; st = lesSt; await switchMode("news"); break; }
+    if (n.status && n.status !== "hazırlanıyor") { $("sub").textContent = `Durum: ${n.status}`; break; }
+  }
+  $("newsFetch").disabled = false;
+};
 
 // Dilbilgisi açıklaması: ayrı bir ses öğesinde çalar, dersin kaldığı yeri bozmaz
 let explOn = false;

@@ -9,6 +9,7 @@ import json
 import logging
 import os
 import re
+import time
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -93,10 +94,29 @@ def translate(text: str, src: str = "nl", tgt: str = "tr") -> str:
                 return out
         except Exception as e:
             log.warning("ollama çeviri hatası: %s", e)
+    errors = []
     url = (f"https://translate.googleapis.com/translate_a/single?client=gtx&sl={src}&tl={tgt}&dt=t&q="
            + urllib.parse.quote(text))
-    data = json.loads(_get(url))
-    return "".join(seg[0] for seg in data[0] if seg and seg[0]).strip()
+    for attempt in range(2):
+        try:
+            data = json.loads(_get(url))
+            out = "".join(seg[0] for seg in data[0] if seg and seg[0]).strip()
+            if out:
+                return out
+        except Exception as e:
+            errors.append(f"google: {e}")
+            time.sleep(1.5 * (attempt + 1))
+    # Yedek: MyMemory (ücretsiz, anahtarsız; günlük sınırı var)
+    try:
+        url = ("https://api.mymemory.translated.net/get?langpair=" + urllib.parse.quote(f"{src}|{tgt}")
+               + "&q=" + urllib.parse.quote(text[:480]))
+        out = html.unescape(json.loads(_get(url))["responseData"]["translatedText"]).strip()
+        if out and "MYMEMORY WARNING" not in out.upper():
+            return out
+        errors.append("mymemory: boş ya da sınır")
+    except Exception as e:
+        errors.append(f"mymemory: {e}")
+    raise RuntimeError("; ".join(errors))
 
 
 def build_today(news_dir: Path, lang: str = "nl") -> Path | None:
@@ -109,6 +129,7 @@ def build_today(news_dir: Path, lang: str = "nl") -> Path | None:
         return out
     limit = MAX_ARTICLES if lang == "nl" else MAX_ARTICLES_TR
     articles = []
+    last_error = "bilinmeyen hata"
     for source, url in FEEDS[lang]:
         try:
             for a in fetch_articles(url):
@@ -118,6 +139,7 @@ def build_today(news_dir: Path, lang: str = "nl") -> Path | None:
                 articles.append(a)
         except Exception as e:
             log.warning("haber alınamadı %s: %s", url, e)
+            last_error = f"{source}: {e}"
         if len(articles) >= limit:
             break
     baslik = f"Hollandaca haberler {today}" if lang == "nl" else f"Türkçe haberler {today} (Hollandacaya çevrildi)"
@@ -131,21 +153,28 @@ def build_today(news_dir: Path, lang: str = "nl") -> Path | None:
                              else {"nl": translate(s, "tr", "nl"), "tr": s})
             except Exception as e:
                 log.warning("çeviri hatası: %s", e)
+                last_error = f"çeviri yapılamadı ({e})"
         if pairs:
             lesson["haberler"].append({"baslik": a["title"], "kaynak": a["source"],
                                        "link": a["link"], "cumleler": pairs})
     if not lesson["haberler"]:
-        return None
+        raise RuntimeError(last_error if articles else "haber kaynaklarına ulaşılamadı (" + last_error + ")")
     out.write_text(json.dumps(lesson, ensure_ascii=False, indent=1), encoding="utf-8")
     return out
 
 
 def list_news(news_dir: Path) -> list[dict]:
+    """Haber günleri (en yeni önce). Yalnızca tarih adlı dosyalar: aynı klasördeki kelimeler.json
+    gibi başka dosyalar listeyi bozmasın."""
     out = []
-    for f in sorted(news_dir.glob("*.json"), reverse=True)[:20]:
-        d = json.loads(f.read_text(encoding="utf-8"))
-        out.append({"id": d["id"], "baslik": d["baslik"],
-                    "haberler": [h["baslik"] for h in d["haberler"]]})
+    files = [f for f in news_dir.glob("*.json") if re.match(r"\d{4}-\d{2}-\d{2}(-tr)?\.json$", f.name)]
+    for f in sorted(files, reverse=True)[:20]:
+        try:
+            d = json.loads(f.read_text(encoding="utf-8"))
+            out.append({"id": d["id"], "baslik": d["baslik"],
+                        "haberler": [h["baslik"] for h in d["haberler"]]})
+        except Exception as e:
+            log.warning("haber dosyası okunamadı %s: %s", f.name, e)
     return out
 
 

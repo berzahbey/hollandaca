@@ -112,7 +112,7 @@ def migrate_path():
     meta_set("yol_v", 1)
 TENSES = ("simdi", "gecmis", "gelecek")
 
-VERSION = "2026-12-21 20:45"  # Ayarlar'da görünür: güncellemenin kurulduğunu doğrulamak için
+VERSION = "2026-12-26 19:30"  # Ayarlar'da görünür: güncellemenin kurulduğunu doğrulamak için
 
 DEFAULT_SETTINGS = {
     "nl_voice": os.environ.get("NL_VOICE", "edge:nl-NL-FennaNeural"),
@@ -472,20 +472,34 @@ def _try(fn, *a):
         return None
 
 
+def build_news() -> bool:
+    """Bugünün Hollandaca ve Türkçe haberlerini hazırla; durum yazısına hatayı da koy."""
+    status["news"] = "hazırlanıyor"
+    ok, errs = [], []
+    for lang in ("nl", "tr"):
+        try:
+            if news.build_today(NEWS_DIR, lang):
+                ok.append(lang)
+        except Exception as e:
+            log.exception("haber %s", lang)
+            errs.append(f"{'Hollandaca' if lang == 'nl' else 'Türkçe'}: {e}")
+    status["news"] = "hazır" if ok and not errs else ("kısmen hazır; " if ok else "alınamadı; ") + " | ".join(errs)
+    for n in news.list_news(NEWS_DIR)[:2]:  # yeni kelimelerin çevirisi önceden hazır olsun
+        _try(news_playlist, n["id"], 0)
+    return bool(ok)
+
+
 def news_job():
-    """Her gün haberleri hazırla (6 saatte bir kontrol)."""
+    """Her gün haberleri hazırla: 6 saatte bir; alınamazsa 30 dakika sonra yeniden dene."""
     time.sleep(20)
     while True:
         try:
-            status["news"] = "hazırlanıyor"
-            ok = [lang for lang in ("nl", "tr") if _try(news.build_today, NEWS_DIR, lang)]
-            status["news"] = "hazır" if ok else "alınamadı"
-            for n in news.list_news(NEWS_DIR)[:2]:  # yeni kelimelerin çevirisi önceden hazır olsun
-                _try(news_playlist, n["id"], 0)
+            ok = build_news()
         except Exception as e:
+            ok = False
             status["news"] = f"hata: {e}"
             log.exception("news")
-        time.sleep(6 * 3600)
+        time.sleep(6 * 3600 if ok else 1800)
 
 
 def lesson_texts(lesson_no: int):
@@ -853,14 +867,13 @@ def api_news_state(st: NewsState):
 
 
 @app.post("/api/news_refresh")
-def api_news_refresh():
-    for suffix in ("", "-tr"):
-        (NEWS_DIR / f"{time.strftime('%Y-%m-%d')}{suffix}.json").unlink(missing_ok=True)
+def api_news_refresh(yenile: bool = True):
+    """yenile=False: sadece eksik olanları getir (bugünün haberleri silinmez)."""
+    if yenile:
+        for suffix in ("", "-tr"):
+            (NEWS_DIR / f"{time.strftime('%Y-%m-%d')}{suffix}.json").unlink(missing_ok=True)
 
-    def run():
-        ok = [lang for lang in ("nl", "tr") if _try(news.build_today, NEWS_DIR, lang)]
-        status["news"] = "hazır" if ok else "alınamadı"
-    threading.Thread(target=run, daemon=True).start()
+    threading.Thread(target=lambda: _try(build_news), daemon=True).start()
     status["news"] = "hazırlanıyor"
     return {"ok": True}
 
@@ -950,6 +963,31 @@ def api_set_state(st: State):
         raise HTTPException(400, "geçersiz bölüm")
     meta_set("state", st.model_dump())
     return state_info(st.model_dump())
+
+
+@app.get("/api/lessons")
+def api_lessons():
+    """Tüm dersler, yoldaki sırayla ("Ders N"), aşamalarına göre."""
+    done, cur = learned(), get_state()["lesson"]
+    out = []
+    for no in PATH:
+        si = STAGE_OF.get(no)
+        out.append({"ders": ders_no(no), "bolum": no, "baslik": strip_marks(LESSONS[no - 1]["baslik"]),
+                    "asama": STAGES[si]["ad"] if si is not None else "", "ogrenildi": no in done,
+                    "simdiki": no == cur})
+    return {"list": out}
+
+
+@app.post("/api/lesson/goto/{no}")
+def api_lesson_goto(no: int):
+    """Listeden istenen derse doğrudan git. "Öğrendim" kaydına dokunmaz; ileri/geri yine yol sırasıyla."""
+    if not 1 <= no <= len(LESSONS):
+        raise HTTPException(400, "geçersiz ders")
+    st = get_state()
+    if st["lesson"] != no:
+        st = {"lesson": no, "round": 0, "index": 0}
+        meta_set("state", st)
+    return state_info(st)
 
 
 @app.post("/api/lesson/restart")
