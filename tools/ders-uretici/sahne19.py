@@ -144,7 +144,7 @@ S = {
  ("juf", "Murat? Ben jij dat?", "Murat? Sen misin?"),
  ("papa", "Mevrouw Jansen! Wat toevallig!", "Bayan Jansen! Ne tesadüf!"),
  ("juf", "Ik herkende je eerst amper. Je had toen lang haar.", "Seni önce zor tanıdım. O zaman uzun saçın vardı."),
- ("papa", "Dat was tien jaar geleden. Mijn eerste les bij u.", "On yıl önceydi. Sizinle ilk dersim."),
+ ("papa", "Dat was vijf jaar geleden. Mijn eerste les bij u.", "Beş yıl önceydi. Sizinle ilk dersim."),
  ("juf", "Ik weet het nog. Je zei alleen maar: ik begrijp het niet.", "Hatırlıyorum. Sadece şunu diyordun: anlamıyorum."),
  ("papa", "Dat was ook zo. Ik begreep echt niks.", "Öyleydi de. Gerçekten hiçbir şey anlamıyordum."),
  ("juf", "En nu? Hoe gaat het met je Nederlands?", "Ya şimdi? Hollandacan nasıl?"),

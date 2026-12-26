@@ -36,7 +36,7 @@ S = {
  ("juf", "Ik geef deze week geen huiswerk. Ze had goede argumenten.", "Bu hafta ödev vermiyorum. İyi argümanları vardı.")]},
 48: {"giris": "Bayan Jansen'in daveti üzerine Murat, Hollandaca kursuna gidip yeni öğrencilere kendi hikâyesini anlatıyor. Sınıfta yirmi yetişkin, yirmi farklı ülke.",
      "satirlar": [
- ("juf", "Dit is Murat. Tien jaar geleden zat hij hier. Op die stoel.", "Bu Murat. On yıl önce burada oturuyordu. O sandalyede."),
+ ("juf", "Dit is Murat. Vijf jaar geleden zat hij hier. Op die stoel.", "Bu Murat. Beş yıl önce burada oturuyordu. O sandalyede."),
  ("papa", "Goedemorgen. Mijn eerste les was een ramp. Ik begreep niks.", "Günaydın. İlk dersim felaketti. Hiçbir şey anlamadım."),
  ("anlatici", "", "Öğrenciler gülümsüyor. Bazıları başını sallıyor."),
  ("papa", "Ik ben twee keer gezakt voor het examen. Spreken was het moeilijkst.", "Sınavdan iki kere kaldım. En zoru konuşmaktı."),

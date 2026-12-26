@@ -56,7 +56,7 @@ S = {
 54: {"giris": "Cumartesi, Utrecht'in merkezi. Turist bir kadın Murat'a yol soruyor. Murat burayı çok iyi bildiğinden emin. Deniz yanında.",
      "satirlar": [
  ("mevrouw", "Pardon, meneer. Weet u waar het postkantoor is?", "Afedersiniz beyefendi. Postanenin nerede olduğunu biliyor musunuz?"),
- ("papa", "Natuurlijk. Ik woon hier al tien jaar.", "Tabii ki. On yıldır burada yaşıyorum."),
+ ("papa", "Natuurlijk. Ik woon hier al vijf jaar.", "Tabii ki. Beş yıldır burada yaşıyorum."),
  ("papa", "U gaat hier links, langs het plein. Dan rechts. Het is tegenover de bioscoop.", "Buradan sola gidiyorsunuz, meydanın yanından. Sonra sağa. Sinemanın karşısında."),
  ("deniz", "Papa, dat is niet het postkantoor. Dat is de gevangenis.", "Baba, orası postane değil. Orası hapishane."),
  ("papa", "De oude gevangenis. Nu is het een museum.", "Eski hapishane. Şimdi müze."),

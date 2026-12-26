@@ -26,7 +26,7 @@ S = {
  ("papa", "Weg? Wat bedoel je, weg?", "Gitti mi? Ne demek gitti?"),
  ("meneer", "Ik dacht dat het de oude kopie was. Ik heb alles gewist.", "Eski kopya sandım. Her şeyi sildim."),
  ("anlatici", "", "Murat sandalyesine çöküyor. Bavulu kapının yanında duruyor. Uçak yarın sabah."),
- ("papa", "Tien jaar werk. En mijn verlof.", "On yıllık iş. Ve iznim."),
+ ("papa", "Vijf jaar werk. En mijn verlof.", "Beş yıllık iş. Ve iznim."),
  ("anlatici", "", "Sophie sakin sakin bir USB bellek çıkarıyor."),
  ("mevrouw", "Ik heb gisteren een back-up gemaakt. Van alles. Dat leek me noodzakelijk.", "Dün bir yedek aldım. Her şeyin. Gerekli gibi geldi."),
  ("papa", "Sophie. Wie heeft jou aangenomen?", "Sophie. Seni kim işe aldı?"),

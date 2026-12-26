@@ -1,0 +1,95 @@
+import json,sys
+H=json.load(open(sys.argv[1])); assert len(H)==175
+K="Bu uygulama için yazıldı."
+KN="Bu uygulama için yazıldı (haber dili alıştırması, gerçek bir haber değil)."
+def h(no,b,bt,sev,bol,pairs,k=K):
+    return {"no":no,"baslik":b,"baslik_tr":bt,"seviye":sev,"bolumler":bol,"kaynak":k,
+            "cumleler":[{"nl":a,"tr":t} for a,t in pairs]}
+H.append(h(176,"De spreekbeurt over walvissen","Balinalar hakkında sunum",2,[260],[
+("Vandaag houdt Deniz haar spreekbeurt.","Bugün Deniz sunumunu yapıyor."),
+("Ze heeft al een week geoefend.","Bir haftadır prova yapıyor."),
+("Haar handen trillen een beetje.","Elleri biraz titriyor."),
+("\"Mijn onderwerp is de walvis,\" begint ze.","\"Konum balina,\" diye başlıyor."),
+("Ze laat een grote foto zien.","Büyük bir fotoğraf gösteriyor."),
+("\"Een walvis is geen vis, maar een zoogdier.\"","\"Balina balık değil, memelidir.\""),
+("Ze legt uit hoe een walvis ademt.","Balinanın nasıl nefes aldığını açıklıyor."),
+("De klas luistert heel stil.","Sınıf çok sessiz dinliyor."),
+("Dan vraagt ze: \"Heeft iemand een vraag?\"","Sonra soruyor: \"Sorusu olan var mı?\""),
+("Lotte steekt haar vinger op.","Lotte parmak kaldırıyor."),
+("\"Slapen walvissen ook?\"","\"Balinalar da uyur mu?\""),
+("Deniz weet het niet.","Deniz bilmiyor."),
+("\"Dat zoek ik op,\" zegt ze eerlijk.","\"Onu araştıracağım,\" diyor dürüstçe."),
+("De juf vindt dat een goed antwoord.","Öğretmen bunu iyi bir cevap buluyor."),
+("Deniz krijgt een acht.","Deniz sekiz alıyor."),
+("Thuis zoekt ze het op: walvissen slapen met een half brein.","Evde araştırıyor: balinalar beyinlerinin yarısıyla uyur."),
+]))
+H.append(h(177,"Nog vijf minuten","Beş dakika daha",2,[261],[
+("Can zit al een uur op de tablet.","Can bir saattir tablette."),
+("\"Can, zet hem uit,\" zegt mama.","\"Can, kapat şunu,\" diyor annesi."),
+("\"Nog vijf minuten!\"","\"Beş dakika daha!\""),
+("Na vijf minuten komt mama terug.","Beş dakika sonra annesi geri geliyor."),
+("\"Nog heel even, ik ben bijna bij het eind.\"","\"Biraz daha, neredeyse sonuna geldim.\""),
+("Mama zucht.","Annesi iç çekiyor."),
+("Dan wordt het scherm zwart.","Sonra ekran kararıyor."),
+("De batterij is leeg!","Pil bitmiş!"),
+("\"Nee!\" roept Can.","\"Hayır!\" diye bağırıyor Can."),
+("\"Tja,\" lacht mama. \"Nu moet hij opladen.\"","\"Eh,\" diye gülüyor annesi. \"Şimdi şarj olması lazım.\""),
+("\"En jij ook. Buiten.\"","\"Sen de. Dışarıda.\""),
+("Can gaat mopperend naar buiten.","Can söylenerek dışarı çıkıyor."),
+("Yusuf staat al met zijn voetbal op straat.","Yusuf topuyla çoktan sokakta."),
+("Ze spelen tot het donker wordt.","Hava kararana kadar oynuyorlar."),
+("\"Dat was beter dan de tablet,\" geeft Can toe.","\"Bu tabletten daha iyiydi,\" diye kabul ediyor Can."),
+]))
+H.append(h(178,"Het verkeersexamen","Trafik sınavı",3,[262],[
+("Deniz zit nog niet in groep zeven, maar ze oefent al.","Deniz henüz yedinci sınıfta değil ama şimdiden çalışıyor."),
+("Papa fietst achter haar aan.","Babası arkasından bisikletle geliyor."),
+("\"Wie heeft hier voorrang?\" vraagt papa bij een kruispunt.","\"Burada yol hakkı kimin?\" diye soruyor babası bir kavşakta."),
+("\"De fiets van rechts,\" zegt Deniz.","\"Sağdan gelen bisikletin,\" diyor Deniz."),
+("\"Goed zo.\"","\"Aferin.\""),
+("Bij het stoplicht steekt ze haar hand uit.","Trafik lambasında elini uzatıyor."),
+("Ze gaat linksaf.","Sola dönüyor."),
+("Dan komt er een auto heel hard aan.","Sonra çok hızlı bir araba geliyor."),
+("Deniz remt op tijd.","Deniz zamanında fren yapıyor."),
+("De auto had haar geen voorrang gegeven.","Araba ona yol vermemişti."),
+("Papa is geschrokken.","Babası korkmuş."),
+("\"Jij deed het goed, hij niet,\" zegt papa.","\"Sen doğru yaptın, o değil,\" diyor babası."),
+("Thuis vertelt Deniz het aan mama.","Evde Deniz annesine anlatıyor."),
+("\"Volgens mij moet die man ook verkeersexamen doen,\" zegt ze.","\"Bence o adam da trafik sınavına girmeli,\" diyor."),
+]))
+H.append(h(179,"Yusuf","Yusuf",3,[263],[
+("Yusuf is nieuw op school.","Yusuf okulda yeni."),
+("Hij spreekt nog niet zo goed Nederlands.","Henüz çok iyi Hollandaca konuşamıyor."),
+("Een paar jongens lachen hem uit.","Birkaç çocuk onunla alay ediyor."),
+("Ze doen zijn accent na.","Aksanını taklit ediyorlar."),
+("Yusuf kijkt naar de grond.","Yusuf yere bakıyor."),
+("Deniz ziet het.","Deniz bunu görüyor."),
+("Eerst durft ze niets te zeggen.","Önce bir şey söylemeye cesaret edemiyor."),
+("Dan denkt ze aan papa.","Sonra babasını düşünüyor."),
+("Papa spreekt ook met een accent.","Babası da aksanlı konuşuyor."),
+("Ze loopt naar de jongens toe.","Çocukların yanına yürüyor."),
+("\"Stop! Dat is gemeen.\"","\"Durun! Bu kötü bir şey.\""),
+("\"Hij spreekt al twee talen. Jullie maar één.\"","\"O zaten iki dil konuşuyor. Siz sadece bir.\""),
+("De jongens zeggen niks meer.","Çocuklar artık bir şey demiyor."),
+("In de pauze speelt Yusuf met Deniz en Lotte.","Teneffüste Yusuf, Deniz ve Lotte ile oynuyor."),
+("Thuis vertelt Deniz het verhaal.","Evde Deniz olanları anlatıyor."),
+("Papa is heel trots op haar.","Babası onunla çok gurur duyuyor."),
+]))
+H.append(h(180,"Het boontje","Fasulyecik",2,[264],[
+("In de klas doen ze een proefje.","Sınıfta bir deney yapıyorlar."),
+("Elk kind krijgt een boontje en een potje.","Her çocuk bir fasulye ve bir saksıcık alıyor."),
+("Can stopt zijn boontje in de aarde.","Can fasulyesini toprağa koyuyor."),
+("Hij geeft het een beetje water.","Biraz su veriyor."),
+("\"Zet het potje in het licht,\" zegt de meester.","\"Saksıyı ışığa koyun,\" diyor öğretmen."),
+("Elke dag kijkt Can naar zijn potje.","Can her gün saksısına bakıyor."),
+("Na drie dagen ziet hij nog niets.","Üç gün sonra hâlâ hiçbir şey görmüyor."),
+("\"Het lukt niet,\" zegt hij verdrietig.","\"Olmuyor,\" diyor üzgün."),
+("\"Geduld,\" zegt de meester.","\"Sabır,\" diyor öğretmen."),
+("Na een week komt er een klein groen kiempje.","Bir hafta sonra küçük yeşil bir filiz çıkıyor."),
+("Can meet het elke dag.","Can onu her gün ölçüyor."),
+("Een centimeter, twee centimeter, vijf centimeter!","Bir santim, iki santim, beş santim!"),
+("Hij neemt de plant mee naar huis.","Bitkiyi eve götürüyor."),
+("\"Over een paar weken eten we boontjes,\" zegt mama.","\"Birkaç hafta sonra fasulye yiyeceğiz,\" diyor annesi."),
+("\"Nee! Dit is mijn plant!\"","\"Hayır! Bu benim bitkim!\""),
+]))
+json.dump(H,open(sys.argv[2],'w'),ensure_ascii=False,indent=1)
+print(len(H), max(len(x['cumleler']) for x in H))

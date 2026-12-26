@@ -1,0 +1,98 @@
+import json,sys
+H=json.load(open(sys.argv[1])); assert len(H)==185
+K="Bu uygulama için yazıldı."
+KN="Bu uygulama için yazıldı (haber dili alıştırması, gerçek bir haber değil)."
+def h(no,b,bt,sev,bol,pairs,k=K):
+    return {"no":no,"baslik":b,"baslik_tr":bt,"seviye":sev,"bolumler":bol,"kaynak":k,
+            "cumleler":[{"nl":a,"tr":t} for a,t in pairs]}
+H.append(h(186,"Rood","Kıpkırmızı",3,[270],[
+("Er is een nieuwe jongen in de klas van Deniz.","Deniz'in sınıfında yeni bir çocuk var."),
+("Hij heet Daan en hij heeft krullen.","Adı Daan ve kıvırcık saçları var."),
+("Als hij lacht, wordt Deniz rood.","O gülünce Deniz kızarıyor."),
+("Lotte ziet het meteen.","Lotte hemen fark ediyor."),
+("\"Jij bent verliefd!\" fluistert ze.","\"Sen âşıksın!\" diye fısıldıyor."),
+("\"Niet waar!\" zegt Deniz.","\"Doğru değil!\" diyor Deniz."),
+("Maar ze wordt nog roder.","Ama daha da kızarıyor."),
+("Thuis vraagt mama: \"Hoe was school?\"","Evde annesi soruyor: \"Okul nasıldı?\""),
+("\"Gewoon,\" zegt Deniz, en ze gaat snel naar boven.","\"Normal,\" diyor Deniz ve hızla yukarı çıkıyor."),
+("Can roept: \"Deniz is verliefd op Daan!\"","Can bağırıyor: \"Deniz Daan'a âşık!\""),
+("Hoe weet hij dat?","O nereden biliyor?"),
+("Lotte heeft het aan haar broertje verteld.","Lotte küçük kardeşine anlatmış."),
+("En haar broertje zit bij Can in de klas.","Küçük kardeşi de Can'ın sınıfında."),
+("Deniz schaamt zich dood.","Deniz utancından ölüyor."),
+("Mama klopt op haar deur en gaat even naast haar zitten.","Annesi kapısını çalıp biraz yanına oturuyor."),
+("\"Toen ik elf was, was ik ook verliefd,\" zegt ze zacht.","\"On bir yaşındayken ben de âşık olmuştum,\" diyor yavaşça."),
+("Deniz moet lachen.","Deniz gülmeden edemiyor."),
+]))
+H.append(h(187,"Op kamp","Kampta",3,[271],[
+("Groep acht gaat op kamp naar Texel.","Sekizinci sınıf Texel'e kampa gidiyor."),
+("Deniz zit pas in groep vijf, dus ze moet nog drie jaar wachten.","Deniz daha beşinci sınıfta, yani üç yıl daha beklemesi lazım."),
+("Maar Ece, de dochter van papa's neef, gaat wel mee.","Ama babasının kuzeninin kızı Ece gidiyor."),
+("Na drie dagen komt Ece op bezoek.","Üç gün sonra Ece ziyarete geliyor."),
+("\"Hoe was het kamp?\" vraagt Deniz.","\"Kamp nasıldı?\" diye soruyor Deniz."),
+("\"Fantastisch, maar ik ben zo moe.\"","\"Harika, ama çok yorgunum.\""),
+("\"We hebben bijna niet geslapen.\"","\"Neredeyse hiç uyumadık.\""),
+("\"De eerste nacht had ik heimwee.\"","\"İlk gece evi özledim.\""),
+("\"Maar toen deden we een nachtspel in de duinen.\"","\"Ama sonra kumullarda gece oyunu oynadık.\""),
+("\"Op de bonte avond deden we de meester na.\"","\"Eğlence gecesinde öğretmeni taklit ettik.\""),
+("\"Hij lachte zelf het hardst.\"","\"En çok kendisi güldü.\""),
+("Deniz luistert met grote ogen.","Deniz kocaman gözlerle dinliyor."),
+("\"Over drie jaar ga ik ook,\" zegt ze.","\"Üç yıl sonra ben de gideceğim,\" diyor."),
+("\"Neem dan wel oordopjes mee,\" lacht Ece.","\"O zaman kulak tıkacı al,\" diye gülüyor Ece."),
+("\"Iedereen snurkt!\"","\"Herkes horluyor!\""),
+]))
+H.append(h(188,"De spaarpot","Kumbara",3,[272],[
+("Can wil een nieuwe voetbal.","Can yeni bir top istiyor."),
+("De bal kost vijfentwintig euro.","Top yirmi beş euro."),
+("Can krijgt twee euro zakgeld per week.","Can haftada iki euro harçlık alıyor."),
+("\"Dat duurt veel te lang!\" zegt hij.","\"Bu çok uzun sürer!\" diyor."),
+("Deniz rekent het uit.","Deniz hesaplıyor."),
+("\"Dertien weken, als je niks uitgeeft.\"","\"Hiç harcamazsan on üç hafta.\""),
+("Can kijkt naar zijn spaarpot.","Can kumbarasına bakıyor."),
+("Er zit al zeven euro in.","İçinde zaten yedi euro var."),
+("\"Je kunt ook iets verdienen,\" zegt papa.","\"Bir şeyler de kazanabilirsin,\" diyor babası."),
+("Can wast de auto van Henk.","Can Henk'in arabasını yıkıyor."),
+("Hij helpt Fatima met haar boodschappen.","Fatima'ya alışverişinde yardım ediyor."),
+("Na vier weken heeft hij genoeg.","Dört hafta sonra yeterince parası var."),
+("In de winkel is de bal in de uitverkoop.","Dükkânda top indirimde."),
+("Hij kost nu maar twintig euro!","Şimdi sadece yirmi euro!"),
+("\"Van het wisselgeld koop ik snoep,\" zegt Can.","\"Para üstüyle şeker alacağım,\" diyor Can."),
+("\"Of je spaart het,\" zegt papa.","\"Ya da biriktirirsin,\" diyor babası."),
+("Can denkt na. Dan doet hij het in zijn spaarpot.","Can düşünüyor. Sonra kumbarasına atıyor."),
+]))
+H.append(h(189,"Het kasteel","Şato",3,[273],[
+("De klas van Can gaat naar een kasteel.","Can'ın sınıfı bir şatoya gidiyor."),
+("Het heet Muiderslot en het is heel oud.","Adı Muiderslot ve çok eski."),
+("Een gids in een ridderpak wacht bij de brug.","Köprünün başında şövalye kıyafetli bir rehber bekliyor."),
+("\"Welkom in de dertiende eeuw!\" roept hij.","\"On üçüncü yüzyıla hoş geldiniz!\" diye bağırıyor."),
+("Hij vertelt over de mensen die hier woonden.","Burada yaşayan insanları anlatıyor."),
+("\"Er was geen verwarming en geen wc zoals nu.\"","\"Şimdiki gibi kalorifer ve tuvalet yoktu.\""),
+("\"Bah!\" roept Yusuf.","\"Iyy!\" diye bağırıyor Yusuf."),
+("Dan mogen de kinderen een harnas passen.","Sonra çocuklar zırh deneyebiliyor."),
+("Can trekt een helm over zijn hoofd.","Can başına bir miğfer geçiriyor."),
+("Hij ziet bijna niets.","Neredeyse hiçbir şey göremiyor."),
+("\"Hoe konden ze hiermee vechten?\"","\"Bununla nasıl savaşabiliyorlardı?\""),
+("Op het eind klimmen ze op de toren.","Sonunda kuleye tırmanıyorlar."),
+("Ze kunnen heel ver kijken, tot aan Amsterdam.","Çok uzağa, Amsterdam'a kadar bakabiliyorlar."),
+("In de bus terug zegt Can:","Dönüş otobüsünde Can diyor ki:"),
+("\"Ik ben blij dat ik nu leef. Met verwarming.\"","\"Şimdi yaşadığıma seviniyorum. Kaloriferli.\""),
+]))
+H.append(h(190,"Een haai in de gracht?","Kanalda köpekbalığı mı?",3,[274],[
+("Can laat Deniz een filmpje zien.","Can Deniz'e bir video gösteriyor."),
+("\"Kijk! Een haai in de gracht in Amsterdam!\"","\"Bak! Amsterdam'da kanalda bir köpekbalığı!\""),
+("Het ziet er echt uit.","Gerçek gibi görünüyor."),
+("\"Wie heeft het gemaakt?\" vraagt Deniz.","\"Kim yapmış?\" diye soruyor Deniz."),
+("\"Weet ik niet. Iemand op internet.\"","\"Bilmiyorum. İnternette biri.\""),
+("\"Laten we de bron controleren,\" zegt Deniz.","\"Hadi kaynağı kontrol edelim,\" diyor Deniz."),
+("Ze zoeken op het nieuws.","Haberlerde arıyorlar."),
+("Niemand schrijft over een haai.","Kimse köpekbalığından bahsetmiyor."),
+("Dan vinden ze hetzelfde filmpje, maar dan uit Australië.","Sonra aynı videoyu buluyorlar, ama Avustralya'dan."),
+("Iemand heeft de gracht er met de computer omheen gezet.","Biri kanalı bilgisayarla etrafına eklemiş."),
+("\"Het is nep!\" zegt Can teleurgesteld.","\"Sahteymiş!\" diyor Can hayal kırıklığıyla."),
+("\"Maar ik heb het al met de hele klas gedeeld.\"","\"Ama ben onu bütün sınıfla paylaştım bile.\""),
+("\"Dan vertel je morgen dat het nep is,\" zegt Deniz.","\"O zaman yarın sahte olduğunu söylersin,\" diyor Deniz."),
+("De volgende dag legt Can het aan de klas uit.","Ertesi gün Can sınıfa açıklıyor."),
+("De meester vindt het heel knap van hem.","Öğretmen bunu ondan çok takdir ediyor."),
+]))
+json.dump(H,open(sys.argv[2],'w'),ensure_ascii=False,indent=1)
+print(len(H), max(len(x['cumleler']) for x in H))
