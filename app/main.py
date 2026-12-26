@@ -112,7 +112,7 @@ def migrate_path():
     meta_set("yol_v", 1)
 TENSES = ("simdi", "gecmis", "gelecek")
 
-VERSION = "2026-12-26 19:30"  # Ayarlar'da görünür: güncellemenin kurulduğunu doğrulamak için
+VERSION = "2026-12-26 23:30"  # Ayarlar'da görünür: güncellemenin kurulduğunu doğrulamak için
 
 DEFAULT_SETTINGS = {
     "nl_voice": os.environ.get("NL_VOICE", "edge:nl-NL-FennaNeural"),

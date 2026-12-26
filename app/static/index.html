@@ -26,6 +26,14 @@
   #play { flex:1; border:0; border-radius:24px; background:var(--card); color:#fff;
     font-size:64px; min-height:220px; }
   #play.on { background:var(--acc); }
+  /* ilerleme çubuğu: çizgi ince, dokunma alanı yüksek */
+  #bar { position:relative; height:36px; margin:0 9px; cursor:pointer; touch-action:none; -webkit-user-select:none; user-select:none; }
+  #bar::before, #barFill { content:""; position:absolute; left:0; top:15px; height:6px; border-radius:3px; }
+  #bar::before { width:100%; background:#333a43; }
+  #barFill { width:0; background:#4caf7a; }
+  #barFill::after { content:""; position:absolute; right:-9px; top:-6px; width:18px; height:18px; border-radius:50%; background:#4caf7a; }
+  #barTime { display:flex; justify-content:space-between; margin:0 9px; color:var(--muted); font-size:13px; font-variant-numeric:tabular-nums; }
+  #seek.off { opacity:.4; }
   .expl { border:0; border-radius:14px; background:#3a3320; color:var(--fg); font-size:16px; padding:14px; }
   .expl.on { background:#7a6420; }
   #play small { display:block; font-size:17px; margin-top:10px; opacity:.85; }
@@ -87,6 +95,10 @@
   <div id="credit" hidden></div>
 </div>
 <button id="play">▶<small>Dinlemeye başla</small></button>
+<div id="seek" class="off">
+  <div id="bar" role="slider" tabindex="0" aria-label="Sesin neresinde" aria-valuemin="0" aria-valuemax="0" aria-valuenow="0"><div id="barFill"></div></div>
+  <div id="barTime"><span id="barNow">0:00</span><span id="barTotal">0:00</span></div>
+</div>
 <button id="expl" class="expl" hidden>💡 Bu bölümün açıklamasını dinle</button>
 <div class="row">
   <button id="prev">← Önceki</button>
@@ -186,6 +198,7 @@ function save() {
     body: JSON.stringify({ lesson: st.lesson, round: st.round, index: st.index }) });
 }
 function show(msg) {
+  drawBar();
   $("prev").parentElement.hidden = mode === "news";
   $("bookbar").hidden = mode !== "book";
   $("newsbar").hidden = mode !== "news";
@@ -228,7 +241,7 @@ function prefetchNext() {  // sonraki tur hazır olsun ki geçiş anında beklem
   getRound(l, r).then((x) => { if (st.lesson === l) nextRound = x; }).catch(() => {});
 }
 function load(round, startIndex) {
-  cur = round;
+  cur = round; drag = null;
   audio.src = round.url;
   audio.playbackRate = Number(local.rate);
   const start = round.starts[startIndex] || 0;
@@ -268,6 +281,44 @@ audio.addEventListener("timeupdate", () => {
   while (i + 1 < cur.starts.length && cur.starts[i + 1] <= audio.currentTime) i++;
   if (i !== st.index) { st.index = i; save(); }
 });
+// ---- ilerleme çubuğu: dokunarak ya da sürükleyerek ileri geri alma
+let drag = null;  // sürüklerken parmağın gösterdiği saniye
+const roundLen = () => (cur && Number.isFinite(audio.duration) && audio.src.includes("round_audio") ? audio.duration : 0);
+function drawBar() {
+  const d = roundLen(), t = d ? (drag === null ? audio.currentTime : drag) : 0;
+  const f = (x) => `${Math.floor(x / 60)}:${String(Math.floor(x % 60)).padStart(2, "0")}`;
+  $("seek").classList.toggle("off", !d);
+  $("barFill").style.width = `${d ? (100 * t) / d : 0}%`;
+  $("barNow").textContent = f(t); $("barTotal").textContent = f(d);
+  $("bar").setAttribute("aria-valuemax", Math.floor(d));
+  $("bar").setAttribute("aria-valuenow", Math.floor(t));
+  $("bar").setAttribute("aria-valuetext", `${f(t)} / ${f(d)}`);
+}
+function seekTo(t) {
+  const d = roundLen();
+  if (!d) return;
+  audio.currentTime = Math.max(0, Math.min(t, d - 1));
+  drawBar();
+}
+{
+  const bar = $("bar");
+  const at = (e) => {
+    const k = bar.getBoundingClientRect();
+    return Math.max(0, Math.min(1, (e.clientX - k.left) / k.width)) * roundLen();
+  };
+  bar.addEventListener("pointerdown", (e) => {
+    if (!roundLen() || e.button) return;
+    bar.setPointerCapture(e.pointerId); drag = at(e); drawBar();
+  });
+  bar.addEventListener("pointermove", (e) => { if (drag !== null) { drag = at(e); drawBar(); } });
+  bar.addEventListener("pointerup", (e) => { if (drag !== null) { const t = at(e); drag = null; seekTo(t); } });
+  bar.addEventListener("pointercancel", () => { drag = null; drawBar(); });
+  bar.addEventListener("keydown", (e) => {
+    const step = { ArrowLeft: -5, ArrowRight: 5 }[e.key];
+    if (step) { e.preventDefault(); seekTo(audio.currentTime + step); }
+  });
+}
+for (const ev of ["timeupdate", "loadedmetadata", "emptied"]) audio.addEventListener(ev, drawBar);
 // ---- ilerleme: gerçekten dinlenen süre (hız ayarına göre gerçek saniye) sunucuya yazılır
 const track = { last: null, acc: 0 };
 function progKey() {
@@ -344,7 +395,7 @@ async function switchMode(m) {
   if (explOn) explStop();
   const speakMode = m === "speak";
   $("speak").hidden = !speakMode;
-  for (const id of ["title", "play"]) $(id).hidden = speakMode;
+  for (const id of ["title", "play", "seek"]) $(id).hidden = speakMode;
   $("prev").parentElement.hidden = speakMode;
   if (speakMode) {
     $("expl").hidden = true;
@@ -759,6 +810,13 @@ if ("mediaSession" in navigator) {
     artwork: [{ src: "icons/icon-512.png", sizes: "512x512", type: "image/png" }] });
   navigator.mediaSession.setActionHandler("play", () => setPlaying(true));
   navigator.mediaSession.setActionHandler("pause", () => setPlaying(false));
+  // Kilit ekranındaki çubuk ve sarma düğmeleri
+  const jump = (e, dir) => { if (mode !== "speak" && !explOn) seekTo(audio.currentTime + dir * (e.seekOffset || 15)); };
+  try {
+    navigator.mediaSession.setActionHandler("seekto", (e) => { if (mode !== "speak" && !explOn) seekTo(e.seekTime); });
+    navigator.mediaSession.setActionHandler("seekbackward", (e) => jump(e, -1));
+    navigator.mediaSession.setActionHandler("seekforward", (e) => jump(e, 1));
+  } catch (e) {}
 }
 
 // Ayarlar
