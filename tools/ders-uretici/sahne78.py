@@ -1,0 +1,136 @@
+# Sahne, hayal ve kalıplar: 415-419 (aşama 4).
+import json, sys
+H = {
+415: {"de deuk": "Arabanın kapısında avuç büyüklüğünde bir çukur. Parmağınla dokunuyorsun.", "de getuige": "Bebek arabalı bir kadın. Elinde bir telefon. 'Ben her şeyi gördüm.'", "het schadeformulier": "Mavi sarı bir kâğıt. İki sütun. A ve B. Bir arabanın küçük çizimi."},
+416: {"wakker liggen": "Gece üç. Tavan. Kafanda aynı toplantı on kere oynuyor.", "snurken": "Duvarın öbür yanından gelen, bir motor gibi düzenli bir ses.", "uitgerust": "Sabah yedi. Perdeyi açıyorsun. Vücudun hafif, kafan berrak."},
+417: {"onbetaalbaar": "Bir yanda bir kira faturası. Öbür yanda bir komşunun elinde bir tencere çorba. İkisi de aynı kelime.", "de vrijheid": "Açık bir kafes kapısı. Bir kuş, bir an duruyor, sonra uçuyor.", "-loos": "Bir kelimenin sonuna küçük bir parça ekleniyor ve kelime birden boşalıyor."},
+418: {"het natuurijs": "Bir kanalın üstünde kalın, siyah bir buz. Altında donmuş yapraklar.", "de koek-en-zopie": "Buzun kenarında küçük bir kulübe. Buhar. Bir kap sıcak bezelye çorbası.", "het ijs is sterk genoeg": "Bir adam buzun ortasında zıplıyor. Buz kımıldamıyor."},
+419: {"de tent": "Yeşil bir kumaş, on iki çubuk, ve hiçbir yerde talimat yok.", "de slaapzak": "Bir uyku tulumunun içinde sadece burnu dışarıda olan bir çocuk.", "opzetten": "Dört kişi bir çadırın dört köşesinde. Hepsi aynı anda farklı yöne çekiyor."},
+}
+K = {
+415: [("Is er iemand gewond?", "Yaralanan var mı?"), ("Maak eerst foto's!", "Önce fotoğraf çek!"), ("Zullen we samen het schadeformulier invullen?", "Hasar formunu birlikte dolduralım mı?"), ("Zijn verzekering betaalt de schade.", "Hasarı onun sigortası ödeyecek."), ("Niet zeggen dat het jouw schuld is!", "Senin hatan olduğunu söyleme!"), ("Nee, ik reed niet. Ik stond stil.", "Hayır, sürmüyordum. Duruyordum."), ("Hij had niet in zijn spiegel gekeken.", "Aynasına bakmamıştı."), ("De getuige heeft alles gezien! Het is niet mijn schuld!", "Tanık her şeyi gördü! Benim hatam değil!")],
+416: [("Heb je goed geslapen?", "İyi uyudun mu?"), ("Leg je telefoon weg!", "Telefonunu bırak!"), ("Zal ik het licht aanlaten?", "Işığı açık bırakayım mı?"), ("Na een goede nacht ben je uitgerust.", "İyi bir geceden sonra dinlenmiş olursun."), ("Niet om drie uur 's nachts je mail lezen!", "Gece saat üçte mailini okuma!"), ("Nee, er zit geen monster onder je bed. Ik heb gekeken.", "Hayır, yatağının altında canavar yok. Baktım."), ("Ik had de hele nacht wakker gelegen.", "Bütün gece uyuyamamıştım."), ("Ik heb doorgeslapen! Acht uur!", "Deliksiz uyudum! Sekiz saat!")],
+417: [("Wat betekent dit woord?", "Bu kelime ne demek?"), ("Kijk eerst naar het eind van het woord!", "Önce kelimenin sonuna bak!"), ("Zal ik het woord in stukjes knippen?", "Kelimeyi parçalara ayırayım mı?"), ("Als je '-loos' ziet, betekent het: zonder.", "'-loos' görürsen 'onsuz' demektir."), ("Niet bang zijn voor lange woorden!", "Uzun kelimelerden korkma!"), ("Nee, onbetaalbaar betekent niet altijd duur. Het kan ook betekenen: heel waardevol.", "Hayır, onbetaalbaar her zaman pahalı demek değil. Çok değerli de olabilir."), ("Ik had het woord helemaal verkeerd begrepen.", "Kelimeyi tamamen yanlış anlamıştım."), ("Ik kan nu elk lang woord lezen!", "Artık her uzun kelimeyi okuyabiliyorum!")],
+418: [("Is het ijs sterk genoeg?", "Buz yeterince sağlam mı?"), ("Buig je knieën!", "Dizlerini bük!"), ("Zullen we morgen gaan schaatsen?", "Yarın paten kaymaya gidelim mi?"), ("Als het blijft vriezen, komt er misschien een Elfstedentocht.", "Don devam ederse belki On Bir Şehir Turu olur."), ("Niet onder de brug schaatsen! Daar is het ijs dun!", "Köprünün altında kayma! Orada buz ince!"), ("Nee, ik ben niet gevallen. Ik ging even zitten.", "Hayır, düşmedim. Biraz oturdum."), ("Ik had nog nooit op natuurijs gestaan.", "Hiç doğal buzun üstünde durmamıştım."), ("Ik schaats! Zonder hand!", "Kayıyorum! Elsiz!")],
+419: [("Heb je de camping al gereserveerd?", "Kamp yerini ayırttın mı?"), ("Lees eerst de handleiding!", "Önce kılavuzu oku!"), ("Zullen we de tent eerst in de tuin opzetten?", "Çadırı önce bahçede kuralım mı?"), ("Volgende zomer gaan we naar Frankrijk.", "Gelecek yaz Fransa'ya gidiyoruz."), ("Niet aan de tent trekken als ik binnen ben!", "Ben içerideyken çadırı çekme!"), ("Nee, een tent is niet koud. Met een goede slaapzak.", "Hayır, çadır soğuk değil. İyi bir uyku tulumuyla."), ("We waren de haringen vergeten.", "Kazıkları unutmuştuk."), ("De tent staat! In maar twee uur!", "Çadır kuruldu! Sadece iki saatte!")],
+}
+S = {
+415: {"giris": "Akşam. Elif marketin otoparkındaki çarpışmayı anlatıyor. Ertesi gün karşı taraf arıyor. Hikâyesi farklı. Şimdi hasar formu masada.",
+      "satirlar": [
+ ("mama", "Hij belde net. Hij zegt dat ik reed. Dat ik achter hem langs reed.", "Az önce aradı. Sürdüğümü söylüyor. Arkasından geçtiğimi."),
+ ("papa", "En was dat zo?", "Öyle miydi?"),
+ ("mama", "Nee! Ik stond stil. Ik zocht mijn sleutels. Zoals altijd.", "Hayır! Duruyordum. Anahtarlarımı arıyordum. Her zamanki gibi."),
+ ("anlatici", "", "Murat gülmemeye çalışıyor. Anahtarlar. Yine."),
+ ("papa", "Wat staat er op het schadeformulier? Heeft hij het getekend?", "Hasar formunda ne yazıyor? İmzaladı mı?"),
+ ("mama", "Ja. Daar. Vakje zeventien: 'achteruitrijden'. Zijn kruisje. Zijn handtekening.", "Evet. İşte. On yedinci kutu: 'geri geri gitmek'. Onun çarpısı. Onun imzası."),
+ ("papa", "Dan kan hij nu niet zeggen dat jij reed. Hij heeft het zelf ingevuld.", "O zaman şimdi senin sürdüğünü söyleyemez. Kendisi doldurdu."),
+ ("mama", "En de vrouw met de kinderwagen. Ik heb haar nummer. Ze heeft alles gezien.", "Bir de bebek arabalı kadın. Numarası bende. Her şeyi gördü."),
+ ("anlatici", "", "Elif sigortayı arıyor. Bir kadın sesi. Sakin. Elif anlatıyor. Formu fotoğraflayıp gönderiyor. Tanığın numarasını veriyor."),
+ ("mevrouw", "Met een getekend formulier en een getuige is het duidelijk. U heeft geen schuld. Zijn verzekering betaalt de deuk.", "İmzalı bir form ve bir tanıkla durum açık. Kusurunuz yok. Göçüğü onun sigortası ödüyor."),
+ ("mama", "En mijn no-claim?", "Peki hasarsızlık indirimim?"),
+ ("mevrouw", "Die blijft. U heeft niks fout gedaan.", "Kalıyor. Hiçbir şeyi yanlış yapmadınız."),
+ ("anlatici", "", "Elif telefonu kapatıyor. Derin bir nefes. Sonra çantasından bir çiçek kartı çıkarıyor."),
+ ("papa", "Voor wie is dat?", "O kimin için?"),
+ ("mama", "Voor de vrouw met de kinderwagen. Ze stond in de regen te wachten. Met een baby. Voor mij. Voor een vreemde.", "Bebek arabalı kadın için. Yağmurda bekledi. Bir bebekle. Benim için. Bir yabancı için."),
+ ("anlatici", "", "Ertesi gün Elif torpidoya boş bir hasar formu koyuyor. Bir de kalem. Bir de yedek anahtar."),
+ ("papa", "Een reservesleutel? In de auto?", "Yedek anahtar mı? Arabada mı?"),
+ ("mama", "Dan zoek ik hem tenminste nooit meer op een parkeerplaats.", "En azından bir daha otoparkta aramam.")]},
+416: {"giris": "Hafta sonu Rotterdam'da. Bütün aile dedeyle anneannede kalıyor. Küçük bir ev. Murat ve Elif salonda, çocuklar misafir odasında. Gece üç. Kimse uyumuyor.",
+      "satirlar": [
+ ("anlatici", "", "Duvarın öbür yanından bir ses. Düzenli. Güçlü. Bir gemi motoru gibi. Dede horluyor."),
+ ("papa", "Elif. Slaap je?", "Elif. Uyuyor musun?"),
+ ("mama", "Hoe kan iemand slapen? Hij snurkt al veertig jaar zo. Mama slaapt met oordopjes.", "Kim uyuyabilir ki? Kırk yıldır böyle horluyor. Annem kulak tıkacıyla uyuyor."),
+ ("anlatici", "", "Sonra bir çığlık. Misafir odası. Can. Murat fırlıyor."),
+ ("can", "Er zit een monster onder het bed! Het gromt!", "Yatağın altında bir canavar var! Hırlıyor!"),
+ ("papa", "Dat is geen monster, Can. Dat is opa.", "O canavar değil, Can. O dede."),
+ ("can", "Opa zit onder het bed?", "Dede yatağın altında mı?"),
+ ("papa", "Nee. Opa snurkt. Door de muur.", "Hayır. Dede horluyor. Duvardan."),
+ ("anlatici", "", "Can bir süre dinliyor. Sonra gülüyor. Sonra yine korkuyor. Murat yanına uzanıyor."),
+ ("anlatici", "", "Sabah. Kahvaltı. Herkesin gözleri kırmızı. Dede taze ve neşeli."),
+ ("opa", "Heerlijk geslapen! Als een baby! En jullie?", "Harika uyudum! Bebek gibi! Ya siz?"),
+ ("anlatici", "", "Kimse bir şey söylemiyor. Anneanne kulak tıkaçlarını masaya koyuyor."),
+ ("oma", "Ahmet. Soms stop je met ademen. Tien seconden. Dan begin je weer. Ik tel het elke nacht.", "Ahmet. Bazen nefesin duruyor. On saniye. Sonra yeniden başlıyorsun. Her gece sayıyorum."),
+ ("mama", "Pap. Dat is niet normaal. Dat moet de huisarts weten.", "Baba. Bu normal değil. Bunu ev doktoru bilmeli."),
+ ("opa", "Onzin. Ik ben uitgerust. Ik slaap geweldig.", "Saçma. Dinlenmiş durumdayım. Harika uyuyorum."),
+ ("oma", "En waarom val je dan elke middag in slaap voor de televisie?", "Peki o zaman neden her öğleden sonra televizyonun önünde uyuyakalıyorsun?"),
+ ("opa", "Dat is een dutje. Henk doet dat ook.", "O bir şekerleme. Henk de yapıyor."),
+ ("mama", "Henk is tachtig. En hij heeft geen apneu.", "Henk seksen yaşında. Ve onda apne yok."),
+ ("anlatici", "", "Dede uzun süre çayına bakıyor."),
+ ("opa", "Goed. Ik bel maandag. Maar alleen zodat jullie weer kunnen slapen als jullie hier zijn.", "Peki. Pazartesi ararım. Ama sadece siz burada olunca uyuyabilesiniz diye.")]},
+417: {"giris": "Akşam yemeği. Deniz okulda kelime eklerini öğrendi. Şimdi her şeyi parçalara ayırıyor. Bir oyun öneriyor: uzun bir kelime söyle, ben açıklayayım.",
+      "satirlar": [
+ ("deniz", "Geef me een woord. Een lang woord.", "Bana bir kelime ver. Uzun bir kelime."),
+ ("papa", "Werkloosheid.", "Werkloosheid."),
+ ("deniz", "Werk. Loos: zonder. Heid: maakt er een ding van. Dus: het ding dat je zonder werk bent.", "Werk. Loos: onsuz. Heid: onu bir şey yapar. Yani: işsiz olma hali."),
+ ("papa", "Goed! Onbereikbaar.", "Güzel! Onbereikbaar."),
+ ("deniz", "On: niet. Bereik: erbij komen. Baar: kan. Dus: je kunt er niet bij komen. Zoals de koekjes op de bovenste plank.", "On: değil. Bereik: ulaşmak. Baar: -abilir. Yani: ulaşılamaz. En üst raftaki kurabiyeler gibi."),
+ ("can", "Die zijn niet onbereikbaar. Ik heb een stoel.", "Onlar ulaşılmaz değil. Benim sandalyem var."),
+ ("anlatici", "", "Elif Can'a bakıyor. Can tabağına bakıyor."),
+ ("mama", "Nu een moeilijke. Onbetaalbaar.", "Şimdi zor bir tane. Onbetaalbaar."),
+ ("deniz", "Makkelijk. On: niet. Betaal: betalen. Baar: kan. Je kunt het niet betalen. Te duur. Zoals onze huur.", "Kolay. On: değil. Betaal: ödemek. Baar: -abilir. Ödeyemezsin. Çok pahalı. Bizim kiramız gibi."),
+ ("papa", "Klopt. Maar Henk zei gisteren over Fatima's couscous: 'Onbetaalbaar.' Was dat te duur?", "Doğru. Ama Henk dün Fatima'nın kuskusu için 'onbetaalbaar' dedi. Çok mu pahalıydı?"),
+ ("anlatici", "", "Deniz duruyor. Düşünüyor. Kaşlarını çatıyor."),
+ ("deniz", "Nee. Henk betaalde zelfs meer dan ze vroeg.", "Hayır. Henk istediğinden bile fazla ödedi."),
+ ("mama", "Onbetaalbaar heeft twee betekenissen. Te duur. Of: zo waardevol dat geen geld genoeg is.", "Onbetaalbaar'ın iki anlamı var. Çok pahalı. Ya da: o kadar değerli ki hiçbir para yetmez."),
+ ("deniz", "Dus dezelfde woorden, maar een andere betekenis. Hoe weet je welke?", "Yani aynı kelimeler ama başka anlam. Hangisi olduğunu nasıl bilirsin?"),
+ ("papa", "Door de toon. En door wie het zegt.", "Ses tonundan. Ve kimin söylediğinden."),
+ ("anlatici", "", "Deniz bir süre düşünüyor. Sonra gülümsüyor."),
+ ("deniz", "Dan is Henk onbetaalbaar. En onze huur ook. Maar anders.", "O zaman Henk paha biçilmez. Kiramız da. Ama başka türlü."),
+ ("can", "En de koekjes zijn bereikbaar.", "Kurabiyeler de ulaşılabilir.")]},
+418: {"giris": "Ocak. Bir haftadır don var. Lombok'taki kanal dondu. Bütün mahalle buzda. Henk eski tahta patenleriyle geliyor. Murat hayatında hiç buzda durmamış.",
+      "satirlar": [
+ ("papa", "Is het ijs sterk genoeg? Het is maar een week.", "Buz yeterince sağlam mı? Sadece bir hafta oldu."),
+ ("henk", "Twaalf centimeter. Ik heb gemeten. En kijk, die kinderen springen al.", "On iki santim. Ölçtüm. Bak, şu çocuklar zıplıyor bile."),
+ ("anlatici", "", "Murat bir ayağını buza koyuyor. Sonra öbürünü. Bir saniye duruyor. Sonra sırt üstü düşüyor."),
+ ("can", "Papa ligt! Papa ligt!", "Babam yerde! Babam yerde!"),
+ ("papa", "Ik lig niet. Ik ga even zitten.", "Yerde değilim. Biraz oturuyorum."),
+ ("henk", "Knieën buigen. Voorover. Handen op je rug. Zoals een oude boer.", "Dizlerini bük. Öne eğil. Ellerini sırtına koy. Yaşlı bir çiftçi gibi."),
+ ("anlatici", "", "Murat deniyor. Bir adım. İki adım. Üçüncüde yine düşüyor. Ama gülüyor."),
+ ("anlatici", "", "Deniz yanından geçiyor. Kendi kendine. Kolay. Okulda öğrenmiş."),
+ ("deniz", "Papa, het is net fietsen. Je moet niet nadenken.", "Baba, bisiklet sürmek gibi. Düşünmemen lazım."),
+ ("anlatici", "", "Buzun kenarında küçük bir kulübe. Buhar. Bir kadın çorba dağıtıyor. Henk dört kap alıyor."),
+ ("henk", "Snert. Erwtensoep. Bij de koek-en-zopie hoort snert. Of chocolademelk.", "Snert. Bezelye çorbası. Koek-en-zopie'de bezelye çorbası olur. Ya da sıcak çikolata."),
+ ("mama", "Zit er vlees in?", "İçinde et var mı?"),
+ ("henk", "Rookworst. Maar er is ook een vegetarische. Dit is tweeduizend zesentwintig.", "Füme sosis. Ama vejetaryeni de var. Yıl iki bin yirmi altı."),
+ ("anlatici", "", "Elif vejetaryeni tadıyor. Yüzünü buruşturuyor. Sonra bir daha tadıyor."),
+ ("mama", "Het lijkt op... niks wat ik ken. Maar het is warm.", "Bildiğim hiçbir şeye benzemiyor. Ama sıcak."),
+ ("anlatici", "", "Henk patenlerini bağlıyor. Altmış yıllık tahta patenler. Ve kanalda kayıyor. Yavaş. Uzun adımlarla. Seksen yaşında. Bütün çocuklar duruyor ve bakıyor."),
+ ("henk", "Negentiendrieënzestig. Ik was zeventien. Ik had verlof van het schip. Ik reed een stuk van de Elfstedentocht mee. Mijn tenen waren blauw.", "Bin dokuz yüz altmış üç. On yedi yaşındaydım. Gemiden izinliydim. On Bir Şehir Turu'nun bir kısmını kaydım. Ayak parmaklarım morarmıştı."),
+ ("anlatici", "", "Akşamüstü. Güneş batıyor. Murat buzun ortasında. Elsiz. Yavaşça. On metre. Düşmeden."),
+ ("papa", "Ik schaats! Ik schaats!", "Kayıyorum! Kayıyorum!"),
+ ("henk", "Mooi. Over zestig jaar vertel jij dit aan je kleinkinderen.", "Güzel. Altmış yıl sonra bunu sen torunlarına anlatırsın.")]},
+419: {"giris": "Yaz için Fransa'da kamp planı var. Henk çadırını ödünç verdi. Ama aile hiç çadır kurmadı. Murat bir öneride bulunuyor: önce bahçede bir gece deneyelim.",
+      "satirlar": [
+ ("papa", "Hoe moeilijk kan het zijn? Een tent. Wat stokken. Klaar.", "Ne kadar zor olabilir ki? Bir çadır. Birkaç çubuk. Bitti."),
+ ("anlatici", "", "Bahçe. Yeşil bir kumaş. On iki çubuk. Bir torba kazık. Talimat yok. Henk çitin üstünden izliyor. Hiçbir şey söylemiyor."),
+ ("anlatici", "", "Yarım saat sonra. Çadırın bir tarafı ayakta. Öbür tarafı yerde. Can içinde kaybolmuş."),
+ ("can", "Help! Ik zit in de tent! De tent zit op mij!", "İmdat! Çadırın içindeyim! Çadır üstümde!"),
+ ("mama", "Murat. Vraag het aan Henk.", "Murat. Henk'e sor."),
+ ("papa", "Nee. Ik ben ingenieur. Ik kan dit.", "Hayır. Ben mühendisim. Bunu yapabilirim."),
+ ("anlatici", "", "Bir saat sonra. Henk hâlâ çitin üstünden bakıyor. Şimdi bir kahveyle. Ve bir sandalyeyle."),
+ ("henk", "De rode stok hoort bij de rode lus. Ik zeg het maar.", "Kırmızı çubuk kırmızı halkaya gider. Söyleyeyim dedim."),
+ ("anlatici", "", "Murat kırmızı halkaya bakıyor. Kırmızı çubuğa bakıyor. Beş dakika sonra çadır ayakta. Dimdik."),
+ ("papa", "Ik zei toch: ik kan dit.", "Dedim ya: yapabilirim."),
+ ("anlatici", "", "Gece. Dördü de çadırda. Uyku tulumlarında. Can'ın sadece burnu dışarıda."),
+ ("can", "Papa. Ik moet plassen.", "Baba. Çişim var."),
+ ("papa", "Ga maar. De wc is in huis. Tien meter.", "Git hadi. Tuvalet evde. On metre."),
+ ("can", "Het is donker.", "Karanlık."),
+ ("anlatici", "", "Murat uyku tulumundan çıkıyor. İkisi el ele bahçede. Can birden duruyor. Yere bakıyor. Küçük, dikenli bir şey otların arasında yürüyor."),
+ ("can", "Papa! Een egel! Een echte egel!", "Baba! Bir kirpi! Gerçek bir kirpi!"),
+ ("anlatici", "", "İkisi çömeliyor. Kirpi onlara bakıyor. Sonra çitin altından Henk'in bahçesine geçiyor. Can tuvaleti unutuyor."),
+ ("can", "In Frankrijk wil ik ook een egel zien.", "Fransa'da da bir kirpi görmek istiyorum."),
+ ("papa", "En eerst plassen.", "Önce de çiş.")]},
+}
+src, dst = sys.argv[1], sys.argv[2]
+L = json.load(open(src, encoding="utf-8"))
+for no in H:
+    les = L[no - 1]; assert les["bolum"] == no
+    for key, img in H[no].items():
+        hits = [w for w in les["kelimeler"] if w["nl"] == key] or \
+               [w for w in les["kelimeler"] if key in [p.strip() for p in w["nl"].replace("–", "/").split("/")]]
+        assert len(hits) == 1, (no, key)
+        hits[0]["hayal"] = img
+    les["kaliplar"] = [{"nl": a, "tr": b} for a, b in K[no]]
+    les["sahne"] = {"giris": S[no]["giris"], "satirlar": [{"rol": r, "nl": n, "tr": t} for r, n, t in S[no]["satirlar"]]}
+json.dump(L, open(dst, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+print("ok", len(L))
